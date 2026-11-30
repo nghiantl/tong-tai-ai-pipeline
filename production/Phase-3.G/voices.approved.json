@@ -6,7 +6,14 @@
   "license_source": "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Nano/blob/a239fbfe19ca572f1d5f4316521806ddacc0b279/README.md",
   "approval_date": "2026-11-30",
   "model_folder": null,
-  "model_manifest": null,
+  "model_manifest": {
+    "codec_decoder.onnx": "b0ab15e7828a39d53679e25b1ba4ba415a61311307202a6323130b9e1cc3029d",
+    "config.json": "3762f1716fd8d7a1451ddf2e051c03b0a341e8adda4f1dbd0db0ae9777514e56",
+    "constants.npz": "7c011938effe41687a9af85107a31a040dfcf0fb3d0f048ec10f4fb65c1a8829",
+    "duration_predictor.onnx": "20fd7fa60006d0a48ee82e0451b3f920d2052588c083c756cce669f3947c0a68",
+    "text_encoder.onnx": "204f02cccae1f16ccb2d3840f05721a37fe250b82cbd456337a0ccb49615e4bf",
+    "vector_estimator.onnx": "c6c1d4398ca35d3ad1bd3f0459413d1b975d09e7f2f3a2b4493a7b92bbf6ce93"
+  },
   "voices": {
     "VOICE-01": {
       "preset": "Minh Quân",
