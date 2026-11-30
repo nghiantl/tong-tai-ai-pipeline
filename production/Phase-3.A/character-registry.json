@@ -24,7 +24,9 @@
     ],
     "source_documents": {
       "CHAR-01-minh-phong/README.txt": "MASTER.png: ảnh gốc Phase 2.1, dùng làm tham chiếu chính cho mọi cảnh.\n14 ảnh bổ sung là bản ứng viên, chưa xác nhận đồng nhất tuyệt đối; biểu cảm dịu dàng còn thiên về suy tư.\nKhi tạo cảnh, tải MASTER.png và một ảnh trang phục/góc nhìn phù hợp nếu công cụ hỗ trợ nhiều ảnh. Không dùng ảnh ứng viên thay thế MASTER. Kiểm tra khuôn mặt trước khi tạo video.\n"
-    }
+    },
+    "approved_source_text": "CHAR-01 – Lục Minh Phong\nNam chính · 30 tuổi · Tổng giám đốc Lục Thịnh\n- Chiều cao: 185 cm, thân hình cân đối, vai rộng.\n- Khuôn mặt góc cạnh, đường hàm sắc nét, sống mũi cao.\n- Đôi mắt nâu đậm, lông mày thẳng, ánh nhìn lạnh lùng.\n- Tóc đen, kiểu side-part 7/3, vuốt gọn.\n- Da sáng tự nhiên, không râu.\n- Đồng hồ kim loại bạc, phong thái điềm tĩnh.\n- Giọng nam trầm, tốc độ vừa phải, phát âm rõ ràng.\nMã trang phục\tThiết kế\nMP-01\tVest đen, sơ mi trắng, cà vạt đen\nMP-02\tVest xanh navy, sơ mi trắng\nMP-03\tSơ mi trắng mở cổ, quần âu đen\nMP-04\tÁo len xám, trang phục ở nhà\nMP-05\tTuxedo đen, nơ đen, lễ cưới\n\nBiểu cảm chủ đạo: Lạnh lùng, nghiêm nghị, ghen nhẹ, lo lắng, dịu dàng, hạnh phúc.\n\nĐặc điểm diễn xuất: Ít cử động thừa, thường nhìn thẳng khi nói, giữ tư thế đứng thẳng. Càng về cuối phim, ánh mắt càng trở nên ấm áp.",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "CHAR-02",
@@ -51,7 +53,9 @@
     ],
     "source_documents": {
       "CHAR-02-an-nhien/README.txt": "Phase 2.2.2 — Hạ An Nhiên\nDùng MASTER.png làm tham chiếu khuôn mặt chính. Các ảnh AI có sai khác nhẹ về khuôn mặt, tóc và mặt dây chuyền. AN-03 là váy ánh bạc/champagne; AN-05 tóc búi. Một số ảnh trang phục chỉ thể hiện phần thân trên.\n"
-    }
+    },
+    "approved_source_text": "CHAR-02 – Hạ An Nhiên\nNữ chính · 25 tuổi · Nhà thiết kế nội thất\n- Chiều cao 165 cm, vóc dáng thanh mảnh.\n- Khuôn mặt trái xoan, đôi mắt nâu trong trẻo.\n- Tóc đen dài ngang lưng, hơi gợn sóng.\n- Trang điểm nhẹ, màu son hồng tự nhiên.\n- Phụ kiện nhận diện quan trọng: vòng cổ bạc mặt hoa sen.\n- Giọng nữ trẻ, dịu dàng nhưng dứt khoát.\nMã\tTrang phục\nAN-01\tSơ mi trắng, quần màu be\nAN-02\tVáy kem thanh lịch\nAN-03\tVáy dạ hội xanh champagne\nAN-04\tÁo cardigan, trang phục ở nhà\nAN-05\tVáy cưới trắng, khăn voan\n\nBiểu cảm: Dịu dàng, bất ngờ, kiên cường, đau lòng, xúc động, hạnh phúc.",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "CHAR-03",
@@ -75,7 +79,9 @@
       "CHAR-03:wardrobe/NK-03-Vay-den.png",
       "CHAR-03:wardrobe/NK-04-Vest-den.png"
     ],
-    "source_documents": {}
+    "source_documents": {},
+    "approved_source_text": "CHAR-03 – Tống Nhã Kỳ\nNữ phản diện · 27 tuổi · Tiểu thư Tống Gia\n- Chiều cao 170 cm, vóc dáng thanh lịch.\n- Khuôn mặt V-line, ánh mắt sắc sảo.\n- Tóc nâu đen dài, uốn sóng lớn.\n- Son đỏ, trang điểm sang trọng.\n- Khuyên tai kim cương, túi xách cao cấp.\n- Giọng nữ rõ ràng, kiêu ngạo, có sức ép.\nMã\tTrang phục\nNK-01\tVáy đỏ rượu vang\nNK-02\tVest nữ trắng\nNK-03\tVáy dạ hội đen\nNK-04\tVest nữ đen thanh lịch\n\nBiểu cảm: Kiêu ngạo, đố kỵ, mỉa mai, tức giận, hoảng hốt.",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "CHAR-04",
@@ -100,7 +106,9 @@
     ],
     "source_documents": {
       "CHAR-04-gia-huy/README.txt": "Phase 2.2.4 – Trần Gia Huy\n13 PNG: MASTER gốc, 3 góc nhìn, 6 biểu cảm, 3 trang phục.\nẢnh AI có thể sai khác nhẹ về khuôn mặt và phụ kiện. Hai biểu cảm buồn/vui là ảnh toàn thân. Dùng MASTER làm tham chiếu chính.\n"
-    }
+    },
+    "approved_source_text": "CHAR-04 – Trần Gia Huy\nNam phụ · 29 tuổi · Bác sĩ ngoại khoa\n- Chiều cao 180 cm, vóc dáng cân đối.\n- Khuôn mặt hiền hòa, nụ cười ấm áp.\n- Tóc đen ngắn, mái rủ nhẹ.\n- Không râu, phong thái lịch thiệp.\n- Giọng nam trẻ, nhẹ nhàng và truyền cảm.\nMã\tTrang phục\nGH-01\tÁo blouse trắng, sơ mi xanh nhạt\nGH-02\tSơ mi xanh, quần âu\nGH-03\tVest xám sáng\n\nBiểu cảm: Quan tâm, lo lắng, yêu thương, thất vọng, chấp nhận.",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "CHAR-05",
@@ -125,7 +133,9 @@
     ],
     "source_documents": {
       "CHAR-05-luc-chinh-nam/README.txt": "Phase 2.2.5 – Lục Chính Nam, 72 tuổi\nMASTER giữ nguyên. 3 góc nhìn, 6 biểu cảm, 3 trang phục.\nẢnh độc lập, không collage. Dùng MASTER làm tham chiếu chính.\nMột số ảnh có nhãn mã trên ảnh (EXP-02, EXP-04, EXP-06, CN-02); EXP-06 có tỷ lệ khác 9:16. Các biểu cảm mới là ảnh toàn thân. Nhận diện AI và phụ kiện có thể sai khác nhẹ.\n"
-    }
+    },
+    "approved_source_text": "CHAR-05 – Lục Chính Nam\n72 tuổi · Ông nội Minh Phong · Chủ tịch danh dự\n- Chiều cao 172 cm.\n- Tóc bạc chải ngược, khuôn mặt nhiều nếp nhăn.\n- Kính gọng kim loại mảnh.\n- Gậy gỗ màu đen.\n- Phong thái uy nghiêm nhưng nhân hậu.\n- Giọng nam cao tuổi, trầm, nói chậm.\nMã\tTrang phục\nCN-01\tVest xanh đậm\nCN-02\tÁo cardigan nâu\nCN-03\tVest đen trang trọng\n\nBiểu cảm: Nghiêm khắc, thất vọng, suy tư, xúc động, phúc hậu.",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "CHAR-06",
@@ -151,7 +161,9 @@
     ],
     "source_documents": {
       "CHAR-06-ha-thu/README.txt": "Phase 2.2.6 – Bà Hạ Thu\n53 tuổi, mẹ nuôi Hạ An Nhiên.\nMASTER gốc Phase 2.1, giữ nguyên byte. 13 ảnh bổ sung độc lập, tỷ lệ xấp xỉ 9:16.\nDùng MASTER làm tham chiếu chính; ảnh AI có thể sai khác nhẹ về khuôn mặt, tóc và phụ kiện.\nangles: 3; expressions: 6; wardrobe: 4.\nangles/ANG-01-45.png\nangles/ANG-02-90.png\nangles/ANG-03-Full-body.png\nexpressions/EXP-01-Hien-hau.png\nexpressions/EXP-02-Lo-lang.png\nexpressions/EXP-03-Dau-long.png\nexpressions/EXP-04-Xuc-dong.png\nexpressions/EXP-05-Kien-cuong.png\nexpressions/EXP-06-Hanh-phuc.png\nwardrobe/HT-01-Ao-nau.png\nwardrobe/HT-02-Benh-nhan.png\nwardrobe/HT-03-Cardigan-be.png\nwardrobe/HT-04-Ao-dai-tim.png"
-    }
+    },
+    "approved_source_text": "CHAR-06 – Bà Hạ Thu\n53 tuổi · Mẹ nuôi An Nhiên\n- Chiều cao 157 cm, thân hình hơi gầy.\n- Khuôn mặt phúc hậu, nếp nhăn nhẹ.\n- Tóc đen điểm bạc, búi thấp.\n- Không trang điểm cầu kỳ.\n- Giọng nữ trung niên, ấm áp, chân chất.\nMã\tTrang phục\nHT-01\tÁo nâu nhạt, quần tối màu\nHT-02\tTrang phục bệnh nhân\nHT-03\tÁo cardigan màu be\nHT-04\tÁo dài tím nhạt dự lễ cưới\n\nBiểu cảm: Hiền hậu, lo lắng, đau lòng, xúc động, hạnh phúc.",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "CHAR-07",
@@ -176,7 +188,9 @@
     ],
     "source_documents": {
       "CHAR-07-vu-khanh/README.txt": "Phase 2.2.7 - Vũ Khánh\nMASTER gốc Phase 2.1, giữ nguyên dữ liệu.\n12 ảnh AI độc lập, tỷ lệ xấp xỉ 9:16. Dùng MASTER làm tham chiếu chính; khuôn mặt và phụ kiện có thể sai khác nhẹ.\n\nangles/ANG-01-45.png\nangles/ANG-02-90.png\nangles/ANG-03-Full-body.png\nexpressions/EXP-01-Nghiem-tuc.png\nexpressions/EXP-02-Tap-trung.png\nexpressions/EXP-03-Lo-lang.png\nexpressions/EXP-04-Bat-ngo.png\nexpressions/EXP-05-Quyet-doan.png\nexpressions/EXP-06-Vui-ve.png\nwardrobe/VK-01-Vest-xam.png\nwardrobe/VK-02-So-mi-trang.png\nwardrobe/VK-03-Vest-den.png"
-    }
+    },
+    "approved_source_text": "CHAR-07 – Vũ Khánh\n28 tuổi · Trợ lý riêng của tổng tài\n- Chiều cao 178 cm.\n- Khuôn mặt trẻ trung, thông minh.\n- Tóc đen chải gọn.\n- Kính gọng đen mảnh.\n- Thường mang máy tính bảng hoặc hồ sơ.\n- Giọng nam trẻ, nhanh nhẹn, chuyên nghiệp.\nMã\tTrang phục\nVK-01\tVest xám, sơ mi trắng\nVK-02\tVest xanh navy\nVK-03\tSơ mi trắng, quần âu đen\n\nBiểu cảm: Nghiêm túc, bất ngờ, hài hước, tập trung.",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "CHAR-08",
@@ -201,6 +215,8 @@
     ],
     "source_documents": {
       "CHAR-08-tong-duc-thanh/README.txt": "PHASE 2.2.8 – TỐNG ĐỨC THÀNH\nMASTER: ảnh gốc Phase 2.1, giữ nguyên byte.\n12 ảnh bổ sung độc lập, tỷ lệ xấp xỉ 9:16.\nDùng MASTER làm tham chiếu nhận diện chính. Ảnh AI có thể sai khác nhẹ về khuôn mặt, phụ kiện và biểu cảm.\n\nangles/ANG-01-45.png\nangles/ANG-02-90.png\nangles/ANG-03-Full-body.png\nexpressions/EXP-01-Lanh-lung.png\nexpressions/EXP-02-Tuc-gian.png\nexpressions/EXP-03-Muu-mo.png\nexpressions/EXP-04-Dac-y.png\nexpressions/EXP-05-Hoang-hot.png\nexpressions/EXP-06-That-bai.png\nwardrobe/DT-01-Vest-den-ca-vat-do.png\nwardrobe/DT-02-Vest-xam-dam.png\nwardrobe/DT-03-So-mi-den.png"
-    }
+    },
+    "approved_source_text": "CHAR-08 – Tống Đức Thành\n56 tuổi · Chủ tịch Tống Gia · Phản diện chính\n- Chiều cao 176 cm, vóc dáng đậm.\n- Khuôn mặt vuông, đường nét cứng rắn.\n- Tóc đen điểm bạc hai bên thái dương.\n- Ánh mắt sắc lạnh, ít khi mỉm cười.\n- Đồng hồ vàng, nhẫn vàng.\n- Giọng nam trung niên, trầm và đầy uy quyền.\nMã\tTrang phục\nDT-01\tVest đen, cà vạt đỏ sẫm\nDT-02\tVest xám than\nDT-03\tSơ mi đen, áo khoác tối màu\n\nBiểu cảm: Quyền lực, tính toán, đe dọa, tức giận, hoảng loạn.",
+    "source_review": "Text linked; visual discrepancies pending approval"
   }
 ]

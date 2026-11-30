@@ -1,7 +1,10 @@
 {
-  "status": "BLOCKED_FULL_SOURCE",
-  "retrieved_summary_only": true,
-  "episode_titles_from_prior_summary": [
+  "status": "EXTRACTED_REVIEW_PENDING",
+  "sources": [
+    "story/Phase-1/phase-1.extracted.txt",
+    "bible/Phase-2/phase-2.extracted.txt"
+  ],
+  "episode_titles": [
     "Cuộc Gặp Gỡ Định Mệnh",
     "Bản Hợp Đồng Sáu Tháng",
     "Cô Lục Thiếu Phu Nhân",
@@ -14,14 +17,6 @@
     "Xé Bỏ Bản Hợp Đồng",
     "Hợp Đồng Trọn Đời"
   ],
-  "note": "Không phải nguyên văn Phase 1; chưa khóa kịch bản. Cần bản gốc đã duyệt.",
-  "phase_2_bible_status": "BLOCKED_FULL_SOURCE",
-  "review": {
-    "date": "2026-11-30",
-    "repository_commit": "684099f7b34798112861358148405194a754396b",
-    "repository": "No original Phase 1 or complete Phase 2 Bible in main tree",
-    "prior_conversations": "Original messages identified but full verbatim content not retrieved",
-    "files": "Phase 2 poster and derived registries found; not complete approved source",
-    "gate": "Phase 3.B blocked until original sources verified and user approves"
-  }
+  "original_bytes_verified": false,
+  "production_lock": false
 }

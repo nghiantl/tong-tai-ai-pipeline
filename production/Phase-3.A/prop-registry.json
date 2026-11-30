@@ -1,0 +1,62 @@
+[
+  {
+    "id": "PROP-01",
+    "name": "Hợp đồng hôn nhân",
+    "meaning": "Khởi đầu câu chuyện",
+    "reference_status": "NOT_VERIFIED"
+  },
+  {
+    "id": "PROP-02",
+    "name": "Vòng cổ bạc hoa sen",
+    "meaning": "Bí mật thân thế",
+    "reference_status": "NOT_VERIFIED"
+  },
+  {
+    "id": "PROP-03",
+    "name": "Đồng hồ bạc Minh Phong",
+    "meaning": "Nhận diện nam chính",
+    "reference_status": "NOT_VERIFIED"
+  },
+  {
+    "id": "PROP-04",
+    "name": "Hồ sơ bệnh án",
+    "meaning": "Hoàn cảnh An Nhiên",
+    "reference_status": "NOT_VERIFIED"
+  },
+  {
+    "id": "PROP-05",
+    "name": "Hộp kỷ vật bằng gỗ",
+    "meaning": "Chứng cứ quá khứ",
+    "reference_status": "NOT_VERIFIED"
+  },
+  {
+    "id": "PROP-06",
+    "name": "Ảnh gia đình họ Hạ",
+    "meaning": "Bí mật thừa kế",
+    "reference_status": "NOT_VERIFIED"
+  },
+  {
+    "id": "PROP-07",
+    "name": "Hồ sơ cổ phần",
+    "meaning": "Bằng chứng chống Tống Gia",
+    "reference_status": "NOT_VERIFIED"
+  },
+  {
+    "id": "PROP-08",
+    "name": "Nhẫn cầu hôn",
+    "meaning": "Cao trào tình yêu",
+    "reference_status": "NOT_VERIFIED"
+  },
+  {
+    "id": "PROP-09",
+    "name": "Nhẫn cưới",
+    "meaning": "Kết thúc hạnh phúc",
+    "reference_status": "NOT_VERIFIED"
+  },
+  {
+    "id": "PROP-10",
+    "name": "Hợp đồng trọn đời",
+    "meaning": "Thông điệp cuối phim",
+    "reference_status": "NOT_VERIFIED"
+  }
+]
