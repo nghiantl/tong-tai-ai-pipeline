@@ -1,0 +1,1072 @@
+{
+  "episode": "EP09",
+  "title": "Cái Giá Của Tham Vọng",
+  "scenes": [
+    {
+      "id": "EP09-SC01",
+      "episode": "EP09",
+      "start": 0,
+      "end": 10,
+      "segment": 1,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-05",
+        "PROP-06",
+        "PROP-07"
+      ],
+      "action": "An Nhiên đối chiếu giấy tờ cũ với thông tin luật sư xác nhận.",
+      "emotion": "quyết tâm",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Con cần xác minh từng giấy tờ trước khi yêu cầu quyền thừa kế.",
+          "start": 0,
+          "end": 9
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP08-SC18",
+        "next": "EP09-SC02",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP08-SC18",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP09-SC02",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.56,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP09-SC02",
+      "episode": "EP09",
+      "start": 10,
+      "end": 20,
+      "segment": 1,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-06"
+      ],
+      "action": "Hạ Thu chỉ vào ảnh gia đình, xác nhận ký ức của mình; lời khai nhân chứng khác được thu thập ngoài khung hình.",
+      "emotion": "chân thành",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-06",
+          "text": "Mẹ sẽ kể lại tất cả những gì mẹ biết.",
+          "start": 10,
+          "end": 19
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP09-SC01",
+        "next": "EP09-SC03",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP09-SC01",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP09-SC03",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.11,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP09-SC03",
+      "episode": "EP09",
+      "start": 20,
+      "end": 30,
+      "segment": 1,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Một thời gian sau, cô đọc kết quả giám định và hồ sơ xác minh đã nhận.",
+      "emotion": "nhẹ nhõm",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Mọi thứ đã rõ hơn. Con sẽ để luật sư tiếp tục làm việc.",
+          "start": 20,
+          "end": 29
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP09-SC02",
+        "next": "EP09-SC04",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP09-SC02",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.56,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP09-SC04",
+      "episode": "EP09",
+      "start": 30,
+      "end": 40,
+      "segment": 2,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-08",
+          "wardrobe": "DT-01"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-08",
+          "wardrobe": "DT-01"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Tống Đức Thành nhận tin cuộc điều tra; ông đặt điện thoại xuống.",
+      "emotion": "lo ngại",
+      "lighting": "Ánh sáng kính, xanh navy/xám",
+      "dialogue": [
+        {
+          "speaker": "CHAR-08",
+          "text": "Họ đang lật lại hồ sơ của nhà họ Hạ.",
+          "start": 30,
+          "end": 39
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP09-SC03",
+        "next": "EP09-SC05",
+        "entry": "Thiết lập bối cảnh/thời điểm theo hành động đã duyệt.",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP09-SC05",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.11,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP09-SC05",
+      "episode": "EP09",
+      "start": 40,
+      "end": 50,
+      "segment": 2,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-08",
+          "wardrobe": "DT-01"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-08",
+          "wardrobe": "DT-01"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "props": [],
+      "action": "Ông gọi các đối tác ngoài khung hình, vẻ lạnh lùng.",
+      "emotion": "lạnh lùng",
+      "lighting": "Ánh sáng kính, xanh navy/xám",
+      "dialogue": [
+        {
+          "speaker": "CHAR-08",
+          "text": "Hãy cân nhắc lại việc hợp tác với Lục Thịnh.",
+          "start": 40,
+          "end": 49
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP09-SC04",
+        "next": "EP09-SC06",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP09-SC04",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.11,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP09-SC06",
+      "episode": "EP09",
+      "start": 50,
+      "end": 60,
+      "segment": 2,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [
+        "PROP-03"
+      ],
+      "action": "Vũ Khánh báo cáo việc đối tác gây sức ép.",
+      "emotion": "căng thẳng",
+      "lighting": "Ánh sáng cửa kính, đen/xám/vàng đồng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-07",
+          "text": "Một số đối tác đang yêu cầu xem xét lại hợp đồng.",
+          "start": 50,
+          "end": 59
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP09-SC05",
+        "next": "EP09-SC07",
+        "entry": "Thiết lập bối cảnh/thời điểm theo hành động đã duyệt.",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP09-SC07",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.33,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP09-SC07",
+      "episode": "EP09",
+      "start": 60,
+      "end": 70,
+      "segment": 3,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "props": [
+        "PROP-03"
+      ],
+      "action": "Nhã Kỳ bước tới bàn Minh Phong, đặt tập tài liệu xuống.",
+      "emotion": "tự tin",
+      "lighting": "Ánh sáng cửa kính, đen/xám/vàng đồng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-03",
+          "text": "Anh vẫn còn cơ hội cứu hợp đồng này.",
+          "start": 60,
+          "end": 69
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP09-SC06",
+        "next": "EP09-SC08",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP09-SC06",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP09-SC08",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP09-SC08",
+      "episode": "EP09",
+      "start": 70,
+      "end": 80,
+      "segment": 3,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "props": [],
+      "action": "Cô nhìn thẳng anh, đưa ra điều kiện.",
+      "emotion": "đe dọa",
+      "lighting": "Ánh sáng cửa kính, đen/xám/vàng đồng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-03",
+          "text": "Chỉ cần anh từ bỏ An Nhiên.",
+          "start": 70,
+          "end": 79
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP09-SC07",
+        "next": "EP09-SC09",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP09-SC07",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP09-SC09",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.78,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP09-SC09",
+      "episode": "EP09",
+      "start": 80,
+      "end": 90,
+      "segment": 3,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "props": [],
+      "action": "Minh Phong không chạm vào tài liệu; Nhã Kỳ mất kiên nhẫn.",
+      "emotion": "mất kiên nhẫn",
+      "lighting": "Ánh sáng cửa kính, đen/xám/vàng đồng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-03",
+          "text": "Anh định đánh đổi cả một hợp đồng nghìn tỷ vì cô ta sao?",
+          "start": 80,
+          "end": 89
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP09-SC08",
+        "next": "EP09-SC10",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP09-SC08",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP09-SC10",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.56,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP09-SC10",
+      "episode": "EP09",
+      "start": 90,
+      "end": 100,
+      "segment": 4,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "props": [
+        "PROP-03"
+      ],
+      "action": "Minh Phong đứng dậy, điềm tĩnh trả lời.",
+      "emotion": "kiên định",
+      "lighting": "Ánh sáng cửa kính, đen/xám/vàng đồng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Tập đoàn mất một hợp đồng vẫn có thể kiếm lại. Nhưng người tôi yêu thì không thể thay thế.",
+          "start": 90,
+          "end": 99
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP09-SC09",
+        "next": "EP09-SC11",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP09-SC09",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP09-SC11",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 2.22,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP09-SC11",
+      "episode": "EP09",
+      "start": 100,
+      "end": 110,
+      "segment": 4,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "props": [],
+      "action": "Anh đẩy tài liệu trở lại phía Nhã Kỳ.",
+      "emotion": "dứt khoát",
+      "lighting": "Ánh sáng cửa kính, đen/xám/vàng đồng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Tôi không chấp nhận điều kiện đó.",
+          "start": 100,
+          "end": 109
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP09-SC10",
+        "next": "EP09-SC12",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP09-SC10",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP09-SC12",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.78,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP09-SC12",
+      "episode": "EP09",
+      "start": 110,
+      "end": 120,
+      "segment": 4,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [],
+      "action": "Sau khi Nhã Kỳ rời đi, Minh Phong giao việc xử lý thiệt hại.",
+      "emotion": "quyết đoán",
+      "lighting": "Ánh sáng cửa kính, đen/xám/vàng đồng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Chuẩn bị phương án kinh doanh khác. Không thỏa hiệp nữa.",
+          "start": 110,
+          "end": 119
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP09-SC11",
+        "next": "EP09-SC13",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP09-SC11",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.22,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP09-SC13",
+      "episode": "EP09",
+      "start": 120,
+      "end": 130,
+      "segment": 5,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Vũ Khánh đối chiếu tài liệu gốc nhận từ luật sư; chỉ thấy tay và hồ sơ của người hỗ trợ ngoài khung hình.",
+      "emotion": "tập trung",
+      "lighting": "Ánh sáng kính, xanh navy/xám",
+      "dialogue": [
+        {
+          "speaker": "CHAR-07",
+          "text": "Đây là bản gốc mà chúng ta cần.",
+          "start": 120,
+          "end": 129
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP09-SC12",
+        "next": "EP09-SC14",
+        "entry": "Thiết lập bối cảnh/thời điểm theo hành động đã duyệt.",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP09-SC14",
+        "note": "Chỉ tay/hồ sơ người hỗ trợ, không hiện mặt luật sư."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.89,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP09-SC14",
+      "episode": "EP09",
+      "start": 130,
+      "end": 140,
+      "segment": 5,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Anh kiểm tra các điểm khác biệt giữa tài liệu gốc và hồ sơ giả.",
+      "emotion": "nghiêm túc",
+      "lighting": "Ánh sáng kính, xanh navy/xám",
+      "dialogue": [
+        {
+          "speaker": "CHAR-07",
+          "text": "Những sai lệch này chứng minh hồ sơ thừa kế đã bị giả mạo.",
+          "start": 130,
+          "end": 139
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP09-SC13",
+        "next": "EP09-SC15",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP09-SC13",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP09-SC15",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.56,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP09-SC15",
+      "episode": "EP09",
+      "start": 140,
+      "end": 150,
+      "segment": 5,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Vũ Khánh chuyển toàn bộ tài liệu cho Minh Phong.",
+      "emotion": "hy vọng",
+      "lighting": "Ánh sáng kính, xanh navy/xám",
+      "dialogue": [
+        {
+          "speaker": "CHAR-07",
+          "text": "Luật sư đã chuẩn bị hồ sơ để chuyển cho cô Hạ.",
+          "start": 140,
+          "end": 149
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP09-SC14",
+        "next": "EP09-SC16",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP09-SC14",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.33,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP09-SC16",
+      "episode": "EP09",
+      "start": 150,
+      "end": 160,
+      "segment": 6,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Minh Phong đến nhà An Nhiên, trao tập hồ sơ, giữ khoảng cách.",
+      "emotion": "chân thành",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Đây là toàn bộ bằng chứng. Em có quyền tự quyết định.",
+          "start": 150,
+          "end": 159
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP09-SC15",
+        "next": "EP09-SC17",
+        "entry": "Thiết lập bối cảnh/thời điểm theo hành động đã duyệt.",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP09-SC17",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.33,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP09-SC17",
+      "episode": "EP09",
+      "start": 160,
+      "end": 170,
+      "segment": 6,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Anh cúi đầu, An Nhiên nhìn anh trong im lặng.",
+      "emotion": "hối lỗi",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Anh xin lỗi vì đã không tạo được sự tin tưởng giữa hai chúng ta.",
+          "start": 160,
+          "end": 169
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP09-SC16",
+        "next": "EP09-SC18",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP09-SC16",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP09-SC18",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.67,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP09-SC18",
+      "episode": "EP09",
+      "start": 170,
+      "end": 180,
+      "segment": 6,
+      "source": "episodes/EP09/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Minh Phong nhìn cô chân thành, không tiến lại gần.",
+      "emotion": "mong chờ",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Anh không đến để đưa em về. Anh đến để xin em một cơ hội.",
+          "start": 170,
+          "end": 179
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut_black",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP09-SC17",
+        "next": "EP10-SC01",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP09-SC17",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.67,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    }
+  ]
+}
