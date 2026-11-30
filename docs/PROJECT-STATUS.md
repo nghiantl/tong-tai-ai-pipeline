@@ -10,3 +10,6 @@ Original source bytes reconstructed and verified against uploaded SHA-256; WARN-
 
 ## Final acceptance — 2026-11-30 (supersedes earlier status)
 Production Lock approved; user UAT 12/12 at 64bdc1f, CI run 46373425295 both OS PASS. PR #3 awaits final documentation CI and manual merge. Phase 3.B requires separate approval.
+
+## Phase 3.B.1
+EP01 screenplay framework and draft added; CI and UAT pending. No media generation or Phase 3.C work.
