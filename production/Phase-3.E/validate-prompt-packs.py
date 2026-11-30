@@ -37,6 +37,12 @@ def main():
                 check(c["wardrobe"]["owner"]==c["character"] and wardrobe.lower() in c["wardrobe"]["path"].lower(),sid+": wardrobe reference")
                 for key,role in (("expression","expressions"),("angle","angles")):
                     if c[key]:check(c[key]["owner"]==c["character"] and c[key]["role"]==role,sid+": "+key)
+                check(c["expression"]==b.emotion_ref(rows,c["character"],q["emotion"]),sid+": expression semantics")
+                if c["expression"]:
+                    ref=registered.get(c["expression"]["id"],{})
+                    check("candidate" not in c["expression"]["path"].casefold() and "candidate" not in str(ref.get("warning") or "").casefold(),sid+": candidate expression")
+                else:
+                    check(c["character"]+": expression text only; MASTER identity prevails" in p["review_flags"],sid+": fallback flag")
                 refs.extend(x for x in (c["identity"],c["wardrobe"],c["expression"],c["angle"]) if x)
             if p["location_reference"]:
                 check(p["location_reference"]["owner"]==s["location"],sid+": location")
