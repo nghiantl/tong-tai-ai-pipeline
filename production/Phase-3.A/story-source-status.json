@@ -1,5 +1,5 @@
 {
-  "status": "VERIFIED_APPROVED_PENDING_FINAL_CI_UAT",
+  "status": "LOCKED",
   "sources": [
     "story/Phase-1/phase-1.txt",
     "bible/Phase-2/phase-2.txt"
@@ -18,8 +18,8 @@
     "Hợp Đồng Trọn Đời"
   ],
   "original_bytes_verified": true,
-  "production_lock": false,
-  "lock_gate": "Final CI and UAT required",
+  "production_lock": true,
+  "lock_gate": "Phase 3.B requires merge and separate user approval",
   "approved_warnings": [
     {
       "id": "WARN-01",
@@ -69,5 +69,13 @@
       "status": "APPROVED",
       "approval_date": "2026-11-30"
     }
-  ]
+  ],
+  "acceptance": {
+    "commit": "64bdc1f856d25aee95fbdb2e9edfc78d57a55dd2",
+    "ci_run": 46373425295,
+    "ubuntu": "PASS",
+    "windows": "PASS",
+    "user_uat": "12/12",
+    "date": "2026-11-30"
+  }
 }

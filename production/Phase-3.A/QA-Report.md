@@ -21,3 +21,6 @@ User confirmed dab1bae UAT 10/10: 204 assets, 14 documents, 6 tests, no asset di
 
 ## Final hotfix
 User confirmed 7ee57f0 UAT 10/10; CI run 46369102011 failed because test expected 14 documents rather than 16. Original source SHA-256 verified after CRLF reconstruction; WARN-01–08 approved. Final CI/UAT pending.
+
+## Final acceptance — 2026-11-30
+User confirmed UAT 12/12 at 64bdc1f856d25aee95fbdb2e9edfc78d57a55dd2. CI run 46373425295 Ubuntu and Windows completed successfully. Production Lock approved; no asset changes. Final documentation commit requires CI recheck; no automatic merge.

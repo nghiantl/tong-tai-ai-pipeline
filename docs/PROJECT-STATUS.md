@@ -7,3 +7,6 @@
 
 ## Update 2026-11-30 — Phase 3.A.3.1 (supersedes earlier status)
 Original source bytes reconstructed and verified against uploaded SHA-256; WARN-01–08 approved. Final CI/UAT pending; Production Lock not yet declared. No Phase 2 asset changes.
+
+## Final acceptance — 2026-11-30 (supersedes earlier status)
+Production Lock approved; user UAT 12/12 at 64bdc1f, CI run 46373425295 both OS PASS. PR #3 awaits final documentation CI and manual merge. Phase 3.B requires separate approval.

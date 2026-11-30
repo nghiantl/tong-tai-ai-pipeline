@@ -1,6 +1,6 @@
 # Production Bible — Phase 3.A
 
-Trạng thái: nguồn và sai khác đã xác minh/phê duyệt; chờ CI và UAT cuối.
+Trạng thái: LOCKED — nguồn và sai khác đã phê duyệt; CI Ubuntu/Windows PASS; UAT 12/12 tại 64bdc1f.
 
 ## Quy chuẩn
 11 tập × 180 giây, kết thúc hạnh phúc, AI Hybrid, cinematic live-action, 1080 × 1920. 24 FPS theo Phase 2; 48 kHz đề xuất. 198 cảnh dự kiến theo Phase 1; shot chi tiết ở Phase 3.D.
@@ -15,7 +15,7 @@ Screenplay → scene → shot → prompt → voice timing → QA. Mỗi scene gh
 Áp dụng continuity-rules.json; kiểm tra MASTER trước mọi ảnh bổ trợ. Không dùng crop để giả định góc 3D mới. Không dùng biến thể màu như mô phỏng vật lý. Các cảnh báo nguồn được lưu trong registry; thiếu cảnh báo chi tiết không đồng nghĩa PASS.
 
 ## Gate
-Không tạo ảnh, video, voice trong 3.A. Không chuyển 3.B trước khi đối chiếu nguyên văn Phase 1 và người dùng phê duyệt.
+Không tạo ảnh, video, voice trong 3.A. Không chuyển 3.B trước khi PR #3 được merge và người dùng phê duyệt phạm vi Phase 3.B.
 
 ## Quyết định đã phê duyệt ngày 2026-11-30
 - WARN-01: Dùng 30 mã trang phục được liệt kê.

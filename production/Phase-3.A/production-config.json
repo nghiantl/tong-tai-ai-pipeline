@@ -8,7 +8,7 @@
   "language": "vi",
   "phase": "3.A",
   "generation_allowed": false,
-  "approval_gate": "3.B blocked until final CI/UAT and explicit Production Lock confirmation",
+  "approval_gate": "Phase 3.B requires PR #3 merge and separate user approval",
   "fps": 24,
   "planned_scenes": 198
 }
