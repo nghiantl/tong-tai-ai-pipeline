@@ -7,3 +7,14 @@ EP01 accepted 18/18 at fd31684. Schema, explicit errors, exact IDs, full MD rend
 
 ## EP02–EP04 review
 Six source beats per episode, 18 scenes and 180 seconds each. EP01→02 office wardrobe MP-02/AN-01; EP02→03 living room MP-02/AN-01/NK-01. EP03 necklace discovery remains secret; EP04 surgery success and jealousy, no premature identity reveal. Registration and cooking offscreen; dining uses LOC-03 adjoining area, to be checked in scene planning. Separate bedrooms follow WARN-05. No independent prop references asserted. Speech durations are estimates. CI and 70-item UAT pending.
+
+## Phase 3.B.3
+Source beat mapping (each column 30 seconds, three scenes):
+
+| Episode | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| EP05 | jealousy | invitation | gala entrance | design expertise | dance | contract photos |
+| EP06 | dinner | leak | grandfather confrontation | An Nhiên responsibility | Minh Phong defense | staged photos |
+| EP07 | explanation | alliance rumor | termination decision | empty room | home and design | adoption reveal |
+
+EP04→05 LOC-04 MP-03 AN-04 GH-02; EP05→06 later dinner, EP06→07 LOC-04 AN-02, EP07→08 adoption reveal. All prior PR #6 notes retained. Supporting employee and partner offscreen, phone voice MP in EP07 SC08 cast denotes speaker not physical presence; separate phone staging needed. LOC-04 EP05 continuation is outside Phase 2 episode list; intentional continuity exception pending UAT. EP06 leak montage timing and wardrobe change require scene planning. EP07 long source line 28 words / 9s estimated, TTS not verified. No new assets. CI/UAT pending.

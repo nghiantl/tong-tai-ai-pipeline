@@ -1,0 +1,543 @@
+{
+  "episode": "EP06",
+  "title": "Bí Mật Bị Phơi Bày",
+  "duration": 180,
+  "hook": {
+    "start": 0,
+    "end": 5
+  },
+  "source": "story/Phase-1/phase-1.txt",
+  "scenes": [
+    {
+      "id": "EP06-SC01",
+      "segment": 1,
+      "start": 0,
+      "end": 10,
+      "location": "LOC-09",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        }
+      ],
+      "props": [
+        "PROP-03"
+      ],
+      "action": "Minh Phong kiểm tra bàn ăn riêng có nến và hoa trắng, vẻ hồi hộp kín đáo.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP06-SC02",
+      "segment": 1,
+      "start": 10,
+      "end": 20,
+      "location": "LOC-09",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        }
+      ],
+      "props": [
+        "PROP-03"
+      ],
+      "action": "Anh nhìn ghế đối diện, tập nói lời bày tỏ rồi ngập ngừng.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "An Nhiên, tôi có chuyện muốn nói với cô.",
+          "start": 10,
+          "end": 19
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP06-SC03",
+      "segment": 1,
+      "start": 20,
+      "end": 30,
+      "location": "LOC-09",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "An Nhiên đến bàn ăn, bất ngờ trước sự chuẩn bị; anh kéo ghế mời cô ngồi.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Anh chuẩn bị tất cả những thứ này sao?",
+          "start": 20,
+          "end": 29
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP06-SC04",
+      "segment": 2,
+      "start": 30,
+      "end": 40,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-01"
+      ],
+      "action": "Ông nội nhận ảnh hợp đồng do Nhã Kỳ gửi, mở từng trang trên điện thoại; nét mặt thay đổi.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP06-SC05",
+      "segment": 2,
+      "start": 40,
+      "end": 50,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-02"
+        }
+      ],
+      "props": [
+        "PROP-01"
+      ],
+      "action": "Nhã Kỳ nhìn các tin nhắn chuyển tiếp ảnh hợp đồng trong giới kinh doanh, vẻ đắc ý.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP06-SC06",
+      "segment": 2,
+      "start": 50,
+      "end": 60,
+      "location": "LOC-09",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Điện thoại Minh Phong liên tục báo tin; anh đọc thông báo, bữa tối bị gián đoạn.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Ông nội muốn chúng ta về ngay.",
+          "start": 50,
+          "end": 59
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP06-SC07",
+      "segment": 3,
+      "start": 60,
+      "end": 70,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03",
+        "PROP-01"
+      ],
+      "action": "Ông nội đặt bản hợp đồng in trên bàn trà, nhìn hai người thất vọng.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-05",
+          "text": "Hai đứa xem hôn nhân là một cuộc mua bán sao?",
+          "start": 60,
+          "end": 69
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP06-SC08",
+      "segment": 3,
+      "start": 70,
+      "end": 80,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Ông nhìn cháu trai, bàn tay giữ chặt gậy, giọng trầm.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-05",
+          "text": "Ông đã tin cháu. Tại sao lại giấu ông chuyện này?",
+          "start": 70,
+          "end": 79
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP06-SC09",
+      "segment": 3,
+      "start": 80,
+      "end": 90,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "An Nhiên cúi đầu, Minh Phong định lên tiếng nhưng cô chủ động bước tới.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP06-SC10",
+      "segment": 4,
+      "start": 90,
+      "end": 100,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Cô nhìn ông, giọng run nhưng rõ ràng.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Cháu xin lỗi ông. Cháu đã đồng ý cuộc hôn nhân này.",
+          "start": 90,
+          "end": 99
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP06-SC11",
+      "segment": 4,
+      "start": 100,
+      "end": 110,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03",
+        "PROP-01"
+      ],
+      "action": "Cô siết mặt dây chuyền, thừa nhận hoàn cảnh lúc ký hợp đồng.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Khi ấy cháu cần tiền để cứu mẹ. Cháu không muốn lừa dối ông.",
+          "start": 100,
+          "end": 109
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP06-SC12",
+      "segment": 4,
+      "start": 110,
+      "end": 120,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Cô cúi đầu nhận trách nhiệm, ông im lặng nhìn cô.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Xin ông đừng trách anh ấy vì quyết định của cháu.",
+          "start": 110,
+          "end": 119
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP06-SC13",
+      "segment": 5,
+      "start": 120,
+      "end": 130,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Minh Phong bước lên cạnh cô, nhìn thẳng ông nội.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Chính cháu là người đưa ra đề nghị. Cô ấy không có lỗi.",
+          "start": 120,
+          "end": 129
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP06-SC14",
+      "segment": 5,
+      "start": 130,
+      "end": 140,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Anh giữ giọng chắc chắn, không né tránh ánh mắt ông.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Ban đầu đúng là như vậy. Nhưng bây giờ thì không.",
+          "start": 130,
+          "end": 139
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP06-SC15",
+      "segment": 5,
+      "start": 140,
+      "end": 150,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "An Nhiên ngước nhìn anh, ông nội trầm ngâm; anh đứng bên cô, không rút lại lời.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP06-SC16",
+      "segment": 6,
+      "start": 150,
+      "end": 160,
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "An Nhiên về phòng riêng, nhận tin nhắn chứa những bức ảnh được dàn dựng; cô mở ảnh.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP06-SC17",
+      "segment": 6,
+      "start": 160,
+      "end": 170,
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Cô nhìn ảnh Minh Phong và Nhã Kỳ có vẻ thân mật, hiểu lầm đó là cuộc hẹn bí mật; không xác nhận ảnh là sự thật.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Vậy những lời anh vừa nói là gì?",
+          "start": 160,
+          "end": 169
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP06-SC18",
+      "segment": 6,
+      "start": 170,
+      "end": 180,
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-01"
+      ],
+      "action": "Cô đặt điện thoại cạnh bản hợp đồng, nước mắt rơi xuống trang giấy; giữ im lặng rồi cắt đen.",
+      "dialogue": [],
+      "audio": "Nhạc căng nhẹ, ngắt ở cuối cảnh.",
+      "transition": "cut_black"
+    }
+  ]
+}

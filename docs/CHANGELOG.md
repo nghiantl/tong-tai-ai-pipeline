@@ -24,3 +24,6 @@ EP01 accepted 18/18 at fd31684; PR #4 merged. Validator hardening implemented, p
 
 ## Phase 3.B.2
 EP02–EP04 drafted (54 scenes, 540 seconds). REM-01–03 addressed. CI and user acceptance pending. EP01 and Phase 3.A protected.
+
+## Phase 3.B.3
+EP05–EP07 drafted, 54 scenes / 540 seconds. Source beat review and UAT pending. Preserve EP01–EP04 and PR #6 production notes.
