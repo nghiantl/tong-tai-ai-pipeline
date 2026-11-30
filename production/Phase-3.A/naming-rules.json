@@ -1,0 +1,10 @@
+{
+  "episode": "EP01",
+  "scene": "EP01-SC01",
+  "shot": "EP01-SC01-SH001",
+  "dialogue": "EP01-SC01-SH001-D01",
+  "output": "EP01-SC01-SH001-v001.png",
+  "asset_id": "OWNER:relative/member/path",
+  "paths": "POSIX relative to project root; preserve original case and filenames",
+  "versioning": "increment vNNN; never overwrite Phase 2"
+}

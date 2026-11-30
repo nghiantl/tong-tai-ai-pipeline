@@ -1,0 +1,529 @@
+{
+  "rows": [
+    [
+      "LOC-01",
+      9,
+      3,
+      5,
+      9
+    ],
+    [
+      "LOC-02",
+      9,
+      7,
+      1,
+      11
+    ],
+    [
+      "LOC-03",
+      8,
+      4,
+      3,
+      10
+    ],
+    [
+      "LOC-04",
+      7,
+      2,
+      4,
+      9
+    ],
+    [
+      "LOC-05",
+      8,
+      3,
+      4,
+      10
+    ],
+    [
+      "LOC-06",
+      7,
+      4,
+      2,
+      9
+    ],
+    [
+      "LOC-07",
+      7,
+      2,
+      4,
+      9
+    ],
+    [
+      "LOC-08",
+      8,
+      2,
+      5,
+      10
+    ],
+    [
+      "LOC-09",
+      7,
+      3,
+      3,
+      9
+    ],
+    [
+      "LOC-10",
+      8,
+      7,
+      0,
+      8
+    ],
+    [
+      "LOC-11",
+      9,
+      4,
+      4,
+      11
+    ],
+    [
+      "LOC-12",
+      7,
+      5,
+      1,
+      9
+    ]
+  ],
+  "issues": [],
+  "unique": 94,
+  "warnings": [
+    [
+      "LOC-01",
+      "angles/ANG-06-Lounge.png",
+      {}
+    ],
+    [
+      "LOC-01",
+      "variants/VAR-01-Night.png",
+      {}
+    ],
+    [
+      "LOC-01",
+      "variants/VAR-02-Rain.png",
+      {}
+    ],
+    [
+      "LOC-02",
+      "angles/ANG-02-Left-angle.png",
+      {
+        "description": "Góc nghiêng trái",
+        "hotfix": true,
+        "qa": "WARNING_ACCEPTED",
+        "qa_notes": "Cột có rãnh, cửa sổ và đèn khác MASTER; khôi phục từ ảnh tạo lúc 13:42:47, nhận diện theo góc trái và QA trước đó.",
+        "source_file": "LOC-02-ANG-02-Hotfix-Candidate.png"
+      }
+    ],
+    [
+      "LOC-02",
+      "angles/ANG-03-Right-angle.png",
+      {
+        "description": "Góc nghiêng phải",
+        "hotfix": true,
+        "qa": "WARNING_ACCEPTED",
+        "qa_notes": "Cửa sổ và đèn khác MASTER.",
+        "source_file": "LOC-02-ANG-03-Hotfix-Candidate.png"
+      }
+    ],
+    [
+      "LOC-02",
+      "angles/ANG-04-Garden-fountain.png",
+      {
+        "description": "Sân vườn và đài phun nước",
+        "hotfix": true,
+        "qa": "WARNING_ACCEPTED",
+        "qa_notes": "Crop, không đổi góc 3D.",
+        "source_file": "LOC-02-ANG-04-Hotfix-Candidate.png"
+      }
+    ],
+    [
+      "LOC-02",
+      "angles/ANG-05-Front-steps.png",
+      {
+        "description": "Bậc thềm và cửa chính (góc rộng)",
+        "hotfix": true,
+        "qa": "WARNING_ACCEPTED",
+        "qa_notes": "Crop, không đổi góc 3D.",
+        "source_file": "LOC-02-ANG-05-Hotfix-Candidate.png"
+      }
+    ],
+    [
+      "LOC-02",
+      "variants/VAR-01-Night.png",
+      {
+        "description": "Ban đêm",
+        "hotfix": true,
+        "qa": "WARNING_ACCEPTED",
+        "qa_notes": "Bóng đổ ban ngày.",
+        "source_file": "LOC-02-VAR-01-Night-Hotfix.png"
+      }
+    ],
+    [
+      "LOC-02",
+      "variants/VAR-02-Rain.png",
+      {
+        "description": "Trời mưa",
+        "hotfix": true,
+        "qa": "WARNING_ACCEPTED",
+        "qa_notes": "Mưa nhẹ, phản chiếu hạn chế.",
+        "source_file": "LOC-02-VAR-02-Rain-Hotfix.png"
+      }
+    ],
+    [
+      "LOC-02",
+      "variants/VAR-03-Sunset.png",
+      {
+        "description": "Hoàng hôn",
+        "hotfix": true,
+        "qa": "WARNING_ACCEPTED",
+        "qa_notes": "Bóng đổ và màu trời chưa tự nhiên.",
+        "source_file": "LOC-02-VAR-03-Sunset-Hotfix.png"
+      }
+    ],
+    [
+      "LOC-03",
+      "angles/ANG-01-Entrance.png",
+      {
+        "path": "angles/ANG-01-Entrance.png",
+        "qa": "WARNING_ACCEPTED",
+        "qa_notes": "Sai khác cầu thang, đèn chùm và nội thất",
+        "previous_sha256": "bacbea2561fb7bbbd55709bca9204eca03ef7bc23d85aa90433234f7623e34ad"
+      }
+    ],
+    [
+      "LOC-03",
+      "angles/ANG-03-Sofa-to-staircase.png",
+      {
+        "path": "angles/ANG-03-Sofa-to-staircase.png",
+        "qa": "WARNING_ACCEPTED",
+        "qa_notes": "Sai khác cầu thang, lan can và nội thất",
+        "previous_sha256": "1cc3c6d731a7da716fd2fc282480eb5466f0cd9f45c8668fad816e99dd1ad8f9"
+      }
+    ],
+    [
+      "LOC-03",
+      "variants/VAR-01-Night.png",
+      {
+        "path": "variants/VAR-01-Night.png",
+        "qa": "WARNING_ACCEPTED",
+        "qa_notes": "Còn bóng đổ ban ngày",
+        "previous_sha256": "3a133d931d56a9e1d8bea48da868f0eda6d4a16223f75fe447c8e1884354c248"
+      }
+    ],
+    [
+      "LOC-03",
+      "variants/VAR-02-Rain.png",
+      {
+        "path": "variants/VAR-02-Rain.png",
+        "qa": "WARNING_ACCEPTED",
+        "qa_notes": "Mưa nhẹ, còn bóng đổ ban ngày",
+        "previous_sha256": "103e0fc111525ddede7eee510302e7f3e355e260547b6ed3fab88f2a7fb957de"
+      }
+    ],
+    [
+      "LOC-04",
+      "variants/VAR-01-Night.png",
+      {
+        "path": "variants/VAR-01-Night.png",
+        "size": [
+          1080,
+          1920
+        ]
+      }
+    ],
+    [
+      "LOC-04",
+      "variants/VAR-02-Rain.png",
+      {
+        "path": "variants/VAR-02-Rain.png",
+        "size": [
+          1080,
+          1920
+        ]
+      }
+    ],
+    [
+      "LOC-05",
+      "angles/ANG-03-Right-bed.png",
+      {}
+    ],
+    [
+      "LOC-05",
+      "variants/VAR-01-Night.png",
+      {}
+    ],
+    [
+      "LOC-05",
+      "variants/VAR-02-Sunrise.png",
+      {}
+    ],
+    [
+      "LOC-06",
+      "angles/ANG-01-Entrance.png",
+      {
+        "path": "angles/ANG-01-Entrance.png",
+        "qa": "WARNING",
+        "approved": true,
+        "warning": "Sai khác gác lửng, cầu thang, tủ bếp và vị trí tủ lạnh."
+      }
+    ],
+    [
+      "LOC-06",
+      "angles/ANG-04-Living.png",
+      {
+        "path": "angles/ANG-04-Living.png",
+        "qa": "WARNING",
+        "approved": true,
+        "warning": "Crop, không tạo góc 3D mới."
+      }
+    ],
+    [
+      "LOC-06",
+      "variants/VAR-01-Night.png",
+      {
+        "path": "variants/VAR-01-Night.png",
+        "qa": "WARNING",
+        "approved": true,
+        "warning": "Bóng đổ ban ngày, bàn trà hơi tối."
+      }
+    ],
+    [
+      "LOC-06",
+      "variants/VAR-02-Rain.png",
+      {
+        "path": "variants/VAR-02-Rain.png",
+        "qa": "WARNING",
+        "approved": true,
+        "warning": "Mưa nhẹ, còn vệt nắng."
+      }
+    ],
+    [
+      "LOC-07",
+      "variants/VAR-01-Night.png",
+      {
+        "path": "variants/VAR-01-Night.png",
+        "qa": "WARNING",
+        "approved": true,
+        "note": "Còn phản chiếu ban ngày trên sàn đá."
+      }
+    ],
+    [
+      "LOC-07",
+      "variants/VAR-02-Morning.png",
+      {
+        "path": "variants/VAR-02-Morning.png",
+        "qa": "WARNING",
+        "approved": true,
+        "note": "Khác biệt ánh sáng buổi sáng với MASTER còn nhẹ."
+      }
+    ],
+    [
+      "LOC-08",
+      "variants/VAR-01-Pre-event.png",
+      {}
+    ],
+    [
+      "LOC-08",
+      "variants/VAR-02-Gala.png",
+      {}
+    ],
+    [
+      "LOC-09",
+      "angles/ANG-03-City-view.png",
+      {
+        "hotfix": {
+          "status": "WARNING_ACCEPTED",
+          "note": "Crop 1.5x Lanczos; không phải góc 3D mới, giảm sắc nét, chưa xác minh cầu.",
+          "original_sha256": "d0f86af94df7941b1eff6ff082efa09d3b4e09b0b2420c04724d3f6041aee691"
+        }
+      }
+    ],
+    [
+      "LOC-09",
+      "variants/VAR-01-Night.png",
+      {
+        "hotfix": {
+          "status": "WARNING_ACCEPTED",
+          "note": "Chỉnh sáng MASTER; chuyển tiếp đường chân trời và phản chiếu hoàng hôn còn hạn chế.",
+          "original_sha256": "283b105d2c6da0d82db714ae48a6056aa364f030746b687d8efe1e69b899030f"
+        }
+      }
+    ],
+    [
+      "LOC-09",
+      "variants/VAR-02-Twilight.png",
+      {
+        "hotfix": {
+          "status": "WARNING_ACCEPTED",
+          "note": "Chỉnh sáng MASTER; còn mặt trời và phản chiếu hoàng hôn.",
+          "original_sha256": "ffedaf7ca034533664c53b8e736174d51405d6a086abebad899ca59cf9834351"
+        }
+      }
+    ],
+    [
+      "LOC-10",
+      "angles/ANG-01-Entrance.png",
+      {
+        "qa": "WARNING_ACCEPTED",
+        "note": "LED dưới chân bàn"
+      }
+    ],
+    [
+      "LOC-10",
+      "angles/ANG-02-Chair-to-entrance.png",
+      {
+        "qa": "WARNING_ACCEPTED",
+        "note": "Tái dựng cửa ra vào"
+      }
+    ],
+    [
+      "LOC-10",
+      "angles/ANG-03-Side-view.png",
+      {
+        "qa": "WARNING_ACCEPTED",
+        "note": "LED và vách kính bổ sung"
+      }
+    ],
+    [
+      "LOC-10",
+      "angles/ANG-04-Reverse-side.png",
+      {
+        "qa": "WARNING_ACCEPTED",
+        "note": "LED dưới chân bàn"
+      }
+    ],
+    [
+      "LOC-10",
+      "angles/ANG-05-Chair-closeup.png",
+      {
+        "qa": "WARNING_ACCEPTED",
+        "note": "Sai khác nhỏ vật dụng"
+      }
+    ],
+    [
+      "LOC-10",
+      "variants/VAR-01-Day.png",
+      {
+        "qa": "PASS",
+        "note": "Chỉnh sáng trực tiếp"
+      }
+    ],
+    [
+      "LOC-10",
+      "variants/VAR-02-Night.png",
+      {
+        "qa": "WARNING_ACCEPTED",
+        "note": "Ánh sáng đêm chưa hoàn toàn tự nhiên"
+      }
+    ],
+    [
+      "LOC-11",
+      "angles/ANG-01-Aisle-to-altar.png",
+      {
+        "hotfix": {
+          "status": "WARNING_ACCEPTED",
+          "note": "Không tạo góc 3D mới; khác biệt nhẹ với MASTER; cắt chi tiết sát mép.",
+          "original_sha256": "3a77c43118dd6203ba8288feda52acf795e45dea227aadd5c386ac1e80e330c2"
+        }
+      }
+    ],
+    [
+      "LOC-11",
+      "angles/ANG-06-High-angle.png",
+      {
+        "hotfix": {
+          "status": "WARNING_ACCEPTED",
+          "note": "Không phải góc cao thực sự; gần MASTER; gần ANG-01.",
+          "original_sha256": "176fc2c4d1c2d8ccde8335d37f828f5b0cbc9083be5def66e6e238693ae664a4"
+        }
+      }
+    ],
+    [
+      "LOC-11",
+      "variants/VAR-01-Sunset.png",
+      {
+        "hotfix": {
+          "status": "WARNING_ACCEPTED",
+          "note": "Hoa trắng ngả kem; hoàng hôn mô phỏng bằng chỉnh màu.",
+          "original_sha256": "07403391336ff33a628421b1c87c29ed9a5a123e068c97907869ee728ed3b792"
+        }
+      }
+    ],
+    [
+      "LOC-11",
+      "variants/VAR-02-Soft-light.png",
+      {
+        "hotfix": {
+          "status": "WARNING_ACCEPTED",
+          "note": "Màu vàng giảm nhẹ; không tính lại nguồn sáng vật lý.",
+          "original_sha256": "2e561c207b003eb5cd70e0e96b985a3094834d37f3b62302e168462a5f442996"
+        }
+      }
+    ],
+    [
+      "LOC-12",
+      "angles/ANG-01-Entrance.png",
+      {
+        "path": "angles/ANG-01-Entrance.png",
+        "size": [
+          1080,
+          1920
+        ],
+        "qa": "WARNING_ACCEPTED",
+        "note": "Sai khác cửa ra vào và nội thất; chuẩn hóa Lanczos."
+      }
+    ],
+    [
+      "LOC-12",
+      "angles/ANG-02-Worktable.png",
+      {
+        "path": "angles/ANG-02-Worktable.png",
+        "size": [
+          1080,
+          1920
+        ],
+        "qa": "WARNING_ACCEPTED",
+        "note": "Sai khác ghế và bảng mẫu vải."
+      }
+    ],
+    [
+      "LOC-12",
+      "angles/ANG-03-Mannequin-rack.png",
+      {
+        "path": "angles/ANG-03-Mannequin-rack.png",
+        "size": [
+          1080,
+          1920
+        ],
+        "qa": "WARNING_ACCEPTED",
+        "note": "Sai khác chân mannequin và trang phục."
+      }
+    ],
+    [
+      "LOC-12",
+      "variants/VAR-01-Day.png",
+      {
+        "path": "variants/VAR-01-Day.png",
+        "size": [
+          1080,
+          1920
+        ],
+        "qa": "PASS",
+        "note": "Chỉnh sáng trực tiếp."
+      }
+    ],
+    [
+      "LOC-12",
+      "variants/VAR-02-Night.png",
+      {
+        "path": "variants/VAR-02-Night.png",
+        "size": [
+          1080,
+          1920
+        ],
+        "qa": "WARNING_ACCEPTED",
+        "note": "Bóng đổ ban ngày còn tồn tại."
+      }
+    ]
+  ]
+}

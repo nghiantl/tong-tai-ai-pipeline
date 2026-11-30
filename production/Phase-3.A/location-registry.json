@@ -1,0 +1,1275 @@
+[
+  {
+    "id": "LOC-01",
+    "name": "Văn phòng tổng tài",
+    "master_id": "LOC-01:MASTER.png",
+    "assets": [
+      "LOC-01:MASTER.png",
+      "LOC-01:angles/ANG-01-Entrance.png",
+      "LOC-01:angles/ANG-02-Front-desk.png",
+      "LOC-01:angles/ANG-03-Left-angle.png",
+      "LOC-01:angles/ANG-04-Reverse-angle.png",
+      "LOC-01:angles/ANG-05-Contract-detail.png",
+      "LOC-01:angles/ANG-06-Lounge.png",
+      "LOC-01:variants/VAR-01-Night.png",
+      "LOC-01:variants/VAR-02-Rain.png"
+    ],
+    "metadata": {
+      "id": "LOC-01",
+      "name": "Văn phòng tổng tài",
+      "phase": "2.3.C.1",
+      "file": "MASTER.png",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": "9:16",
+      "source_dimensions": [
+        941,
+        1672
+      ],
+      "processing": "Lanczos resize with minimal center crop",
+      "style": "cinematic photorealistic",
+      "continuity_anchors": "Bàn đá đen viền vàng, ghế da nâu, kệ gỗ bên trái, cửa kính toàn cảnh bên phải; hoàng hôn.",
+      "sha256": {
+        "MASTER.png": "bdbb3b02374b431caf808c5516a5f32a25594f6cc614f76b3dcbf33cbc4fa81b",
+        "angles/ANG-01-Entrance.png": "e3a838532471d21c81a0805feab2c4f1c3b38b792774bfeca776699b4132c59a",
+        "angles/ANG-02-Front-desk.png": "345e1ee6dd947c298b1d4cb86a7a9e550fe9339b76bb9f045c14fc30c1fbe023",
+        "angles/ANG-03-Left-angle.png": "8b4c2f3b00d3605acb235bb64960b27a63aa2a14023ad985bd728719e0072d82",
+        "angles/ANG-04-Reverse-angle.png": "76ac88dfe90eafecca2328065bbf2e204813be834f8f13c81c17b54ad390a3b8",
+        "angles/ANG-05-Contract-detail.png": "40024fb691691465bd9ee2918b7e88497e190853f13c0b1fc87e2178875269b0",
+        "angles/ANG-06-Lounge.png": "11eb81ac6ee1953386b3df5233b3886372b26525cf919ec2a84b0e4b9b94238e",
+        "variants/VAR-01-Night.png": "d67a1c178c8d9fe35a8d0c343d7e5bc4335c8e0102aa22996e99f71b88cd4618",
+        "variants/VAR-02-Rain.png": "58958c2174ed3e8acacdc20e7dcb8ebb1b5974a84f2118081a6ea2a55202d9ff"
+      },
+      "status": "hotfix-approved-with-warnings",
+      "master": "MASTER.png",
+      "angles": [
+        "angles/ANG-01-Entrance.png",
+        "angles/ANG-02-Front-desk.png",
+        "angles/ANG-03-Left-angle.png",
+        "angles/ANG-04-Reverse-angle.png",
+        "angles/ANG-05-Contract-detail.png",
+        "angles/ANG-06-Lounge.png"
+      ],
+      "variants": {
+        "night": "variants/VAR-01-Night.png",
+        "rain": "variants/VAR-02-Rain.png"
+      },
+      "notes": "MASTER và ANG-01 đến ANG-05 giữ nguyên. VAR-01/02 chỉnh trực tiếp từ MASTER.",
+      "hotfix": {
+        "replaced": [
+          "angles/ANG-06-Lounge.png",
+          "variants/VAR-01-Night.png",
+          "variants/VAR-02-Rain.png"
+        ],
+        "warnings_approved": {
+          "ANG-06": "Sai khác đèn, đạo cụ, tủ sách và skyline",
+          "VAR-01": "Phản chiếu hoàng hôn còn tồn tại",
+          "VAR-02": "Ánh sáng mưa chưa hoàn toàn tự nhiên"
+        },
+        "retained_warnings": [
+          "ANG-01",
+          "ANG-02",
+          "ANG-03",
+          "ANG-04",
+          "ANG-05"
+        ]
+      }
+    },
+    "readme": "LOC-01 – Phase 2.3.C.1\n9 PNG 1080 × 1920.\nMASTER và ANG-01 đến ANG-05 giữ nguyên từng byte.\n3 WARNING mới được người dùng chấp nhận: ANG-06 sai khác đèn và đạo cụ; VAR-01 còn phản chiếu hoàng hôn; VAR-02 ánh sáng mưa mô phỏng 2D.\n5 WARNING cũ giữ nguyên.\n"
+  },
+  {
+    "id": "LOC-02",
+    "name": "Biệt thự nhà họ Lục",
+    "master_id": "LOC-02:MASTER.png",
+    "assets": [
+      "LOC-02:MASTER.png",
+      "LOC-02:angles/ANG-01-Entrance.png",
+      "LOC-02:angles/ANG-02-Left-angle.png",
+      "LOC-02:angles/ANG-03-Right-angle.png",
+      "LOC-02:angles/ANG-04-Garden-fountain.png",
+      "LOC-02:angles/ANG-05-Front-steps.png",
+      "LOC-02:variants/VAR-01-Night.png",
+      "LOC-02:variants/VAR-02-Rain.png",
+      "LOC-02:variants/VAR-03-Sunset.png"
+    ],
+    "metadata": {
+      "id": "LOC-02",
+      "name": "Biệt thự nhà họ Lục",
+      "phase": "2.3.C.1",
+      "file": "MASTER.png",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": "9:16",
+      "source_dimensions": [
+        941,
+        1672
+      ],
+      "processing": "Lanczos resize with minimal center crop",
+      "style": "cinematic photorealistic",
+      "continuity_anchors": "Mặt tiền đá kem, cột cổ điển, mái xám, đài phun nước bên trái, vườn hoa; ban ngày.",
+      "sha256": "bc8980cbf97ef86916597469fd1c007b8a84dc57d9f719b3b738f0810f72b9b1",
+      "status": "approved_with_warnings",
+      "notes": "7 WARNING Hotfix được người dùng chấp nhận; MASTER và ANG-01 giữ nguyên.",
+      "angles": [
+        "angles/ANG-01-Entrance.png",
+        "angles/ANG-02-Left-angle.png",
+        "angles/ANG-03-Right-angle.png",
+        "angles/ANG-04-Garden-fountain.png",
+        "angles/ANG-05-Front-steps.png"
+      ],
+      "variants": {
+        "night": "variants/VAR-01-Night.png",
+        "rain": "variants/VAR-02-Rain.png",
+        "sunset": "variants/VAR-03-Sunset.png"
+      },
+      "images": [
+        {
+          "file": "MASTER.png",
+          "sha256": "bc8980cbf97ef86916597469fd1c007b8a84dc57d9f719b3b738f0810f72b9b1",
+          "hotfix": false,
+          "qa": "PASS"
+        },
+        {
+          "file": "angles/ANG-01-Entrance.png",
+          "description": "Chính diện từ cổng",
+          "source_dimensions": [
+            941,
+            1672
+          ],
+          "sha256": "e3e6a3cdcead2a00ed12b8f838dfd03aea62bc8dfd61990dcb07031062187db3",
+          "hotfix": false,
+          "qa": "UNCHANGED"
+        },
+        {
+          "file": "angles/ANG-02-Left-angle.png",
+          "description": "Góc nghiêng trái",
+          "source_dimensions": [
+            941,
+            1672
+          ],
+          "sha256": "8b64d802a7eceaddc12c31e48676e4f5b700dc4ef8354261523f84aca2cb7b77",
+          "hotfix": true,
+          "qa": "WARNING_ACCEPTED",
+          "qa_notes": "Cột có rãnh, cửa sổ và đèn khác MASTER; khôi phục từ ảnh tạo lúc 13:42:47, nhận diện theo góc trái và QA trước đó.",
+          "source_file": "LOC-02-ANG-02-Hotfix-Candidate.png"
+        },
+        {
+          "file": "angles/ANG-03-Right-angle.png",
+          "description": "Góc nghiêng phải",
+          "source_dimensions": [
+            1080,
+            1920
+          ],
+          "sha256": "c5d6b46eeead45ddde87fb7176a92292e30d3a44e4892d32621975babd0b092f",
+          "hotfix": true,
+          "qa": "WARNING_ACCEPTED",
+          "qa_notes": "Cửa sổ và đèn khác MASTER.",
+          "source_file": "LOC-02-ANG-03-Hotfix-Candidate.png"
+        },
+        {
+          "file": "angles/ANG-04-Garden-fountain.png",
+          "description": "Sân vườn và đài phun nước",
+          "source_dimensions": [
+            1080,
+            1920
+          ],
+          "sha256": "c3b0ba09b05fd6bb0dda2f01c58fb55ffa96337dac09c87551631733985641e9",
+          "hotfix": true,
+          "qa": "WARNING_ACCEPTED",
+          "qa_notes": "Crop, không đổi góc 3D.",
+          "source_file": "LOC-02-ANG-04-Hotfix-Candidate.png"
+        },
+        {
+          "file": "angles/ANG-05-Front-steps.png",
+          "description": "Bậc thềm và cửa chính (góc rộng)",
+          "source_dimensions": [
+            1080,
+            1920
+          ],
+          "sha256": "175c079125145fee7ba292713716647c0121212bd9d30b70db1d25f7b4d44497",
+          "hotfix": true,
+          "qa": "WARNING_ACCEPTED",
+          "qa_notes": "Crop, không đổi góc 3D.",
+          "source_file": "LOC-02-ANG-05-Hotfix-Candidate.png"
+        },
+        {
+          "file": "variants/VAR-01-Night.png",
+          "description": "Ban đêm",
+          "source_dimensions": [
+            1080,
+            1920
+          ],
+          "sha256": "220364e5f68c2c284a5bbacb3525d7c847e4ae6c11e55355dd7f9b769a9c341e",
+          "hotfix": true,
+          "qa": "WARNING_ACCEPTED",
+          "qa_notes": "Bóng đổ ban ngày.",
+          "source_file": "LOC-02-VAR-01-Night-Hotfix.png"
+        },
+        {
+          "file": "variants/VAR-02-Rain.png",
+          "description": "Trời mưa",
+          "source_dimensions": [
+            1080,
+            1920
+          ],
+          "sha256": "314d549902889df506242fcd5abc717ccb4893f246fa5ac1e7870ba65578eaad",
+          "hotfix": true,
+          "qa": "WARNING_ACCEPTED",
+          "qa_notes": "Mưa nhẹ, phản chiếu hạn chế.",
+          "source_file": "LOC-02-VAR-02-Rain-Hotfix.png"
+        },
+        {
+          "file": "variants/VAR-03-Sunset.png",
+          "description": "Hoàng hôn",
+          "source_dimensions": [
+            1080,
+            1920
+          ],
+          "sha256": "13722bcc9a011b95259046130f67fefeed0fcda90076c9894c4da7a49c5c907c",
+          "hotfix": true,
+          "qa": "WARNING_ACCEPTED",
+          "qa_notes": "Bóng đổ và màu trời chưa tự nhiên.",
+          "source_file": "LOC-02-VAR-03-Sunset-Hotfix.png"
+        }
+      ]
+    },
+    "readme": "LOC-02 — Phase 2.3.C.1\n9 PNG 1080 × 1920. MASTER và ANG-01 giữ nguyên byte.\n7 WARNING được người dùng phê duyệt.\nangles/ANG-02-Left-angle.png: Cột có rãnh, cửa sổ và đèn khác MASTER; khôi phục từ ảnh tạo lúc 13:42:47, nhận diện theo góc trái và QA trước đó.\nangles/ANG-03-Right-angle.png: Cửa sổ và đèn khác MASTER.\nangles/ANG-04-Garden-fountain.png: Crop, không đổi góc 3D.\nangles/ANG-05-Front-steps.png: Crop, không đổi góc 3D.\nvariants/VAR-01-Night.png: Bóng đổ ban ngày.\nvariants/VAR-02-Rain.png: Mưa nhẹ, phản chiếu hạn chế.\nvariants/VAR-03-Sunset.png: Bóng đổ và màu trời chưa tự nhiên.\n"
+  },
+  {
+    "id": "LOC-03",
+    "name": "Phòng khách biệt thự",
+    "master_id": "LOC-03:MASTER.png",
+    "assets": [
+      "LOC-03:MASTER.png",
+      "LOC-03:angles/ANG-01-Entrance.png",
+      "LOC-03:angles/ANG-02-Front-sofa.png",
+      "LOC-03:angles/ANG-03-Sofa-to-staircase.png",
+      "LOC-03:angles/ANG-04-Staircase-down.png",
+      "LOC-03:angles/ANG-05-Coffee-table.png",
+      "LOC-03:variants/VAR-01-Night.png",
+      "LOC-03:variants/VAR-02-Rain.png"
+    ],
+    "metadata": {
+      "id": "LOC-03",
+      "name": "Phòng khách biệt thự",
+      "phase": "2.3.C.1",
+      "file": "MASTER.png",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": "9:16",
+      "source_dimensions": [
+        941,
+        1672
+      ],
+      "processing": "Lanczos resize with minimal center crop",
+      "style": "cinematic photorealistic",
+      "continuity_anchors": "Cầu thang cong bên phải, sofa kem, bàn đá viền vàng, đèn chùm pha lê, cửa vòm.",
+      "sha256": "aab908640be95313fda3b3e94b791bb954fa1a18eb3f21d651ceb374f1565fce",
+      "review_status": "hotfix_warnings_accepted_by_user",
+      "notes": "Các ảnh AI có sai khác về bố trí sofa, cầu thang, đèn, bàn trà và tủ so với MASTER. VAR-02 là mưa ban đêm, không phải mưa ban ngày; hai biến thể không giữ nguyên góc MASTER. Cần duyệt continuity trước khi sản xuất. Ảnh bổ sung chuẩn hóa bằng Lanczos và cắt viền tối thiểu.",
+      "images": [
+        {
+          "path": "MASTER.png",
+          "sha256": "aab908640be95313fda3b3e94b791bb954fa1a18eb3f21d651ceb374f1565fce",
+          "width": 1080,
+          "height": 1920,
+          "hotfix_status": "unchanged"
+        },
+        {
+          "path": "angles/ANG-01-Entrance.png",
+          "sha256": "97d485bd95e1b2e0cb20945186871f34ac5f0551c26e513c2e32203aab610317",
+          "width": 1080,
+          "height": 1920,
+          "qa": "WARNING_ACCEPTED",
+          "qa_notes": "Sai khác cầu thang, đèn chùm và nội thất",
+          "previous_sha256": "bacbea2561fb7bbbd55709bca9204eca03ef7bc23d85aa90433234f7623e34ad"
+        },
+        {
+          "path": "angles/ANG-02-Front-sofa.png",
+          "sha256": "b077adbf6568e37516d360d3388b0dfba7fb2f74bfefc99097a27202d28bac9f",
+          "width": 1080,
+          "height": 1920,
+          "hotfix_status": "unchanged"
+        },
+        {
+          "path": "angles/ANG-03-Sofa-to-staircase.png",
+          "sha256": "1b5dd8ebe121df7dd6a10d0971c5543e9e7a8f8dc676a5575c76bf739ef8f5f9",
+          "width": 1080,
+          "height": 1920,
+          "qa": "WARNING_ACCEPTED",
+          "qa_notes": "Sai khác cầu thang, lan can và nội thất",
+          "previous_sha256": "1cc3c6d731a7da716fd2fc282480eb5466f0cd9f45c8668fad816e99dd1ad8f9"
+        },
+        {
+          "path": "angles/ANG-04-Staircase-down.png",
+          "sha256": "ab33e5c1b8825a38df606ff31f30e1f4bb711751979e713333f19589d1b5da4f",
+          "width": 1080,
+          "height": 1920,
+          "hotfix_status": "unchanged"
+        },
+        {
+          "path": "angles/ANG-05-Coffee-table.png",
+          "sha256": "bd013c9086c79064343f39b1852db5b929a70edcfbde50df728aeeb410227ae3",
+          "width": 1080,
+          "height": 1920,
+          "hotfix_status": "unchanged"
+        },
+        {
+          "path": "variants/VAR-01-Night.png",
+          "sha256": "d97755fcc239ad2515f8dc2bba34c0133af9faf55b8b36f40b89db5e0f89a0ac",
+          "width": 1080,
+          "height": 1920,
+          "qa": "WARNING_ACCEPTED",
+          "qa_notes": "Còn bóng đổ ban ngày",
+          "previous_sha256": "3a133d931d56a9e1d8bea48da868f0eda6d4a16223f75fe447c8e1884354c248"
+        },
+        {
+          "path": "variants/VAR-02-Rain.png",
+          "sha256": "098adb344848ace717c6d92554c4a1e3adbaded84d4eea6cc0690d160b1ca50f",
+          "width": 1080,
+          "height": 1920,
+          "qa": "WARNING_ACCEPTED",
+          "qa_notes": "Mưa nhẹ, còn bóng đổ ban ngày",
+          "previous_sha256": "103e0fc111525ddede7eee510302e7f3e355e260547b6ed3fab88f2a7fb957de"
+        }
+      ],
+      "hotfix_count": 4
+    },
+    "readme": "LOC-03 — Phòng khách biệt thự\nPhase 2.3.B.03\n\nMASTER.png\nangles/ANG-01-Entrance.png\nangles/ANG-02-Front-sofa.png\nangles/ANG-03-Sofa-to-staircase.png\nangles/ANG-04-Staircase-down.png\nangles/ANG-05-Coffee-table.png\nvariants/VAR-01-Night.png\nvariants/VAR-02-Rain.png\n\nCác ảnh AI có sai khác về bố trí sofa, cầu thang, đèn, bàn trà và tủ so với MASTER. VAR-02 là mưa ban đêm, không phải mưa ban ngày; hai biến thể không giữ nguyên góc MASTER. Cần duyệt continuity trước khi sản xuất. Ảnh bổ sung chuẩn hóa bằng Lanczos và cắt viền tối thiểu.\nGiải nén vào thư mục locations của dự án.\n\n\nPhase 2.3.C.1: User accepted four WARNING images. MASTER and ANG-02/04/05 unchanged.\nANG-01: Sai khác cầu thang, đèn chùm và nội thất\nANG-03: Sai khác cầu thang, lan can và nội thất\nVAR-01: Còn bóng đổ ban ngày\nVAR-02: Mưa nhẹ, còn bóng đổ ban ngày"
+  },
+  {
+    "id": "LOC-04",
+    "name": "Phòng ngủ",
+    "master_id": "LOC-04:MASTER.png",
+    "assets": [
+      "LOC-04:MASTER.png",
+      "LOC-04:angles/ANG-01-Entrance.png",
+      "LOC-04:angles/ANG-02-Front-bed.png",
+      "LOC-04:angles/ANG-03-Side-bed.png",
+      "LOC-04:angles/ANG-04-Window-lounge.png",
+      "LOC-04:variants/VAR-01-Night.png",
+      "LOC-04:variants/VAR-02-Rain.png"
+    ],
+    "metadata": {
+      "id": "LOC-04",
+      "name": "Phòng ngủ",
+      "phase": "2.3.A",
+      "file": "MASTER.png",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": "9:16",
+      "source_dimensions": [
+        941,
+        1672
+      ],
+      "processing": "Lanczos resize with minimal center crop",
+      "style": "cinematic photorealistic",
+      "continuity_anchors": "Giường bọc nệm taupe, sàn gỗ xương cá, ghế cuối giường, cửa ban công bên phải.",
+      "sha256": "94d6ff8a86d6cbfce134731f5f082d56b717ac81e51b91d1cd02095d618baa52",
+      "reference_pack": {
+        "phase": "2.3.B.04",
+        "images": [
+          {
+            "path": "MASTER.png",
+            "size": [
+              1080,
+              1920
+            ],
+            "sha256": "94d6ff8a86d6cbfce134731f5f082d56b717ac81e51b91d1cd02095d618baa52"
+          },
+          {
+            "path": "angles/ANG-01-Entrance.png",
+            "size": [
+              1080,
+              1920
+            ],
+            "sha256": "06d2c1e170e01217cee37863453f759bd9627b53d382f6bc3845557642b6e70e"
+          },
+          {
+            "path": "angles/ANG-02-Front-bed.png",
+            "size": [
+              1080,
+              1920
+            ],
+            "sha256": "b3de32a4dbc13bd0cc6c0e4627ee8f81e575cc8417dabde273c2a24e71e8810c"
+          },
+          {
+            "path": "angles/ANG-03-Side-bed.png",
+            "size": [
+              1080,
+              1920
+            ],
+            "sha256": "450a03ec384254974f8a004ba9a134b251c02c0c3a79fa0f880f670928194d5f"
+          },
+          {
+            "path": "angles/ANG-04-Window-lounge.png",
+            "size": [
+              1080,
+              1920
+            ],
+            "sha256": "dcb07bc59b8939575f36e04d142846b77d47612e168388fa737a383187375b4c"
+          },
+          {
+            "path": "variants/VAR-01-Night.png",
+            "size": [
+              1080,
+              1920
+            ],
+            "sha256": "445b2f9de7f76567cf7a27a93f3a64aeed7d56e47d45be1e96ecad4cff0304e8"
+          },
+          {
+            "path": "variants/VAR-02-Rain.png",
+            "size": [
+              1080,
+              1920
+            ],
+            "sha256": "a6ea078c69f1d9954f3cfbd59c67cc06f658a3522224cdc677c23548ce4c18f3"
+          }
+        ],
+        "limitations": [
+          "Hai biến thể chỉnh sáng 2D; Bóng đổ ban ngày còn tồn tại.",
+          "Hai biến thể chỉnh sáng 2D; Mưa nhẹ, bóng đổ ban ngày còn tồn tại."
+        ]
+      },
+      "hotfix": {
+        "phase": "2.3.C.1",
+        "approval": "User accepted both WARNING images",
+        "warnings": {
+          "variants/VAR-01-Night.png": "Bóng đổ ban ngày còn tồn tại.",
+          "variants/VAR-02-Rain.png": "Mưa nhẹ, bóng đổ ban ngày còn tồn tại."
+        }
+      }
+    },
+    "readme": "LOC-04 | Phase 2.3.C.1\nMASTER và 4 ANG giữ nguyên từng byte.\nHai VAR thay thế theo phê duyệt WARNING của người dùng.\nvariants/VAR-01-Night.png: Bóng đổ ban ngày còn tồn tại.\nvariants/VAR-02-Rain.png: Mưa nhẹ, bóng đổ ban ngày còn tồn tại.\n7 PNG 1080x1920.\n"
+  },
+  {
+    "id": "LOC-05",
+    "name": "Bệnh viện",
+    "master_id": "LOC-05:MASTER.png",
+    "assets": [
+      "LOC-05:MASTER.png",
+      "LOC-05:angles/ANG-01-Entrance.png",
+      "LOC-05:angles/ANG-02-Left-bed.png",
+      "LOC-05:angles/ANG-03-Right-bed.png",
+      "LOC-05:angles/ANG-04-Corridor.png",
+      "LOC-05:angles/ANG-05-Medical-equipment.png",
+      "LOC-05:variants/VAR-01-Night.png",
+      "LOC-05:variants/VAR-02-Sunrise.png"
+    ],
+    "metadata": {
+      "id": "LOC-05",
+      "name": "Bệnh viện",
+      "phase": "2.3.C.1",
+      "file": "MASTER.png",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": "9:16",
+      "source_dimensions": [
+        941,
+        1672
+      ],
+      "processing": "Lanczos resize with minimal center crop",
+      "style": "cinematic photorealistic",
+      "continuity_anchors": "Giường trắng xanh, rèm xanh, tường gỗ, cửa sổ trái, thiết bị y tế bên phải.",
+      "sha256": "5795cdec3a342c5555684677ca028c62717ff427511986190855dde553cb1453",
+      "image_count": 8,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "images": [
+        "MASTER.png",
+        "angles/ANG-01-Entrance.png",
+        "angles/ANG-02-Left-bed.png",
+        "angles/ANG-03-Right-bed.png",
+        "angles/ANG-04-Corridor.png",
+        "angles/ANG-05-Medical-equipment.png",
+        "variants/VAR-01-Night.png",
+        "variants/VAR-02-Sunrise.png"
+      ],
+      "continuity_notes": "3 WARNING được người dùng chấp nhận; MASTER và ảnh ngoài phạm vi giữ nguyên.",
+      "hotfix": {
+        "angles/ANG-03-Right-bed.png": {
+          "status": "WARNING_ACCEPTED",
+          "notes": "Sai khác rèm, cảnh ngoài cửa sổ, giá truyền dịch, tủ đầu giường và đèn vách.",
+          "sha256": "e53f634777fbaa2eee9b48eb4376ad5916c068e04958fde422a57e7d1f3ca6df"
+        },
+        "variants/VAR-01-Night.png": {
+          "status": "WARNING_ACCEPTED",
+          "notes": "Còn bóng đổ ban ngày.",
+          "sha256": "20083350be164ec3d6ccc84938f2479d90e2fbdaaba2b0f89d34e0ec5c02f972"
+        },
+        "variants/VAR-02-Sunrise.png": {
+          "status": "WARNING_ACCEPTED",
+          "notes": "Hướng bóng đổ chưa đúng bình minh.",
+          "sha256": "66d5d9486f44b545f1d803264362f4b3af1eda5fb1619da3d312512a97a498a0"
+        }
+      },
+      "image_sha256": {
+        "MASTER.png": "5795cdec3a342c5555684677ca028c62717ff427511986190855dde553cb1453",
+        "angles/ANG-01-Entrance.png": "6985164e8ee2fc7855bd019d65fd40c69c1bd8eaa985db3bf7b9cf702807b916",
+        "angles/ANG-02-Left-bed.png": "62edd64578e0fd16ce9747aeb505c41a6895ba0a3f3e5f3c61c07cdacd07cad8",
+        "angles/ANG-03-Right-bed.png": "e53f634777fbaa2eee9b48eb4376ad5916c068e04958fde422a57e7d1f3ca6df",
+        "angles/ANG-04-Corridor.png": "399f52f39cbdacda3342423f891944de0611db7e04b22f5b54769a043b3aa4da",
+        "angles/ANG-05-Medical-equipment.png": "ea40efd2359e80324c86ee2242a4ef77e4edd4d6842f519db07b46b7214b3513",
+        "variants/VAR-01-Night.png": "20083350be164ec3d6ccc84938f2479d90e2fbdaaba2b0f89d34e0ec5c02f972",
+        "variants/VAR-02-Sunrise.png": "66d5d9486f44b545f1d803264362f4b3af1eda5fb1619da3d312512a97a498a0"
+      }
+    },
+    "readme": "LOC-05 – Bệnh viện\nPhase 2.3.C.1\n8 PNG 1080 × 1920. MASTER và 4 ANG ngoài phạm vi giữ nguyên từng byte.\n3 WARNING đã được người dùng phê duyệt.\nangles/ANG-03-Right-bed.png: Sai khác rèm, cảnh ngoài cửa sổ, giá truyền dịch, tủ đầu giường và đèn vách.\nvariants/VAR-01-Night.png: Còn bóng đổ ban ngày.\nvariants/VAR-02-Sunrise.png: Hướng bóng đổ chưa đúng bình minh.\n"
+  },
+  {
+    "id": "LOC-06",
+    "name": "Nhà An Nhiên",
+    "master_id": "LOC-06:MASTER.png",
+    "assets": [
+      "LOC-06:MASTER.png",
+      "LOC-06:angles/ANG-01-Entrance.png",
+      "LOC-06:angles/ANG-02-Dining.png",
+      "LOC-06:angles/ANG-03-Kitchen.png",
+      "LOC-06:angles/ANG-04-Living.png",
+      "LOC-06:variants/VAR-01-Night.png",
+      "LOC-06:variants/VAR-02-Rain.png"
+    ],
+    "metadata": {
+      "location_id": "LOC-06",
+      "name": "Nhà An Nhiên",
+      "phase": "2.3.C.1",
+      "resolution": [
+        1080,
+        1920
+      ],
+      "aspect_ratio": "9:16",
+      "notes": "Các ảnh bổ sung có sai khác về bàn trà, sofa, gác lửng và vật dụng so với MASTER. Hai biến thể đúng điều kiện ánh sáng nhưng góc máy và nội thất chưa đồng nhất tuyệt đối. Cần duyệt continuity trước khi sản xuất. Hotfix: four WARNING candidates approved by user.",
+      "images": [
+        {
+          "path": "MASTER.png",
+          "sha256": "259547693889c84e4c60834452c6305997533e1758ff50d5a9837fc91244b011"
+        },
+        {
+          "path": "angles/ANG-01-Entrance.png",
+          "sha256": "81eabd34bdd89bdc38990384b24ed74a22f426aeda7e4bf915f63d62f08b17ac",
+          "qa": "WARNING",
+          "approved": true,
+          "warning": "Sai khác gác lửng, cầu thang, tủ bếp và vị trí tủ lạnh."
+        },
+        {
+          "path": "angles/ANG-02-Dining.png",
+          "sha256": "ff9556a37c6653f42aab95752a0d978b73fcebb55669f4e66870e99239d41eb6"
+        },
+        {
+          "path": "angles/ANG-03-Kitchen.png",
+          "sha256": "292a9a683f383e996feea1c79bd23dffebc298b7b84a5793c2d29bf164d6ed54"
+        },
+        {
+          "path": "angles/ANG-04-Living.png",
+          "sha256": "67636bd8f588a4cdf057e89230e5865cc3cf13471a9c53e6dfa31fd3a129b09b",
+          "qa": "WARNING",
+          "approved": true,
+          "warning": "Crop, không tạo góc 3D mới."
+        },
+        {
+          "path": "variants/VAR-01-Night.png",
+          "sha256": "b45def73325cd93f6d68f50eeb6f09c8a1aa36055d8e87963dbd00dde672ed7f",
+          "qa": "WARNING",
+          "approved": true,
+          "warning": "Bóng đổ ban ngày, bàn trà hơi tối."
+        },
+        {
+          "path": "variants/VAR-02-Rain.png",
+          "sha256": "05a733caeb996400ee110383132fb2dc6b19689177d6c08c76ac53f40adb18d9",
+          "qa": "WARNING",
+          "approved": true,
+          "warning": "Mưa nhẹ, còn vệt nắng."
+        }
+      ],
+      "hotfix_approval": "User accepted four WARNING images"
+    },
+    "readme": "LOC-06 – Nhà An Nhiên\n7 ảnh PNG. MASTER nguyên bản.\nCác ảnh bổ sung có sai khác về bàn trà, sofa, gác lửng và vật dụng so với MASTER. Hai biến thể đúng điều kiện ánh sáng nhưng góc máy và nội thất chưa đồng nhất tuyệt đối. Cần duyệt continuity trước khi sản xuất.\nGiải nén vào thư mục locations.\n\n\nPhase 2.3.C.1 — 4 WARNING approved by user. MASTER, ANG-02, ANG-03 unchanged.\nANG-01: Sai khác gác lửng, cầu thang, tủ bếp và vị trí tủ lạnh.\nANG-04: Crop, không tạo góc 3D mới.\nVAR-01: Bóng đổ ban ngày, bàn trà hơi tối.\nVAR-02: Mưa nhẹ, còn vệt nắng."
+  },
+  {
+    "id": "LOC-07",
+    "name": "Khách sạn",
+    "master_id": "LOC-07:MASTER.png",
+    "assets": [
+      "LOC-07:MASTER.png",
+      "LOC-07:angles/ANG-01-Entrance.png",
+      "LOC-07:angles/ANG-02-Reception.png",
+      "LOC-07:angles/ANG-03-Lounge.png",
+      "LOC-07:angles/ANG-04-Elevator-corridor.png",
+      "LOC-07:variants/VAR-01-Night.png",
+      "LOC-07:variants/VAR-02-Morning.png"
+    ],
+    "metadata": {
+      "id": "LOC-07",
+      "name": "Khách sạn",
+      "phase": "2.3.C.1",
+      "file": "MASTER.png",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": "9:16",
+      "source_dimensions": [
+        941,
+        1672
+      ],
+      "processing": "Lanczos resize with minimal center crop",
+      "style": "cinematic photorealistic",
+      "continuity_anchors": "Sảnh lễ tân, quầy đá xám viền vàng, đèn chùm tầng, ghế kem bên phải.",
+      "sha256": "d93b236d627d591f80b83810f3213d25d707e15ffa1742e7167a53138b9e4508",
+      "image_count": 7,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "notes": "MASTER và 4 ANG giữ nguyên. Hai VAR chỉnh sáng trực tiếp từ MASTER, WARNING được người dùng chấp nhận.",
+      "images": [
+        {
+          "path": "MASTER.png",
+          "sha256": "d93b236d627d591f80b83810f3213d25d707e15ffa1742e7167a53138b9e4508",
+          "unchanged": true
+        },
+        {
+          "path": "angles/ANG-01-Entrance.png",
+          "sha256": "fa96cb7003842c994d5c5a16e1037df89fa932ee593b18185d42cf7b4689fae2",
+          "unchanged": true
+        },
+        {
+          "path": "angles/ANG-02-Reception.png",
+          "sha256": "c6a8d904996de289b657096c863759565f40d95ac873249ba38ea28021e4d82d",
+          "unchanged": true
+        },
+        {
+          "path": "angles/ANG-03-Lounge.png",
+          "sha256": "2a5b523739473ced67d8fbf22158882ee15c6fe49076bcdf9ef137ba6866fe86",
+          "unchanged": true
+        },
+        {
+          "path": "angles/ANG-04-Elevator-corridor.png",
+          "sha256": "092f5a66a9cdbaf04cff34267034f99abcad7cb836d59c8749f84f2daed9f98c",
+          "unchanged": true
+        },
+        {
+          "path": "variants/VAR-01-Night.png",
+          "sha256": "80a257e78a95f19aacc19699286b180231c02152150dfbc856a1288959d0d016",
+          "qa": "WARNING",
+          "approved": true,
+          "note": "Còn phản chiếu ban ngày trên sàn đá."
+        },
+        {
+          "path": "variants/VAR-02-Morning.png",
+          "sha256": "a841a4329847d08995faac6ba66700b2e18dabfa9e85c711baa05bc601529cc8",
+          "qa": "WARNING",
+          "approved": true,
+          "note": "Khác biệt ánh sáng buổi sáng với MASTER còn nhẹ."
+        }
+      ],
+      "original_notes": "ANG-01 dùng phiên bản mới nhất. ANG-04 là phần kiến trúc mở rộng theo phong cách MASTER, không có đầy đủ trong MASTER. Các góc máy và biến thể có thể sai khác chi tiết trần, vị trí quầy và nội thất; chưa xác nhận đồng nhất tuyệt đối với MASTER. Hai biến thể theo bố cục ANG-01."
+    },
+    "readme": "LOC-07 – Khách sạn\nPhase 2.3.B.07\n7 ảnh PNG 1080x1920. Giải nén vào thư mục locations.\nANG-01 dùng phiên bản mới nhất. ANG-04 là phần kiến trúc mở rộng theo phong cách MASTER, không có đầy đủ trong MASTER. Các góc máy và biến thể có thể sai khác chi tiết trần, vị trí quầy và nội thất; chưa xác nhận đồng nhất tuyệt đối với MASTER. Hai biến thể theo bố cục ANG-01.\nMASTER.png\nangles/ANG-01-Entrance.png\nangles/ANG-02-Reception.png\nangles/ANG-03-Lounge.png\nangles/ANG-04-Elevator-corridor.png\nvariants/VAR-01-Night.png\nvariants/VAR-02-Morning.png\n\nPhase 2.3.C.1: MASTER và 4 ANG giữ nguyên. Hai VAR chỉnh sáng trực tiếp từ MASTER, WARNING được người dùng chấp nhận.\nvariants/VAR-01-Night.png: Còn phản chiếu ban ngày trên sàn đá.\nvariants/VAR-02-Morning.png: Khác biệt ánh sáng buổi sáng với MASTER còn nhẹ."
+  },
+  {
+    "id": "LOC-08",
+    "name": "Sảnh tiệc thượng lưu",
+    "master_id": "LOC-08:MASTER.png",
+    "assets": [
+      "LOC-08:MASTER.png",
+      "LOC-08:angles/ANG-01-Entrance.png",
+      "LOC-08:angles/ANG-02-Stage-to-entrance.png",
+      "LOC-08:angles/ANG-03-Between-tables.png",
+      "LOC-08:angles/ANG-04-Table-closeup.png",
+      "LOC-08:angles/ANG-05-Stage.png",
+      "LOC-08:variants/VAR-01-Pre-event.png",
+      "LOC-08:variants/VAR-02-Gala.png"
+    ],
+    "metadata": {
+      "location_id": "LOC-08",
+      "name": "Sảnh tiệc thượng lưu",
+      "phase": "2.3.C.1",
+      "master_metadata": {
+        "id": "LOC-08",
+        "name": "Sảnh tiệc thượng lưu",
+        "phase": "2.3.A",
+        "file": "MASTER.png",
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16",
+        "source_dimensions": [
+          941,
+          1672
+        ],
+        "processing": "Lanczos resize with minimal center crop",
+        "style": "cinematic photorealistic",
+        "continuity_anchors": "Bàn tròn khăn champagne, ghế viền vàng, hoa hồng trắng hồng, cửa vòm và đèn chùm.",
+        "sha256": "52aa075ff0099f3981143c601ec16b3d75568a828fee4b58ca6a337be1fda862"
+      },
+      "images": [
+        {
+          "file": "MASTER.png",
+          "sha256": "52aa075ff0099f3981143c601ec16b3d75568a828fee4b58ca6a337be1fda862",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "file": "angles/ANG-01-Entrance.png",
+          "sha256": "9c7d44c60628dbfbde16f28321e66aa5961808fce0a1c391196d6ba25d1335a3",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "file": "angles/ANG-02-Stage-to-entrance.png",
+          "sha256": "bf85f5ceea8cc88c853515d692bd98e7b9294987df6195512652c4f9c541334d",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "file": "angles/ANG-03-Between-tables.png",
+          "sha256": "bf791dfa7dc7d42f2d6a7244cd12b772f6db140976070103a6f07c9b2b6312b4",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "file": "angles/ANG-04-Table-closeup.png",
+          "sha256": "b06a80d66e16a99adf8fa3163766354ce1d3c6334b31387cb3357690f0daf4af",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "file": "angles/ANG-05-Stage.png",
+          "sha256": "ac12a63ef65e08c9725873b03306173f2035ec6e544c83789f1ebba54a64243a",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "file": "variants/VAR-01-Pre-event.png",
+          "sha256": "2769b3fb138e4e4e35ee826884215702c103376b9714b5bcc0aea384ece5eb3b",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "file": "variants/VAR-02-Gala.png",
+          "sha256": "bb3d3dc51e26b7b83eaeccd988219a17c08179f031be512f8f62c884a1bd0c57",
+          "width": 1080,
+          "height": 1920
+        }
+      ],
+      "hotfix": {
+        "approved": true,
+        "method": "Direct pixel lighting adjustment; no AI reconstruction",
+        "warnings": {
+          "VAR-01": "Some candle light and reflections remain; stage not visible.",
+          "VAR-02": "Subtle difference from MASTER; no new physical reflections."
+        },
+        "replaced": [
+          "variants/VAR-01-Pre-event.png",
+          "variants/VAR-02-Gala.png"
+        ]
+      },
+      "original_notes": "VAR-01 còn nến và đèn sân khấu sáng. Hai biến thể dùng góc chéo, chưa xác nhận đồng nhất tuyệt đối với MASTER. ANG-02 tái dựng phần kiến trúc khuất. Đã loại phiên bản ANG-02 sai hướng. Ảnh bổ sung được chuẩn hóa bằng crop nhẹ và resize.",
+      "notes": "Two VAR images replaced; MASTER and all ANG images unchanged. Warnings accepted by user."
+    },
+    "readme": "LOC-08 – Sảnh tiệc thượng lưu\nPhase 2.3.B.08\n8 ảnh PNG 1080x1920. MASTER giữ nguyên byte gốc.\nVAR-01 còn nến và đèn sân khấu sáng. Hai biến thể dùng góc chéo, chưa xác nhận đồng nhất tuyệt đối với MASTER. ANG-02 tái dựng phần kiến trúc khuất. Đã loại phiên bản ANG-02 sai hướng. Ảnh bổ sung được chuẩn hóa bằng crop nhẹ và resize.\nMASTER.png\nangles/ANG-01-Entrance.png\nangles/ANG-02-Stage-to-entrance.png\nangles/ANG-03-Between-tables.png\nangles/ANG-04-Table-closeup.png\nangles/ANG-05-Stage.png\nvariants/VAR-01-Pre-event.png\nvariants/VAR-02-Gala.png\n\nPhase 2.3.C.1: replaced VAR-01 and VAR-02 only. User approved warnings. VAR-01: residual candle light and reflections; stage not visible. VAR-02: subtle lighting difference. MASTER and ANG files unchanged.\n"
+  },
+  {
+    "id": "LOC-09",
+    "name": "Nhà hàng sân thượng",
+    "master_id": "LOC-09:MASTER.png",
+    "assets": [
+      "LOC-09:MASTER.png",
+      "LOC-09:angles/ANG-01-Entrance.png",
+      "LOC-09:angles/ANG-02-Table-for-two.png",
+      "LOC-09:angles/ANG-03-City-view.png",
+      "LOC-09:angles/ANG-04-Reverse-table.png",
+      "LOC-09:variants/VAR-01-Night.png",
+      "LOC-09:variants/VAR-02-Twilight.png"
+    ],
+    "metadata": {
+      "id": "LOC-09",
+      "name": "Nhà hàng sân thượng",
+      "phase": "2.3.C.1",
+      "file": "MASTER.png",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": "9:16",
+      "source_dimensions": [
+        941,
+        1672
+      ],
+      "processing": "Lanczos resize with minimal center crop",
+      "style": "cinematic photorealistic",
+      "continuity_anchors": "Giàn pergola đen, lan can kính, bàn đá trắng, ghế đan, cây xanh; hoàng hôn.",
+      "sha256": "92e2115b176c344a5dcc68c2aedb170e02231458d0c08a7f12101500c614d5fd",
+      "images": [
+        {
+          "file": "MASTER.png",
+          "sha256": "92e2115b176c344a5dcc68c2aedb170e02231458d0c08a7f12101500c614d5fd",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "file": "angles/ANG-01-Entrance.png",
+          "sha256": "6e1e0923df5440c9de57b8499f0cd79b6100c1fb3739ed1bb261bded75fe08b9",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "file": "angles/ANG-02-Table-for-two.png",
+          "sha256": "15edd801e6c76003be1881389cad80b8d1f37db751a133ff9dec32dfdc93602c",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "file": "angles/ANG-03-City-view.png",
+          "sha256": "f1fa925e7f40ca12296777fbfe7b946f38be555bfc53c772f288c7d3db580ec9",
+          "width": 1080,
+          "height": 1920,
+          "hotfix": {
+            "status": "WARNING_ACCEPTED",
+            "note": "Crop 1.5x Lanczos; không phải góc 3D mới, giảm sắc nét, chưa xác minh cầu.",
+            "original_sha256": "d0f86af94df7941b1eff6ff082efa09d3b4e09b0b2420c04724d3f6041aee691"
+          }
+        },
+        {
+          "file": "angles/ANG-04-Reverse-table.png",
+          "sha256": "6fa394f2f77e1ac8abeeaf24bf13ba35964d8e3efc3409d838b11cb78932f68e",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "file": "variants/VAR-01-Night.png",
+          "sha256": "20bd39839316d8c2c6a9724bebbf75970663321e049e146802af0b6782fc9523",
+          "width": 1080,
+          "height": 1920,
+          "hotfix": {
+            "status": "WARNING_ACCEPTED",
+            "note": "Chỉnh sáng MASTER; chuyển tiếp đường chân trời và phản chiếu hoàng hôn còn hạn chế.",
+            "original_sha256": "283b105d2c6da0d82db714ae48a6056aa364f030746b687d8efe1e69b899030f"
+          }
+        },
+        {
+          "file": "variants/VAR-02-Twilight.png",
+          "sha256": "60790eb59a80d388243c04288c6f191cab5ef144081cfc02e388e0abe131bb57",
+          "width": 1080,
+          "height": 1920,
+          "hotfix": {
+            "status": "WARNING_ACCEPTED",
+            "note": "Chỉnh sáng MASTER; còn mặt trời và phản chiếu hoàng hôn.",
+            "original_sha256": "ffedaf7ca034533664c53b8e736174d51405d6a086abebad899ca59cf9834351"
+          }
+        }
+      ],
+      "notes": "ANG-04 tái dựng nội thất khuất, giữ nguyên ngoài phạm vi Hotfix. Ba ảnh Hotfix được người dùng chấp nhận WARNING.",
+      "image_count": 7
+    },
+    "readme": "LOC-09 – Nhà hàng sân thượng\nPhase 2.3.B.09\n7 PNG, 1080 × 1920. MASTER giữ nguyên byte gốc.\nangles/ANG-01-Entrance.png: Từ lối vào\nangles/ANG-02-Table-for-two.png: Bàn hai người\nangles/ANG-03-City-view.png: Nhìn ra thành phố\nangles/ANG-04-Reverse-table.png: Góc đối diện bàn ăn\nvariants/VAR-01-Night.png: Ban đêm\nvariants/VAR-02-Twilight.png: Chạng vạng\nPhase 2.3.C.1 – Hotfix\nANG-04 tái dựng nội thất khuất, giữ nguyên ngoài phạm vi Hotfix. Ba ảnh Hotfix được người dùng chấp nhận WARNING.\nangles/ANG-03-City-view.png: WARNING_ACCEPTED – Crop 1.5x Lanczos; không phải góc 3D mới, giảm sắc nét, chưa xác minh cầu.\nvariants/VAR-01-Night.png: WARNING_ACCEPTED – Chỉnh sáng MASTER; chuyển tiếp đường chân trời và phản chiếu hoàng hôn còn hạn chế.\nvariants/VAR-02-Twilight.png: WARNING_ACCEPTED – Chỉnh sáng MASTER; còn mặt trời và phản chiếu hoàng hôn.\n"
+  },
+  {
+    "id": "LOC-10",
+    "name": "Phòng họp tập đoàn",
+    "master_id": "LOC-10:MASTER.png",
+    "assets": [
+      "LOC-10:MASTER.png",
+      "LOC-10:angles/ANG-01-Entrance.png",
+      "LOC-10:angles/ANG-02-Chair-to-entrance.png",
+      "LOC-10:angles/ANG-03-Side-view.png",
+      "LOC-10:angles/ANG-04-Reverse-side.png",
+      "LOC-10:angles/ANG-05-Chair-closeup.png",
+      "LOC-10:variants/VAR-01-Day.png",
+      "LOC-10:variants/VAR-02-Night.png"
+    ],
+    "metadata": {
+      "id": "LOC-10",
+      "name": "Phòng họp tập đoàn",
+      "phase": "2.3.C.1",
+      "file": "MASTER.png",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": "9:16",
+      "source_dimensions": [
+        941,
+        1672
+      ],
+      "processing": "MASTER unchanged; ANG normalized to 1080x1920; VAR direct pixel adjustment",
+      "style": "cinematic photorealistic",
+      "continuity_anchors": "Bàn họp gỗ dài, ghế da đen, màn hình tắt, tường đá đen, cửa kính trái.",
+      "sha256": "0d97b89c03a11fe62d03c2ffed0f971ac2e07de6e594c30389e2cffb86c03f9e",
+      "images": [
+        {
+          "file": "MASTER.png",
+          "source": "Location-Master-Library.zip",
+          "width": 1080,
+          "height": 1920,
+          "sha256": "0d97b89c03a11fe62d03c2ffed0f971ac2e07de6e594c30389e2cffb86c03f9e",
+          "source_dimensions": [
+            1080,
+            1920
+          ],
+          "qa": "PASS",
+          "note": "MASTER nguyên bản"
+        },
+        {
+          "file": "angles/ANG-01-Entrance.png",
+          "source": "a_photorealistic_upscale_modern_corporate_boardro.png",
+          "source_dimensions": [
+            941,
+            1671
+          ],
+          "width": 1080,
+          "height": 1920,
+          "sha256": "92d97a6e7e236cedcf758291248748730c5a0a72d790954cc41d7e0c00386bce",
+          "qa": "WARNING_ACCEPTED",
+          "note": "LED dưới chân bàn"
+        },
+        {
+          "file": "angles/ANG-02-Chair-to-entrance.png",
+          "source": "a_photorealistic_modern_luxury_corporate_conferenc.png",
+          "source_dimensions": [
+            941,
+            1671
+          ],
+          "width": 1080,
+          "height": 1920,
+          "sha256": "5374712b1fc8b8a174a0425ec4d3fad432b2b810ff2eabd72879a1e9246a1be5",
+          "qa": "WARNING_ACCEPTED",
+          "note": "Tái dựng cửa ra vào"
+        },
+        {
+          "file": "angles/ANG-03-Side-view.png",
+          "source": "a_photorealistic_high_detail_modern_corporate_boa.png",
+          "source_dimensions": [
+            941,
+            1670
+          ],
+          "width": 1080,
+          "height": 1920,
+          "sha256": "43e7dfd48c1deabe307a11ac827aa3ae074fe262555241160e9a69a8cfe7dab3",
+          "qa": "WARNING_ACCEPTED",
+          "note": "LED và vách kính bổ sung"
+        },
+        {
+          "file": "angles/ANG-04-Reverse-side.png",
+          "source": "a_high_end_modern_corporate_conference_room_interi.png",
+          "source_dimensions": [
+            941,
+            1671
+          ],
+          "width": 1080,
+          "height": 1920,
+          "sha256": "a2c738b305b3f2b94638e5400bed33c59bc6497669509b9d0337ef1b239478dd",
+          "qa": "WARNING_ACCEPTED",
+          "note": "LED dưới chân bàn"
+        },
+        {
+          "file": "angles/ANG-05-Chair-closeup.png",
+          "source": "a_realistic_cinematic_close_up_interior_of_a_luxu.png",
+          "source_dimensions": [
+            941,
+            1670
+          ],
+          "width": 1080,
+          "height": 1920,
+          "sha256": "c570136020f166b9e648abdfbc64f75a652fe6a5a58b11b4f69eb59298098622",
+          "qa": "WARNING_ACCEPTED",
+          "note": "Sai khác nhỏ vật dụng"
+        },
+        {
+          "file": "variants/VAR-01-Day.png",
+          "source": "LOC-10-VAR-01-Day-Hotfix.png",
+          "source_dimensions": [
+            1080,
+            1920
+          ],
+          "width": 1080,
+          "height": 1920,
+          "sha256": "c32fb00a9a2ebcb1327ae5e6f7743ea0654bdea1d30bf75502344d0fc784fedb",
+          "qa": "PASS",
+          "note": "Chỉnh sáng trực tiếp"
+        },
+        {
+          "file": "variants/VAR-02-Night.png",
+          "source": "LOC-10-VAR-02-Night-Hotfix.png",
+          "source_dimensions": [
+            1080,
+            1920
+          ],
+          "width": 1080,
+          "height": 1920,
+          "sha256": "b5a74a162199771b8ef0f0b859607317168800798ca60772d81cf9d8b2dbcd74",
+          "qa": "WARNING_ACCEPTED",
+          "note": "Ánh sáng đêm chưa hoàn toàn tự nhiên"
+        }
+      ],
+      "quality_notes": "Ảnh AI có sai khác đáng kể với MASTER: đèn treo chữ nhật, mặt bàn kính đen, sàn đá và lam gỗ được thay đổi thành đèn âm trần, bàn gỗ, thảm và kệ trang trí ở nhiều ảnh. ANG-03/04 là hai góc đối diện nhưng vị trí trái/phải theo mô tả ban đầu có thể bị đảo. VAR-01/02 cùng bố cục với nhau nhưng không trùng góc MASTER. Cần duyệt continuity trước khi sản xuất. ANG-02 dùng bản sửa, loại bản sai.",
+      "qa": "Accepted by user: 6 WARNING"
+    },
+    "readme": "LOC-10 Hotfix – Phase 2.3.C.1\n8 PNG 1080x1920. MASTER giữ nguyên. 6 WARNING được người dùng chấp nhận.\nMASTER.png: PASS – MASTER nguyên bản\nangles/ANG-01-Entrance.png: WARNING_ACCEPTED – LED dưới chân bàn\nangles/ANG-02-Chair-to-entrance.png: WARNING_ACCEPTED – Tái dựng cửa ra vào\nangles/ANG-03-Side-view.png: WARNING_ACCEPTED – LED và vách kính bổ sung\nangles/ANG-04-Reverse-side.png: WARNING_ACCEPTED – LED dưới chân bàn\nangles/ANG-05-Chair-closeup.png: WARNING_ACCEPTED – Sai khác nhỏ vật dụng\nvariants/VAR-01-Day.png: PASS – Chỉnh sáng trực tiếp\nvariants/VAR-02-Night.png: WARNING_ACCEPTED – Ánh sáng đêm chưa hoàn toàn tự nhiên"
+  },
+  {
+    "id": "LOC-11",
+    "name": "Lễ đường đám cưới",
+    "master_id": "LOC-11:MASTER.png",
+    "assets": [
+      "LOC-11:MASTER.png",
+      "LOC-11:angles/ANG-01-Aisle-to-altar.png",
+      "LOC-11:angles/ANG-02-Altar-to-entrance.png",
+      "LOC-11:angles/ANG-03-Left.png",
+      "LOC-11:angles/ANG-04-Right.png",
+      "LOC-11:angles/ANG-05-Arch-closeup.png",
+      "LOC-11:angles/ANG-06-High-angle.png",
+      "LOC-11:variants/VAR-01-Sunset.png",
+      "LOC-11:variants/VAR-02-Soft-light.png"
+    ],
+    "metadata": {
+      "id": "LOC-11",
+      "name": "Lễ đường đám cưới",
+      "phase": "2.3.C.1",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": "9:16",
+      "processing": "MASTER unchanged; ANG crop/Lanczos; VAR direct pixel color adjustment",
+      "notes": [
+        "VAR-01 và VAR-02 gần bố cục ANG-06; chưa xác nhận trùng tuyệt đối MASTER.",
+        "VAR-02 có ánh hồng tím buổi tối thay vì trắng kem; đèn chùm vẫn sáng.",
+        "ANG-02 tái dựng kiến trúc khuất; ANG-05 là cận cảnh hơi nghiêng. Các chi tiết hoa, ghế và đèn có thể thay đổi giữa góc máy."
+      ],
+      "images": [
+        {
+          "file": "MASTER.png",
+          "source": "Location-Master-Library.zip",
+          "source_dimensions": [
+            1080,
+            1920
+          ],
+          "width": 1080,
+          "height": 1920,
+          "sha256": "fc51948dc1c7ddc144ca4d166b12a8e09e44eb5506d16544ae8e26391cf3fa7b"
+        },
+        {
+          "file": "angles/ANG-01-Aisle-to-altar.png",
+          "source": "LOC-11-ANG-01-Hotfix-Candidate.png",
+          "source_dimensions": [
+            1080,
+            1920
+          ],
+          "width": 1080,
+          "height": 1920,
+          "sha256": "e77113ea0e43b8df59843a7cbcd35aa10fb8944eb8f2538a9b8810a98c86b100",
+          "hotfix": {
+            "status": "WARNING_ACCEPTED",
+            "note": "Không tạo góc 3D mới; khác biệt nhẹ với MASTER; cắt chi tiết sát mép.",
+            "original_sha256": "3a77c43118dd6203ba8288feda52acf795e45dea227aadd5c386ac1e80e330c2"
+          }
+        },
+        {
+          "file": "angles/ANG-02-Altar-to-entrance.png",
+          "source": "a_high_detail_photorealistic_wedding_ceremony_int.png",
+          "source_dimensions": [
+            942,
+            1670
+          ],
+          "width": 1080,
+          "height": 1920,
+          "sha256": "8cb4faedc38a21f8a8c914aa634fd4907d702050be3b0d2d0bbc565ecc4cd24d"
+        },
+        {
+          "file": "angles/ANG-03-Left.png",
+          "source": "a_glamorous_detailed_wedding_ceremony_interior_sc.png",
+          "source_dimensions": [
+            942,
+            1670
+          ],
+          "width": 1080,
+          "height": 1920,
+          "sha256": "8995393b3a0c345f318fc9534a672e87e2635d78fe5eb6300875dfb42b3658d4"
+        },
+        {
+          "file": "angles/ANG-04-Right.png",
+          "source": "a_highly_detailed_realistic_luxurious_wedding_ce.png",
+          "source_dimensions": [
+            942,
+            1670
+          ],
+          "width": 1080,
+          "height": 1920,
+          "sha256": "00ce11c178cabf8c221c5d85b9774b2ae3712e5f3f750f74e0ec96174a077393"
+        },
+        {
+          "file": "angles/ANG-05-Arch-closeup.png",
+          "source": "a_detailed_close_up_scene_of_the_wedding_stage_flo.png",
+          "source_dimensions": [
+            942,
+            1670
+          ],
+          "width": 1080,
+          "height": 1920,
+          "sha256": "a5456fd0abbb5f2bf08c4a41a9e12209e118205c8436c0f66a3fd8755eae8bec"
+        },
+        {
+          "file": "angles/ANG-06-High-angle.png",
+          "source": "LOC-11-ANG-06-Hotfix-Candidate.png",
+          "source_dimensions": [
+            1080,
+            1920
+          ],
+          "width": 1080,
+          "height": 1920,
+          "sha256": "fbfff57cc466787bd01edf6bcf54d2043483a3f5e51e6857ea5bf9d76ebd3134",
+          "hotfix": {
+            "status": "WARNING_ACCEPTED",
+            "note": "Không phải góc cao thực sự; gần MASTER; gần ANG-01.",
+            "original_sha256": "176fc2c4d1c2d8ccde8335d37f828f5b0cbc9083be5def66e6e238693ae664a4"
+          }
+        },
+        {
+          "file": "variants/VAR-01-Sunset.png",
+          "source": "LOC-11-VAR-01-Sunset-Hotfix.png",
+          "source_dimensions": [
+            1080,
+            1920
+          ],
+          "width": 1080,
+          "height": 1920,
+          "sha256": "2104da5a0554b46088861472cfb22887881670c9552c48606d37e1c56e3b9a0d",
+          "hotfix": {
+            "status": "WARNING_ACCEPTED",
+            "note": "Hoa trắng ngả kem; hoàng hôn mô phỏng bằng chỉnh màu.",
+            "original_sha256": "07403391336ff33a628421b1c87c29ed9a5a123e068c97907869ee728ed3b792"
+          }
+        },
+        {
+          "file": "variants/VAR-02-Soft-light.png",
+          "source": "LOC-11-VAR-02-Cream-White-Hotfix.png",
+          "source_dimensions": [
+            1080,
+            1920
+          ],
+          "width": 1080,
+          "height": 1920,
+          "sha256": "5a96f678985c94afb07aadeba3dec95d3ea9129202d0093ae9ac33556ca4142e",
+          "hotfix": {
+            "status": "WARNING_ACCEPTED",
+            "note": "Màu vàng giảm nhẹ; không tính lại nguồn sáng vật lý.",
+            "original_sha256": "2e561c207b003eb5cd70e0e96b985a3094834d37f3b62302e168462a5f442996"
+          }
+        }
+      ],
+      "image_count": 9,
+      "hotfix_approval": "User accepted all four WARNING images"
+    },
+    "readme": "LOC-11 – Lễ đường đám cưới\nPhase 2.3.B.11\n9 PNG: MASTER + 6 angles + 2 variants.\nGiữ MASTER nguyên bản; ảnh bổ sung chuẩn hóa 1080 × 1920.\nGiải nén vào thư mục locations của dự án.\n\nLưu ý:\nVAR-01 và VAR-02 gần bố cục ANG-06; chưa xác nhận trùng tuyệt đối MASTER.\nVAR-02 có ánh hồng tím buổi tối thay vì trắng kem; đèn chùm vẫn sáng.\nANG-02 tái dựng kiến trúc khuất; ANG-05 là cận cảnh hơi nghiêng. Các chi tiết hoa, ghế và đèn có thể thay đổi giữa góc máy.\n\nPhase 2.3.C.1: 4 WARNING accepted by user.\nANG-01-Hotfix-Candidate: Không tạo góc 3D mới; khác biệt nhẹ với MASTER; cắt chi tiết sát mép.\nANG-06-Hotfix-Candidate: Không phải góc cao thực sự; gần MASTER; gần ANG-01.\nVAR-01-Sunset-Hotfix: Hoa trắng ngả kem; hoàng hôn mô phỏng bằng chỉnh màu.\nVAR-02-Cream-White-Hotfix: Màu vàng giảm nhẹ; không tính lại nguồn sáng vật lý."
+  },
+  {
+    "id": "LOC-12",
+    "name": "Studio thiết kế An Nhiên",
+    "master_id": "LOC-12:MASTER.png",
+    "assets": [
+      "LOC-12:MASTER.png",
+      "LOC-12:angles/ANG-01-Entrance.png",
+      "LOC-12:angles/ANG-02-Worktable.png",
+      "LOC-12:angles/ANG-03-Mannequin-rack.png",
+      "LOC-12:angles/ANG-04-Design-closeup.png",
+      "LOC-12:variants/VAR-01-Day.png",
+      "LOC-12:variants/VAR-02-Night.png"
+    ],
+    "metadata": {
+      "id": "LOC-12",
+      "name": "Studio thiết kế An Nhiên",
+      "phase": "2.3.C.1",
+      "file": "MASTER.png",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": "9:16",
+      "source_dimensions": [
+        941,
+        1672
+      ],
+      "processing": "MASTER and ANG-04 unchanged; ANG-01 Lanczos fit; other candidates preserved",
+      "style": "cinematic photorealistic",
+      "continuity_anchors": "Bàn thiết kế, vải pastel, mannequin may mặc, giá treo vàng, bảng mẫu vải, cửa kính trái.",
+      "sha256": "9406399a336850550491be2820cb3e9bc4799630b0da3b57bc6a0216dce33a78",
+      "reference_pack": {
+        "phase": "2.3.C.1",
+        "notes": "4 WARNING mới được người dùng chấp nhận; ANG-04 giữ nguyên theo phạm vi.",
+        "images": [
+          {
+            "path": "MASTER.png",
+            "sha256": "9406399a336850550491be2820cb3e9bc4799630b0da3b57bc6a0216dce33a78",
+            "size": [
+              1080,
+              1920
+            ],
+            "source": "LOC-12-Reference-Pack.zip",
+            "qa": "PASS",
+            "note": "Giữ nguyên byte ảnh gốc."
+          },
+          {
+            "path": "angles/ANG-01-Entrance.png",
+            "sha256": "3f3237a0a0c589dcb9cfb9e25420450a3eab0ea8529db870697a567d26ba518a",
+            "size": [
+              1080,
+              1920
+            ],
+            "source": "a_bright_upscale_fashion_design_studio_interior_s.png",
+            "qa": "WARNING_ACCEPTED",
+            "note": "Sai khác cửa ra vào và nội thất; chuẩn hóa Lanczos."
+          },
+          {
+            "path": "angles/ANG-02-Worktable.png",
+            "sha256": "5b6565cbfe304575627996c08a9e78cbecef84e7160b565bb2e54148c92faec3",
+            "size": [
+              1080,
+              1920
+            ],
+            "source": "LOC-12-ANG-02-Hotfix-Candidate.png",
+            "qa": "WARNING_ACCEPTED",
+            "note": "Sai khác ghế và bảng mẫu vải."
+          },
+          {
+            "path": "angles/ANG-03-Mannequin-rack.png",
+            "sha256": "89a9997292851dc2c58885d69dca7dd1b87469b4b54afa3659481b57f6df02d6",
+            "size": [
+              1080,
+              1920
+            ],
+            "source": "LOC-12-ANG-03-Hotfix-Candidate.png",
+            "qa": "WARNING_ACCEPTED",
+            "note": "Sai khác chân mannequin và trang phục."
+          },
+          {
+            "path": "angles/ANG-04-Design-closeup.png",
+            "sha256": "55979d8aa86f3ab15ff7b385a1183a0668930eaf1c51673c1f68d4fea371d3ba",
+            "size": [
+              1080,
+              1920
+            ],
+            "source": "LOC-12-Reference-Pack.zip",
+            "qa": "WARNING_RETAINED",
+            "note": "Giữ nguyên byte ảnh gốc."
+          },
+          {
+            "path": "variants/VAR-01-Day.png",
+            "sha256": "e343e375be84f4487a1ff6c423d377e19158c09176680c959f6c40c2077c3e40",
+            "size": [
+              1080,
+              1920
+            ],
+            "source": "LOC-12-VAR-01-Day-Hotfix.png",
+            "qa": "PASS",
+            "note": "Chỉnh sáng trực tiếp."
+          },
+          {
+            "path": "variants/VAR-02-Night.png",
+            "sha256": "05546c5994389c3c4770fc57b00b6f6f425e2744344a22a535440d30103e0d2a",
+            "size": [
+              1080,
+              1920
+            ],
+            "source": "LOC-12-VAR-02-Night-Hotfix.png",
+            "qa": "WARNING_ACCEPTED",
+            "note": "Bóng đổ ban ngày còn tồn tại."
+          }
+        ]
+      }
+    },
+    "readme": "LOC-12 – Studio thiết kế An Nhiên\nPhase 2.3.C.1\n5 ảnh Hotfix; MASTER và ANG-04 giữ nguyên byte.\n4 WARNING mới được người dùng chấp nhận.\nMASTER.png: PASS – Giữ nguyên byte ảnh gốc.\nangles/ANG-01-Entrance.png: WARNING_ACCEPTED – Sai khác cửa ra vào và nội thất; chuẩn hóa Lanczos.\nangles/ANG-02-Worktable.png: WARNING_ACCEPTED – Sai khác ghế và bảng mẫu vải.\nangles/ANG-03-Mannequin-rack.png: WARNING_ACCEPTED – Sai khác chân mannequin và trang phục.\nangles/ANG-04-Design-closeup.png: WARNING_RETAINED – Giữ nguyên byte ảnh gốc.\nvariants/VAR-01-Day.png: PASS – Chỉnh sáng trực tiếp.\nvariants/VAR-02-Night.png: WARNING_ACCEPTED – Bóng đổ ban ngày còn tồn tại.\nKiểm tra SHA-256 bằng SHA256SUMS.txt.\n"
+  }
+]

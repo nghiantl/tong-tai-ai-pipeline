@@ -1,0 +1,137 @@
+{
+  "id": "LOC-11",
+  "name": "Lễ đường đám cưới",
+  "phase": "2.3.C.1",
+  "width": 1080,
+  "height": 1920,
+  "aspect_ratio": "9:16",
+  "processing": "MASTER unchanged; ANG crop/Lanczos; VAR direct pixel color adjustment",
+  "notes": [
+    "VAR-01 và VAR-02 gần bố cục ANG-06; chưa xác nhận trùng tuyệt đối MASTER.",
+    "VAR-02 có ánh hồng tím buổi tối thay vì trắng kem; đèn chùm vẫn sáng.",
+    "ANG-02 tái dựng kiến trúc khuất; ANG-05 là cận cảnh hơi nghiêng. Các chi tiết hoa, ghế và đèn có thể thay đổi giữa góc máy."
+  ],
+  "images": [
+    {
+      "file": "MASTER.png",
+      "source": "Location-Master-Library.zip",
+      "source_dimensions": [
+        1080,
+        1920
+      ],
+      "width": 1080,
+      "height": 1920,
+      "sha256": "fc51948dc1c7ddc144ca4d166b12a8e09e44eb5506d16544ae8e26391cf3fa7b"
+    },
+    {
+      "file": "angles/ANG-01-Aisle-to-altar.png",
+      "source": "LOC-11-ANG-01-Hotfix-Candidate.png",
+      "source_dimensions": [
+        1080,
+        1920
+      ],
+      "width": 1080,
+      "height": 1920,
+      "sha256": "e77113ea0e43b8df59843a7cbcd35aa10fb8944eb8f2538a9b8810a98c86b100",
+      "hotfix": {
+        "status": "WARNING_ACCEPTED",
+        "note": "Không tạo góc 3D mới; khác biệt nhẹ với MASTER; cắt chi tiết sát mép.",
+        "original_sha256": "3a77c43118dd6203ba8288feda52acf795e45dea227aadd5c386ac1e80e330c2"
+      }
+    },
+    {
+      "file": "angles/ANG-02-Altar-to-entrance.png",
+      "source": "a_high_detail_photorealistic_wedding_ceremony_int.png",
+      "source_dimensions": [
+        942,
+        1670
+      ],
+      "width": 1080,
+      "height": 1920,
+      "sha256": "8cb4faedc38a21f8a8c914aa634fd4907d702050be3b0d2d0bbc565ecc4cd24d"
+    },
+    {
+      "file": "angles/ANG-03-Left.png",
+      "source": "a_glamorous_detailed_wedding_ceremony_interior_sc.png",
+      "source_dimensions": [
+        942,
+        1670
+      ],
+      "width": 1080,
+      "height": 1920,
+      "sha256": "8995393b3a0c345f318fc9534a672e87e2635d78fe5eb6300875dfb42b3658d4"
+    },
+    {
+      "file": "angles/ANG-04-Right.png",
+      "source": "a_highly_detailed_realistic_luxurious_wedding_ce.png",
+      "source_dimensions": [
+        942,
+        1670
+      ],
+      "width": 1080,
+      "height": 1920,
+      "sha256": "00ce11c178cabf8c221c5d85b9774b2ae3712e5f3f750f74e0ec96174a077393"
+    },
+    {
+      "file": "angles/ANG-05-Arch-closeup.png",
+      "source": "a_detailed_close_up_scene_of_the_wedding_stage_flo.png",
+      "source_dimensions": [
+        942,
+        1670
+      ],
+      "width": 1080,
+      "height": 1920,
+      "sha256": "a5456fd0abbb5f2bf08c4a41a9e12209e118205c8436c0f66a3fd8755eae8bec"
+    },
+    {
+      "file": "angles/ANG-06-High-angle.png",
+      "source": "LOC-11-ANG-06-Hotfix-Candidate.png",
+      "source_dimensions": [
+        1080,
+        1920
+      ],
+      "width": 1080,
+      "height": 1920,
+      "sha256": "fbfff57cc466787bd01edf6bcf54d2043483a3f5e51e6857ea5bf9d76ebd3134",
+      "hotfix": {
+        "status": "WARNING_ACCEPTED",
+        "note": "Không phải góc cao thực sự; gần MASTER; gần ANG-01.",
+        "original_sha256": "176fc2c4d1c2d8ccde8335d37f828f5b0cbc9083be5def66e6e238693ae664a4"
+      }
+    },
+    {
+      "file": "variants/VAR-01-Sunset.png",
+      "source": "LOC-11-VAR-01-Sunset-Hotfix.png",
+      "source_dimensions": [
+        1080,
+        1920
+      ],
+      "width": 1080,
+      "height": 1920,
+      "sha256": "2104da5a0554b46088861472cfb22887881670c9552c48606d37e1c56e3b9a0d",
+      "hotfix": {
+        "status": "WARNING_ACCEPTED",
+        "note": "Hoa trắng ngả kem; hoàng hôn mô phỏng bằng chỉnh màu.",
+        "original_sha256": "07403391336ff33a628421b1c87c29ed9a5a123e068c97907869ee728ed3b792"
+      }
+    },
+    {
+      "file": "variants/VAR-02-Soft-light.png",
+      "source": "LOC-11-VAR-02-Cream-White-Hotfix.png",
+      "source_dimensions": [
+        1080,
+        1920
+      ],
+      "width": 1080,
+      "height": 1920,
+      "sha256": "5a96f678985c94afb07aadeba3dec95d3ea9129202d0093ae9ac33556ca4142e",
+      "hotfix": {
+        "status": "WARNING_ACCEPTED",
+        "note": "Màu vàng giảm nhẹ; không tính lại nguồn sáng vật lý.",
+        "original_sha256": "2e561c207b003eb5cd70e0e96b985a3094834d37f3b62302e168462a5f442996"
+      }
+    }
+  ],
+  "image_count": 9,
+  "hotfix_approval": "User accepted all four WARNING images"
+}

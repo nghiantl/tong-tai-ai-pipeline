@@ -1,0 +1,117 @@
+[
+  {
+    "archive": "Co-Vo-Hop-Dong-Phase-2.1-8-Characters.zip",
+    "sha256": "0500fbd37d644dd3ea36ccab4223cb8939f6feb4651c9b7997d0f42a10f6460b",
+    "crc": "PASS"
+  },
+  {
+    "archive": "Minh-Phong-Reference-Pack.zip",
+    "sha256": "2535db88f861c61ef7ad63179b4f56d528711c0cb1fa214c902854801436d12d",
+    "crc": "PASS"
+  },
+  {
+    "archive": "Ha-An-Nhien-Reference-Pack.zip",
+    "sha256": "d8b0246359ee05ed025cecfbe3595028c7e19d89c9e6297ff84d9ad3a867b659",
+    "crc": "PASS"
+  },
+  {
+    "archive": "Tong-Nha-Ky-Reference-Pack-v2.zip",
+    "sha256": "9cbdbcef0e784a2e316d8ceffcb8eb7016926c352e23e27c1c09090b4c8db144",
+    "crc": "PASS"
+  },
+  {
+    "archive": "Tran-Gia-Huy-Reference-Pack.zip",
+    "sha256": "15b9a2c0c69116a70d71e9f993a1d9642223ae7d0355a709471238f1221e48cc",
+    "crc": "PASS"
+  },
+  {
+    "archive": "Luc-Chinh-Nam-Reference-Pack.zip",
+    "sha256": "f3501ed4d8dc574c0e065ba277f8bfc4cb620fdeebdcb6a901bd4c8b4f4d2044",
+    "crc": "PASS"
+  },
+  {
+    "archive": "Ha-Thu-Reference-Pack.zip",
+    "sha256": "ede38d15789e06870a3507644341831151f1423a0a8a4bffb5d01d4855fd6d28",
+    "crc": "PASS"
+  },
+  {
+    "archive": "Vu-Khanh-Reference-Pack.zip",
+    "sha256": "a4d2adc95787ae5d6015eea0f30d2b8b2d0a6511763f58d6011e2b671437fe0c",
+    "crc": "PASS"
+  },
+  {
+    "archive": "Tong-Duc-Thanh-Reference-Pack.zip",
+    "sha256": "29229391db9e8b71a66787cb12a8faa7528e3d2763c32b0c85e4898ed7bce620",
+    "crc": "PASS"
+  },
+  {
+    "archive": "Location-Reference-Library-Final.zip",
+    "sha256": "7c627908089a7536b708ff795fb53e94083d1b70fd20b43097f8b48bffdb5305",
+    "crc": "PASS"
+  },
+  {
+    "archive": "Location-Master-Library.zip",
+    "sha256": "93c4325aa172ca100a5046b3e836c918dde949dd679b2e5e949d44f54f094276",
+    "crc": "PASS"
+  },
+  {
+    "archive": "LOC-01-Reference-Pack.zip",
+    "sha256": "905e47b5a982e16f9e682bf123c89dcd9b7555c2bdd30fe095b4c03445ce75e4",
+    "crc": "PASS"
+  },
+  {
+    "archive": "LOC-02-Reference-Pack.zip",
+    "sha256": "71b314bac747b10369bcfd4afd69a12c6db57d10dc1180e5d38590c8ac9aafb0",
+    "crc": "PASS"
+  },
+  {
+    "archive": "LOC-03-Reference-Pack.zip",
+    "sha256": "8580dc4b675d89644a4ad793bebda640afcc9b8cbe0026889ad728a5f18c1dae",
+    "crc": "PASS"
+  },
+  {
+    "archive": "LOC-04-Reference-Pack.zip",
+    "sha256": "7ef2b4ecb7b29cd23fe0fd52868aa3876d05f3d6d54a0ef8522c633b554123f3",
+    "crc": "PASS"
+  },
+  {
+    "archive": "LOC-05-Reference-Pack.zip",
+    "sha256": "899e02e3303553546ea015c5bcced754ade4ee42732d33f0dbf3fba1b736eeaf",
+    "crc": "PASS"
+  },
+  {
+    "archive": "LOC-06-Reference-Pack.zip",
+    "sha256": "52fb4af8d7b62bd052eee130f9385e843adc4b028e8ad81f084666c4b4e6c579",
+    "crc": "PASS"
+  },
+  {
+    "archive": "LOC-07-Reference-Pack.zip",
+    "sha256": "551b75e40fd006d928555ac92d6d186bbaf0a967d79f3ec5a9f579d16489dcab",
+    "crc": "PASS"
+  },
+  {
+    "archive": "LOC-08-Reference-Pack.zip",
+    "sha256": "77554cf20d47d404ede41db5d60e91565dd5fc9aaea687bc4b6801d989f30712",
+    "crc": "PASS"
+  },
+  {
+    "archive": "LOC-09-Reference-Pack.zip",
+    "sha256": "2fc507af72113876c0e12cca7056de1b53153a039b031887267671ec1eae96c7",
+    "crc": "PASS"
+  },
+  {
+    "archive": "LOC-10-Reference-Pack.zip",
+    "sha256": "6463049f09666130267ab5e626c53986ab4e27fde6570100e9606e3f34853edd",
+    "crc": "PASS"
+  },
+  {
+    "archive": "LOC-11-Reference-Pack.zip",
+    "sha256": "67745bb54fbbc7516904bf63fc2513c2ba1784fe2b034f0532f56f8c4462a5b2",
+    "crc": "PASS"
+  },
+  {
+    "archive": "LOC-12-Reference-Pack.zip",
+    "sha256": "f913221720e4d9cf32cccac7cf2c4104fefcea8e7201a4c3194ca27c235e7709",
+    "crc": "PASS"
+  }
+]

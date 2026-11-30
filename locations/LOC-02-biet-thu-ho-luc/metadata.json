@@ -1,0 +1,141 @@
+{
+  "id": "LOC-02",
+  "name": "Biệt thự nhà họ Lục",
+  "phase": "2.3.C.1",
+  "file": "MASTER.png",
+  "width": 1080,
+  "height": 1920,
+  "aspect_ratio": "9:16",
+  "source_dimensions": [
+    941,
+    1672
+  ],
+  "processing": "Lanczos resize with minimal center crop",
+  "style": "cinematic photorealistic",
+  "continuity_anchors": "Mặt tiền đá kem, cột cổ điển, mái xám, đài phun nước bên trái, vườn hoa; ban ngày.",
+  "sha256": "bc8980cbf97ef86916597469fd1c007b8a84dc57d9f719b3b738f0810f72b9b1",
+  "status": "approved_with_warnings",
+  "notes": "7 WARNING Hotfix được người dùng chấp nhận; MASTER và ANG-01 giữ nguyên.",
+  "angles": [
+    "angles/ANG-01-Entrance.png",
+    "angles/ANG-02-Left-angle.png",
+    "angles/ANG-03-Right-angle.png",
+    "angles/ANG-04-Garden-fountain.png",
+    "angles/ANG-05-Front-steps.png"
+  ],
+  "variants": {
+    "night": "variants/VAR-01-Night.png",
+    "rain": "variants/VAR-02-Rain.png",
+    "sunset": "variants/VAR-03-Sunset.png"
+  },
+  "images": [
+    {
+      "file": "MASTER.png",
+      "sha256": "bc8980cbf97ef86916597469fd1c007b8a84dc57d9f719b3b738f0810f72b9b1",
+      "hotfix": false,
+      "qa": "PASS"
+    },
+    {
+      "file": "angles/ANG-01-Entrance.png",
+      "description": "Chính diện từ cổng",
+      "source_dimensions": [
+        941,
+        1672
+      ],
+      "sha256": "e3e6a3cdcead2a00ed12b8f838dfd03aea62bc8dfd61990dcb07031062187db3",
+      "hotfix": false,
+      "qa": "UNCHANGED"
+    },
+    {
+      "file": "angles/ANG-02-Left-angle.png",
+      "description": "Góc nghiêng trái",
+      "source_dimensions": [
+        941,
+        1672
+      ],
+      "sha256": "8b64d802a7eceaddc12c31e48676e4f5b700dc4ef8354261523f84aca2cb7b77",
+      "hotfix": true,
+      "qa": "WARNING_ACCEPTED",
+      "qa_notes": "Cột có rãnh, cửa sổ và đèn khác MASTER; khôi phục từ ảnh tạo lúc 13:42:47, nhận diện theo góc trái và QA trước đó.",
+      "source_file": "LOC-02-ANG-02-Hotfix-Candidate.png"
+    },
+    {
+      "file": "angles/ANG-03-Right-angle.png",
+      "description": "Góc nghiêng phải",
+      "source_dimensions": [
+        1080,
+        1920
+      ],
+      "sha256": "c5d6b46eeead45ddde87fb7176a92292e30d3a44e4892d32621975babd0b092f",
+      "hotfix": true,
+      "qa": "WARNING_ACCEPTED",
+      "qa_notes": "Cửa sổ và đèn khác MASTER.",
+      "source_file": "LOC-02-ANG-03-Hotfix-Candidate.png"
+    },
+    {
+      "file": "angles/ANG-04-Garden-fountain.png",
+      "description": "Sân vườn và đài phun nước",
+      "source_dimensions": [
+        1080,
+        1920
+      ],
+      "sha256": "c3b0ba09b05fd6bb0dda2f01c58fb55ffa96337dac09c87551631733985641e9",
+      "hotfix": true,
+      "qa": "WARNING_ACCEPTED",
+      "qa_notes": "Crop, không đổi góc 3D.",
+      "source_file": "LOC-02-ANG-04-Hotfix-Candidate.png"
+    },
+    {
+      "file": "angles/ANG-05-Front-steps.png",
+      "description": "Bậc thềm và cửa chính (góc rộng)",
+      "source_dimensions": [
+        1080,
+        1920
+      ],
+      "sha256": "175c079125145fee7ba292713716647c0121212bd9d30b70db1d25f7b4d44497",
+      "hotfix": true,
+      "qa": "WARNING_ACCEPTED",
+      "qa_notes": "Crop, không đổi góc 3D.",
+      "source_file": "LOC-02-ANG-05-Hotfix-Candidate.png"
+    },
+    {
+      "file": "variants/VAR-01-Night.png",
+      "description": "Ban đêm",
+      "source_dimensions": [
+        1080,
+        1920
+      ],
+      "sha256": "220364e5f68c2c284a5bbacb3525d7c847e4ae6c11e55355dd7f9b769a9c341e",
+      "hotfix": true,
+      "qa": "WARNING_ACCEPTED",
+      "qa_notes": "Bóng đổ ban ngày.",
+      "source_file": "LOC-02-VAR-01-Night-Hotfix.png"
+    },
+    {
+      "file": "variants/VAR-02-Rain.png",
+      "description": "Trời mưa",
+      "source_dimensions": [
+        1080,
+        1920
+      ],
+      "sha256": "314d549902889df506242fcd5abc717ccb4893f246fa5ac1e7870ba65578eaad",
+      "hotfix": true,
+      "qa": "WARNING_ACCEPTED",
+      "qa_notes": "Mưa nhẹ, phản chiếu hạn chế.",
+      "source_file": "LOC-02-VAR-02-Rain-Hotfix.png"
+    },
+    {
+      "file": "variants/VAR-03-Sunset.png",
+      "description": "Hoàng hôn",
+      "source_dimensions": [
+        1080,
+        1920
+      ],
+      "sha256": "13722bcc9a011b95259046130f67fefeed0fcda90076c9894c4da7a49c5c907c",
+      "hotfix": true,
+      "qa": "WARNING_ACCEPTED",
+      "qa_notes": "Bóng đổ và màu trời chưa tự nhiên.",
+      "source_file": "LOC-02-VAR-03-Sunset-Hotfix.png"
+    }
+  ]
+}

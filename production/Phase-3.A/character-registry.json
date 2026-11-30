@@ -1,0 +1,206 @@
+[
+  {
+    "id": "CHAR-01",
+    "name": "Lục Minh Phong",
+    "age_from_retrieved_bible": 30,
+    "master_id": "CHAR-01:MASTER.png",
+    "master_matches_phase_2_1": true,
+    "assets": [
+      "CHAR-01:MASTER.png",
+      "CHAR-01:angles/01-45.png",
+      "CHAR-01:angles/02-90.png",
+      "CHAR-01:angles/03-full-body.png",
+      "CHAR-01:expressions/01-cold.png",
+      "CHAR-01:expressions/02-serious.png",
+      "CHAR-01:expressions/03-jealous.png",
+      "CHAR-01:expressions/04-worried.png",
+      "CHAR-01:expressions/05-gentle-candidate.png",
+      "CHAR-01:expressions/06-happy.png",
+      "CHAR-01:wardrobe/MP-01.png",
+      "CHAR-01:wardrobe/MP-02.png",
+      "CHAR-01:wardrobe/MP-03.png",
+      "CHAR-01:wardrobe/MP-04.png",
+      "CHAR-01:wardrobe/MP-05.png"
+    ],
+    "source_documents": {
+      "CHAR-01-minh-phong/README.txt": "MASTER.png: ảnh gốc Phase 2.1, dùng làm tham chiếu chính cho mọi cảnh.\n14 ảnh bổ sung là bản ứng viên, chưa xác nhận đồng nhất tuyệt đối; biểu cảm dịu dàng còn thiên về suy tư.\nKhi tạo cảnh, tải MASTER.png và một ảnh trang phục/góc nhìn phù hợp nếu công cụ hỗ trợ nhiều ảnh. Không dùng ảnh ứng viên thay thế MASTER. Kiểm tra khuôn mặt trước khi tạo video.\n"
+    }
+  },
+  {
+    "id": "CHAR-02",
+    "name": "Hạ An Nhiên",
+    "age_from_retrieved_bible": 25,
+    "master_id": "CHAR-02:MASTER.png",
+    "master_matches_phase_2_1": true,
+    "assets": [
+      "CHAR-02:MASTER.png",
+      "CHAR-02:angles/ANG-01-45deg.png",
+      "CHAR-02:angles/ANG-02-90deg.png",
+      "CHAR-02:angles/ANG-03-full-body.png",
+      "CHAR-02:expressions/EXP-01-gentle.png",
+      "CHAR-02:expressions/EXP-02-surprised.png",
+      "CHAR-02:expressions/EXP-03-determined.png",
+      "CHAR-02:expressions/EXP-04-heartbroken.png",
+      "CHAR-02:expressions/EXP-05-moved.png",
+      "CHAR-02:expressions/EXP-06-happy.png",
+      "CHAR-02:wardrobe/AN-01-white-shirt.png",
+      "CHAR-02:wardrobe/AN-02-cream-dress.png",
+      "CHAR-02:wardrobe/AN-03-gala.png",
+      "CHAR-02:wardrobe/AN-04-cardigan.png",
+      "CHAR-02:wardrobe/AN-05-wedding.png"
+    ],
+    "source_documents": {
+      "CHAR-02-an-nhien/README.txt": "Phase 2.2.2 — Hạ An Nhiên\nDùng MASTER.png làm tham chiếu khuôn mặt chính. Các ảnh AI có sai khác nhẹ về khuôn mặt, tóc và mặt dây chuyền. AN-03 là váy ánh bạc/champagne; AN-05 tóc búi. Một số ảnh trang phục chỉ thể hiện phần thân trên.\n"
+    }
+  },
+  {
+    "id": "CHAR-03",
+    "name": "Tống Nhã Kỳ",
+    "age_from_retrieved_bible": 27,
+    "master_id": "CHAR-03:MASTER.png",
+    "master_matches_phase_2_1": true,
+    "assets": [
+      "CHAR-03:MASTER.png",
+      "CHAR-03:angles/ANG-01-45.png",
+      "CHAR-03:angles/ANG-02-90.png",
+      "CHAR-03:angles/ANG-03-Full-body.png",
+      "CHAR-03:expressions/EXP-01-Kieu-ngao.png",
+      "CHAR-03:expressions/EXP-02-Do-ky.png",
+      "CHAR-03:expressions/EXP-03-Mia-mai.png",
+      "CHAR-03:expressions/EXP-04-Tuc-gian.png",
+      "CHAR-03:expressions/EXP-05-Hoang-hot.png",
+      "CHAR-03:expressions/EXP-06-Lanh-lung.png",
+      "CHAR-03:wardrobe/NK-01-Vay-do.png",
+      "CHAR-03:wardrobe/NK-02-Vest-trang.png",
+      "CHAR-03:wardrobe/NK-03-Vay-den.png",
+      "CHAR-03:wardrobe/NK-04-Vest-den.png"
+    ],
+    "source_documents": {}
+  },
+  {
+    "id": "CHAR-04",
+    "name": "Trần Gia Huy",
+    "age_from_retrieved_bible": 29,
+    "master_id": "CHAR-04:MASTER.png",
+    "master_matches_phase_2_1": true,
+    "assets": [
+      "CHAR-04:MASTER.png",
+      "CHAR-04:angles/ANG-01-45.png",
+      "CHAR-04:angles/ANG-02-90.png",
+      "CHAR-04:angles/ANG-03-Full-body.png",
+      "CHAR-04:expressions/EXP-01-Diu-dang.png",
+      "CHAR-04:expressions/EXP-02-Lo-lang.png",
+      "CHAR-04:expressions/EXP-03-Nghiem-tuc.png",
+      "CHAR-04:expressions/EXP-04-Bat-ngo.png",
+      "CHAR-04:expressions/EXP-05-Buon.png",
+      "CHAR-04:expressions/EXP-06-Vui-ve.png",
+      "CHAR-04:wardrobe/GH-01-Blouse.png",
+      "CHAR-04:wardrobe/GH-02-So-mi-xanh.png",
+      "CHAR-04:wardrobe/GH-03-Vest-navy.png"
+    ],
+    "source_documents": {
+      "CHAR-04-gia-huy/README.txt": "Phase 2.2.4 – Trần Gia Huy\n13 PNG: MASTER gốc, 3 góc nhìn, 6 biểu cảm, 3 trang phục.\nẢnh AI có thể sai khác nhẹ về khuôn mặt và phụ kiện. Hai biểu cảm buồn/vui là ảnh toàn thân. Dùng MASTER làm tham chiếu chính.\n"
+    }
+  },
+  {
+    "id": "CHAR-05",
+    "name": "Lục Chính Nam",
+    "age_from_retrieved_bible": 72,
+    "master_id": "CHAR-05:MASTER.png",
+    "master_matches_phase_2_1": true,
+    "assets": [
+      "CHAR-05:MASTER.png",
+      "CHAR-05:angles/ANG-01-45.png",
+      "CHAR-05:angles/ANG-02-90.png",
+      "CHAR-05:angles/ANG-03-Full-body.png",
+      "CHAR-05:expressions/EXP-01-Nghiem-khac.png",
+      "CHAR-05:expressions/EXP-02-That-vong.png",
+      "CHAR-05:expressions/EXP-03-Suy-tu.png",
+      "CHAR-05:expressions/EXP-04-Xuc-dong.png",
+      "CHAR-05:expressions/EXP-05-Nhan-hau.png",
+      "CHAR-05:expressions/EXP-06-Hanh-phuc.png",
+      "CHAR-05:wardrobe/CN-01-Vest-navy.png",
+      "CHAR-05:wardrobe/CN-02-Cardigan.png",
+      "CHAR-05:wardrobe/CN-03-Vest-den.png"
+    ],
+    "source_documents": {
+      "CHAR-05-luc-chinh-nam/README.txt": "Phase 2.2.5 – Lục Chính Nam, 72 tuổi\nMASTER giữ nguyên. 3 góc nhìn, 6 biểu cảm, 3 trang phục.\nẢnh độc lập, không collage. Dùng MASTER làm tham chiếu chính.\nMột số ảnh có nhãn mã trên ảnh (EXP-02, EXP-04, EXP-06, CN-02); EXP-06 có tỷ lệ khác 9:16. Các biểu cảm mới là ảnh toàn thân. Nhận diện AI và phụ kiện có thể sai khác nhẹ.\n"
+    }
+  },
+  {
+    "id": "CHAR-06",
+    "name": "Bà Hạ Thu",
+    "age_from_retrieved_bible": 53,
+    "master_id": "CHAR-06:MASTER.png",
+    "master_matches_phase_2_1": true,
+    "assets": [
+      "CHAR-06:MASTER.png",
+      "CHAR-06:angles/ANG-01-45.png",
+      "CHAR-06:angles/ANG-02-90.png",
+      "CHAR-06:angles/ANG-03-Full-body.png",
+      "CHAR-06:expressions/EXP-01-Hien-hau.png",
+      "CHAR-06:expressions/EXP-02-Lo-lang.png",
+      "CHAR-06:expressions/EXP-03-Dau-long.png",
+      "CHAR-06:expressions/EXP-04-Xuc-dong.png",
+      "CHAR-06:expressions/EXP-05-Kien-cuong.png",
+      "CHAR-06:expressions/EXP-06-Hanh-phuc.png",
+      "CHAR-06:wardrobe/HT-01-Ao-nau.png",
+      "CHAR-06:wardrobe/HT-02-Benh-nhan.png",
+      "CHAR-06:wardrobe/HT-03-Cardigan-be.png",
+      "CHAR-06:wardrobe/HT-04-Ao-dai-tim.png"
+    ],
+    "source_documents": {
+      "CHAR-06-ha-thu/README.txt": "Phase 2.2.6 – Bà Hạ Thu\n53 tuổi, mẹ nuôi Hạ An Nhiên.\nMASTER gốc Phase 2.1, giữ nguyên byte. 13 ảnh bổ sung độc lập, tỷ lệ xấp xỉ 9:16.\nDùng MASTER làm tham chiếu chính; ảnh AI có thể sai khác nhẹ về khuôn mặt, tóc và phụ kiện.\nangles: 3; expressions: 6; wardrobe: 4.\nangles/ANG-01-45.png\nangles/ANG-02-90.png\nangles/ANG-03-Full-body.png\nexpressions/EXP-01-Hien-hau.png\nexpressions/EXP-02-Lo-lang.png\nexpressions/EXP-03-Dau-long.png\nexpressions/EXP-04-Xuc-dong.png\nexpressions/EXP-05-Kien-cuong.png\nexpressions/EXP-06-Hanh-phuc.png\nwardrobe/HT-01-Ao-nau.png\nwardrobe/HT-02-Benh-nhan.png\nwardrobe/HT-03-Cardigan-be.png\nwardrobe/HT-04-Ao-dai-tim.png"
+    }
+  },
+  {
+    "id": "CHAR-07",
+    "name": "Vũ Khánh",
+    "age_from_retrieved_bible": 28,
+    "master_id": "CHAR-07:MASTER.png",
+    "master_matches_phase_2_1": true,
+    "assets": [
+      "CHAR-07:MASTER.png",
+      "CHAR-07:angles/ANG-01-45.png",
+      "CHAR-07:angles/ANG-02-90.png",
+      "CHAR-07:angles/ANG-03-Full-body.png",
+      "CHAR-07:expressions/EXP-01-Nghiem-tuc.png",
+      "CHAR-07:expressions/EXP-02-Tap-trung.png",
+      "CHAR-07:expressions/EXP-03-Lo-lang.png",
+      "CHAR-07:expressions/EXP-04-Bat-ngo.png",
+      "CHAR-07:expressions/EXP-05-Quyet-doan.png",
+      "CHAR-07:expressions/EXP-06-Vui-ve.png",
+      "CHAR-07:wardrobe/VK-01-Vest-xam.png",
+      "CHAR-07:wardrobe/VK-02-So-mi-trang.png",
+      "CHAR-07:wardrobe/VK-03-Vest-den.png"
+    ],
+    "source_documents": {
+      "CHAR-07-vu-khanh/README.txt": "Phase 2.2.7 - Vũ Khánh\nMASTER gốc Phase 2.1, giữ nguyên dữ liệu.\n12 ảnh AI độc lập, tỷ lệ xấp xỉ 9:16. Dùng MASTER làm tham chiếu chính; khuôn mặt và phụ kiện có thể sai khác nhẹ.\n\nangles/ANG-01-45.png\nangles/ANG-02-90.png\nangles/ANG-03-Full-body.png\nexpressions/EXP-01-Nghiem-tuc.png\nexpressions/EXP-02-Tap-trung.png\nexpressions/EXP-03-Lo-lang.png\nexpressions/EXP-04-Bat-ngo.png\nexpressions/EXP-05-Quyet-doan.png\nexpressions/EXP-06-Vui-ve.png\nwardrobe/VK-01-Vest-xam.png\nwardrobe/VK-02-So-mi-trang.png\nwardrobe/VK-03-Vest-den.png"
+    }
+  },
+  {
+    "id": "CHAR-08",
+    "name": "Tống Đức Thành",
+    "age_from_retrieved_bible": 56,
+    "master_id": "CHAR-08:MASTER.png",
+    "master_matches_phase_2_1": true,
+    "assets": [
+      "CHAR-08:MASTER.png",
+      "CHAR-08:angles/ANG-01-45.png",
+      "CHAR-08:angles/ANG-02-90.png",
+      "CHAR-08:angles/ANG-03-Full-body.png",
+      "CHAR-08:expressions/EXP-01-Lanh-lung.png",
+      "CHAR-08:expressions/EXP-02-Tuc-gian.png",
+      "CHAR-08:expressions/EXP-03-Muu-mo.png",
+      "CHAR-08:expressions/EXP-04-Dac-y.png",
+      "CHAR-08:expressions/EXP-05-Hoang-hot.png",
+      "CHAR-08:expressions/EXP-06-That-bai.png",
+      "CHAR-08:wardrobe/DT-01-Vest-den-ca-vat-do.png",
+      "CHAR-08:wardrobe/DT-02-Vest-xam-dam.png",
+      "CHAR-08:wardrobe/DT-03-So-mi-den.png"
+    ],
+    "source_documents": {
+      "CHAR-08-tong-duc-thanh/README.txt": "PHASE 2.2.8 – TỐNG ĐỨC THÀNH\nMASTER: ảnh gốc Phase 2.1, giữ nguyên byte.\n12 ảnh bổ sung độc lập, tỷ lệ xấp xỉ 9:16.\nDùng MASTER làm tham chiếu nhận diện chính. Ảnh AI có thể sai khác nhẹ về khuôn mặt, phụ kiện và biểu cảm.\n\nangles/ANG-01-45.png\nangles/ANG-02-90.png\nangles/ANG-03-Full-body.png\nexpressions/EXP-01-Lanh-lung.png\nexpressions/EXP-02-Tuc-gian.png\nexpressions/EXP-03-Muu-mo.png\nexpressions/EXP-04-Dac-y.png\nexpressions/EXP-05-Hoang-hot.png\nexpressions/EXP-06-That-bai.png\nwardrobe/DT-01-Vest-den-ca-vat-do.png\nwardrobe/DT-02-Vest-xam-dam.png\nwardrobe/DT-03-So-mi-den.png"
+    }
+  }
+]

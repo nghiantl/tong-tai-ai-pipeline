@@ -1,0 +1,65 @@
+{
+  "id": "LOC-07",
+  "name": "Khách sạn",
+  "phase": "2.3.C.1",
+  "file": "MASTER.png",
+  "width": 1080,
+  "height": 1920,
+  "aspect_ratio": "9:16",
+  "source_dimensions": [
+    941,
+    1672
+  ],
+  "processing": "Lanczos resize with minimal center crop",
+  "style": "cinematic photorealistic",
+  "continuity_anchors": "Sảnh lễ tân, quầy đá xám viền vàng, đèn chùm tầng, ghế kem bên phải.",
+  "sha256": "d93b236d627d591f80b83810f3213d25d707e15ffa1742e7167a53138b9e4508",
+  "image_count": 7,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "notes": "MASTER và 4 ANG giữ nguyên. Hai VAR chỉnh sáng trực tiếp từ MASTER, WARNING được người dùng chấp nhận.",
+  "images": [
+    {
+      "path": "MASTER.png",
+      "sha256": "d93b236d627d591f80b83810f3213d25d707e15ffa1742e7167a53138b9e4508",
+      "unchanged": true
+    },
+    {
+      "path": "angles/ANG-01-Entrance.png",
+      "sha256": "fa96cb7003842c994d5c5a16e1037df89fa932ee593b18185d42cf7b4689fae2",
+      "unchanged": true
+    },
+    {
+      "path": "angles/ANG-02-Reception.png",
+      "sha256": "c6a8d904996de289b657096c863759565f40d95ac873249ba38ea28021e4d82d",
+      "unchanged": true
+    },
+    {
+      "path": "angles/ANG-03-Lounge.png",
+      "sha256": "2a5b523739473ced67d8fbf22158882ee15c6fe49076bcdf9ef137ba6866fe86",
+      "unchanged": true
+    },
+    {
+      "path": "angles/ANG-04-Elevator-corridor.png",
+      "sha256": "092f5a66a9cdbaf04cff34267034f99abcad7cb836d59c8749f84f2daed9f98c",
+      "unchanged": true
+    },
+    {
+      "path": "variants/VAR-01-Night.png",
+      "sha256": "80a257e78a95f19aacc19699286b180231c02152150dfbc856a1288959d0d016",
+      "qa": "WARNING",
+      "approved": true,
+      "note": "Còn phản chiếu ban ngày trên sàn đá."
+    },
+    {
+      "path": "variants/VAR-02-Morning.png",
+      "sha256": "a841a4329847d08995faac6ba66700b2e18dabfa9e85c711baa05bc601529cc8",
+      "qa": "WARNING",
+      "approved": true,
+      "note": "Khác biệt ánh sáng buổi sáng với MASTER còn nhẹ."
+    }
+  ],
+  "original_notes": "ANG-01 dùng phiên bản mới nhất. ANG-04 là phần kiến trúc mở rộng theo phong cách MASTER, không có đầy đủ trong MASTER. Các góc máy và biến thể có thể sai khác chi tiết trần, vị trí quầy và nội thất; chưa xác nhận đồng nhất tuyệt đối với MASTER. Hai biến thể theo bố cục ANG-01."
+}

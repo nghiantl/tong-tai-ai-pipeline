@@ -1,0 +1,125 @@
+{
+  "id": "LOC-10",
+  "name": "Phòng họp tập đoàn",
+  "phase": "2.3.C.1",
+  "file": "MASTER.png",
+  "width": 1080,
+  "height": 1920,
+  "aspect_ratio": "9:16",
+  "source_dimensions": [
+    941,
+    1672
+  ],
+  "processing": "MASTER unchanged; ANG normalized to 1080x1920; VAR direct pixel adjustment",
+  "style": "cinematic photorealistic",
+  "continuity_anchors": "Bàn họp gỗ dài, ghế da đen, màn hình tắt, tường đá đen, cửa kính trái.",
+  "sha256": "0d97b89c03a11fe62d03c2ffed0f971ac2e07de6e594c30389e2cffb86c03f9e",
+  "images": [
+    {
+      "file": "MASTER.png",
+      "source": "Location-Master-Library.zip",
+      "width": 1080,
+      "height": 1920,
+      "sha256": "0d97b89c03a11fe62d03c2ffed0f971ac2e07de6e594c30389e2cffb86c03f9e",
+      "source_dimensions": [
+        1080,
+        1920
+      ],
+      "qa": "PASS",
+      "note": "MASTER nguyên bản"
+    },
+    {
+      "file": "angles/ANG-01-Entrance.png",
+      "source": "a_photorealistic_upscale_modern_corporate_boardro.png",
+      "source_dimensions": [
+        941,
+        1671
+      ],
+      "width": 1080,
+      "height": 1920,
+      "sha256": "92d97a6e7e236cedcf758291248748730c5a0a72d790954cc41d7e0c00386bce",
+      "qa": "WARNING_ACCEPTED",
+      "note": "LED dưới chân bàn"
+    },
+    {
+      "file": "angles/ANG-02-Chair-to-entrance.png",
+      "source": "a_photorealistic_modern_luxury_corporate_conferenc.png",
+      "source_dimensions": [
+        941,
+        1671
+      ],
+      "width": 1080,
+      "height": 1920,
+      "sha256": "5374712b1fc8b8a174a0425ec4d3fad432b2b810ff2eabd72879a1e9246a1be5",
+      "qa": "WARNING_ACCEPTED",
+      "note": "Tái dựng cửa ra vào"
+    },
+    {
+      "file": "angles/ANG-03-Side-view.png",
+      "source": "a_photorealistic_high_detail_modern_corporate_boa.png",
+      "source_dimensions": [
+        941,
+        1670
+      ],
+      "width": 1080,
+      "height": 1920,
+      "sha256": "43e7dfd48c1deabe307a11ac827aa3ae074fe262555241160e9a69a8cfe7dab3",
+      "qa": "WARNING_ACCEPTED",
+      "note": "LED và vách kính bổ sung"
+    },
+    {
+      "file": "angles/ANG-04-Reverse-side.png",
+      "source": "a_high_end_modern_corporate_conference_room_interi.png",
+      "source_dimensions": [
+        941,
+        1671
+      ],
+      "width": 1080,
+      "height": 1920,
+      "sha256": "a2c738b305b3f2b94638e5400bed33c59bc6497669509b9d0337ef1b239478dd",
+      "qa": "WARNING_ACCEPTED",
+      "note": "LED dưới chân bàn"
+    },
+    {
+      "file": "angles/ANG-05-Chair-closeup.png",
+      "source": "a_realistic_cinematic_close_up_interior_of_a_luxu.png",
+      "source_dimensions": [
+        941,
+        1670
+      ],
+      "width": 1080,
+      "height": 1920,
+      "sha256": "c570136020f166b9e648abdfbc64f75a652fe6a5a58b11b4f69eb59298098622",
+      "qa": "WARNING_ACCEPTED",
+      "note": "Sai khác nhỏ vật dụng"
+    },
+    {
+      "file": "variants/VAR-01-Day.png",
+      "source": "LOC-10-VAR-01-Day-Hotfix.png",
+      "source_dimensions": [
+        1080,
+        1920
+      ],
+      "width": 1080,
+      "height": 1920,
+      "sha256": "c32fb00a9a2ebcb1327ae5e6f7743ea0654bdea1d30bf75502344d0fc784fedb",
+      "qa": "PASS",
+      "note": "Chỉnh sáng trực tiếp"
+    },
+    {
+      "file": "variants/VAR-02-Night.png",
+      "source": "LOC-10-VAR-02-Night-Hotfix.png",
+      "source_dimensions": [
+        1080,
+        1920
+      ],
+      "width": 1080,
+      "height": 1920,
+      "sha256": "b5a74a162199771b8ef0f0b859607317168800798ca60772d81cf9d8b2dbcd74",
+      "qa": "WARNING_ACCEPTED",
+      "note": "Ánh sáng đêm chưa hoàn toàn tự nhiên"
+    }
+  ],
+  "quality_notes": "Ảnh AI có sai khác đáng kể với MASTER: đèn treo chữ nhật, mặt bàn kính đen, sàn đá và lam gỗ được thay đổi thành đèn âm trần, bàn gỗ, thảm và kệ trang trí ở nhiều ảnh. ANG-03/04 là hai góc đối diện nhưng vị trí trái/phải theo mô tả ban đầu có thể bị đảo. VAR-01/02 cùng bố cục với nhau nhưng không trùng góc MASTER. Cần duyệt continuity trước khi sản xuất. ANG-02 dùng bản sửa, loại bản sai.",
+  "qa": "Accepted by user: 6 WARNING"
+}

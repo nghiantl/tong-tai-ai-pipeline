@@ -1,0 +1,60 @@
+{
+  "id": "LOC-05",
+  "name": "Bệnh viện",
+  "phase": "2.3.C.1",
+  "file": "MASTER.png",
+  "width": 1080,
+  "height": 1920,
+  "aspect_ratio": "9:16",
+  "source_dimensions": [
+    941,
+    1672
+  ],
+  "processing": "Lanczos resize with minimal center crop",
+  "style": "cinematic photorealistic",
+  "continuity_anchors": "Giường trắng xanh, rèm xanh, tường gỗ, cửa sổ trái, thiết bị y tế bên phải.",
+  "sha256": "5795cdec3a342c5555684677ca028c62717ff427511986190855dde553cb1453",
+  "image_count": 8,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "images": [
+    "MASTER.png",
+    "angles/ANG-01-Entrance.png",
+    "angles/ANG-02-Left-bed.png",
+    "angles/ANG-03-Right-bed.png",
+    "angles/ANG-04-Corridor.png",
+    "angles/ANG-05-Medical-equipment.png",
+    "variants/VAR-01-Night.png",
+    "variants/VAR-02-Sunrise.png"
+  ],
+  "continuity_notes": "3 WARNING được người dùng chấp nhận; MASTER và ảnh ngoài phạm vi giữ nguyên.",
+  "hotfix": {
+    "angles/ANG-03-Right-bed.png": {
+      "status": "WARNING_ACCEPTED",
+      "notes": "Sai khác rèm, cảnh ngoài cửa sổ, giá truyền dịch, tủ đầu giường và đèn vách.",
+      "sha256": "e53f634777fbaa2eee9b48eb4376ad5916c068e04958fde422a57e7d1f3ca6df"
+    },
+    "variants/VAR-01-Night.png": {
+      "status": "WARNING_ACCEPTED",
+      "notes": "Còn bóng đổ ban ngày.",
+      "sha256": "20083350be164ec3d6ccc84938f2479d90e2fbdaaba2b0f89d34e0ec5c02f972"
+    },
+    "variants/VAR-02-Sunrise.png": {
+      "status": "WARNING_ACCEPTED",
+      "notes": "Hướng bóng đổ chưa đúng bình minh.",
+      "sha256": "66d5d9486f44b545f1d803264362f4b3af1eda5fb1619da3d312512a97a498a0"
+    }
+  },
+  "image_sha256": {
+    "MASTER.png": "5795cdec3a342c5555684677ca028c62717ff427511986190855dde553cb1453",
+    "angles/ANG-01-Entrance.png": "6985164e8ee2fc7855bd019d65fd40c69c1bd8eaa985db3bf7b9cf702807b916",
+    "angles/ANG-02-Left-bed.png": "62edd64578e0fd16ce9747aeb505c41a6895ba0a3f3e5f3c61c07cdacd07cad8",
+    "angles/ANG-03-Right-bed.png": "e53f634777fbaa2eee9b48eb4376ad5916c068e04958fde422a57e7d1f3ca6df",
+    "angles/ANG-04-Corridor.png": "399f52f39cbdacda3342423f891944de0611db7e04b22f5b54769a043b3aa4da",
+    "angles/ANG-05-Medical-equipment.png": "ea40efd2359e80324c86ee2242a4ef77e4edd4d6842f519db07b46b7214b3513",
+    "variants/VAR-01-Night.png": "20083350be164ec3d6ccc84938f2479d90e2fbdaaba2b0f89d34e0ec5c02f972",
+    "variants/VAR-02-Sunrise.png": "66d5d9486f44b545f1d803264362f4b3af1eda5fb1619da3d312512a97a498a0"
+  }
+}

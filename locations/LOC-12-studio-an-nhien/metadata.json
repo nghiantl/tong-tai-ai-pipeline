@@ -1,0 +1,100 @@
+{
+  "id": "LOC-12",
+  "name": "Studio thiết kế An Nhiên",
+  "phase": "2.3.C.1",
+  "file": "MASTER.png",
+  "width": 1080,
+  "height": 1920,
+  "aspect_ratio": "9:16",
+  "source_dimensions": [
+    941,
+    1672
+  ],
+  "processing": "MASTER and ANG-04 unchanged; ANG-01 Lanczos fit; other candidates preserved",
+  "style": "cinematic photorealistic",
+  "continuity_anchors": "Bàn thiết kế, vải pastel, mannequin may mặc, giá treo vàng, bảng mẫu vải, cửa kính trái.",
+  "sha256": "9406399a336850550491be2820cb3e9bc4799630b0da3b57bc6a0216dce33a78",
+  "reference_pack": {
+    "phase": "2.3.C.1",
+    "notes": "4 WARNING mới được người dùng chấp nhận; ANG-04 giữ nguyên theo phạm vi.",
+    "images": [
+      {
+        "path": "MASTER.png",
+        "sha256": "9406399a336850550491be2820cb3e9bc4799630b0da3b57bc6a0216dce33a78",
+        "size": [
+          1080,
+          1920
+        ],
+        "source": "LOC-12-Reference-Pack.zip",
+        "qa": "PASS",
+        "note": "Giữ nguyên byte ảnh gốc."
+      },
+      {
+        "path": "angles/ANG-01-Entrance.png",
+        "sha256": "3f3237a0a0c589dcb9cfb9e25420450a3eab0ea8529db870697a567d26ba518a",
+        "size": [
+          1080,
+          1920
+        ],
+        "source": "a_bright_upscale_fashion_design_studio_interior_s.png",
+        "qa": "WARNING_ACCEPTED",
+        "note": "Sai khác cửa ra vào và nội thất; chuẩn hóa Lanczos."
+      },
+      {
+        "path": "angles/ANG-02-Worktable.png",
+        "sha256": "5b6565cbfe304575627996c08a9e78cbecef84e7160b565bb2e54148c92faec3",
+        "size": [
+          1080,
+          1920
+        ],
+        "source": "LOC-12-ANG-02-Hotfix-Candidate.png",
+        "qa": "WARNING_ACCEPTED",
+        "note": "Sai khác ghế và bảng mẫu vải."
+      },
+      {
+        "path": "angles/ANG-03-Mannequin-rack.png",
+        "sha256": "89a9997292851dc2c58885d69dca7dd1b87469b4b54afa3659481b57f6df02d6",
+        "size": [
+          1080,
+          1920
+        ],
+        "source": "LOC-12-ANG-03-Hotfix-Candidate.png",
+        "qa": "WARNING_ACCEPTED",
+        "note": "Sai khác chân mannequin và trang phục."
+      },
+      {
+        "path": "angles/ANG-04-Design-closeup.png",
+        "sha256": "55979d8aa86f3ab15ff7b385a1183a0668930eaf1c51673c1f68d4fea371d3ba",
+        "size": [
+          1080,
+          1920
+        ],
+        "source": "LOC-12-Reference-Pack.zip",
+        "qa": "WARNING_RETAINED",
+        "note": "Giữ nguyên byte ảnh gốc."
+      },
+      {
+        "path": "variants/VAR-01-Day.png",
+        "sha256": "e343e375be84f4487a1ff6c423d377e19158c09176680c959f6c40c2077c3e40",
+        "size": [
+          1080,
+          1920
+        ],
+        "source": "LOC-12-VAR-01-Day-Hotfix.png",
+        "qa": "PASS",
+        "note": "Chỉnh sáng trực tiếp."
+      },
+      {
+        "path": "variants/VAR-02-Night.png",
+        "sha256": "05546c5994389c3c4770fc57b00b6f6f425e2744344a22a535440d30103e0d2a",
+        "size": [
+          1080,
+          1920
+        ],
+        "source": "LOC-12-VAR-02-Night-Hotfix.png",
+        "qa": "WARNING_ACCEPTED",
+        "note": "Bóng đổ ban ngày còn tồn tại."
+      }
+    ]
+  }
+}

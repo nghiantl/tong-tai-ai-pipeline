@@ -1,0 +1,14 @@
+Phase 2.3.C.1 — QA kỹ thuật
+('LOC-01', 9, 3, 5, 9)
+('LOC-02', 9, 7, 1, 11)
+('LOC-03', 8, 4, 3, 10)
+('LOC-04', 7, 2, 4, 9)
+('LOC-05', 8, 3, 4, 10)
+('LOC-06', 7, 4, 2, 9)
+('LOC-07', 7, 2, 4, 9)
+('LOC-08', 8, 2, 5, 10)
+('LOC-09', 7, 3, 3, 9)
+('LOC-10', 8, 7, 0, 8)
+('LOC-11', 9, 4, 4, 11)
+('LOC-12', 7, 5, 1, 9)
+94 PNG, 12 MASTER, 36 ảnh bổ sung giữ nguyên, 46 thay thế. CRC, PNG, SHA256, metadata ảnh đạt. WARNING được giữ theo hồ sơ từng pack; không xác nhận góc 3D hoặc chiếu sáng vật lý.

@@ -1,0 +1,86 @@
+{
+  "id": "LOC-03",
+  "name": "Phòng khách biệt thự",
+  "phase": "2.3.C.1",
+  "file": "MASTER.png",
+  "width": 1080,
+  "height": 1920,
+  "aspect_ratio": "9:16",
+  "source_dimensions": [
+    941,
+    1672
+  ],
+  "processing": "Lanczos resize with minimal center crop",
+  "style": "cinematic photorealistic",
+  "continuity_anchors": "Cầu thang cong bên phải, sofa kem, bàn đá viền vàng, đèn chùm pha lê, cửa vòm.",
+  "sha256": "aab908640be95313fda3b3e94b791bb954fa1a18eb3f21d651ceb374f1565fce",
+  "review_status": "hotfix_warnings_accepted_by_user",
+  "notes": "Các ảnh AI có sai khác về bố trí sofa, cầu thang, đèn, bàn trà và tủ so với MASTER. VAR-02 là mưa ban đêm, không phải mưa ban ngày; hai biến thể không giữ nguyên góc MASTER. Cần duyệt continuity trước khi sản xuất. Ảnh bổ sung chuẩn hóa bằng Lanczos và cắt viền tối thiểu.",
+  "images": [
+    {
+      "path": "MASTER.png",
+      "sha256": "aab908640be95313fda3b3e94b791bb954fa1a18eb3f21d651ceb374f1565fce",
+      "width": 1080,
+      "height": 1920,
+      "hotfix_status": "unchanged"
+    },
+    {
+      "path": "angles/ANG-01-Entrance.png",
+      "sha256": "97d485bd95e1b2e0cb20945186871f34ac5f0551c26e513c2e32203aab610317",
+      "width": 1080,
+      "height": 1920,
+      "qa": "WARNING_ACCEPTED",
+      "qa_notes": "Sai khác cầu thang, đèn chùm và nội thất",
+      "previous_sha256": "bacbea2561fb7bbbd55709bca9204eca03ef7bc23d85aa90433234f7623e34ad"
+    },
+    {
+      "path": "angles/ANG-02-Front-sofa.png",
+      "sha256": "b077adbf6568e37516d360d3388b0dfba7fb2f74bfefc99097a27202d28bac9f",
+      "width": 1080,
+      "height": 1920,
+      "hotfix_status": "unchanged"
+    },
+    {
+      "path": "angles/ANG-03-Sofa-to-staircase.png",
+      "sha256": "1b5dd8ebe121df7dd6a10d0971c5543e9e7a8f8dc676a5575c76bf739ef8f5f9",
+      "width": 1080,
+      "height": 1920,
+      "qa": "WARNING_ACCEPTED",
+      "qa_notes": "Sai khác cầu thang, lan can và nội thất",
+      "previous_sha256": "1cc3c6d731a7da716fd2fc282480eb5466f0cd9f45c8668fad816e99dd1ad8f9"
+    },
+    {
+      "path": "angles/ANG-04-Staircase-down.png",
+      "sha256": "ab33e5c1b8825a38df606ff31f30e1f4bb711751979e713333f19589d1b5da4f",
+      "width": 1080,
+      "height": 1920,
+      "hotfix_status": "unchanged"
+    },
+    {
+      "path": "angles/ANG-05-Coffee-table.png",
+      "sha256": "bd013c9086c79064343f39b1852db5b929a70edcfbde50df728aeeb410227ae3",
+      "width": 1080,
+      "height": 1920,
+      "hotfix_status": "unchanged"
+    },
+    {
+      "path": "variants/VAR-01-Night.png",
+      "sha256": "d97755fcc239ad2515f8dc2bba34c0133af9faf55b8b36f40b89db5e0f89a0ac",
+      "width": 1080,
+      "height": 1920,
+      "qa": "WARNING_ACCEPTED",
+      "qa_notes": "Còn bóng đổ ban ngày",
+      "previous_sha256": "3a133d931d56a9e1d8bea48da868f0eda6d4a16223f75fe447c8e1884354c248"
+    },
+    {
+      "path": "variants/VAR-02-Rain.png",
+      "sha256": "098adb344848ace717c6d92554c4a1e3adbaded84d4eea6cc0690d160b1ca50f",
+      "width": 1080,
+      "height": 1920,
+      "qa": "WARNING_ACCEPTED",
+      "qa_notes": "Mưa nhẹ, còn bóng đổ ban ngày",
+      "previous_sha256": "103e0fc111525ddede7eee510302e7f3e355e260547b6ed3fab88f2a7fb957de"
+    }
+  ],
+  "hotfix_count": 4
+}

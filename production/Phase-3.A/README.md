@@ -1,0 +1,1 @@
+Giải nén thư mục Phase-3.A vào production/ (không ghi đè characters/locations/). Registry path tương đối từ thư mục gốc dự án. Cần giải nén đúng các character pack đã liệt kê. Chạy python production/Phase-3.A/validate-assets.py --root . từ gốc dự án. Chưa chuyển Phase 3.B.

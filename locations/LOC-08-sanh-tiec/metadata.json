@@ -1,0 +1,86 @@
+{
+  "location_id": "LOC-08",
+  "name": "Sảnh tiệc thượng lưu",
+  "phase": "2.3.C.1",
+  "master_metadata": {
+    "id": "LOC-08",
+    "name": "Sảnh tiệc thượng lưu",
+    "phase": "2.3.A",
+    "file": "MASTER.png",
+    "width": 1080,
+    "height": 1920,
+    "aspect_ratio": "9:16",
+    "source_dimensions": [
+      941,
+      1672
+    ],
+    "processing": "Lanczos resize with minimal center crop",
+    "style": "cinematic photorealistic",
+    "continuity_anchors": "Bàn tròn khăn champagne, ghế viền vàng, hoa hồng trắng hồng, cửa vòm và đèn chùm.",
+    "sha256": "52aa075ff0099f3981143c601ec16b3d75568a828fee4b58ca6a337be1fda862"
+  },
+  "images": [
+    {
+      "file": "MASTER.png",
+      "sha256": "52aa075ff0099f3981143c601ec16b3d75568a828fee4b58ca6a337be1fda862",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "angles/ANG-01-Entrance.png",
+      "sha256": "9c7d44c60628dbfbde16f28321e66aa5961808fce0a1c391196d6ba25d1335a3",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "angles/ANG-02-Stage-to-entrance.png",
+      "sha256": "bf85f5ceea8cc88c853515d692bd98e7b9294987df6195512652c4f9c541334d",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "angles/ANG-03-Between-tables.png",
+      "sha256": "bf791dfa7dc7d42f2d6a7244cd12b772f6db140976070103a6f07c9b2b6312b4",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "angles/ANG-04-Table-closeup.png",
+      "sha256": "b06a80d66e16a99adf8fa3163766354ce1d3c6334b31387cb3357690f0daf4af",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "angles/ANG-05-Stage.png",
+      "sha256": "ac12a63ef65e08c9725873b03306173f2035ec6e544c83789f1ebba54a64243a",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "variants/VAR-01-Pre-event.png",
+      "sha256": "2769b3fb138e4e4e35ee826884215702c103376b9714b5bcc0aea384ece5eb3b",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "variants/VAR-02-Gala.png",
+      "sha256": "bb3d3dc51e26b7b83eaeccd988219a17c08179f031be512f8f62c884a1bd0c57",
+      "width": 1080,
+      "height": 1920
+    }
+  ],
+  "hotfix": {
+    "approved": true,
+    "method": "Direct pixel lighting adjustment; no AI reconstruction",
+    "warnings": {
+      "VAR-01": "Some candle light and reflections remain; stage not visible.",
+      "VAR-02": "Subtle difference from MASTER; no new physical reflections."
+    },
+    "replaced": [
+      "variants/VAR-01-Pre-event.png",
+      "variants/VAR-02-Gala.png"
+    ]
+  },
+  "original_notes": "VAR-01 còn nến và đèn sân khấu sáng. Hai biến thể dùng góc chéo, chưa xác nhận đồng nhất tuyệt đối với MASTER. ANG-02 tái dựng phần kiến trúc khuất. Đã loại phiên bản ANG-02 sai hướng. Ảnh bổ sung được chuẩn hóa bằng crop nhẹ và resize.",
+  "notes": "Two VAR images replaced; MASTER and all ANG images unchanged. Warnings accepted by user."
+}

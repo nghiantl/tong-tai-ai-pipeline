@@ -1,0 +1,78 @@
+{
+  "id": "LOC-09",
+  "name": "Nhà hàng sân thượng",
+  "phase": "2.3.C.1",
+  "file": "MASTER.png",
+  "width": 1080,
+  "height": 1920,
+  "aspect_ratio": "9:16",
+  "source_dimensions": [
+    941,
+    1672
+  ],
+  "processing": "Lanczos resize with minimal center crop",
+  "style": "cinematic photorealistic",
+  "continuity_anchors": "Giàn pergola đen, lan can kính, bàn đá trắng, ghế đan, cây xanh; hoàng hôn.",
+  "sha256": "92e2115b176c344a5dcc68c2aedb170e02231458d0c08a7f12101500c614d5fd",
+  "images": [
+    {
+      "file": "MASTER.png",
+      "sha256": "92e2115b176c344a5dcc68c2aedb170e02231458d0c08a7f12101500c614d5fd",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "angles/ANG-01-Entrance.png",
+      "sha256": "6e1e0923df5440c9de57b8499f0cd79b6100c1fb3739ed1bb261bded75fe08b9",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "angles/ANG-02-Table-for-two.png",
+      "sha256": "15edd801e6c76003be1881389cad80b8d1f37db751a133ff9dec32dfdc93602c",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "angles/ANG-03-City-view.png",
+      "sha256": "f1fa925e7f40ca12296777fbfe7b946f38be555bfc53c772f288c7d3db580ec9",
+      "width": 1080,
+      "height": 1920,
+      "hotfix": {
+        "status": "WARNING_ACCEPTED",
+        "note": "Crop 1.5x Lanczos; không phải góc 3D mới, giảm sắc nét, chưa xác minh cầu.",
+        "original_sha256": "d0f86af94df7941b1eff6ff082efa09d3b4e09b0b2420c04724d3f6041aee691"
+      }
+    },
+    {
+      "file": "angles/ANG-04-Reverse-table.png",
+      "sha256": "6fa394f2f77e1ac8abeeaf24bf13ba35964d8e3efc3409d838b11cb78932f68e",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "file": "variants/VAR-01-Night.png",
+      "sha256": "20bd39839316d8c2c6a9724bebbf75970663321e049e146802af0b6782fc9523",
+      "width": 1080,
+      "height": 1920,
+      "hotfix": {
+        "status": "WARNING_ACCEPTED",
+        "note": "Chỉnh sáng MASTER; chuyển tiếp đường chân trời và phản chiếu hoàng hôn còn hạn chế.",
+        "original_sha256": "283b105d2c6da0d82db714ae48a6056aa364f030746b687d8efe1e69b899030f"
+      }
+    },
+    {
+      "file": "variants/VAR-02-Twilight.png",
+      "sha256": "60790eb59a80d388243c04288c6f191cab5ef144081cfc02e388e0abe131bb57",
+      "width": 1080,
+      "height": 1920,
+      "hotfix": {
+        "status": "WARNING_ACCEPTED",
+        "note": "Chỉnh sáng MASTER; còn mặt trời và phản chiếu hoàng hôn.",
+        "original_sha256": "ffedaf7ca034533664c53b8e736174d51405d6a086abebad899ca59cf9834351"
+      }
+    }
+  ],
+  "notes": "ANG-04 tái dựng nội thất khuất, giữ nguyên ngoài phạm vi Hotfix. Ba ảnh Hotfix được người dùng chấp nhận WARNING.",
+  "image_count": 7
+}

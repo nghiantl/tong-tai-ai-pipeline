@@ -1,0 +1,45 @@
+{
+  "version": "1.0-draft",
+  "rules": [
+    {
+      "id": "CONT-01",
+      "rule": "MASTER bắt buộc cho nhận diện; ảnh bổ trợ không thay thế MASTER"
+    },
+    {
+      "id": "CONT-02",
+      "rule": "Khóa trang phục, tóc, phụ kiện theo scene; thay đổi phải có lý do trong kịch bản"
+    },
+    {
+      "id": "CONT-03",
+      "rule": "Khóa vị trí đạo cụ, tay cầm, trạng thái cửa, thời gian và ánh sáng giữa shot"
+    },
+    {
+      "id": "CONT-04",
+      "rule": "Giữ trục 180 độ và hướng nhìn; đổi trục cần shot trung tính"
+    },
+    {
+      "id": "CONT-05",
+      "rule": "Ảnh crop không chứng minh góc camera mới; VAR 2D không chứng minh ánh sáng vật lý"
+    },
+    {
+      "id": "CONT-06",
+      "rule": "Ảnh có WARNING hoặc chưa có QA chi tiết phải được kiểm tra trực quan trước khi dùng"
+    },
+    {
+      "id": "CONT-07",
+      "rule": "Không tự thêm nhân vật, địa điểm, tình tiết; thay đổi cần phê duyệt"
+    },
+    {
+      "id": "CONT-08",
+      "rule": "Không ghi đè tài nguyên Phase 2; lưu phiên bản mới ở episodes"
+    },
+    {
+      "id": "CONT-09",
+      "rule": "Mỗi shot ghi state_in/state_out và tham chiếu shot trước"
+    },
+    {
+      "id": "CONT-10",
+      "rule": "Không dùng ảnh có nhãn chữ trực tiếp làm keyframe; kiểm tra tỷ lệ trước khi dùng"
+    }
+  ]
+}
