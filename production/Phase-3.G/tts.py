@@ -1,0 +1,55 @@
+"""Offline synthesis runner. No implicit model downloads or voice substitutions."""
+import argparse, hashlib, json, os, wave, tempfile
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[2]
+HERE=Path(__file__).resolve().parent
+def load(p): return json.loads(p.read_text(encoding="utf-8"))
+def digest(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+def wav_info(p):
+    with wave.open(str(p),"rb") as w:
+        if w.getnframes()==0 or w.getsampwidth()!=2 or w.getnchannels()!=1 or w.getframerate()!=24000: raise ValueError("Expected nonempty mono PCM16 24kHz WAV")
+        return {"seconds":w.getnframes()/w.getframerate(),"sample_rate":w.getframerate(),"channels":1}
+def binding(config,voice):
+    b=config["voices"][voice]
+    if not b.get("preset") or not b.get("approved") or not b.get("rights_confirmed"): raise ValueError("Unapproved voice: "+voice)
+    return b
+def run(args):
+    config=load(args.config)
+    profiles=load(ROOT/"production/Phase-3.F/voice-bible.json")["profiles"]
+    if set(config["voices"])!={p["voice_id"] for p in profiles}: raise ValueError("Voice coverage")
+    lines=[]
+    for ep in range(1,12):
+        if args.episode and args.episode!=f"EP{ep:02d}": continue
+        lines.extend(load(ROOT/f"production/Phase-3.F/EP{ep:02d}/dialogue-registry.json")["lines"])
+    if args.line: lines=[l for l in lines if l["line_id"]==args.line]
+    if not lines: raise ValueError("No matching lines")
+    if args.dry_run:
+        print(json.dumps({"lines":len(lines),"voices":sorted({l["voice_id"] for l in lines}),"mode":"dry-run"},ensure_ascii=False));return
+    for l in lines: binding(config,l["voice_id"])
+    os.environ["HF_HUB_OFFLINE"]="1"
+    os.environ["TRANSFORMERS_OFFLINE"]="1"
+    from vieneu import Vieneu
+    tts=Vieneu(mode="fast")
+    for l in lines:
+        b=binding(config,l["voice_id"])
+        out=ROOT/l["audio_path"];out.parent.mkdir(parents=True,exist_ok=True)
+        meta=out.with_suffix(".json")
+        key=hashlib.sha256(json.dumps([l["text"],b,config["engine_revision"]],sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+        if out.exists() and meta.exists() and not args.force:
+            m=load(meta)
+            if m.get("key")==key and m.get("sha256")==digest(out):
+                wav_info(out);continue
+        voice=tts.get_preset_voice(b["preset"])
+        audio=tts.infer(text=l["text"],voice=voice)
+        fd,tmp=tempfile.mkstemp(suffix=".wav",dir=out.parent);os.close(fd)
+        try:
+            tts.save(audio,tmp)
+            info=wav_info(Path(tmp))
+            os.replace(tmp,out)
+            record={"key":key,"sha256":digest(out),"line_id":l["line_id"],"voice_id":l["voice_id"],"slot_seconds":l["slot_seconds"],"over_slot":info["seconds"]>l["slot_seconds"],"emotion_applied":False,**info}
+            tempmeta=meta.with_suffix(".tmp");tempmeta.write_text(json.dumps(record,indent=2),encoding="utf-8");os.replace(tempmeta,meta)
+        finally:
+            Path(tmp).unlink(missing_ok=True)
+def main():
+    p=argparse.ArgumentParser();p.add_argument("--config",type=Path,default=HERE/"voices.example.json");p.add_argument("--episode");p.add_argument("--line");p.add_argument("--dry-run",action="store_true");p.add_argument("--force",action="store_true");run(p.parse_args())
+if __name__=="__main__":main()
