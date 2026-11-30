@@ -15,13 +15,38 @@ def pick(rows,owner,role,needle=None):
     if len(options)!=1:raise ValueError(f"Expected unique reference: {owner}/{role}/{needle}: {len(options)}")
     r=options[0]
     return {k:r[k] for k in ("id","path","sha256","owner","role")}
+# Exact normalized emotion labels; no substring matches or opposite-emotion fallback.
+EXPRESSION_GROUPS = (
+    (("hạnh phúc","vui vẻ","viên mãn","vỡ òa"),("happy","hanh-phuc","vui-ve")),
+    (("ghen tuông","ghen nhẹ","ghen tức","đố kỵ"),("jealous","do-ky")),
+    (("lo lắng","lo âu","lo ngại","bất an","hồi hộp"),("worried","lo-lang")),
+    (("đau lòng","đau buồn","tổn thương","nghẹn ngào","buồn"),("heartbroken","dau-long","buon")),
+    (("kinh ngạc","bất ngờ","sững sờ","hoảng hốt","bàng hoàng"),("surprised","bat-ngo","hoang-hot")),
+    (("xúc động","biết ơn"),("moved","xuc-dong")),
+    (("kiên định","kiên quyết","quyết tâm","quyết đoán","dứt khoát"),("determined","quyet-doan","kien-cuong")),
+    (("lạnh lùng","lạnh lùng"),("cold","lanh-lung")),
+    (("nghiêm túc","nghiêm nghị","tập trung","thận trọng"),("serious","nghiem-tuc","nghiem-khac","tap-trung")),
+    (("dịu dàng","ấm áp","yêu thương","ân cần","bao dung"),("gentle","diu-dang","hien-hau","nhan-hau")),
+    (("tức giận","phẫn nộ","nén giận"),("tuc-gian",)),
+    (("mỉa mai","khinh miệt"),("mia-mai","kieu-ngao")),
+    (("toan tính","đắc ý"),("muu-mo","dac-y")),
+    (("thất vọng","hụt hẫng"),("that-vong","that-bai")),
+    (("suy tư","trầm ngâm"),("suy-tu",)),
+)
 def emotion_ref(rows,owner,emotion):
-    groups=[(("hạnh phúc","vui","viên mãn","vỡ òa"),["happy","hanh-phuc","vui-ve"]),(("ghen","đố kỵ"),["jealous","do-ky"]),(("lo","bất an","hồi hộp"),["worried","lo-lang"]),(("đau","tổn thương","buồn","nghẹn"),["heartbroken","dau-long","buon","that-vong"]),(("kinh ngạc","bất ngờ","sững","hoảng"),["surprised","bat-ngo","hoang-hot"]),(("xúc động","biết ơn"),["moved","xuc-dong"]),(("kiên","quyết"),["determined","quyet-doan","kien-cuong"]),(("lạnh"),["cold","lanh-lung"]),(("nghiêm","tập trung"),["serious","nghiem-tuc","nghiem-khac","tap-trung"]),(("dịu","ấm","yêu thương"),["gentle","diu-dang","hien-hau","nhan-hau"]),(("giận","phẫn"),["tuc-gian"]),(("mỉa","khinh"),["mia-mai","kieu-ngao"]),(("toan tính","đắc ý"),["muu-mo","dac-y"])]
-    for keys,tokens in groups:
-        if any(k in emotion.lower() for k in keys):
-            for t in tokens:
-                matches=[r for r in rows if r["owner"]==owner and r["role"].lower()=="expressions" and t in r["path"].lower() and "candidate" not in r["path"].lower()]
-                if len(matches)==1:return pick(rows,owner,"expressions",matches[0]["path"].split("/")[-1])
+    import unicodedata
+    label=" ".join(unicodedata.normalize("NFC",emotion).casefold().split())
+    tokens=next((tokens for labels,tokens in EXPRESSION_GROUPS if label in labels),())
+    for token in tokens:
+        matches=[]
+        for r in rows:
+            if r["owner"]!=owner or r["role"].casefold()!="expressions":continue
+            stem=Path(r["path"]).stem.casefold()
+            if "candidate" in stem or "candidate" in str(r.get("warning") or "").casefold():continue
+            if stem.endswith("-"+token):matches.append(r)
+        if len(matches)>1:return None
+        if len(matches)==1:
+            return {k:matches[0][k] for k in ("id","path","sha256","owner","role")}
     return None
 def build(ep,rows):
     d=load(ROOT/"production/Phase-3.D"/ep/"shot-list.json")
