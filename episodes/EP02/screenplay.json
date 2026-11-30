@@ -1,0 +1,586 @@
+{
+  "episode": "EP02",
+  "title": "Bản Hợp Đồng Sáu Tháng",
+  "duration": 180,
+  "hook": {
+    "start": 0,
+    "end": 5
+  },
+  "source": "story/Phase-1/phase-1.txt",
+  "scenes": [
+    {
+      "id": "EP02-SC01",
+      "segment": 1,
+      "start": 0,
+      "end": 10,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-01",
+        "PROP-02"
+      ],
+      "action": "An Nhiên bật dậy, mắt mở lớn, đẩy hợp đồng về phía anh.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Anh đang đùa tôi sao? Tôi không đồng ý.",
+          "start": 1,
+          "end": 8
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP02-SC02",
+      "segment": 1,
+      "start": 10,
+      "end": 20,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-01"
+      ],
+      "action": "Minh Phong ngồi yên, không ngăn cô đứng lên.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Tôi không có thói quen đùa chuyện này.",
+          "start": 11,
+          "end": 18
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP02-SC03",
+      "segment": 1,
+      "start": 20,
+      "end": 30,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Cô nắm túi, quay đi, giọng kiên quyết.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Tôi cần tiền, nhưng không bán cuộc đời mình.",
+          "start": 21,
+          "end": 28
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP02-SC04",
+      "segment": 2,
+      "start": 30,
+      "end": 40,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-01"
+      ],
+      "action": "Anh mở trang thời hạn, cô dừng ở cửa.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Chỉ sáu tháng. Sau đó chúng ta đường ai nấy đi.",
+          "start": 31,
+          "end": 38
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP02-SC05",
+      "segment": 2,
+      "start": 40,
+      "end": 50,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-01"
+      ],
+      "action": "Anh chỉ vào điều khoản thanh toán, cô nhìn lại.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Tôi sẽ thanh toán toàn bộ viện phí cho mẹ cô.",
+          "start": 41,
+          "end": 48
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP02-SC06",
+      "segment": 2,
+      "start": 50,
+      "end": 60,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-01"
+      ],
+      "action": "Cô nhìn con số trên giấy, vẫn giữ khoảng cách.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Ngoài ra, cô nhận năm trăm triệu tiền thù lao.",
+          "start": 51,
+          "end": 58
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP02-SC07",
+      "segment": 3,
+      "start": 60,
+      "end": 70,
+      "location": "LOC-05",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-01"
+        }
+      ],
+      "props": [
+        "PROP-04",
+        "PROP-02"
+      ],
+      "action": "Tại hành lang bệnh viện, Gia Huy đưa hồ sơ, vẻ nghiêm trọng.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-04",
+          "text": "Nhiên, tình trạng của bác không thể trì hoãn lâu hơn.",
+          "start": 61,
+          "end": 68
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP02-SC08",
+      "segment": 3,
+      "start": 70,
+      "end": 80,
+      "location": "LOC-05",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-01"
+        }
+      ],
+      "props": [
+        "PROP-04"
+      ],
+      "action": "Cô siết tay, cố giữ giọng bình tĩnh.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Anh Huy, em cần thêm chút thời gian.",
+          "start": 71,
+          "end": 78
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP02-SC09",
+      "segment": 3,
+      "start": 80,
+      "end": 90,
+      "location": "LOC-05",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Cô nhìn mẹ đang nghỉ, kéo chăn nhẹ rồi quyết định quay lại.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Mẹ ơi, con sẽ tìm cách.",
+          "start": 81,
+          "end": 88
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP02-SC10",
+      "segment": 4,
+      "start": 90,
+      "end": 100,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-01"
+      ],
+      "action": "Cô trở lại văn phòng, đặt bản hợp đồng trước mặt anh.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Tôi đồng ý thương lượng, nhưng phải tôn trọng đời tư của nhau.",
+          "start": 91,
+          "end": 98
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP02-SC11",
+      "segment": 4,
+      "start": 100,
+      "end": 110,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-01"
+      ],
+      "action": "Cô chỉ điều khoản cuối, nhìn thẳng, không né tránh.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Điều khoản cuối cùng. Không ai được ép buộc đối phương làm điều mình không muốn.",
+          "start": 101,
+          "end": 108
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP02-SC12",
+      "segment": 4,
+      "start": 110,
+      "end": 120,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-01"
+      ],
+      "action": "Anh gật đầu, cô đáp dứt khoát; giữ nhịp đối đáp.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Được. Cô cũng đừng mong tôi sẽ yêu cô.",
+          "start": 111,
+          "end": 115
+        },
+        {
+          "speaker": "CHAR-02",
+          "text": "Yên tâm. Tôi không có ý định đó.",
+          "start": 115,
+          "end": 119
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP02-SC13",
+      "segment": 5,
+      "start": 120,
+      "end": 130,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-01"
+      ],
+      "action": "Hai người đọc lại điều khoản và lần lượt ký, nét mặt nghiêm túc.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Tôi sẽ giữ đúng những gì đã thỏa thuận.",
+          "start": 121,
+          "end": 128
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP02-SC14",
+      "segment": 5,
+      "start": 130,
+      "end": 140,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-01"
+      ],
+      "action": "Anh cất hợp đồng, hai người chuẩn bị đi hoàn tất đăng ký kết hôn.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Chúng ta đi hoàn tất thủ tục.",
+          "start": 131,
+          "end": 138
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP02-SC15",
+      "segment": 5,
+      "start": 140,
+      "end": 150,
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Chuyển thời gian: thủ tục đăng ký đã hoàn tất ngoài khung hình; xe đến cổng biệt thự.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Từ giờ, trước mặt mọi người, cô là vợ tôi.",
+          "start": 141,
+          "end": 148
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP02-SC16",
+      "segment": 6,
+      "start": 150,
+      "end": 160,
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Cô bước xuống xe, nhìn biệt thự xa lạ, hít nhẹ.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Tôi nhớ những điều đã thỏa thuận.",
+          "start": 151,
+          "end": 158
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP02-SC17",
+      "segment": 6,
+      "start": 160,
+      "end": 170,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Nhã Kỳ xuất hiện ở phòng khách, nhìn Minh Phong rồi nhìn cô gái bên cạnh.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-03",
+          "text": "Anh Phong, em mới là vị hôn thê của anh.",
+          "start": 161,
+          "end": 168
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP02-SC18",
+      "segment": 6,
+      "start": 170,
+      "end": 180,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Nhã Kỳ nhìn An Nhiên từ đầu đến chân, giọng sắc lạnh; An Nhiên đứng thẳng.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-03",
+          "text": "Cô là ai mà dám bước vào nhà anh Phong?",
+          "start": 171,
+          "end": 178
+        }
+      ],
+      "audio": "Nhạc căng nhẹ, ngắt ở cuối cảnh.",
+      "transition": "cut_black"
+    }
+  ]
+}

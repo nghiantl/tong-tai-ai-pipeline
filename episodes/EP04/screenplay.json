@@ -1,0 +1,544 @@
+{
+  "episode": "EP04",
+  "title": "Trái Tim Bắt Đầu Rung Động",
+  "duration": 180,
+  "hook": {
+    "start": 0,
+    "end": 5
+  },
+  "source": "story/Phase-1/phase-1.txt",
+  "scenes": [
+    {
+      "id": "EP04-SC01",
+      "segment": 1,
+      "start": 0,
+      "end": 10,
+      "location": "LOC-05",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-01"
+        }
+      ],
+      "props": [
+        "PROP-04",
+        "PROP-02"
+      ],
+      "action": "Gia Huy bước ra hành lang, An Nhiên đứng bật dậy chờ tin.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-04",
+          "text": "Ca phẫu thuật thành công rồi, Nhiên.",
+          "start": 1,
+          "end": 8
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP04-SC02",
+      "segment": 1,
+      "start": 10,
+      "end": 20,
+      "location": "LOC-05",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Sau khi mẹ được đưa về phòng hồi sức, cô nhìn mẹ nghỉ, mắt rưng rưng.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Mẹ ơi, mẹ vượt qua rồi.",
+          "start": 11,
+          "end": 18
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP04-SC03",
+      "segment": 1,
+      "start": 20,
+      "end": 30,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Về biệt thự, cô nhìn Minh Phong bằng ánh mắt biết ơn.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Cảm ơn anh. Nhờ anh mà mẹ tôi được cứu.",
+          "start": 21,
+          "end": 28
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP04-SC04",
+      "segment": 2,
+      "start": 30,
+      "end": 40,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Buổi tối, cô mang món ăn tự tay nấu từ khu bếp ngoài khung hình đến bàn ăn.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP04-SC05",
+      "segment": 2,
+      "start": 40,
+      "end": 50,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Anh nếm món ăn, khựng lại, ánh mắt dịu đi vì nhớ bữa cơm thuở nhỏ.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Mùi vị này… lâu lắm rồi tôi mới được ăn.",
+          "start": 41,
+          "end": 48
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP04-SC06",
+      "segment": 2,
+      "start": 50,
+      "end": 60,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Cô mỉm cười, đẩy đĩa thức ăn về phía anh.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Nếu anh thích, cứ ăn thêm đi.",
+          "start": 51,
+          "end": 58
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP04-SC07",
+      "segment": 3,
+      "start": 60,
+      "end": 70,
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Sáng hôm sau, cô cùng ông nội chăm sóc hoa trong vườn, đỡ bình tưới.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Ông để cháu giúp nhé.",
+          "start": 61,
+          "end": 68
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP04-SC08",
+      "segment": 3,
+      "start": 70,
+      "end": 80,
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Ông nhìn những bông hoa, vui vẻ trò chuyện với cô.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-05",
+          "text": "Từ ngày cháu đến, nhà này vui hơn hẳn.",
+          "start": 71,
+          "end": 78
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP04-SC09",
+      "segment": 3,
+      "start": 80,
+      "end": 90,
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Minh Phong đứng nhìn hai ông cháu từ xa, khóe môi hơi cong.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP04-SC10",
+      "segment": 4,
+      "start": 90,
+      "end": 100,
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Cuối ngày, cô tiếp tục xem bản vẽ, xoa trán vì mệt và sốt.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP04-SC11",
+      "segment": 4,
+      "start": 100,
+      "end": 110,
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Cô đứng dậy lấy nước, loạng choạng rồi ngất cạnh giường.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP04-SC12",
+      "segment": 4,
+      "start": 110,
+      "end": 120,
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Minh Phong nghe tiếng động, chạy vào, đỡ cô và gọi bác sĩ qua điện thoại.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Alo, xin bác sĩ đến ngay. Cô ấy bị ngất.",
+          "start": 111,
+          "end": 118
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP04-SC13",
+      "segment": 5,
+      "start": 120,
+      "end": 130,
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Sau khi bác sĩ khám ngoài khung hình, anh ngồi cạnh giường, đưa nước và thuốc theo chỉ định.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Anh không cần chăm sóc tôi như vậy. Trong hợp đồng đâu có điều khoản này.",
+          "start": 121,
+          "end": 128
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP04-SC14",
+      "segment": 5,
+      "start": 130,
+      "end": 140,
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Anh giữ ly nước, giọng vẫn lạnh nhưng ánh mắt lo lắng.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Im lặng. Uống thuốc đi.",
+          "start": 131,
+          "end": 138
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP04-SC15",
+      "segment": 5,
+      "start": 140,
+      "end": 150,
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Ánh đèn dịu; anh thay khăn, ngồi cạnh giường suốt đêm, cô ngủ yên.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP04-SC16",
+      "segment": 6,
+      "start": 150,
+      "end": 160,
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Sáng hôm sau, Gia Huy đến thăm, hỏi han cô; Minh Phong đứng bên cạnh.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-04",
+          "text": "Em thấy khỏe hơn chưa, Nhiên?",
+          "start": 151,
+          "end": 158
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP04-SC17",
+      "segment": 6,
+      "start": 160,
+      "end": 170,
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Cô mỉm cười với Gia Huy; Minh Phong nhìn hai người, bàn tay siết nhẹ.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Em khỏe hơn rồi. Cảm ơn anh đã đến.",
+          "start": 161,
+          "end": 168
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP04-SC18",
+      "segment": 6,
+      "start": 170,
+      "end": 180,
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Gia Huy nắm tay An Nhiên với vẻ chân thành; Minh Phong nhìn thấy, nét mặt trầm xuống.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-04",
+          "text": "Nếu em không hạnh phúc, anh vẫn luôn ở đây.",
+          "start": 171,
+          "end": 178
+        }
+      ],
+      "audio": "Nhạc căng nhẹ, ngắt ở cuối cảnh.",
+      "transition": "cut_black"
+    }
+  ]
+}

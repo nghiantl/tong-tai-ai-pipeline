@@ -1,0 +1,606 @@
+{
+  "episode": "EP03",
+  "title": "Cô Lục Thiếu Phu Nhân",
+  "duration": 180,
+  "hook": {
+    "start": 0,
+    "end": 5
+  },
+  "source": "story/Phase-1/phase-1.txt",
+  "scenes": [
+    {
+      "id": "EP03-SC01",
+      "segment": 1,
+      "start": 0,
+      "end": 10,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Nối trực tiếp cảnh cuối EP02; Minh Phong bước sát An Nhiên, nhìn Nhã Kỳ.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Cô ấy là vợ hợp pháp của tôi.",
+          "start": 1,
+          "end": 8
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP03-SC02",
+      "segment": 1,
+      "start": 10,
+      "end": 20,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Nhã Kỳ sững người, nụ cười tắt hẳn.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-03",
+          "text": "Anh nói gì? Hai người đã kết hôn?",
+          "start": 11,
+          "end": 18
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP03-SC03",
+      "segment": 1,
+      "start": 20,
+      "end": 30,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Anh xác nhận bằng ánh mắt bình thản; An Nhiên giữ im lặng.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Đúng. Tôi không cần giải thích thêm.",
+          "start": 21,
+          "end": 28
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP03-SC04",
+      "segment": 2,
+      "start": 30,
+      "end": 40,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Nhã Kỳ quay sang An Nhiên, giọng mỉa mai.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-03",
+          "text": "Cô tiếp cận anh ấy vì tiền chứ gì?",
+          "start": 31,
+          "end": 38
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP03-SC05",
+      "segment": 2,
+      "start": 40,
+      "end": 50,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "An Nhiên nhìn thẳng, không lớn tiếng.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Cô không biết gì về tôi. Xin đừng tùy tiện phán xét.",
+          "start": 41,
+          "end": 48
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP03-SC06",
+      "segment": 2,
+      "start": 50,
+      "end": 60,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Nhã Kỳ nén giận, quay đi; Minh Phong ra hiệu kết thúc cuộc nói chuyện.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Đủ rồi, Nhã Kỳ.",
+          "start": 51,
+          "end": 58
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP03-SC07",
+      "segment": 3,
+      "start": 60,
+      "end": 70,
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Sau khi chuyển đồ vào biệt thự, An Nhiên đặt túi trong phòng dành cho mình.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Tôi muốn chúng ta giữ đúng thỏa thuận.",
+          "start": 61,
+          "end": 68
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP03-SC08",
+      "segment": 3,
+      "start": 70,
+      "end": 80,
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Minh Phong đứng ở ngưỡng cửa, không bước sâu vào phòng.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Cô ở phòng này. Tôi ngủ phòng riêng.",
+          "start": 71,
+          "end": 78
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP03-SC09",
+      "segment": 3,
+      "start": 80,
+      "end": 90,
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Cô khép cửa, thả lỏng vai, nhìn vòng cổ; không gian riêng được xác lập.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Như vậy sẽ tốt cho cả hai.",
+          "start": 81,
+          "end": 88
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP03-SC10",
+      "segment": 4,
+      "start": 90,
+      "end": 100,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Bữa cơm gia đình tại khu bàn ăn liền phòng khách; An Nhiên mời ông dùng bữa.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Ông dùng trước đi ạ.",
+          "start": 91,
+          "end": 98
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP03-SC11",
+      "segment": 4,
+      "start": 100,
+      "end": 110,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Ông mỉm cười trước cử chỉ tự nhiên của cô.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-05",
+          "text": "Cháu cứ xem đây là nhà mình.",
+          "start": 101,
+          "end": 108
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP03-SC12",
+      "segment": 4,
+      "start": 110,
+      "end": 120,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Minh Phong nhìn ông vui vẻ, An Nhiên nhẹ nhàng đáp lời.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Cháu cảm ơn ông ạ.",
+          "start": 111,
+          "end": 118
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP03-SC13",
+      "segment": 5,
+      "start": 120,
+      "end": 130,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-01"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Nhã Kỳ trở lại, cố tình chê cách An Nhiên tiếp khách.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-03",
+          "text": "Một cô gái như cô cũng xứng làm thiếu phu nhân nhà họ Lục sao?",
+          "start": 121,
+          "end": 128
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP03-SC14",
+      "segment": 5,
+      "start": 130,
+      "end": 140,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-01"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Minh Phong đặt ly xuống, nhìn Nhã Kỳ nghiêm nghị.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Cô ấy có xứng hay không, không đến lượt cô quyết định.",
+          "start": 131,
+          "end": 138
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP03-SC15",
+      "segment": 5,
+      "start": 140,
+      "end": 150,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-01"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "An Nhiên bất ngờ nhìn anh; ông nội giữ vẻ không hài lòng với Nhã Kỳ.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-05",
+          "text": "Ở nhà này, mọi người phải biết tôn trọng nhau.",
+          "start": 141,
+          "end": 148
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP03-SC16",
+      "segment": 6,
+      "start": 150,
+      "end": 160,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "An Nhiên cúi nhặt khăn rơi; vòng cổ hoa sen lộ rõ, Nhã Kỳ khựng lại.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP03-SC17",
+      "segment": 6,
+      "start": 160,
+      "end": 170,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Nhã Kỳ nhìn chằm chằm mặt dây chuyền, cố giấu vẻ hoảng hốt; An Nhiên không nhận ra.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP03-SC18",
+      "segment": 6,
+      "start": 170,
+      "end": 180,
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-01"
+        }
+      ],
+      "props": [],
+      "action": "Nhã Kỳ ra sân biệt thự, gọi điện cho cha, giọng hạ thấp, mắt căng thẳng.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-03",
+          "text": "Ba… con vừa nhìn thấy chiếc vòng cổ năm đó.",
+          "start": 171,
+          "end": 178
+        }
+      ],
+      "audio": "Nhạc căng nhẹ, ngắt ở cuối cảnh.",
+      "transition": "cut_black"
+    }
+  ]
+}

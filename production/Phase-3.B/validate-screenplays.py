@@ -21,6 +21,8 @@ def load(path):
 
 def render(d):
     header = f"# {d['episode']} – {d['title']}\n\n180 giây · 18 cảnh dự kiến · 6 phân đoạn. Lời thoại triển khai mới, ba câu cuối giữ nguyên nguồn.\n\n"
+    if d["episode"] != "EP01":
+        header = f"# {d['episode']} – {d['title']}\n\n180 giây · 18 cảnh dự kiến · 6 phân đoạn. Lời thoại triển khai từ nguồn đã khóa.\n\n"
     blocks = []
     for s in d["scenes"]:
         cast = ", ".join(c["character"]+" / "+c["wardrobe"] for c in s["cast"])

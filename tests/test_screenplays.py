@@ -1,4 +1,5 @@
 import copy
+import shutil
 import importlib.util
 import unittest
 import tempfile
@@ -52,15 +53,24 @@ class ScreenplayTests(unittest.TestCase):
         for name,mutate in cases:
             with self.subTest(name=name):
                 d=copy.deepcopy(self.d); mutate(d)
-                self.assertTrue(self.check(d,self.md))
+                errs=self.check(d)
+                self.assertTrue(errs)
+                self.assertFalse(any('/markdown:' in e for e in errs))
     def test_md_parity(self):
         for old,new in [("AN-01","AN-02"),("0–10s","0–9s"),("Nhạc nền","Nhạc khác"),("Chuyển: cut.","Chuyển: fade.")]:
             with self.subTest(old=old):
                 self.assertTrue(self.check(self.d,self.md.replace(old,new,1)))
     def test_complete_gate(self):
         with tempfile.TemporaryDirectory() as tmp:
-            with patch.object(v, "ROOT", Path(tmp)):
-                self.assertEqual(v.main(["--all","--require-complete"]),1)
+            root=Path(tmp)
+            for rel in ["production/Phase-3.A/story-source-status.json","bible/Phase-2/phase-2.txt","story/Phase-1/phase-1.txt","episodes/EP01/screenplay.json","episodes/EP01/screenplay.md"]:
+                dest=root/rel
+                dest.parent.mkdir(parents=True,exist_ok=True)
+                shutil.copyfile(ROOT/rel,dest)
+            report=root/"report.json"
+            with patch.object(v, "ROOT", root):
+                self.assertEqual(v.main(["--all","--require-complete","--report",str(report)]),1)
+            self.assertEqual(json.loads(report.read_text(encoding="utf-8"))["errors"],["require-complete: expected EP01–EP11"])
     def test_single(self):
         self.assertEqual(v.main(["--episode","EP01"]),0)
 
