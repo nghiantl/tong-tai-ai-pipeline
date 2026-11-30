@@ -1,5 +1,6 @@
 """Offline synthesis runner. No implicit model downloads or voice substitutions."""
-import argparse, hashlib, json, os, wave, tempfile
+import argparse, hashlib, json, os, wave, tempfile, time
+from importlib.metadata import version
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 HERE=Path(__file__).resolve().parent
@@ -11,7 +12,7 @@ def wav_info(p):
         return {"seconds":w.getnframes()/w.getframerate(),"sample_rate":w.getframerate(),"channels":1}
 def binding(config,voice):
     b=config["voices"][voice]
-    if not b.get("preset") or not b.get("approved") or not b.get("rights_confirmed"): raise ValueError("Unapproved voice: "+voice)
+    if not b.get("preset") or b.get("approved") is not True or b.get("rights_confirmed") is not True or not 0.85<=b.get("speed",1.0)<=1.15: raise ValueError("Unapproved voice: "+voice)
     return b
 def run(args):
     config=load(args.config)
@@ -28,8 +29,10 @@ def run(args):
     for l in lines: binding(config,l["voice_id"])
     os.environ["HF_HUB_OFFLINE"]="1"
     os.environ["TRANSFORMERS_OFFLINE"]="1"
+    if config["engine_revision"] != version("vieneu"): raise ValueError("Installed SDK differs from approved revision")
+    if len({b["preset"] for b in config["voices"].values()}) != 8: raise ValueError("Eight distinct presets required")
     from vieneu import Vieneu
-    tts=Vieneu(mode="fast")
+    tts=Vieneu(mode="v3nano")
     for l in lines:
         b=binding(config,l["voice_id"])
         out=ROOT/l["audio_path"];out.parent.mkdir(parents=True,exist_ok=True)
@@ -39,14 +42,14 @@ def run(args):
             m=load(meta)
             if m.get("key")==key and m.get("sha256")==digest(out):
                 wav_info(out);continue
-        voice=tts.get_preset_voice(b["preset"])
-        audio=tts.infer(text=l["text"],voice=voice)
+        started=time.perf_counter()
+        audio=tts.infer(l["text"],voice=b["preset"],speed=b.get("speed",1.0))
         fd,tmp=tempfile.mkstemp(suffix=".wav",dir=out.parent);os.close(fd)
         try:
             tts.save(audio,tmp)
             info=wav_info(Path(tmp))
             os.replace(tmp,out)
-            record={"key":key,"sha256":digest(out),"line_id":l["line_id"],"voice_id":l["voice_id"],"slot_seconds":l["slot_seconds"],"over_slot":info["seconds"]>l["slot_seconds"],"emotion_applied":False,**info}
+            record={"key":key,"sha256":digest(out),"line_id":l["line_id"],"voice_id":l["voice_id"],"slot_seconds":l["slot_seconds"],"over_slot":info["seconds"]>l["slot_seconds"],"emotion_applied":False,"requested_emotion":l["delivery_emotion"],"speed":b.get("speed",1.0),"elapsed_seconds":time.perf_counter()-started,**info}
             tempmeta=meta.with_suffix(".tmp");tempmeta.write_text(json.dumps(record,indent=2),encoding="utf-8");os.replace(tempmeta,meta)
         finally:
             Path(tmp).unlink(missing_ok=True)
