@@ -14,6 +14,17 @@ def binding(config,voice):
     b=config["voices"][voice]
     if not b.get("preset") or b.get("approved") is not True or b.get("rights_confirmed") is not True or not 0.85<=b.get("speed",1.0)<=1.15: raise ValueError("Unapproved voice: "+voice)
     return b
+def model_manifest(folder):
+    folder=Path(folder).resolve()
+    if not folder.is_dir(): raise ValueError("Model folder missing")
+    files={p.relative_to(folder).as_posix():digest(p) for p in sorted(folder.rglob("*")) if p.is_file() and p.suffix.lower() in {".onnx",".bin",".safetensors",".json",".model",".txt",".data"}}
+    if not any(k.endswith(".onnx") for k in files): raise ValueError("No ONNX model found")
+    return files
+def cache_valid(out,meta,key):
+    try:
+        m=load(meta)
+        return m.get("key")==key and m.get("sha256")==digest(out) and wav_info(out)["seconds"]>0
+    except (OSError,ValueError,EOFError,wave.Error): return False
 def run(args):
     config=load(args.config)
     profiles=load(ROOT/"production/Phase-3.F/voice-bible.json")["profiles"]
@@ -26,22 +37,22 @@ def run(args):
     if not lines: raise ValueError("No matching lines")
     if args.dry_run:
         print(json.dumps({"lines":len(lines),"voices":sorted({l["voice_id"] for l in lines}),"mode":"dry-run"},ensure_ascii=False));return
-    for l in lines: binding(config,l["voice_id"])
+    for v in config["voices"]: binding(config,v)
+    if model_manifest(config["model_folder"])!=config["model_manifest"]: raise ValueError("Model checksum mismatch")
     os.environ["HF_HUB_OFFLINE"]="1"
     os.environ["TRANSFORMERS_OFFLINE"]="1"
     if config["engine_revision"] != version("vieneu"): raise ValueError("Installed SDK differs from approved revision")
     if len({b["preset"] for b in config["voices"].values()}) != 8: raise ValueError("Eight distinct presets required")
     from vieneu import Vieneu
     tts=Vieneu(mode="v3nano")
+    generated=0;cached=0
     for l in lines:
         b=binding(config,l["voice_id"])
         out=ROOT/l["audio_path"];out.parent.mkdir(parents=True,exist_ok=True)
         meta=out.with_suffix(".json")
-        key=hashlib.sha256(json.dumps([l["text"],b,config["engine_revision"]],sort_keys=True,ensure_ascii=False).encode()).hexdigest()
-        if out.exists() and meta.exists() and not args.force:
-            m=load(meta)
-            if m.get("key")==key and m.get("sha256")==digest(out):
-                wav_info(out);continue
+        key=hashlib.sha256(json.dumps([l["text"],b,config["engine_revision"],config["model_manifest"],l["delivery_emotion"],l["slot_seconds"]],sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+        if not args.force and cache_valid(out,meta,key):
+            cached+=1;continue
         started=time.perf_counter()
         audio=tts.infer(l["text"],voice=b["preset"],speed=b.get("speed",1.0))
         fd,tmp=tempfile.mkstemp(suffix=".wav",dir=out.parent);os.close(fd)
@@ -50,9 +61,11 @@ def run(args):
             info=wav_info(Path(tmp))
             os.replace(tmp,out)
             record={"key":key,"sha256":digest(out),"line_id":l["line_id"],"voice_id":l["voice_id"],"slot_seconds":l["slot_seconds"],"over_slot":info["seconds"]>l["slot_seconds"],"emotion_applied":False,"requested_emotion":l["delivery_emotion"],"speed":b.get("speed",1.0),"elapsed_seconds":time.perf_counter()-started,**info}
+            generated+=1
             tempmeta=meta.with_suffix(".tmp");tempmeta.write_text(json.dumps(record,indent=2),encoding="utf-8");os.replace(tempmeta,meta)
         finally:
             Path(tmp).unlink(missing_ok=True)
+    print(json.dumps({"generated":generated,"cached":cached,"total":len(lines)}))
 def main():
     p=argparse.ArgumentParser();p.add_argument("--config",type=Path,default=HERE/"voices.example.json");p.add_argument("--episode");p.add_argument("--line");p.add_argument("--dry-run",action="store_true");p.add_argument("--force",action="store_true");run(p.parse_args())
 if __name__=="__main__":main()
