@@ -1,0 +1,26 @@
+import importlib.util
+import unittest
+import tempfile
+import wave
+from pathlib import Path
+p=Path(__file__).resolve().parents[1]/"production/Phase-3.G/tts.py"
+spec=importlib.util.spec_from_file_location("tts",p)
+t=importlib.util.module_from_spec(spec);spec.loader.exec_module(t)
+class OfflineTests(unittest.TestCase):
+    def test_binding(self):
+        with self.assertRaises(ValueError):t.binding({"voices":{"V":{"preset":"x","approved":False}}},"V")
+        b={"preset":"x","approved":True,"rights_confirmed":True}
+        self.assertEqual(t.binding({"voices":{"V":b}},"V"),b)
+    def test_wav(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"test.wav"
+            with wave.open(str(p),"wb") as w:
+                w.setnchannels(1);w.setsampwidth(2);w.setframerate(24000);w.writeframes(b"\x00\x00"*24000)
+            self.assertEqual(t.wav_info(p)["seconds"],1)
+            self.assertEqual(len(t.digest(p)),64)
+    def test_invalid_rate(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"test.wav"
+            with wave.open(str(p),"wb") as w:
+                w.setnchannels(1);w.setsampwidth(2);w.setframerate(48000);w.writeframes(b"\x00\x00"*10)
+            with self.assertRaises(ValueError):t.wav_info(p)
