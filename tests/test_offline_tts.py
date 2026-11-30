@@ -46,3 +46,24 @@ class OfflineTests(unittest.TestCase):
             first=t.model_manifest(d)
             p.write_bytes(b"two")
             self.assertNotEqual(first,t.model_manifest(d))
+
+    def test_aq_metrics(self):
+        from audio_quality import metrics,flags
+        self.assertIn("clipping",flags(metrics([1.,-1.,.1])))
+        self.assertIn("rms",flags(metrics([0.]*240)))
+        self.assertIn("silence",flags(metrics([0.]*48000)))
+        self.assertEqual(flags(metrics([.1,-.1]*240)),[])
+    def test_aq_headroom(self):
+        from audio_quality import metrics,flags
+        self.assertIn("headroom",flags(metrics([.8,-.8]*240)))
+    def test_delivery(self):
+        from audio_quality import delivery
+        self.assertEqual(delivery(1,"neutral"),1)
+        self.assertEqual(delivery(.9,"sad"),.855)
+        self.assertEqual(delivery(1.15,"angry"),1.15)
+        with self.assertRaises(ValueError):delivery(1,"unknown")
+    def test_approved_manifest(self):
+        config=t.load(t.HERE/"voices.approved.json")
+        self.assertEqual(len(config["model_manifest"]),6)
+        self.assertTrue(all(len(v)==64 for v in config["model_manifest"].values()))
+        self.assertEqual(len({v["preset"] for v in config["voices"].values()}),8)
