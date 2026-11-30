@@ -1,6 +1,9 @@
 import copy
 import importlib.util
 import unittest
+import tempfile
+import json
+from unittest.mock import patch
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location("screenplay",ROOT/"production/Phase-3.B/validate-screenplays.py")
@@ -55,6 +58,22 @@ class ScreenplayTests(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertTrue(self.check(self.d,self.md.replace(old,new,1)))
     def test_complete_gate(self):
-        self.assertEqual(v.main(["--all","--require-complete"]),1)
+        with tempfile.TemporaryDirectory() as tmp:
+            with patch.object(v, "ROOT", Path(tmp)):
+                self.assertEqual(v.main(["--all","--require-complete"]),1)
     def test_single(self):
         self.assertEqual(v.main(["--episode","EP01"]),0)
+
+    def test_report(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/"report.json"
+            self.assertEqual(v.main(["--episode","EP01","--report",str(path)]),0)
+            self.assertEqual(json.loads(path.read_text(encoding="utf-8"))["status"],"PASS")
+    def test_catalog(self):
+        chars,locs,props=v.catalog(self.bible)
+        self.assertEqual((len(chars),sum(map(len,chars.values())),len(locs),len(props)),(8,30,12,10))
+    def test_duplicate_json(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/"duplicate.json"
+            path.write_text('{"a":1,"a":2}',encoding="utf-8")
+            with self.assertRaises(ValueError): v.load(path)
