@@ -1,5 +1,7 @@
 """Offline synthesis runner. No implicit model downloads or voice substitutions."""
-import argparse, hashlib, json, os, wave, tempfile, time
+import argparse, hashlib, json, os, wave, tempfile, time, sys
+sys.path.insert(0,str(__import__("pathlib").Path(__file__).resolve().parent))
+from audio_quality import POLICY, MAX_ATTEMPTS, inspect_wav, flags, prepare_float, write_pcm, delivery
 from importlib.metadata import version
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
@@ -38,7 +40,7 @@ def run(args):
     if args.dry_run:
         print(json.dumps({"lines":len(lines),"voices":sorted({l["voice_id"] for l in lines}),"mode":"dry-run"},ensure_ascii=False));return
     approved=load(HERE/"voices.approved.json")
-    for field in ("voices","engine_revision","model_repo","model_revision"):
+    for field in ("voices","engine_revision","model_repo","model_revision","model_manifest"):
         if config.get(field)!=approved[field]: raise ValueError("Voice Lock mismatch: "+field)
     for v in config["voices"]: binding(config,v)
     if not config.get("model_folder") or not config.get("model_manifest"): raise ValueError("Run lock-model.py first")
@@ -49,28 +51,56 @@ def run(args):
     if config["engine_revision"] != version("vieneu"): raise ValueError("Installed SDK differs from approved revision")
     if len({b["preset"] for b in config["voices"].values()}) != 8: raise ValueError("Eight distinct presets required")
     from vieneu import Vieneu
-    tts=Vieneu(mode="v3nano")
-    generated=0;cached=0
+    # Verify the four ONNX sessions actually open the locked local files.
+    import onnxruntime as ort
+    from unittest.mock import patch
+    opened=[]
+    original=ort.InferenceSession.__init__
+    def audited(session,path_or_bytes,*a,**kw):
+        if not isinstance(path_or_bytes,(str,os.PathLike)): raise ValueError("Unverifiable ONNX input")
+        p=Path(path_or_bytes).absolute()
+        expected=Path(config["model_folder"])/p.name
+        if p.resolve()!=expected.resolve() or p.name not in config["model_manifest"] or digest(p)!=config["model_manifest"][p.name]: raise ValueError("Unapproved ONNX session: "+str(p))
+        original(session,path_or_bytes,*a,**kw)
+        if "CPUExecutionProvider" not in session.get_providers(): raise ValueError("CPU provider missing")
+        opened.append(p.name)
+    with patch.object(ort.InferenceSession,"__init__",audited):
+        tts=Vieneu(mode="v3nano")
+    if set(opened)!={k for k in config["model_manifest"] if k.endswith(".onnx")}: raise ValueError("Model session audit incomplete: "+str(opened))
+    print(json.dumps({"verified_onnx_sessions":sorted(set(opened))}))
+    if args.verify_model: return
+    generated=0;cached=0;report=[]
     for l in lines:
         b=binding(config,l["voice_id"])
         out=ROOT/l["audio_path"];out.parent.mkdir(parents=True,exist_ok=True)
         meta=out.with_suffix(".json")
-        key=hashlib.sha256(json.dumps([l["text"],b,config["engine_revision"],config["model_manifest"],l["delivery_emotion"],l["slot_seconds"]],sort_keys=True,ensure_ascii=False).encode()).hexdigest()
-        if not args.force and cache_valid(out,meta,key):
-            cached+=1;continue
+        speed=delivery(b.get("speed",1.0),l["delivery_emotion"])
+        key=hashlib.sha256(json.dumps([POLICY,l["line_id"],speed,l["text"],b,config["engine_revision"],config["model_manifest"],l["delivery_emotion"],l["slot_seconds"]],sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+        if not args.force and cache_valid(out,meta,key) and not flags(inspect_wav(out)):
+            cached+=1;report.append({"line_id":l["line_id"],"status":"cached",**inspect_wav(out)});continue
         started=time.perf_counter()
-        audio=tts.infer(l["text"],voice=b["preset"],speed=b.get("speed",1.0))
         fd,tmp=tempfile.mkstemp(suffix=".wav",dir=out.parent);os.close(fd)
         try:
-            tts.save(audio,tmp)
+            for attempt in range(1,MAX_ATTEMPTS+1):
+                audio=tts.infer(l["text"],voice=b["preset"],speed=speed)
+                a,adjustment=prepare_float(audio)
+                write_pcm(tmp,a)
+                quality=inspect_wav(tmp)
+                issues=flags(quality)
+                if not issues: break
+            else: raise ValueError(l["line_id"]+": AQ failed after 3 attempts: "+str(issues))
             info=wav_info(Path(tmp))
             os.replace(tmp,out)
-            record={"key":key,"sha256":digest(out),"line_id":l["line_id"],"voice_id":l["voice_id"],"slot_seconds":l["slot_seconds"],"over_slot":info["seconds"]>l["slot_seconds"],"emotion_applied":False,"requested_emotion":l["delivery_emotion"],"speed":b.get("speed",1.0),"elapsed_seconds":time.perf_counter()-started,**info}
+            record={"key":key,"sha256":digest(out),"line_id":l["line_id"],"voice_id":l["voice_id"],"slot_seconds":l["slot_seconds"],"over_slot":info["seconds"]>l["slot_seconds"],"emotion_applied":False,"requested_emotion":l["delivery_emotion"],"speed":speed,"base_speed":b.get("speed",1.0),"emotion_method":"rate_proxy_only","quality_policy":POLICY,"quality":quality,"adjustment":adjustment,"attempts":attempt,"elapsed_seconds":time.perf_counter()-started,**info}
             generated+=1
+            report.append({"line_id":l["line_id"],"status":"generated",**quality})
             tempmeta=meta.with_suffix(".tmp");tempmeta.write_text(json.dumps(record,indent=2),encoding="utf-8");os.replace(tempmeta,meta)
         finally:
             Path(tmp).unlink(missing_ok=True)
+    summary={"generated":generated,"cached":cached,"total":len(lines),"quality_policy":POLICY,"lines":report}
+    report_path=ROOT/"voices"/"quality-report.json"
+    report_path.write_text(json.dumps(summary,indent=2),encoding="utf-8")
     print(json.dumps({"generated":generated,"cached":cached,"total":len(lines)}))
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--config",type=Path,default=HERE/"voices.example.json");p.add_argument("--episode");p.add_argument("--line");p.add_argument("--dry-run",action="store_true");p.add_argument("--force",action="store_true");run(p.parse_args())
+    p=argparse.ArgumentParser();p.add_argument("--config",type=Path,default=HERE/"voices.example.json");p.add_argument("--episode");p.add_argument("--line");p.add_argument("--dry-run",action="store_true");p.add_argument("--force",action="store_true");p.add_argument("--verify-model",action="store_true");run(p.parse_args())
 if __name__=="__main__":main()
