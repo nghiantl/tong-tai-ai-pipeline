@@ -1,0 +1,9 @@
+# Roadmap
+
+- Phase 1: cốt truyện 11 tập, đã duyệt; bản gốc cần khôi phục.
+- Phase 2: 8 nhân vật, 12 bối cảnh, thư viện đã nghiệm thu; Bible gốc cần khôi phục.
+- Phase 3.A: Production Bible & Asset Registry; 3.A.1 hoàn thành; 3.A.2 baseline đang nghiệm thu.
+- Phase 3.B: Episode Screenplay (blocked); 3.C Scene Breakdown; 3.D Shot List; 3.E Prompts & Continuity; 3.F Voice Bible; 3.G Offline TTS; 3.H Dialogue Timing & Voice QA; 3.I Readiness QA.
+- Phase 4: thử image-to-video/lip-sync; Phase 5: pilot 30 giây; Phase 6: EP01; Phase 7: EP02–11; Phase 8: QA hậu kỳ và phát hành (kế hoạch).
+
+Mỗi bước cần phê duyệt trước khi chuyển tiếp. Không tạo ảnh trong Phase 3.A.2.

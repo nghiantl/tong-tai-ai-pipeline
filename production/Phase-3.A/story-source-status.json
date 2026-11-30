@@ -14,5 +14,14 @@
     "Xé Bỏ Bản Hợp Đồng",
     "Hợp Đồng Trọn Đời"
   ],
-  "note": "Không phải nguyên văn Phase 1; chưa khóa kịch bản. Cần bản gốc đã duyệt."
+  "note": "Không phải nguyên văn Phase 1; chưa khóa kịch bản. Cần bản gốc đã duyệt.",
+  "phase_2_bible_status": "BLOCKED_FULL_SOURCE",
+  "review": {
+    "date": "2026-11-30",
+    "repository_commit": "684099f7b34798112861358148405194a754396b",
+    "repository": "No original Phase 1 or complete Phase 2 Bible in main tree",
+    "prior_conversations": "Original messages identified but full verbatim content not retrieved",
+    "files": "Phase 2 poster and derived registries found; not complete approved source",
+    "gate": "Phase 3.B blocked until original sources verified and user approves"
+  }
 }

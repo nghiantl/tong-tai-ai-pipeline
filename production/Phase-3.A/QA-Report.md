@@ -9,3 +9,9 @@
 - BLOCKED: nguyên văn Phase 1 và đối chiếu đầy đủ Bible; đường dẫn trên máy người dùng chưa kiểm tra.
 - PASS: không sửa tài nguyên nguồn, không tạo ảnh.
 - Kết luận: registry kỹ thuật sẵn sàng kiểm tra local; chưa đạt gate khóa nội dung 3.A.
+
+## Phase 3.A.1
+- GitHub Actions run 46342221713: 204/204 PASS; Phase 2 directories unchanged.
+- Windows UAT: user confirmed 10/10 PASS, 204/204 assets.
+- PR #1 merged. Local path blocker resolved.
+- Original Phase 1 and complete Phase 2 Bible remain BLOCKED; visual warnings retained.
