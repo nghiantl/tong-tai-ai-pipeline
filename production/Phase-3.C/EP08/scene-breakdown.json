@@ -1,0 +1,1085 @@
+{
+  "episode": "EP08",
+  "title": "Thân Phận Thật Sự",
+  "scenes": [
+    {
+      "id": "EP08-SC01",
+      "episode": "EP08",
+      "start": 0,
+      "end": 10,
+      "segment": 1,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Nối trực tiếp ánh mắt sững sờ ở cuối EP07; Hạ Thu nắm tay con.",
+      "emotion": "sững sờ",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-06",
+          "text": "Mẹ từng làm việc cho gia đình họ Hạ.",
+          "start": 0,
+          "end": 9
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP07-SC18",
+        "next": "EP08-SC02",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP07-SC18",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP08-SC02",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP08-SC02",
+      "episode": "EP08",
+      "start": 10,
+      "end": 20,
+      "segment": 1,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Bà nhìn chiếc vòng hoa sen trên cổ An Nhiên.",
+      "emotion": "hoài niệm",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-06",
+          "text": "Họ là một gia đình kinh doanh giàu có.",
+          "start": 10,
+          "end": 19
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP08-SC01",
+        "next": "EP08-SC03",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP08-SC01",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP08-SC03",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP08-SC03",
+      "episode": "EP08",
+      "start": 20,
+      "end": 30,
+      "segment": 1,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "An Nhiên ngồi sát mẹ, cố giữ bình tĩnh.",
+      "emotion": "bối rối",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Vậy cha mẹ ruột của con là ai?",
+          "start": 20,
+          "end": 29
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP08-SC02",
+        "next": "EP08-SC04",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP08-SC02",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP08-SC04",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.89,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP08-SC04",
+      "episode": "EP08",
+      "start": 30,
+      "end": 40,
+      "segment": 2,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-05"
+      ],
+      "action": "Hạ Thu kéo chiếc hộp gỗ cũ ra khỏi tủ; không tái hiện tai nạn.",
+      "emotion": "đau buồn",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-06",
+          "text": "Hai mươi năm trước, cha mẹ con qua đời trong một tai nạn.",
+          "start": 30,
+          "end": 39
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP08-SC03",
+        "next": "EP08-SC05",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP08-SC03",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP08-SC05",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.44,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP08-SC05",
+      "episode": "EP08",
+      "start": 40,
+      "end": 50,
+      "segment": 2,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-05"
+      ],
+      "action": "Bà đặt tay lên nắp hộp, giọng run.",
+      "emotion": "run rẩy",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-06",
+          "text": "Mẹ đưa con về nuôi để bảo vệ con.",
+          "start": 40,
+          "end": 49
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP08-SC04",
+        "next": "EP08-SC06",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP08-SC04",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP08-SC06",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP08-SC06",
+      "episode": "EP08",
+      "start": 50,
+      "end": 60,
+      "segment": 2,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-05"
+      ],
+      "action": "An Nhiên ôm lấy mẹ; bà nghẹn ngào.",
+      "emotion": "nghẹn ngào",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-06",
+          "text": "Mẹ không sinh ra con, nhưng suốt hai mươi năm qua, con chưa từng không phải là con gái của mẹ.",
+          "start": 50,
+          "end": 59
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP08-SC05",
+        "next": "EP08-SC07",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP08-SC05",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP08-SC07",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 2.33,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP08-SC07",
+      "episode": "EP08",
+      "start": 60,
+      "end": 70,
+      "segment": 3,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-05"
+      ],
+      "action": "An Nhiên siết tay mẹ, nước mắt rơi.",
+      "emotion": "yêu thương",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Dù con là ai, mẹ vẫn mãi là mẹ của con.",
+          "start": 60,
+          "end": 69
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP08-SC06",
+        "next": "EP08-SC08",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP08-SC06",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP08-SC08",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.22,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP08-SC08",
+      "episode": "EP08",
+      "start": 70,
+      "end": 80,
+      "segment": 3,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-06"
+      ],
+      "action": "Hạ Thu mở hộp, chỉ vào ảnh gia đình và vòng cổ.",
+      "emotion": "hoài niệm",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-06",
+          "text": "Chiếc vòng hoa sen này là kỷ vật của mẹ ruột con.",
+          "start": 70,
+          "end": 79
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP08-SC07",
+        "next": "EP08-SC09",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP08-SC07",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP08-SC09",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.33,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP08-SC09",
+      "episode": "EP08",
+      "start": 80,
+      "end": 90,
+      "segment": 3,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-05",
+        "PROP-06",
+        "PROP-07"
+      ],
+      "action": "Bà trao giấy tờ cũ; An Nhiên nâng niu từng tờ.",
+      "emotion": "quyết tâm",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Con sẽ tìm hiểu sự thật.",
+          "start": 80,
+          "end": 89
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP08-SC08",
+        "next": "EP08-SC10",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP08-SC08",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.67,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP08-SC10",
+      "episode": "EP08",
+      "start": 90,
+      "end": 100,
+      "segment": 4,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [
+        "PROP-03"
+      ],
+      "action": "Minh Phong đặt điện thoại trên bàn họp, chỉ những ảnh dàn dựng.",
+      "emotion": "nghiêm nghị",
+      "lighting": "Ánh sáng kính, xanh navy/xám",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Vũ Khánh, điều tra nguồn gốc những bức ảnh này.",
+          "start": 90,
+          "end": 99
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP08-SC09",
+        "next": "EP08-SC11",
+        "entry": "Thiết lập bối cảnh/thời điểm theo hành động đã duyệt.",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP08-SC11",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.11,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP08-SC11",
+      "episode": "EP08",
+      "start": 100,
+      "end": 110,
+      "segment": 4,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [],
+      "action": "Vũ Khánh đối chiếu thông tin trên laptop, không lộ dữ liệu cá nhân.",
+      "emotion": "tập trung",
+      "lighting": "Ánh sáng kính, xanh navy/xám",
+      "dialogue": [
+        {
+          "speaker": "CHAR-07",
+          "text": "Tôi đã tìm được dấu vết từ người gửi ảnh.",
+          "start": 100,
+          "end": 109
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP08-SC10",
+        "next": "EP08-SC12",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP08-SC10",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP08-SC12",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.11,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP08-SC12",
+      "episode": "EP08",
+      "start": 110,
+      "end": 120,
+      "segment": 4,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [
+        "PROP-03"
+      ],
+      "action": "Vũ Khánh quay màn hình về phía Minh Phong.",
+      "emotion": "căng thẳng",
+      "lighting": "Ánh sáng kính, xanh navy/xám",
+      "dialogue": [
+        {
+          "speaker": "CHAR-07",
+          "text": "Người đứng sau là cô Tống Nhã Kỳ.",
+          "start": 110,
+          "end": 119
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP08-SC11",
+        "next": "EP08-SC13",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP08-SC11",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP08-SC13",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.89,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP08-SC13",
+      "episode": "EP08",
+      "start": 120,
+      "end": 130,
+      "segment": 5,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Vũ Khánh đặt thêm hồ sơ cổ phần cũ lên bàn.",
+      "emotion": "nghi ngờ",
+      "lighting": "Ánh sáng kính, xanh navy/xám",
+      "dialogue": [
+        {
+          "speaker": "CHAR-07",
+          "text": "Có một chuyện khác liên quan đến gia đình họ Hạ.",
+          "start": 120,
+          "end": 129
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP08-SC12",
+        "next": "EP08-SC14",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP08-SC12",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP08-SC14",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.22,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP08-SC14",
+      "episode": "EP08",
+      "start": 130,
+      "end": 140,
+      "segment": 5,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Anh chỉ những giấy tờ có thông tin không khớp; Minh Phong chăm chú đọc.",
+      "emotion": "nghiêm túc",
+      "lighting": "Ánh sáng kính, xanh navy/xám",
+      "dialogue": [
+        {
+          "speaker": "CHAR-07",
+          "text": "Hồ sơ cho thấy ông Tống Đức Thành từng sử dụng giấy tờ giả.",
+          "start": 130,
+          "end": 139
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP08-SC13",
+        "next": "EP08-SC15",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP08-SC13",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP08-SC15",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.56,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP08-SC15",
+      "episode": "EP08",
+      "start": 140,
+      "end": 150,
+      "segment": 5,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Minh Phong khép hồ sơ, vẻ nghiêm nghị.",
+      "emotion": "quyết đoán",
+      "lighting": "Ánh sáng kính, xanh navy/xám",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Hãy xác minh việc chiếm đoạt cổ phần. Chúng ta cần bằng chứng gốc.",
+          "start": 140,
+          "end": 149
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP08-SC14",
+        "next": "EP08-SC16",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP08-SC14",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.56,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP08-SC16",
+      "episode": "EP08",
+      "start": 150,
+      "end": 160,
+      "segment": 6,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-05",
+        "PROP-06",
+        "PROP-07"
+      ],
+      "action": "Sau cuộc hẹn với luật sư cũ của cha mẹ, An Nhiên mở hồ sơ tại nhà; cuộc gặp được thể hiện qua tài liệu và lời kể, không tạo nhân vật mới.",
+      "emotion": "hy vọng",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Luật sư nói những giấy tờ này có thể xác nhận quyền thừa kế của con.",
+          "start": 150,
+          "end": 159
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP08-SC15",
+        "next": "EP08-SC17",
+        "entry": "Thiết lập bối cảnh/thời điểm theo hành động đã duyệt.",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP08-SC17",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.78,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP08-SC17",
+      "episode": "EP08",
+      "start": 160,
+      "end": 170,
+      "segment": 6,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "An Nhiên nhìn mẹ rồi mở trang hồ sơ đã được luật sư đánh dấu.",
+      "emotion": "thận trọng",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-06",
+          "text": "Con cứ làm theo đúng pháp luật, đừng vội vàng.",
+          "start": 160,
+          "end": 169
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP08-SC16",
+        "next": "EP08-SC18",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP08-SC16",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP08-SC18",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.11,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP08-SC18",
+      "episode": "EP08",
+      "start": 170,
+      "end": 180,
+      "segment": 6,
+      "source": "episodes/EP08/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Cận hồ sơ do luật sư mở trong cuộc hẹn được gợi lại bằng chữ trích lời trên hình; An Nhiên sững sờ. Hiện nguyên văn: Cô Hạ, những tài sản này vốn thuộc về gia đình cô.",
+      "emotion": "kinh ngạc",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut_black",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP08-SC17",
+        "next": "EP09-SC01",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP08-SC17",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP09-SC01",
+        "note": "Luật sư ngoài hình; chữ trích dẫn đúng nguồn, không tạo nhân vật thứ chín."
+      },
+      "speech": {
+        "estimated_seconds": 0,
+        "max_words_per_second": 0,
+        "requires_wav_check": false
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    }
+  ]
+}
