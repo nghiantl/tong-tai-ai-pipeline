@@ -1,0 +1,372 @@
+PHASE 2 – CHARACTER & LOCATION BIBLE
+Cô Vợ Hợp Đồng Của Tổng Tài
+Phase 2 sẽ xây dựng bộ tiêu chuẩn nhận diện chính thức cho toàn bộ phim. Đây là tài liệu nền tảng để khi tạo hàng trăm cảnh quay AI, chúng ta vẫn giữ được khuôn mặt, vóc dáng, trang phục, giọng nói và không gian nhất quán từ tập 1 đến tập 11.
+
+Chúng ta sẽ giữ nguyên cốt truyện Phase 1 đã được phê duyệt.
+Nhân vật08
+
+
+Bối cảnh cố định12
+
+
+Phong cáchLive-action
+Người thật điện ảnh
+
+Khung hình phim9:16
+
+
+
+1. Tiêu chuẩn hình ảnh toàn bộ phim
+Thuộc tính	Tiêu chuẩn
+Phong cách	Photorealistic cinematic live-action
+Nhân vật	Người Việt Nam, trưởng thành
+Thời đại	Hiện đại
+Độ phân giải mục tiêu	1080 × 1920
+Tốc độ khung hình	24 FPS
+Tông màu	Sang trọng, tự nhiên
+Ánh sáng	Điện ảnh, da người chân thực
+Chuyển động	Tự nhiên, hạn chế cường điệu
+Khẩu hình	Đồng bộ lời thoại tiếng Việt
+Phương án	AI Hybrid
+
+Mỗi nhân vật sẽ có mã nhận diện riêng. Khi tạo ảnh hoặc video, chúng ta sử dụng mã nhân vật, ảnh tham chiếu và mô tả ngoại hình cố định thay vì yêu cầu AI tự tưởng tượng lại nhân vật.
+2. Character Bible – 8 nhân vật chính thức
+CHAR-01 – Lục Minh Phong
+Nam chính · 30 tuổi · Tổng giám đốc Lục Thịnh
+- Chiều cao: 185 cm, thân hình cân đối, vai rộng.
+- Khuôn mặt góc cạnh, đường hàm sắc nét, sống mũi cao.
+- Đôi mắt nâu đậm, lông mày thẳng, ánh nhìn lạnh lùng.
+- Tóc đen, kiểu side-part 7/3, vuốt gọn.
+- Da sáng tự nhiên, không râu.
+- Đồng hồ kim loại bạc, phong thái điềm tĩnh.
+- Giọng nam trầm, tốc độ vừa phải, phát âm rõ ràng.
+Mã trang phục	Thiết kế
+MP-01	Vest đen, sơ mi trắng, cà vạt đen
+MP-02	Vest xanh navy, sơ mi trắng
+MP-03	Sơ mi trắng mở cổ, quần âu đen
+MP-04	Áo len xám, trang phục ở nhà
+MP-05	Tuxedo đen, nơ đen, lễ cưới
+
+Biểu cảm chủ đạo: Lạnh lùng, nghiêm nghị, ghen nhẹ, lo lắng, dịu dàng, hạnh phúc.
+
+Đặc điểm diễn xuất: Ít cử động thừa, thường nhìn thẳng khi nói, giữ tư thế đứng thẳng. Càng về cuối phim, ánh mắt càng trở nên ấm áp.
+CHAR-02 – Hạ An Nhiên
+Nữ chính · 25 tuổi · Nhà thiết kế nội thất
+- Chiều cao 165 cm, vóc dáng thanh mảnh.
+- Khuôn mặt trái xoan, đôi mắt nâu trong trẻo.
+- Tóc đen dài ngang lưng, hơi gợn sóng.
+- Trang điểm nhẹ, màu son hồng tự nhiên.
+- Phụ kiện nhận diện quan trọng: vòng cổ bạc mặt hoa sen.
+- Giọng nữ trẻ, dịu dàng nhưng dứt khoát.
+Mã	Trang phục
+AN-01	Sơ mi trắng, quần màu be
+AN-02	Váy kem thanh lịch
+AN-03	Váy dạ hội xanh champagne
+AN-04	Áo cardigan, trang phục ở nhà
+AN-05	Váy cưới trắng, khăn voan
+
+Biểu cảm: Dịu dàng, bất ngờ, kiên cường, đau lòng, xúc động, hạnh phúc.
+CHAR-03 – Tống Nhã Kỳ
+Nữ phản diện · 27 tuổi · Tiểu thư Tống Gia
+- Chiều cao 170 cm, vóc dáng thanh lịch.
+- Khuôn mặt V-line, ánh mắt sắc sảo.
+- Tóc nâu đen dài, uốn sóng lớn.
+- Son đỏ, trang điểm sang trọng.
+- Khuyên tai kim cương, túi xách cao cấp.
+- Giọng nữ rõ ràng, kiêu ngạo, có sức ép.
+Mã	Trang phục
+NK-01	Váy đỏ rượu vang
+NK-02	Vest nữ trắng
+NK-03	Váy dạ hội đen
+NK-04	Vest nữ đen thanh lịch
+
+Biểu cảm: Kiêu ngạo, đố kỵ, mỉa mai, tức giận, hoảng hốt.
+CHAR-04 – Trần Gia Huy
+Nam phụ · 29 tuổi · Bác sĩ ngoại khoa
+- Chiều cao 180 cm, vóc dáng cân đối.
+- Khuôn mặt hiền hòa, nụ cười ấm áp.
+- Tóc đen ngắn, mái rủ nhẹ.
+- Không râu, phong thái lịch thiệp.
+- Giọng nam trẻ, nhẹ nhàng và truyền cảm.
+Mã	Trang phục
+GH-01	Áo blouse trắng, sơ mi xanh nhạt
+GH-02	Sơ mi xanh, quần âu
+GH-03	Vest xám sáng
+
+Biểu cảm: Quan tâm, lo lắng, yêu thương, thất vọng, chấp nhận.
+CHAR-05 – Lục Chính Nam
+72 tuổi · Ông nội Minh Phong · Chủ tịch danh dự
+- Chiều cao 172 cm.
+- Tóc bạc chải ngược, khuôn mặt nhiều nếp nhăn.
+- Kính gọng kim loại mảnh.
+- Gậy gỗ màu đen.
+- Phong thái uy nghiêm nhưng nhân hậu.
+- Giọng nam cao tuổi, trầm, nói chậm.
+Mã	Trang phục
+CN-01	Vest xanh đậm
+CN-02	Áo cardigan nâu
+CN-03	Vest đen trang trọng
+
+Biểu cảm: Nghiêm khắc, thất vọng, suy tư, xúc động, phúc hậu.
+CHAR-06 – Bà Hạ Thu
+53 tuổi · Mẹ nuôi An Nhiên
+- Chiều cao 157 cm, thân hình hơi gầy.
+- Khuôn mặt phúc hậu, nếp nhăn nhẹ.
+- Tóc đen điểm bạc, búi thấp.
+- Không trang điểm cầu kỳ.
+- Giọng nữ trung niên, ấm áp, chân chất.
+Mã	Trang phục
+HT-01	Áo nâu nhạt, quần tối màu
+HT-02	Trang phục bệnh nhân
+HT-03	Áo cardigan màu be
+HT-04	Áo dài tím nhạt dự lễ cưới
+
+Biểu cảm: Hiền hậu, lo lắng, đau lòng, xúc động, hạnh phúc.
+CHAR-07 – Vũ Khánh
+28 tuổi · Trợ lý riêng của tổng tài
+- Chiều cao 178 cm.
+- Khuôn mặt trẻ trung, thông minh.
+- Tóc đen chải gọn.
+- Kính gọng đen mảnh.
+- Thường mang máy tính bảng hoặc hồ sơ.
+- Giọng nam trẻ, nhanh nhẹn, chuyên nghiệp.
+Mã	Trang phục
+VK-01	Vest xám, sơ mi trắng
+VK-02	Vest xanh navy
+VK-03	Sơ mi trắng, quần âu đen
+
+Biểu cảm: Nghiêm túc, bất ngờ, hài hước, tập trung.
+CHAR-08 – Tống Đức Thành
+56 tuổi · Chủ tịch Tống Gia · Phản diện chính
+- Chiều cao 176 cm, vóc dáng đậm.
+- Khuôn mặt vuông, đường nét cứng rắn.
+- Tóc đen điểm bạc hai bên thái dương.
+- Ánh mắt sắc lạnh, ít khi mỉm cười.
+- Đồng hồ vàng, nhẫn vàng.
+- Giọng nam trung niên, trầm và đầy uy quyền.
+Mã	Trang phục
+DT-01	Vest đen, cà vạt đỏ sẫm
+DT-02	Vest xám than
+DT-03	Sơ mi đen, áo khoác tối màu
+
+Biểu cảm: Quyền lực, tính toán, đe dọa, tức giận, hoảng loạn.
+
+3. Location Bible – 12 bối cảnh cố định
+LOC-01 – Văn phòng tổng tài
+Thuộc tính	Thiết kế
+Kiến trúc	Văn phòng cao tầng hiện đại
+Nội thất	Bàn đá đen, ghế da, cửa kính toàn cảnh
+Màu chủ đạo	Đen, xám, vàng đồng
+Ánh sáng	Ánh sáng tự nhiên từ cửa kính
+Đạo cụ	Laptop, hồ sơ, hợp đồng, bút ký
+Xuất hiện	Tập 1, 2, 5, 6, 9
+
+Đây là nơi ký hợp đồng hôn nhân và diễn ra nhiều cuộc đối thoại quan trọng.
+LOC-02 – Biệt thự nhà họ Lục
+Thuộc tính	Thiết kế
+Kiến trúc	Biệt thự tân cổ điển hai tầng
+Ngoại cảnh	Sân rộng, đài phun nước, vườn hoa
+Màu chủ đạo	Trắng kem, xanh lá
+Đạo cụ	Cổng sắt, xe sang, đèn sân vườn
+Biến thể	Ban ngày, ban đêm, trời mưa
+Xuất hiện	Tập 1–7, 10–11
+
+LOC-03 – Phòng khách biệt thự
+Thuộc tính	Thiết kế
+Nội thất	Sofa kem, cầu thang cong, đèn chùm
+Sàn	Đá marble sáng màu
+Màu chủ đạo	Kem, vàng đồng, nâu
+Đạo cụ	Bàn trà, bình hoa, ảnh gia đình
+Xuất hiện	Tập 2–7, 10
+
+Nơi diễn ra các cuộc đối đầu giữa An Nhiên và Nhã Kỳ, cũng như những cuộc trò chuyện với ông nội.
+LOC-04 – Phòng ngủ biệt thự
+Thuộc tính	Thiết kế
+Nội thất	Giường lớn, rèm dài, bàn đầu giường
+Màu chủ đạo	Nâu gỗ, be, trắng
+Ánh sáng	Đèn vàng dịu
+Đạo cụ	Ly nước, thuốc, điện thoại
+Xuất hiện	Tập 3, 4, 6, 7
+
+Phòng của Minh Phong và phòng của An Nhiên sẽ có hai biến thể riêng để đảm bảo đúng tình tiết ngủ phòng riêng.
+LOC-05 – Bệnh viện
+Thuộc tính	Thiết kế
+Không gian	Bệnh viện tư nhân hiện đại
+Nội thất	Giường bệnh, máy theo dõi, rèm xanh
+Màu chủ đạo	Trắng, xanh nhạt
+Ánh sáng	Sáng, sạch, tự nhiên
+Biến thể	Phòng bệnh, hành lang, phòng bác sĩ
+Xuất hiện	Tập 1, 2, 4
+
+LOC-06 – Nhà An Nhiên
+Thuộc tính	Thiết kế
+Kiến trúc	Nhà nhỏ bình dân Việt Nam
+Nội thất	Bàn gỗ, tủ cũ, rèm vải
+Màu chủ đạo	Nâu gỗ, kem
+Đạo cụ	Ảnh gia đình, hộp kỷ vật
+Ánh sáng	Ấm áp, gần gũi
+Xuất hiện	Tập 1, 7, 8, 9
+
+Không gian này tạo sự tương phản giữa cuộc sống giản dị của An Nhiên và thế giới giàu sang của Minh Phong.
+LOC-07 – Sảnh khách sạn
+Thuộc tính	Thiết kế
+Kiến trúc	Khách sạn năm sao
+Nội thất	Sàn marble, quầy lễ tân, đèn chùm
+Màu chủ đạo	Trắng, vàng, nâu
+Đạo cụ	Ly cà phê, túi hồ sơ thiết kế
+Xuất hiện	Tập 1
+
+Địa điểm diễn ra cuộc gặp gỡ định mệnh.
+LOC-08 – Sảnh tiệc thượng lưu
+Thuộc tính	Thiết kế
+Không gian	Đại sảnh tổ chức gala doanh nghiệp
+Nội thất	Đèn chùm, bàn tiệc, sân khấu
+Màu chủ đạo	Vàng champagne, trắng
+Đạo cụ	Ly rượu, hoa, bàn tiệc
+Xuất hiện	Tập 5, 10
+
+LOC-09 – Nhà hàng sân thượng
+Thuộc tính	Thiết kế
+Không gian	Sân thượng nhìn ra thành phố
+Nội thất	Bàn ăn, nến, hoa trắng
+Màu chủ đạo	Vàng ấm, xanh đêm
+Ánh sáng	Hoàng hôn hoặc ánh đèn thành phố
+Xuất hiện	Tập 6, 10
+
+Dùng cho các cảnh lãng mạn, bày tỏ tình cảm và cầu hôn.
+LOC-10 – Phòng họp tập đoàn
+Thuộc tính	Thiết kế
+Nội thất	Bàn họp dài, ghế da, màn hình lớn
+Kiến trúc	Kính toàn cảnh, trần hiện đại
+Màu chủ đạo	Đen, xanh navy, xám
+Đạo cụ	Hồ sơ, laptop, tài liệu pháp lý
+Xuất hiện	Tập 8, 9, 10
+
+LOC-11 – Lễ đường đám cưới
+Thuộc tính	Thiết kế
+Không gian	Vườn cưới ngoài trời
+Trang trí	Cổng hoa trắng, ghế trắng, thảm kem
+Màu chủ đạo	Trắng, xanh lá, vàng nhạt
+Ánh sáng	Nắng chiều dịu
+Đạo cụ	Nhẫn cưới, hoa cưới
+Xuất hiện	Tập 11
+
+LOC-12 – Studio thiết kế An Nhiên
+Thuộc tính	Thiết kế
+Kiến trúc	Studio thiết kế hiện đại
+Nội thất	Bàn gỗ, kệ mẫu vật liệu
+Màu chủ đạo	Trắng, nâu sáng, xanh lá
+Đạo cụ	Bản vẽ, máy tính, mô hình nội thất
+Ánh sáng	Ánh sáng tự nhiên
+Xuất hiện	Tập 11
+
+
+4. Thiết kế đạo cụ xuyên suốt
+Để tránh sai lệch những chi tiết quan trọng trong cốt truyện, chúng ta sẽ khóa nhận diện các đạo cụ sau.
+Mã	Đạo cụ	Ý nghĩa
+PROP-01	Hợp đồng hôn nhân	Khởi đầu câu chuyện
+PROP-02	Vòng cổ bạc hoa sen	Bí mật thân thế
+PROP-03	Đồng hồ bạc Minh Phong	Nhận diện nam chính
+PROP-04	Hồ sơ bệnh án	Hoàn cảnh An Nhiên
+PROP-05	Hộp kỷ vật bằng gỗ	Chứng cứ quá khứ
+PROP-06	Ảnh gia đình họ Hạ	Bí mật thừa kế
+PROP-07	Hồ sơ cổ phần	Bằng chứng chống Tống Gia
+PROP-08	Nhẫn cầu hôn	Cao trào tình yêu
+PROP-09	Nhẫn cưới	Kết thúc hạnh phúc
+PROP-10	Hợp đồng trọn đời	Thông điệp cuối phim
+
+5. Kế hoạch tạo bộ ảnh tham chiếu chính thức
+Thay vì sử dụng ảnh ghép tổng quan để tạo video, chúng ta cần các file ảnh độc lập có chất lượng cao.
+Loại ảnh	Mỗi nhân vật	Tổng
+Chân dung chính diện	1	8
+Góc nghiêng 45°	1	8
+Góc nghiêng 90°	1	8
+Toàn thân	1	8
+Biểu cảm	6	48
+Trang phục cố định	Theo thiết kế	32
+Tổng ảnh nhân vật		112
+Ảnh bối cảnh, 3 góc/địa điểm		36
+Ảnh đạo cụ		10
+Tổng thư viện dự kiến		158
+
+Không nhất thiết phải tạo toàn bộ 158 ảnh ngay lập tức. Để tiết kiệm hạn mức miễn phí, chúng ta có thể bắt đầu với 32 ảnh nhận diện nhân vật, 12 ảnh bối cảnh chính và bổ sung dần theo từng tập.
+6. Master Prompt dùng chung
+Prompt phong cách hình ảnh
+Photorealistic cinematic live-action Vietnamese romantic drama, fictional adult Vietnamese characters, realistic human anatomy, natural facial expressions, detailed skin texture, realistic hair, elegant modern clothing, professional cinematography, soft cinematic lighting, realistic depth of field, natural color grading, luxury contemporary Vietnamese environment, consistent character identity, consistent facial features, consistent body proportions, consistent wardrobe and accessories, vertical 9:16 composition, high detail, no text, no watermark.
+
+
+
+
+Negative Prompt
+Cartoon, anime, CGI appearance, plastic skin, excessive beauty filters, different face, inconsistent identity, changing hairstyle, changing eye color, changing clothes, missing accessories, deformed hands, extra fingers, extra limbs, duplicated characters, unnatural expressions, distorted anatomy, unrealistic body proportions, blurry face, oversaturated colors, flickering, text, subtitles, logos, watermark, collage, split screen.
+
+
+
+
+7. Quy tắc duy trì nhân vật nhất quán
+Đây là phần đặc biệt quan trọng khi sản xuất phim AI dài 33 phút.
+- Identity Lock: Không thay đổi khuôn mặt nhân vật.
+- Hair Lock: Giữ nguyên màu tóc và kiểu tóc.
+- Body Lock: Giữ nguyên vóc dáng, chiều cao tương đối.
+- Wardrobe Lock: Trang phục phải liên tục giữa các cảnh cùng thời điểm.
+- Voice Lock: Mỗi nhân vật sử dụng một giọng nói cố định.
+- Location Lock: Không tự ý thay đổi kiến trúc, vị trí nội thất.
+- Prop Lock: Giữ nguyên hình dáng đạo cụ.
+- Lighting Continuity: Ánh sáng nhất quán giữa các góc quay.
+- Camera Continuity: Duy trì hướng nhìn khi đối thoại.
+- Timeline Continuity: Kiểm soát thời gian và sự kiện xuyên suốt 11 tập.
+8. Cấu trúc thư viện dự án
+tong-tai-ai-pipeline/
+├── bible/
+│   ├── character-bible.json
+│   ├── location-bible.json
+│   ├── wardrobe-bible.json
+│   ├── prop-bible.json
+│   └── visual-style.json
+├── characters/
+│   ├── CHAR-01-minh-phong/
+│   ├── CHAR-02-an-nhien/
+│   ├── CHAR-03-nha-ky/
+│   ├── CHAR-04-gia-huy/
+│   ├── CHAR-05-chinh-nam/
+│   ├── CHAR-06-ha-thu/
+│   ├── CHAR-07-vu-khanh/
+│   └── CHAR-08-duc-thanh/
+├── locations/
+│   ├── LOC-01/
+│   ├── LOC-02/
+│   ├── ...
+│   └── LOC-12/
+├── props/
+├── voices/
+├── episodes/
+├── assets/
+├── src/
+└── output/
+
+
+9. Trạng thái Phase 2
+Hạng mục	Trạng thái
+Thiết kế chi tiết 8 nhân vật	Hoàn thành
+Thiết kế 12 bối cảnh	Hoàn thành
+Thiết kế 32 bộ trang phục	Hoàn thành
+Thiết kế 10 đạo cụ	Hoàn thành
+Master Prompt	Hoàn thành
+Quy tắc nhất quán hình ảnh	Hoàn thành
+Ảnh tổng quan thiết kế	Đã tạo
+Ảnh tham chiếu độc lập	Chưa tạo
+File Bible JSON	Chưa xuất
+Đóng gói thư viện ZIP	Chưa thực hiện
+
+Tôi đã chủ động lựa chọn kiểu tóc, chiều cao, màu sắc trang phục, kiến trúc và các đạo cụ nhận diện. Những chi tiết này có thể điều chỉnh trước khi khóa ngoại hình chính thức.
+
+Phase 2 hiện đã hoàn thành phần thiết kế, nhưng chưa hoàn thành bộ tài nguyên sản xuất. Ảnh tổng quan phía trên chỉ là bản định hướng, chưa thể thay thế cho các ảnh tham chiếu độc lập.
+10. Các bước tiếp theo
+Tôi đề xuất chia Phase 2 thành bốn bước để đảm bảo chất lượng.
+Phase	Nội dung
+2.1	Tạo ảnh nhận diện độc lập của 8 nhân vật
+2.2	Tạo các góc nhìn, biểu cảm và trang phục
+2.3	Tạo 12 bối cảnh và 10 đạo cụ
+2.4	Xuất các file JSON và đóng gói thư viện ZIP
+
+Sau khi hoàn thành cả bốn bước, chúng ta mới chuyển sang Phase 3 – Multi-Character Voice Engine, xây dựng hệ thống tạo lời thoại tự động bằng VieNeu-TTS Offline.

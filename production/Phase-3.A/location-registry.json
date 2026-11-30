@@ -75,7 +75,9 @@
         ]
       }
     },
-    "readme": "LOC-01 – Phase 2.3.C.1\n9 PNG 1080 × 1920.\nMASTER và ANG-01 đến ANG-05 giữ nguyên từng byte.\n3 WARNING mới được người dùng chấp nhận: ANG-06 sai khác đèn và đạo cụ; VAR-01 còn phản chiếu hoàng hôn; VAR-02 ánh sáng mưa mô phỏng 2D.\n5 WARNING cũ giữ nguyên.\n"
+    "readme": "LOC-01 – Phase 2.3.C.1\n9 PNG 1080 × 1920.\nMASTER và ANG-01 đến ANG-05 giữ nguyên từng byte.\n3 WARNING mới được người dùng chấp nhận: ANG-06 sai khác đèn và đạo cụ; VAR-01 còn phản chiếu hoàng hôn; VAR-02 ánh sáng mưa mô phỏng 2D.\n5 WARNING cũ giữ nguyên.\n",
+    "approved_source_text": "LOC-01 – Văn phòng tổng tài\nThuộc tính\tThiết kế\nKiến trúc\tVăn phòng cao tầng hiện đại\nNội thất\tBàn đá đen, ghế da, cửa kính toàn cảnh\nMàu chủ đạo\tĐen, xám, vàng đồng\nÁnh sáng\tÁnh sáng tự nhiên từ cửa kính\nĐạo cụ\tLaptop, hồ sơ, hợp đồng, bút ký\nXuất hiện\tTập 1, 2, 5, 6, 9\n\nĐây là nơi ký hợp đồng hôn nhân và diễn ra nhiều cuộc đối thoại quan trọng.",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "LOC-02",
@@ -233,7 +235,9 @@
         }
       ]
     },
-    "readme": "LOC-02 — Phase 2.3.C.1\n9 PNG 1080 × 1920. MASTER và ANG-01 giữ nguyên byte.\n7 WARNING được người dùng phê duyệt.\nangles/ANG-02-Left-angle.png: Cột có rãnh, cửa sổ và đèn khác MASTER; khôi phục từ ảnh tạo lúc 13:42:47, nhận diện theo góc trái và QA trước đó.\nangles/ANG-03-Right-angle.png: Cửa sổ và đèn khác MASTER.\nangles/ANG-04-Garden-fountain.png: Crop, không đổi góc 3D.\nangles/ANG-05-Front-steps.png: Crop, không đổi góc 3D.\nvariants/VAR-01-Night.png: Bóng đổ ban ngày.\nvariants/VAR-02-Rain.png: Mưa nhẹ, phản chiếu hạn chế.\nvariants/VAR-03-Sunset.png: Bóng đổ và màu trời chưa tự nhiên.\n"
+    "readme": "LOC-02 — Phase 2.3.C.1\n9 PNG 1080 × 1920. MASTER và ANG-01 giữ nguyên byte.\n7 WARNING được người dùng phê duyệt.\nangles/ANG-02-Left-angle.png: Cột có rãnh, cửa sổ và đèn khác MASTER; khôi phục từ ảnh tạo lúc 13:42:47, nhận diện theo góc trái và QA trước đó.\nangles/ANG-03-Right-angle.png: Cửa sổ và đèn khác MASTER.\nangles/ANG-04-Garden-fountain.png: Crop, không đổi góc 3D.\nangles/ANG-05-Front-steps.png: Crop, không đổi góc 3D.\nvariants/VAR-01-Night.png: Bóng đổ ban ngày.\nvariants/VAR-02-Rain.png: Mưa nhẹ, phản chiếu hạn chế.\nvariants/VAR-03-Sunset.png: Bóng đổ và màu trời chưa tự nhiên.\n",
+    "approved_source_text": "LOC-02 – Biệt thự nhà họ Lục\nThuộc tính\tThiết kế\nKiến trúc\tBiệt thự tân cổ điển hai tầng\nNgoại cảnh\tSân rộng, đài phun nước, vườn hoa\nMàu chủ đạo\tTrắng kem, xanh lá\nĐạo cụ\tCổng sắt, xe sang, đèn sân vườn\nBiến thể\tBan ngày, ban đêm, trời mưa\nXuất hiện\tTập 1–7, 10–11",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "LOC-03",
@@ -335,7 +339,9 @@
       ],
       "hotfix_count": 4
     },
-    "readme": "LOC-03 — Phòng khách biệt thự\nPhase 2.3.B.03\n\nMASTER.png\nangles/ANG-01-Entrance.png\nangles/ANG-02-Front-sofa.png\nangles/ANG-03-Sofa-to-staircase.png\nangles/ANG-04-Staircase-down.png\nangles/ANG-05-Coffee-table.png\nvariants/VAR-01-Night.png\nvariants/VAR-02-Rain.png\n\nCác ảnh AI có sai khác về bố trí sofa, cầu thang, đèn, bàn trà và tủ so với MASTER. VAR-02 là mưa ban đêm, không phải mưa ban ngày; hai biến thể không giữ nguyên góc MASTER. Cần duyệt continuity trước khi sản xuất. Ảnh bổ sung chuẩn hóa bằng Lanczos và cắt viền tối thiểu.\nGiải nén vào thư mục locations của dự án.\n\n\nPhase 2.3.C.1: User accepted four WARNING images. MASTER and ANG-02/04/05 unchanged.\nANG-01: Sai khác cầu thang, đèn chùm và nội thất\nANG-03: Sai khác cầu thang, lan can và nội thất\nVAR-01: Còn bóng đổ ban ngày\nVAR-02: Mưa nhẹ, còn bóng đổ ban ngày"
+    "readme": "LOC-03 — Phòng khách biệt thự\nPhase 2.3.B.03\n\nMASTER.png\nangles/ANG-01-Entrance.png\nangles/ANG-02-Front-sofa.png\nangles/ANG-03-Sofa-to-staircase.png\nangles/ANG-04-Staircase-down.png\nangles/ANG-05-Coffee-table.png\nvariants/VAR-01-Night.png\nvariants/VAR-02-Rain.png\n\nCác ảnh AI có sai khác về bố trí sofa, cầu thang, đèn, bàn trà và tủ so với MASTER. VAR-02 là mưa ban đêm, không phải mưa ban ngày; hai biến thể không giữ nguyên góc MASTER. Cần duyệt continuity trước khi sản xuất. Ảnh bổ sung chuẩn hóa bằng Lanczos và cắt viền tối thiểu.\nGiải nén vào thư mục locations của dự án.\n\n\nPhase 2.3.C.1: User accepted four WARNING images. MASTER and ANG-02/04/05 unchanged.\nANG-01: Sai khác cầu thang, đèn chùm và nội thất\nANG-03: Sai khác cầu thang, lan can và nội thất\nVAR-01: Còn bóng đổ ban ngày\nVAR-02: Mưa nhẹ, còn bóng đổ ban ngày",
+    "approved_source_text": "LOC-03 – Phòng khách biệt thự\nThuộc tính\tThiết kế\nNội thất\tSofa kem, cầu thang cong, đèn chùm\nSàn\tĐá marble sáng màu\nMàu chủ đạo\tKem, vàng đồng, nâu\nĐạo cụ\tBàn trà, bình hoa, ảnh gia đình\nXuất hiện\tTập 2–7, 10\n\nNơi diễn ra các cuộc đối đầu giữa An Nhiên và Nhã Kỳ, cũng như những cuộc trò chuyện với ông nội.",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "LOC-04",
@@ -440,7 +446,9 @@
         }
       }
     },
-    "readme": "LOC-04 | Phase 2.3.C.1\nMASTER và 4 ANG giữ nguyên từng byte.\nHai VAR thay thế theo phê duyệt WARNING của người dùng.\nvariants/VAR-01-Night.png: Bóng đổ ban ngày còn tồn tại.\nvariants/VAR-02-Rain.png: Mưa nhẹ, bóng đổ ban ngày còn tồn tại.\n7 PNG 1080x1920.\n"
+    "readme": "LOC-04 | Phase 2.3.C.1\nMASTER và 4 ANG giữ nguyên từng byte.\nHai VAR thay thế theo phê duyệt WARNING của người dùng.\nvariants/VAR-01-Night.png: Bóng đổ ban ngày còn tồn tại.\nvariants/VAR-02-Rain.png: Mưa nhẹ, bóng đổ ban ngày còn tồn tại.\n7 PNG 1080x1920.\n",
+    "approved_source_text": "LOC-04 – Phòng ngủ biệt thự\nThuộc tính\tThiết kế\nNội thất\tGiường lớn, rèm dài, bàn đầu giường\nMàu chủ đạo\tNâu gỗ, be, trắng\nÁnh sáng\tĐèn vàng dịu\nĐạo cụ\tLy nước, thuốc, điện thoại\nXuất hiện\tTập 3, 4, 6, 7\n\nPhòng của Minh Phong và phòng của An Nhiên sẽ có hai biến thể riêng để đảm bảo đúng tình tiết ngủ phòng riêng.",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "LOC-05",
@@ -516,7 +524,9 @@
         "variants/VAR-02-Sunrise.png": "66d5d9486f44b545f1d803264362f4b3af1eda5fb1619da3d312512a97a498a0"
       }
     },
-    "readme": "LOC-05 – Bệnh viện\nPhase 2.3.C.1\n8 PNG 1080 × 1920. MASTER và 4 ANG ngoài phạm vi giữ nguyên từng byte.\n3 WARNING đã được người dùng phê duyệt.\nangles/ANG-03-Right-bed.png: Sai khác rèm, cảnh ngoài cửa sổ, giá truyền dịch, tủ đầu giường và đèn vách.\nvariants/VAR-01-Night.png: Còn bóng đổ ban ngày.\nvariants/VAR-02-Sunrise.png: Hướng bóng đổ chưa đúng bình minh.\n"
+    "readme": "LOC-05 – Bệnh viện\nPhase 2.3.C.1\n8 PNG 1080 × 1920. MASTER và 4 ANG ngoài phạm vi giữ nguyên từng byte.\n3 WARNING đã được người dùng phê duyệt.\nangles/ANG-03-Right-bed.png: Sai khác rèm, cảnh ngoài cửa sổ, giá truyền dịch, tủ đầu giường và đèn vách.\nvariants/VAR-01-Night.png: Còn bóng đổ ban ngày.\nvariants/VAR-02-Sunrise.png: Hướng bóng đổ chưa đúng bình minh.\n",
+    "approved_source_text": "LOC-05 – Bệnh viện\nThuộc tính\tThiết kế\nKhông gian\tBệnh viện tư nhân hiện đại\nNội thất\tGiường bệnh, máy theo dõi, rèm xanh\nMàu chủ đạo\tTrắng, xanh nhạt\nÁnh sáng\tSáng, sạch, tự nhiên\nBiến thể\tPhòng bệnh, hành lang, phòng bác sĩ\nXuất hiện\tTập 1, 2, 4",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "LOC-06",
@@ -585,7 +595,9 @@
       ],
       "hotfix_approval": "User accepted four WARNING images"
     },
-    "readme": "LOC-06 – Nhà An Nhiên\n7 ảnh PNG. MASTER nguyên bản.\nCác ảnh bổ sung có sai khác về bàn trà, sofa, gác lửng và vật dụng so với MASTER. Hai biến thể đúng điều kiện ánh sáng nhưng góc máy và nội thất chưa đồng nhất tuyệt đối. Cần duyệt continuity trước khi sản xuất.\nGiải nén vào thư mục locations.\n\n\nPhase 2.3.C.1 — 4 WARNING approved by user. MASTER, ANG-02, ANG-03 unchanged.\nANG-01: Sai khác gác lửng, cầu thang, tủ bếp và vị trí tủ lạnh.\nANG-04: Crop, không tạo góc 3D mới.\nVAR-01: Bóng đổ ban ngày, bàn trà hơi tối.\nVAR-02: Mưa nhẹ, còn vệt nắng."
+    "readme": "LOC-06 – Nhà An Nhiên\n7 ảnh PNG. MASTER nguyên bản.\nCác ảnh bổ sung có sai khác về bàn trà, sofa, gác lửng và vật dụng so với MASTER. Hai biến thể đúng điều kiện ánh sáng nhưng góc máy và nội thất chưa đồng nhất tuyệt đối. Cần duyệt continuity trước khi sản xuất.\nGiải nén vào thư mục locations.\n\n\nPhase 2.3.C.1 — 4 WARNING approved by user. MASTER, ANG-02, ANG-03 unchanged.\nANG-01: Sai khác gác lửng, cầu thang, tủ bếp và vị trí tủ lạnh.\nANG-04: Crop, không tạo góc 3D mới.\nVAR-01: Bóng đổ ban ngày, bàn trà hơi tối.\nVAR-02: Mưa nhẹ, còn vệt nắng.",
+    "approved_source_text": "LOC-06 – Nhà An Nhiên\nThuộc tính\tThiết kế\nKiến trúc\tNhà nhỏ bình dân Việt Nam\nNội thất\tBàn gỗ, tủ cũ, rèm vải\nMàu chủ đạo\tNâu gỗ, kem\nĐạo cụ\tẢnh gia đình, hộp kỷ vật\nÁnh sáng\tẤm áp, gần gũi\nXuất hiện\tTập 1, 7, 8, 9\n\nKhông gian này tạo sự tương phản giữa cuộc sống giản dị của An Nhiên và thế giới giàu sang của Minh Phong.",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "LOC-07",
@@ -665,7 +677,9 @@
       ],
       "original_notes": "ANG-01 dùng phiên bản mới nhất. ANG-04 là phần kiến trúc mở rộng theo phong cách MASTER, không có đầy đủ trong MASTER. Các góc máy và biến thể có thể sai khác chi tiết trần, vị trí quầy và nội thất; chưa xác nhận đồng nhất tuyệt đối với MASTER. Hai biến thể theo bố cục ANG-01."
     },
-    "readme": "LOC-07 – Khách sạn\nPhase 2.3.B.07\n7 ảnh PNG 1080x1920. Giải nén vào thư mục locations.\nANG-01 dùng phiên bản mới nhất. ANG-04 là phần kiến trúc mở rộng theo phong cách MASTER, không có đầy đủ trong MASTER. Các góc máy và biến thể có thể sai khác chi tiết trần, vị trí quầy và nội thất; chưa xác nhận đồng nhất tuyệt đối với MASTER. Hai biến thể theo bố cục ANG-01.\nMASTER.png\nangles/ANG-01-Entrance.png\nangles/ANG-02-Reception.png\nangles/ANG-03-Lounge.png\nangles/ANG-04-Elevator-corridor.png\nvariants/VAR-01-Night.png\nvariants/VAR-02-Morning.png\n\nPhase 2.3.C.1: MASTER và 4 ANG giữ nguyên. Hai VAR chỉnh sáng trực tiếp từ MASTER, WARNING được người dùng chấp nhận.\nvariants/VAR-01-Night.png: Còn phản chiếu ban ngày trên sàn đá.\nvariants/VAR-02-Morning.png: Khác biệt ánh sáng buổi sáng với MASTER còn nhẹ."
+    "readme": "LOC-07 – Khách sạn\nPhase 2.3.B.07\n7 ảnh PNG 1080x1920. Giải nén vào thư mục locations.\nANG-01 dùng phiên bản mới nhất. ANG-04 là phần kiến trúc mở rộng theo phong cách MASTER, không có đầy đủ trong MASTER. Các góc máy và biến thể có thể sai khác chi tiết trần, vị trí quầy và nội thất; chưa xác nhận đồng nhất tuyệt đối với MASTER. Hai biến thể theo bố cục ANG-01.\nMASTER.png\nangles/ANG-01-Entrance.png\nangles/ANG-02-Reception.png\nangles/ANG-03-Lounge.png\nangles/ANG-04-Elevator-corridor.png\nvariants/VAR-01-Night.png\nvariants/VAR-02-Morning.png\n\nPhase 2.3.C.1: MASTER và 4 ANG giữ nguyên. Hai VAR chỉnh sáng trực tiếp từ MASTER, WARNING được người dùng chấp nhận.\nvariants/VAR-01-Night.png: Còn phản chiếu ban ngày trên sàn đá.\nvariants/VAR-02-Morning.png: Khác biệt ánh sáng buổi sáng với MASTER còn nhẹ.",
+    "approved_source_text": "LOC-07 – Sảnh khách sạn\nThuộc tính\tThiết kế\nKiến trúc\tKhách sạn năm sao\nNội thất\tSàn marble, quầy lễ tân, đèn chùm\nMàu chủ đạo\tTrắng, vàng, nâu\nĐạo cụ\tLy cà phê, túi hồ sơ thiết kế\nXuất hiện\tTập 1\n\nĐịa điểm diễn ra cuộc gặp gỡ định mệnh.",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "LOC-08",
@@ -767,7 +781,9 @@
       "original_notes": "VAR-01 còn nến và đèn sân khấu sáng. Hai biến thể dùng góc chéo, chưa xác nhận đồng nhất tuyệt đối với MASTER. ANG-02 tái dựng phần kiến trúc khuất. Đã loại phiên bản ANG-02 sai hướng. Ảnh bổ sung được chuẩn hóa bằng crop nhẹ và resize.",
       "notes": "Two VAR images replaced; MASTER and all ANG images unchanged. Warnings accepted by user."
     },
-    "readme": "LOC-08 – Sảnh tiệc thượng lưu\nPhase 2.3.B.08\n8 ảnh PNG 1080x1920. MASTER giữ nguyên byte gốc.\nVAR-01 còn nến và đèn sân khấu sáng. Hai biến thể dùng góc chéo, chưa xác nhận đồng nhất tuyệt đối với MASTER. ANG-02 tái dựng phần kiến trúc khuất. Đã loại phiên bản ANG-02 sai hướng. Ảnh bổ sung được chuẩn hóa bằng crop nhẹ và resize.\nMASTER.png\nangles/ANG-01-Entrance.png\nangles/ANG-02-Stage-to-entrance.png\nangles/ANG-03-Between-tables.png\nangles/ANG-04-Table-closeup.png\nangles/ANG-05-Stage.png\nvariants/VAR-01-Pre-event.png\nvariants/VAR-02-Gala.png\n\nPhase 2.3.C.1: replaced VAR-01 and VAR-02 only. User approved warnings. VAR-01: residual candle light and reflections; stage not visible. VAR-02: subtle lighting difference. MASTER and ANG files unchanged.\n"
+    "readme": "LOC-08 – Sảnh tiệc thượng lưu\nPhase 2.3.B.08\n8 ảnh PNG 1080x1920. MASTER giữ nguyên byte gốc.\nVAR-01 còn nến và đèn sân khấu sáng. Hai biến thể dùng góc chéo, chưa xác nhận đồng nhất tuyệt đối với MASTER. ANG-02 tái dựng phần kiến trúc khuất. Đã loại phiên bản ANG-02 sai hướng. Ảnh bổ sung được chuẩn hóa bằng crop nhẹ và resize.\nMASTER.png\nangles/ANG-01-Entrance.png\nangles/ANG-02-Stage-to-entrance.png\nangles/ANG-03-Between-tables.png\nangles/ANG-04-Table-closeup.png\nangles/ANG-05-Stage.png\nvariants/VAR-01-Pre-event.png\nvariants/VAR-02-Gala.png\n\nPhase 2.3.C.1: replaced VAR-01 and VAR-02 only. User approved warnings. VAR-01: residual candle light and reflections; stage not visible. VAR-02: subtle lighting difference. MASTER and ANG files unchanged.\n",
+    "approved_source_text": "LOC-08 – Sảnh tiệc thượng lưu\nThuộc tính\tThiết kế\nKhông gian\tĐại sảnh tổ chức gala doanh nghiệp\nNội thất\tĐèn chùm, bàn tiệc, sân khấu\nMàu chủ đạo\tVàng champagne, trắng\nĐạo cụ\tLy rượu, hoa, bàn tiệc\nXuất hiện\tTập 5, 10",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "LOC-09",
@@ -860,7 +876,9 @@
       "notes": "ANG-04 tái dựng nội thất khuất, giữ nguyên ngoài phạm vi Hotfix. Ba ảnh Hotfix được người dùng chấp nhận WARNING.",
       "image_count": 7
     },
-    "readme": "LOC-09 – Nhà hàng sân thượng\nPhase 2.3.B.09\n7 PNG, 1080 × 1920. MASTER giữ nguyên byte gốc.\nangles/ANG-01-Entrance.png: Từ lối vào\nangles/ANG-02-Table-for-two.png: Bàn hai người\nangles/ANG-03-City-view.png: Nhìn ra thành phố\nangles/ANG-04-Reverse-table.png: Góc đối diện bàn ăn\nvariants/VAR-01-Night.png: Ban đêm\nvariants/VAR-02-Twilight.png: Chạng vạng\nPhase 2.3.C.1 – Hotfix\nANG-04 tái dựng nội thất khuất, giữ nguyên ngoài phạm vi Hotfix. Ba ảnh Hotfix được người dùng chấp nhận WARNING.\nangles/ANG-03-City-view.png: WARNING_ACCEPTED – Crop 1.5x Lanczos; không phải góc 3D mới, giảm sắc nét, chưa xác minh cầu.\nvariants/VAR-01-Night.png: WARNING_ACCEPTED – Chỉnh sáng MASTER; chuyển tiếp đường chân trời và phản chiếu hoàng hôn còn hạn chế.\nvariants/VAR-02-Twilight.png: WARNING_ACCEPTED – Chỉnh sáng MASTER; còn mặt trời và phản chiếu hoàng hôn.\n"
+    "readme": "LOC-09 – Nhà hàng sân thượng\nPhase 2.3.B.09\n7 PNG, 1080 × 1920. MASTER giữ nguyên byte gốc.\nangles/ANG-01-Entrance.png: Từ lối vào\nangles/ANG-02-Table-for-two.png: Bàn hai người\nangles/ANG-03-City-view.png: Nhìn ra thành phố\nangles/ANG-04-Reverse-table.png: Góc đối diện bàn ăn\nvariants/VAR-01-Night.png: Ban đêm\nvariants/VAR-02-Twilight.png: Chạng vạng\nPhase 2.3.C.1 – Hotfix\nANG-04 tái dựng nội thất khuất, giữ nguyên ngoài phạm vi Hotfix. Ba ảnh Hotfix được người dùng chấp nhận WARNING.\nangles/ANG-03-City-view.png: WARNING_ACCEPTED – Crop 1.5x Lanczos; không phải góc 3D mới, giảm sắc nét, chưa xác minh cầu.\nvariants/VAR-01-Night.png: WARNING_ACCEPTED – Chỉnh sáng MASTER; chuyển tiếp đường chân trời và phản chiếu hoàng hôn còn hạn chế.\nvariants/VAR-02-Twilight.png: WARNING_ACCEPTED – Chỉnh sáng MASTER; còn mặt trời và phản chiếu hoàng hôn.\n",
+    "approved_source_text": "LOC-09 – Nhà hàng sân thượng\nThuộc tính\tThiết kế\nKhông gian\tSân thượng nhìn ra thành phố\nNội thất\tBàn ăn, nến, hoa trắng\nMàu chủ đạo\tVàng ấm, xanh đêm\nÁnh sáng\tHoàng hôn hoặc ánh đèn thành phố\nXuất hiện\tTập 6, 10\n\nDùng cho các cảnh lãng mạn, bày tỏ tình cảm và cầu hôn.",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "LOC-10",
@@ -1001,7 +1019,9 @@
       "quality_notes": "Ảnh AI có sai khác đáng kể với MASTER: đèn treo chữ nhật, mặt bàn kính đen, sàn đá và lam gỗ được thay đổi thành đèn âm trần, bàn gỗ, thảm và kệ trang trí ở nhiều ảnh. ANG-03/04 là hai góc đối diện nhưng vị trí trái/phải theo mô tả ban đầu có thể bị đảo. VAR-01/02 cùng bố cục với nhau nhưng không trùng góc MASTER. Cần duyệt continuity trước khi sản xuất. ANG-02 dùng bản sửa, loại bản sai.",
       "qa": "Accepted by user: 6 WARNING"
     },
-    "readme": "LOC-10 Hotfix – Phase 2.3.C.1\n8 PNG 1080x1920. MASTER giữ nguyên. 6 WARNING được người dùng chấp nhận.\nMASTER.png: PASS – MASTER nguyên bản\nangles/ANG-01-Entrance.png: WARNING_ACCEPTED – LED dưới chân bàn\nangles/ANG-02-Chair-to-entrance.png: WARNING_ACCEPTED – Tái dựng cửa ra vào\nangles/ANG-03-Side-view.png: WARNING_ACCEPTED – LED và vách kính bổ sung\nangles/ANG-04-Reverse-side.png: WARNING_ACCEPTED – LED dưới chân bàn\nangles/ANG-05-Chair-closeup.png: WARNING_ACCEPTED – Sai khác nhỏ vật dụng\nvariants/VAR-01-Day.png: PASS – Chỉnh sáng trực tiếp\nvariants/VAR-02-Night.png: WARNING_ACCEPTED – Ánh sáng đêm chưa hoàn toàn tự nhiên"
+    "readme": "LOC-10 Hotfix – Phase 2.3.C.1\n8 PNG 1080x1920. MASTER giữ nguyên. 6 WARNING được người dùng chấp nhận.\nMASTER.png: PASS – MASTER nguyên bản\nangles/ANG-01-Entrance.png: WARNING_ACCEPTED – LED dưới chân bàn\nangles/ANG-02-Chair-to-entrance.png: WARNING_ACCEPTED – Tái dựng cửa ra vào\nangles/ANG-03-Side-view.png: WARNING_ACCEPTED – LED và vách kính bổ sung\nangles/ANG-04-Reverse-side.png: WARNING_ACCEPTED – LED dưới chân bàn\nangles/ANG-05-Chair-closeup.png: WARNING_ACCEPTED – Sai khác nhỏ vật dụng\nvariants/VAR-01-Day.png: PASS – Chỉnh sáng trực tiếp\nvariants/VAR-02-Night.png: WARNING_ACCEPTED – Ánh sáng đêm chưa hoàn toàn tự nhiên",
+    "approved_source_text": "LOC-10 – Phòng họp tập đoàn\nThuộc tính\tThiết kế\nNội thất\tBàn họp dài, ghế da, màn hình lớn\nKiến trúc\tKính toàn cảnh, trần hiện đại\nMàu chủ đạo\tĐen, xanh navy, xám\nĐạo cụ\tHồ sơ, laptop, tài liệu pháp lý\nXuất hiện\tTập 8, 9, 10",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "LOC-11",
@@ -1155,7 +1175,9 @@
       "image_count": 9,
       "hotfix_approval": "User accepted all four WARNING images"
     },
-    "readme": "LOC-11 – Lễ đường đám cưới\nPhase 2.3.B.11\n9 PNG: MASTER + 6 angles + 2 variants.\nGiữ MASTER nguyên bản; ảnh bổ sung chuẩn hóa 1080 × 1920.\nGiải nén vào thư mục locations của dự án.\n\nLưu ý:\nVAR-01 và VAR-02 gần bố cục ANG-06; chưa xác nhận trùng tuyệt đối MASTER.\nVAR-02 có ánh hồng tím buổi tối thay vì trắng kem; đèn chùm vẫn sáng.\nANG-02 tái dựng kiến trúc khuất; ANG-05 là cận cảnh hơi nghiêng. Các chi tiết hoa, ghế và đèn có thể thay đổi giữa góc máy.\n\nPhase 2.3.C.1: 4 WARNING accepted by user.\nANG-01-Hotfix-Candidate: Không tạo góc 3D mới; khác biệt nhẹ với MASTER; cắt chi tiết sát mép.\nANG-06-Hotfix-Candidate: Không phải góc cao thực sự; gần MASTER; gần ANG-01.\nVAR-01-Sunset-Hotfix: Hoa trắng ngả kem; hoàng hôn mô phỏng bằng chỉnh màu.\nVAR-02-Cream-White-Hotfix: Màu vàng giảm nhẹ; không tính lại nguồn sáng vật lý."
+    "readme": "LOC-11 – Lễ đường đám cưới\nPhase 2.3.B.11\n9 PNG: MASTER + 6 angles + 2 variants.\nGiữ MASTER nguyên bản; ảnh bổ sung chuẩn hóa 1080 × 1920.\nGiải nén vào thư mục locations của dự án.\n\nLưu ý:\nVAR-01 và VAR-02 gần bố cục ANG-06; chưa xác nhận trùng tuyệt đối MASTER.\nVAR-02 có ánh hồng tím buổi tối thay vì trắng kem; đèn chùm vẫn sáng.\nANG-02 tái dựng kiến trúc khuất; ANG-05 là cận cảnh hơi nghiêng. Các chi tiết hoa, ghế và đèn có thể thay đổi giữa góc máy.\n\nPhase 2.3.C.1: 4 WARNING accepted by user.\nANG-01-Hotfix-Candidate: Không tạo góc 3D mới; khác biệt nhẹ với MASTER; cắt chi tiết sát mép.\nANG-06-Hotfix-Candidate: Không phải góc cao thực sự; gần MASTER; gần ANG-01.\nVAR-01-Sunset-Hotfix: Hoa trắng ngả kem; hoàng hôn mô phỏng bằng chỉnh màu.\nVAR-02-Cream-White-Hotfix: Màu vàng giảm nhẹ; không tính lại nguồn sáng vật lý.",
+    "approved_source_text": "LOC-11 – Lễ đường đám cưới\nThuộc tính\tThiết kế\nKhông gian\tVườn cưới ngoài trời\nTrang trí\tCổng hoa trắng, ghế trắng, thảm kem\nMàu chủ đạo\tTrắng, xanh lá, vàng nhạt\nÁnh sáng\tNắng chiều dịu\nĐạo cụ\tNhẫn cưới, hoa cưới\nXuất hiện\tTập 11",
+    "source_review": "Text linked; visual discrepancies pending approval"
   },
   {
     "id": "LOC-12",
@@ -1270,6 +1292,8 @@
         ]
       }
     },
-    "readme": "LOC-12 – Studio thiết kế An Nhiên\nPhase 2.3.C.1\n5 ảnh Hotfix; MASTER và ANG-04 giữ nguyên byte.\n4 WARNING mới được người dùng chấp nhận.\nMASTER.png: PASS – Giữ nguyên byte ảnh gốc.\nangles/ANG-01-Entrance.png: WARNING_ACCEPTED – Sai khác cửa ra vào và nội thất; chuẩn hóa Lanczos.\nangles/ANG-02-Worktable.png: WARNING_ACCEPTED – Sai khác ghế và bảng mẫu vải.\nangles/ANG-03-Mannequin-rack.png: WARNING_ACCEPTED – Sai khác chân mannequin và trang phục.\nangles/ANG-04-Design-closeup.png: WARNING_RETAINED – Giữ nguyên byte ảnh gốc.\nvariants/VAR-01-Day.png: PASS – Chỉnh sáng trực tiếp.\nvariants/VAR-02-Night.png: WARNING_ACCEPTED – Bóng đổ ban ngày còn tồn tại.\nKiểm tra SHA-256 bằng SHA256SUMS.txt.\n"
+    "readme": "LOC-12 – Studio thiết kế An Nhiên\nPhase 2.3.C.1\n5 ảnh Hotfix; MASTER và ANG-04 giữ nguyên byte.\n4 WARNING mới được người dùng chấp nhận.\nMASTER.png: PASS – Giữ nguyên byte ảnh gốc.\nangles/ANG-01-Entrance.png: WARNING_ACCEPTED – Sai khác cửa ra vào và nội thất; chuẩn hóa Lanczos.\nangles/ANG-02-Worktable.png: WARNING_ACCEPTED – Sai khác ghế và bảng mẫu vải.\nangles/ANG-03-Mannequin-rack.png: WARNING_ACCEPTED – Sai khác chân mannequin và trang phục.\nangles/ANG-04-Design-closeup.png: WARNING_RETAINED – Giữ nguyên byte ảnh gốc.\nvariants/VAR-01-Day.png: PASS – Chỉnh sáng trực tiếp.\nvariants/VAR-02-Night.png: WARNING_ACCEPTED – Bóng đổ ban ngày còn tồn tại.\nKiểm tra SHA-256 bằng SHA256SUMS.txt.\n",
+    "approved_source_text": "LOC-12 – Studio thiết kế An Nhiên\nThuộc tính\tThiết kế\nKiến trúc\tStudio thiết kế hiện đại\nNội thất\tBàn gỗ, kệ mẫu vật liệu\nMàu chủ đạo\tTrắng, nâu sáng, xanh lá\nĐạo cụ\tBản vẽ, máy tính, mô hình nội thất\nÁnh sáng\tÁnh sáng tự nhiên\nXuất hiện\tTập 11",
+    "source_review": "Text linked; visual discrepancies pending approval"
   }
 ]

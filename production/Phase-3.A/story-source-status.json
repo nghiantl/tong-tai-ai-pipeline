@@ -1,7 +1,10 @@
 {
-  "status": "BLOCKED_FULL_SOURCE",
-  "retrieved_summary_only": true,
-  "episode_titles_from_prior_summary": [
+  "status": "LOCKED",
+  "sources": [
+    "story/Phase-1/phase-1.txt",
+    "bible/Phase-2/phase-2.txt"
+  ],
+  "episode_titles": [
     "Cuộc Gặp Gỡ Định Mệnh",
     "Bản Hợp Đồng Sáu Tháng",
     "Cô Lục Thiếu Phu Nhân",
@@ -14,14 +17,65 @@
     "Xé Bỏ Bản Hợp Đồng",
     "Hợp Đồng Trọn Đời"
   ],
-  "note": "Không phải nguyên văn Phase 1; chưa khóa kịch bản. Cần bản gốc đã duyệt.",
-  "phase_2_bible_status": "BLOCKED_FULL_SOURCE",
-  "review": {
-    "date": "2026-11-30",
-    "repository_commit": "684099f7b34798112861358148405194a754396b",
-    "repository": "No original Phase 1 or complete Phase 2 Bible in main tree",
-    "prior_conversations": "Original messages identified but full verbatim content not retrieved",
-    "files": "Phase 2 poster and derived registries found; not complete approved source",
-    "gate": "Phase 3.B blocked until original sources verified and user approves"
+  "original_bytes_verified": true,
+  "production_lock": true,
+  "lock_gate": "Phase 3.B requires merge and separate user approval",
+  "approved_warnings": [
+    {
+      "id": "WARN-01",
+      "decision": "Dùng 30 mã trang phục được liệt kê.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-02",
+      "decision": "GH-03 ưu tiên ảnh đã duyệt.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-03",
+      "decision": "VK-02 ưu tiên ảnh đã duyệt.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-04",
+      "decision": "VK-03 ưu tiên ảnh đã duyệt.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-05",
+      "decision": "LOC-04 phân biệt hai phòng bằng bố cục và continuity.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-06",
+      "decision": "LOC-11 sử dụng lễ đường trong nhà đã duyệt.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-07",
+      "decision": "LOC-12 giữ MASTER, hạn chế chi tiết không phù hợp studio nội thất.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-08",
+      "decision": "Giữ 10 hồ sơ đạo cụ; hoàn thiện ảnh tham chiếu khi cần ở phase sau.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    }
+  ],
+  "acceptance": {
+    "commit": "64bdc1f856d25aee95fbdb2e9edfc78d57a55dd2",
+    "ci_run": 46373425295,
+    "ubuntu": "PASS",
+    "windows": "PASS",
+    "user_uat": "12/12",
+    "date": "2026-11-30"
   }
 }

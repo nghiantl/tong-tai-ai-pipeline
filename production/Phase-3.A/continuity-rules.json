@@ -1,5 +1,5 @@
 {
-  "version": "1.0-draft",
+  "version": "1.2-approved-decisions",
   "rules": [
     {
       "id": "CONT-01",
@@ -40,6 +40,64 @@
     {
       "id": "CONT-10",
       "rule": "Không dùng ảnh có nhãn chữ trực tiếp làm keyframe; kiểm tra tỷ lệ trước khi dùng"
+    },
+    {
+      "id": "CONT-11",
+      "rule": "Voice Lock: mỗi nhân vật sử dụng một giọng nói cố định."
+    },
+    {
+      "id": "CONT-12",
+      "rule": "Sai khác Bible và MASTER phải được phê duyệt trước khi dùng; không tự đổi tài nguyên."
+    }
+  ],
+  "approved_exceptions": [
+    {
+      "id": "WARN-01",
+      "decision": "Dùng 30 mã trang phục được liệt kê.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-02",
+      "decision": "GH-03 ưu tiên ảnh đã duyệt.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-03",
+      "decision": "VK-02 ưu tiên ảnh đã duyệt.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-04",
+      "decision": "VK-03 ưu tiên ảnh đã duyệt.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-05",
+      "decision": "LOC-04 phân biệt hai phòng bằng bố cục và continuity.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-06",
+      "decision": "LOC-11 sử dụng lễ đường trong nhà đã duyệt.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-07",
+      "decision": "LOC-12 giữ MASTER, hạn chế chi tiết không phù hợp studio nội thất.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-08",
+      "decision": "Giữ 10 hồ sơ đạo cụ; hoàn thiện ảnh tham chiếu khi cần ở phase sau.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
     }
   ]
 }

@@ -32,7 +32,8 @@ class ChecksumTests(unittest.TestCase):
             cmd = [sys.executable, str(root / SCRIPT.name)]
             result = subprocess.run(cmd, capture_output=True, text=True)
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
-            self.assertIn("Documents: 14/14 PASS", result.stdout)
+            count = len((root / "SHA256SUMS.txt").read_text(encoding="utf-8").splitlines())
+            self.assertIn(f"Documents: {count}/{count} PASS", result.stdout)
             p = root / "asset-registry.json"
             p.write_bytes(p.read_bytes() + b"changed")
             result = subprocess.run(cmd, capture_output=True, text=True)

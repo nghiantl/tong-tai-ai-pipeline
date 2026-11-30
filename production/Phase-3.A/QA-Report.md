@@ -15,3 +15,12 @@
 - Windows UAT: user confirmed 10/10 PASS, 204/204 assets.
 - PR #1 merged. Local path blocker resolved.
 - Original Phase 1 and complete Phase 2 Bible remain BLOCKED; visual warnings retained.
+
+## Phase 3.A.3
+User confirmed dab1bae UAT 10/10: 204 assets, 14 documents, 6 tests, no asset diff. CI 46352416546 success. Source sections linked; original bytes and discrepancy approval pending. New CI/UAT pending.
+
+## Final hotfix
+User confirmed 7ee57f0 UAT 10/10; CI run 46369102011 failed because test expected 14 documents rather than 16. Original source SHA-256 verified after CRLF reconstruction; WARN-01–08 approved. Final CI/UAT pending.
+
+## Final acceptance — 2026-11-30
+User confirmed UAT 12/12 at 64bdc1f856d25aee95fbdb2e9edfc78d57a55dd2. CI run 46373425295 Ubuntu and Windows completed successfully. Production Lock approved; no asset changes. Final documentation commit requires CI recheck; no automatic merge.

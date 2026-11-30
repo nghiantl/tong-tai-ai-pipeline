@@ -4,11 +4,11 @@
   "total_seconds": 1980,
   "width": 1080,
   "height": 1920,
-  "fps_proposed": 24,
   "audio_hz_proposed": 48000,
-  "shot_mean_seconds_proposed": 6,
   "language": "vi",
   "phase": "3.A",
   "generation_allowed": false,
-  "approval_gate": "3.B blocked until source review and user approval"
+  "approval_gate": "Phase 3.B requires PR #3 merge and separate user approval",
+  "fps": 24,
+  "planned_scenes": 198
 }
