@@ -17,7 +17,7 @@ def binding(config,voice):
 def model_manifest(folder):
     folder=Path(folder).resolve()
     if not folder.is_dir(): raise ValueError("Model folder missing")
-    files={p.relative_to(folder).as_posix():digest(p) for p in sorted(folder.rglob("*")) if p.is_file() and p.suffix.lower() in {".onnx",".bin",".safetensors",".json",".model",".txt",".data"}}
+    files={p.relative_to(folder).as_posix():digest(p) for p in sorted(folder.rglob("*")) if p.is_file() and p.suffix.lower() in {".onnx",".bin",".safetensors",".json",".model",".txt",".data",".npz"}}
     if not any(k.endswith(".onnx") for k in files): raise ValueError("No ONNX model found")
     return files
 def cache_valid(out,meta,key):
