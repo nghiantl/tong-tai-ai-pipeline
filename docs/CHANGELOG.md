@@ -18,3 +18,6 @@ Production Lock approved; user UAT 12/12 at 64bdc1f, CI run 46373425295 both OS 
 
 ## Phase 3.B.1
 EP01 screenplay framework and draft added; CI and UAT pending. No media generation or Phase 3.C work.
+
+## Phase 3.B.1.1
+EP01 accepted 18/18 at fd31684; PR #4 merged. Validator hardening implemented, pending CI and UAT. EP02–EP04 not started.

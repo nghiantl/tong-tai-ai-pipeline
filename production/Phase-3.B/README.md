@@ -1,3 +1,4 @@
-# Phase 3.B.1
+# Screenplay validator
 
-Run `python production/Phase-3.B/validate-screenplays.py` from repository root. JSON Schema is supplied for downstream integration; the offline validator checks timeline, IDs, dialogue budget and key lines without dependencies. Semantic review and actual TTS timing remain manual/later phase.
+Install: `python -m pip install -r production/Phase-3.B/requirements.txt`.
+Run `python production/Phase-3.B/validate-screenplays.py --episode EP01` or `--all`. Add `--require-complete` only when all 11 episodes exist. `--report qa/screenplay-report.json` writes results. Exit 1 on validation failure. Default validates all existing episodes. MD must match canonical renderer (newline normalization only). Fixed 18 × 10s remains the approved planning template; actual speech timing and semantic continuity remain later/manual QA. No new screenplay authored.
