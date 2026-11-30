@@ -1,0 +1,7 @@
+# Source recovery — Phase 3.A.3
+
+User supplied phase-1.txt and phase-2.txt. Full extracted text archived without rewriting; original byte integrity NOT verified because container access failed. These are explicitly extracted copies, not byte-identical originals. Production lock remains pending original upload and user review.
+
+Phase 1: 11 episodes × 180 seconds; 198 planned scenes (79 image-to-video, 69 lip-sync, 50 2.5D), happy ending. Phase 2: 8 characters, 12 locations, 24 FPS, 1080×1920, 10 props. Source lists 30 wardrobe codes but reports 32; do not invent missing codes. LOC-11 outdoor design vs existing indoor master requires user decision; LOC-04 separate bedrooms require reference review. Supporting lawyer and staff are in source but not among eight registered leads. No new assets authorized.
+
+SRC-04 partial (extracted text only); SRC-05–07 pending registry comparison; SRC-08–09 pending lock and reconciliation; SRC-10 draft PR for review. No image changes.
