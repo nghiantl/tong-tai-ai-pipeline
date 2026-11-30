@@ -18,6 +18,8 @@ jobs:
           python-version: '3.11'
       - name: Validate all 204 registered assets
         run: python production/Phase-3.A/validate-assets.py --root .
+      - name: Validate production document checksums
+        run: python production/Phase-3.A/validate-documents.py
       - name: Protect Phase 2 assets on pull requests
         if: github.event_name == 'pull_request'
         env:
