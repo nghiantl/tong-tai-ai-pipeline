@@ -33,3 +33,6 @@ PR #7 merged at 75ab5e0; owner confirmed Phase 3.B.3 UAT. EP08–EP11 drafted: 7
 
 ## Phase 3.C — 2026-11-30
 PR #8 merged at c6db333; owner UAT 100/100, CI #24 PASS. Phase 3.B closed. Scene breakdown drafted for all 198 scenes, 1980 seconds; provisional hybrid allocation 79 image-to-video / 69 lip-sync / 50 motion 2.5D. Validator and source protection added; CI and owner UAT pending. No media generation, no shot list, no Phase 3.D implementation.
+
+## Phase 3.D — 2026-11-30
+PR #9 merged at 0b60aa6d; owner UAT 100/100. Shot list generator and validator for all 198 scenes; CI generates per-episode JSON and publishes artifacts. Draft staging and WAV timing require review. No media generation or Phase 3.E. CI/UAT pending.
