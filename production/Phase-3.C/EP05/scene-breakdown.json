@@ -1,0 +1,1098 @@
+{
+  "episode": "EP05",
+  "title": "Tổng Tài Biết Ghen",
+  "scenes": [
+    {
+      "id": "EP05-SC01",
+      "episode": "EP05",
+      "start": 0,
+      "end": 10,
+      "segment": 1,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Minh Phong nhìn bàn tay Gia Huy đang nắm tay An Nhiên; cô nhẹ nhàng rút tay, anh đặt ly nước xuống.",
+      "emotion": "ghen tuông",
+      "lighting": "Đèn vàng dịu, giữ bố cục phòng riêng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Cô ấy cần nghỉ ngơi.",
+          "start": 0,
+          "end": 9
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP04-SC18",
+        "next": "EP05-SC02",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP04-SC18",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP05-SC02",
+        "note": "Nối trực tiếp EP04-SC18; LOC-04 ngoại lệ đã nghiệm thu."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.56,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP05-SC02",
+      "episode": "EP05",
+      "start": 10,
+      "end": 20,
+      "segment": 1,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Gia Huy đã chào ra về ngoài khung hình. An Nhiên nhìn vẻ mặt khó chịu của Minh Phong, hơi mỉm cười.",
+      "emotion": "tinh nghịch",
+      "lighting": "Đèn vàng dịu, giữ bố cục phòng riêng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Tổng tài Lục, anh đang ghen đấy à?",
+          "start": 10,
+          "end": 19
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "lip_sync",
+      "render_reason": "Ưu tiên khẩu hình người nói; phản ứng người nghe không cần lip-sync.",
+      "continuity": {
+        "previous": "EP05-SC01",
+        "next": "EP05-SC03",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP05-SC01",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP05-SC03",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.89,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP05-SC03",
+      "episode": "EP05",
+      "start": 20,
+      "end": 30,
+      "segment": 1,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-03"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Anh nhìn sang cô, cố giữ giọng bình thản; cô chờ câu trả lời.",
+      "emotion": "kiềm chế",
+      "lighting": "Đèn vàng dịu, giữ bố cục phòng riêng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Tôi chỉ không thích người khác nhìn vợ mình như thế.",
+          "start": 20,
+          "end": 29
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "lip_sync",
+      "render_reason": "Ưu tiên khẩu hình người nói; phản ứng người nghe không cần lip-sync.",
+      "continuity": {
+        "previous": "EP05-SC02",
+        "next": "EP05-SC04",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP05-SC02",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.22,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP05-SC04",
+      "episode": "EP05",
+      "start": 30,
+      "end": 40,
+      "segment": 2,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Sau khi cô khỏe lại, anh đưa lời mời gala doanh nghiệp, viện lý do công việc.",
+      "emotion": "vờ bình thản",
+      "lighting": "Ánh sáng ấm, kem/vàng đồng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Tối nay có tiệc doanh nhân. Cô đi cùng tôi.",
+          "start": 30,
+          "end": 39
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "lip_sync",
+      "render_reason": "Ưu tiên khẩu hình người nói; phản ứng người nghe không cần lip-sync.",
+      "continuity": {
+        "previous": "EP05-SC03",
+        "next": "EP05-SC05",
+        "entry": "Thiết lập bối cảnh/thời điểm theo hành động đã duyệt.",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP05-SC05",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.11,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP05-SC05",
+      "episode": "EP05",
+      "start": 40,
+      "end": 50,
+      "segment": 2,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Cô nhìn lời mời rồi nhìn anh, vẻ tinh nghịch.",
+      "emotion": "trêu chọc",
+      "lighting": "Ánh sáng ấm, kem/vàng đồng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Vợ hợp đồng thôi mà.",
+          "start": 40,
+          "end": 49
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "lip_sync",
+      "render_reason": "Ưu tiên khẩu hình người nói; phản ứng người nghe không cần lip-sync.",
+      "continuity": {
+        "previous": "EP05-SC04",
+        "next": "EP05-SC06",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP05-SC04",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP05-SC06",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.56,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP05-SC06",
+      "episode": "EP05",
+      "start": 50,
+      "end": 60,
+      "segment": 2,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Anh nhướng mày, đáp ngắn; cô nhận lời mời.",
+      "emotion": "bối rối",
+      "lighting": "Ánh sáng ấm, kem/vàng đồng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Vậy thì sao?",
+          "start": 50,
+          "end": 59
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "lip_sync",
+      "render_reason": "Ưu tiên khẩu hình người nói; phản ứng người nghe không cần lip-sync.",
+      "continuity": {
+        "previous": "EP05-SC05",
+        "next": "EP05-SC07",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP05-SC05",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.33,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP05-SC07",
+      "episode": "EP05",
+      "start": 60,
+      "end": 70,
+      "segment": 3,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Tại gala buổi tối, An Nhiên bước vào cạnh Minh Phong trong váy dạ hội; khách ngoài khung hình im bặt.",
+      "emotion": "tự tin",
+      "lighting": "Ánh sáng gala vàng champagne",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP05-SC06",
+        "next": "EP05-SC08",
+        "entry": "Thiết lập bối cảnh/thời điểm theo hành động đã duyệt.",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP05-SC08",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 0,
+        "max_words_per_second": 0,
+        "requires_wav_check": false
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP05-SC08",
+      "episode": "EP05",
+      "start": 70,
+      "end": 80,
+      "segment": 3,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Anh dừng lại nhìn cô, ánh mắt bất ngờ rồi đưa tay mời cô tiến vào.",
+      "emotion": "ngưỡng mộ",
+      "lighting": "Ánh sáng gala vàng champagne",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Cô rất hợp với bộ váy này.",
+          "start": 70,
+          "end": 79
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "lip_sync",
+      "render_reason": "Ưu tiên khẩu hình người nói; phản ứng người nghe không cần lip-sync.",
+      "continuity": {
+        "previous": "EP05-SC07",
+        "next": "EP05-SC09",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP05-SC07",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP05-SC09",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.78,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP05-SC09",
+      "episode": "EP05",
+      "start": 80,
+      "end": 90,
+      "segment": 3,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-03"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-03"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Nhã Kỳ nhìn hai người từ phía bàn tiệc, nụ cười cứng lại; An Nhiên bình thản chào khách ngoài khung hình.",
+      "emotion": "ghen tức",
+      "lighting": "Ánh sáng gala vàng champagne",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP05-SC08",
+        "next": "EP05-SC10",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP05-SC08",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP05-SC10",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 0,
+        "max_words_per_second": 0,
+        "requires_wav_check": false
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP05-SC10",
+      "episode": "EP05",
+      "start": 90,
+      "end": 100,
+      "segment": 4,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-03"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-03"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Nhã Kỳ mỉa mai trước một đối tác ngoài khung hình, cố khiến An Nhiên bối rối.",
+      "emotion": "mỉa mai",
+      "lighting": "Ánh sáng gala vàng champagne",
+      "dialogue": [
+        {
+          "speaker": "CHAR-03",
+          "text": "Cô có hiểu gì về thiết kế không gian cao cấp không?",
+          "start": 90,
+          "end": 99
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "lip_sync",
+      "render_reason": "Ưu tiên khẩu hình người nói; phản ứng người nghe không cần lip-sync.",
+      "continuity": {
+        "previous": "EP05-SC09",
+        "next": "EP05-SC11",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP05-SC09",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP05-SC11",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.33,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP05-SC11",
+      "episode": "EP05",
+      "start": 100,
+      "end": 110,
+      "segment": 4,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-03"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-03"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "An Nhiên chỉ vào bố cục sảnh, giải thích tự tin với đối tác ngoài khung hình.",
+      "emotion": "tự tin",
+      "lighting": "Ánh sáng gala vàng champagne",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Không gian sang trọng cần cân bằng ánh sáng, vật liệu và trải nghiệm của người sử dụng.",
+          "start": 100,
+          "end": 109
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "lip_sync",
+      "render_reason": "Ưu tiên khẩu hình người nói; phản ứng người nghe không cần lip-sync.",
+      "continuity": {
+        "previous": "EP05-SC10",
+        "next": "EP05-SC12",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP05-SC10",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP05-SC12",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 2,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP05-SC12",
+      "episode": "EP05",
+      "start": 110,
+      "end": 120,
+      "segment": 4,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-03"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-03"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Đối tác ngoài khung hình đưa danh thiếp và tỏ ý muốn trao đổi dự án; Minh Phong mỉm cười, Nhã Kỳ nén giận.",
+      "emotion": "đắc ý",
+      "lighting": "Ánh sáng gala vàng champagne",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Tôi rất sẵn lòng trao đổi thêm về phương án thiết kế.",
+          "start": 110,
+          "end": 119
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "lip_sync",
+      "render_reason": "Ưu tiên khẩu hình người nói; phản ứng người nghe không cần lip-sync.",
+      "continuity": {
+        "previous": "EP05-SC11",
+        "next": "EP05-SC13",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP05-SC11",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP05-SC13",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.33,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP05-SC13",
+      "episode": "EP05",
+      "start": 120,
+      "end": 130,
+      "segment": 5,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Minh Phong đưa tay mời cô khiêu vũ, ánh mắt dịu xuống.",
+      "emotion": "dịu dàng",
+      "lighting": "Ánh sáng gala vàng champagne",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Tôi có thể mời cô một điệu nhảy không?",
+          "start": 120,
+          "end": 129
+        }
+      ],
+      "audio": "Nhạc khiêu vũ nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP05-SC12",
+        "next": "EP05-SC14",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP05-SC12",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP05-SC14",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP05-SC14",
+      "episode": "EP05",
+      "start": 130,
+      "end": 140,
+      "segment": 5,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Cô đặt tay vào tay anh; hai người bước chậm theo nhạc, giữ khoảng cách tự nhiên.",
+      "emotion": "rung động",
+      "lighting": "Ánh sáng gala vàng champagne",
+      "dialogue": [],
+      "audio": "Nhạc khiêu vũ nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP05-SC13",
+        "next": "EP05-SC15",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP05-SC13",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP05-SC15",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 0,
+        "max_words_per_second": 0,
+        "requires_wav_check": false
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP05-SC15",
+      "episode": "EP05",
+      "start": 140,
+      "end": 150,
+      "segment": 5,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-03"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Hai người nhìn nhau, cô mỉm cười; anh đáp lại bằng ánh mắt ấm áp.",
+      "emotion": "ấm áp",
+      "lighting": "Ánh sáng gala vàng champagne",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Hôm nay anh khác thật đấy.",
+          "start": 140,
+          "end": 149
+        }
+      ],
+      "audio": "Nhạc khiêu vũ nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "lip_sync",
+      "render_reason": "Ưu tiên khẩu hình người nói; phản ứng người nghe không cần lip-sync.",
+      "continuity": {
+        "previous": "EP05-SC14",
+        "next": "EP05-SC16",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP05-SC14",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP05-SC16",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.67,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP05-SC16",
+      "episode": "EP05",
+      "start": 150,
+      "end": 160,
+      "segment": 6,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-03"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-03"
+        }
+      ],
+      "props": [],
+      "action": "Nhã Kỳ nhận tin từ nhân viên đã bị mua chuộc ngoài khung hình, nhìn điện thoại rồi rời bàn tiệc.",
+      "emotion": "toan tính",
+      "lighting": "Ánh sáng gala vàng champagne",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP05-SC15",
+        "next": "EP05-SC17",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP05-SC15",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Nhân viên không hiện mặt; điện thoại là đạo cụ phụ chưa có ảnh khóa."
+      },
+      "speech": {
+        "estimated_seconds": 0,
+        "max_words_per_second": 0,
+        "requires_wav_check": false
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP05-SC17",
+      "episode": "EP05",
+      "start": 160,
+      "end": 170,
+      "segment": 6,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-03"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-03"
+        }
+      ],
+      "props": [
+        "PROP-01"
+      ],
+      "action": "Chuyển sang văn phòng sau gala: nhân viên ngoài khung hình đưa bản hợp đồng; Nhã Kỳ dùng điện thoại chụp từng trang.",
+      "emotion": "lén lút",
+      "lighting": "Ánh sáng cửa kính, đen/xám/vàng đồng",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP05-SC16",
+        "next": "EP05-SC18",
+        "entry": "Thiết lập bối cảnh/thời điểm theo hành động đã duyệt.",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP05-SC18",
+        "note": "Nhân viên ngoài hình; giữ bản hợp đồng và điện thoại."
+      },
+      "speech": {
+        "estimated_seconds": 0,
+        "max_words_per_second": 0,
+        "requires_wav_check": false
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP05-SC18",
+      "episode": "EP05",
+      "start": 170,
+      "end": 180,
+      "segment": 6,
+      "source": "episodes/EP05/screenplay.json",
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-03"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-03"
+        }
+      ],
+      "props": [
+        "PROP-01"
+      ],
+      "action": "Cô nhìn ảnh hợp đồng trên điện thoại, mỉm cười đắc ý.",
+      "emotion": "đắc ý",
+      "lighting": "Ánh sáng cửa kính, đen/xám/vàng đồng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-03",
+          "text": "Hạ An Nhiên, lần này cô thua rồi.",
+          "start": 170,
+          "end": 179
+        }
+      ],
+      "audio": "Nhạc căng nhẹ, ngắt ở cuối cảnh.",
+      "transition": "cut_black",
+      "render_mode": "lip_sync",
+      "render_reason": "Ưu tiên khẩu hình người nói; phản ứng người nghe không cần lip-sync.",
+      "continuity": {
+        "previous": "EP05-SC17",
+        "next": "EP06-SC01",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP05-SC17",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.89,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    }
+  ]
+}
