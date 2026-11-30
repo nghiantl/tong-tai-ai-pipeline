@@ -1,0 +1,45 @@
+{
+  "engine_revision": "UNVERIFIED",
+  "voices": {
+    "VOICE-01": {
+      "preset": null,
+      "approved": false,
+      "rights_confirmed": false
+    },
+    "VOICE-02": {
+      "preset": null,
+      "approved": false,
+      "rights_confirmed": false
+    },
+    "VOICE-03": {
+      "preset": null,
+      "approved": false,
+      "rights_confirmed": false
+    },
+    "VOICE-04": {
+      "preset": null,
+      "approved": false,
+      "rights_confirmed": false
+    },
+    "VOICE-05": {
+      "preset": null,
+      "approved": false,
+      "rights_confirmed": false
+    },
+    "VOICE-06": {
+      "preset": null,
+      "approved": false,
+      "rights_confirmed": false
+    },
+    "VOICE-07": {
+      "preset": null,
+      "approved": false,
+      "rights_confirmed": false
+    },
+    "VOICE-08": {
+      "preset": null,
+      "approved": false,
+      "rights_confirmed": false
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "engine_revision": "3.8.4",
+  "model_repo": "pnnbao-ump/VieNeu-TTS-v3-Nano",
+  "model_revision": "aba295eb96a6fa6003ebe417cc1f2802a7adc1dc",
+  "license": "Apache-2.0",
+  "license_source": "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Nano/blob/a239fbfe19ca572f1d5f4316521806ddacc0b279/README.md",
+  "approval_date": "2026-11-30",
+  "model_folder": null,
+  "model_manifest": {
+    "codec_decoder.onnx": "b0ab15e7828a39d53679e25b1ba4ba415a61311307202a6323130b9e1cc3029d",
+    "config.json": "3762f1716fd8d7a1451ddf2e051c03b0a341e8adda4f1dbd0db0ae9777514e56",
+    "constants.npz": "7c011938effe41687a9af85107a31a040dfcf0fb3d0f048ec10f4fb65c1a8829",
+    "duration_predictor.onnx": "20fd7fa60006d0a48ee82e0451b3f920d2052588c083c756cce669f3947c0a68",
+    "text_encoder.onnx": "204f02cccae1f16ccb2d3840f05721a37fe250b82cbd456337a0ccb49615e4bf",
+    "vector_estimator.onnx": "c6c1d4398ca35d3ad1bd3f0459413d1b975d09e7f2f3a2b4493a7b92bbf6ce93"
+  },
+  "voices": {
+    "VOICE-01": {
+      "preset": "Minh Quân",
+      "approved": true,
+      "rights_confirmed": true,
+      "speed": 1
+    },
+    "VOICE-02": {
+      "preset": "Trúc Ly",
+      "approved": true,
+      "rights_confirmed": true,
+      "speed": 1
+    },
+    "VOICE-03": {
+      "preset": "Xuân Tiên",
+      "approved": true,
+      "rights_confirmed": true,
+      "speed": 1.03
+    },
+    "VOICE-04": {
+      "preset": "Anh Khôi",
+      "approved": true,
+      "rights_confirmed": true,
+      "speed": 0.98
+    },
+    "VOICE-05": {
+      "preset": "Đức Trí",
+      "approved": true,
+      "rights_confirmed": true,
+      "speed": 0.9
+    },
+    "VOICE-06": {
+      "preset": "Mỹ Duyên",
+      "approved": true,
+      "rights_confirmed": true,
+      "speed": 0.94
+    },
+    "VOICE-07": {
+      "preset": "Hữu Quân",
+      "approved": true,
+      "rights_confirmed": true,
+      "speed": 1.06
+    },
+    "VOICE-08": {
+      "preset": "Mạnh Dũng",
+      "approved": true,
+      "rights_confirmed": true,
+      "speed": 0.95
+    }
+  }
+}
