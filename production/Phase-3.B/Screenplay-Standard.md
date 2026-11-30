@@ -1,0 +1,3 @@
+# Quy chuẩn kịch bản
+
+Mỗi tập 180s, sáu phân đoạn 30s, 18 cảnh dự kiến 10s theo Phase 1. Hook 0–5s nằm trong câu chuyện, không đảo timeline. JSON là dữ liệu chuẩn, MD là bản đọc. Lời thoại mới chỉ diễn giải sự kiện đã duyệt; giữ nguyên lời thoại điểm nhấn. Mã nhân vật, trang phục, địa điểm và đạo cụ theo Bible; đạo cụ thường như cà phê, hồ sơ thiết kế mô tả trong hành động. Không tạo shot list hoặc media. Ước tính thoại tối đa 4.5 đơn vị tách bằng khoảng trắng/giây, cần kiểm tra TTS ở Phase 3.H. Giữ trang phục và đạo cụ trong cùng thời điểm; thay trang phục giữa các địa điểm là quyết định dàn dựng cần UAT. EP01 kết thúc bằng lời cầu hôn và cắt đen, EP02 mới thương lượng.

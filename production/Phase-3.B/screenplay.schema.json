@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "episode",
+    "title",
+    "duration",
+    "hook",
+    "source",
+    "scenes"
+  ],
+  "properties": {
+    "episode": {
+      "type": "string",
+      "pattern": "^EP(0[1-9]|1[01])$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "duration": {
+      "const": 180
+    },
+    "hook": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "start",
+        "end"
+      ],
+      "properties": {
+        "start": {
+          "const": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 3,
+          "maximum": 5
+        }
+      }
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "segment",
+          "start",
+          "end",
+          "location",
+          "cast",
+          "props",
+          "action",
+          "dialogue",
+          "audio",
+          "transition"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "segment": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 6
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "location": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cast": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "character",
+                "wardrobe"
+              ],
+              "properties": {
+                "character": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "wardrobe": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "props": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "action": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dialogue": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "speaker",
+                "text",
+                "start",
+                "end"
+              ],
+              "properties": {
+                "speaker": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "start": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "end": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          },
+          "audio": {
+            "type": "string",
+            "minLength": 1
+          },
+          "transition": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "minItems": 18,
+      "maxItems": 18
+    }
+  }
+}

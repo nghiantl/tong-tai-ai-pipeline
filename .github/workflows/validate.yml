@@ -26,9 +26,11 @@ jobs:
         run: python production/Phase-3.A/validate-documents.py
       - name: Test LF CRLF and content integrity
         run: python -m unittest discover -s tests -p 'test_*.py'
+      - name: Validate EP01 screenplay
+        run: python production/Phase-3.B/validate-screenplays.py
       - name: Protect Phase 2 assets on pull requests
         if: github.event_name == 'pull_request'
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         shell: bash
-        run: git diff --exit-code "$BASE_SHA" HEAD -- characters/ locations/
+        run: git diff --exit-code "$BASE_SHA" HEAD -- characters/ locations/ story/ bible/ production/Phase-3.A/
