@@ -1,8 +1,8 @@
 {
-  "status": "EXTRACTED_REVIEW_PENDING",
+  "status": "VERIFIED_APPROVED_PENDING_FINAL_CI_UAT",
   "sources": [
-    "story/Phase-1/phase-1.extracted.txt",
-    "bible/Phase-2/phase-2.extracted.txt"
+    "story/Phase-1/phase-1.txt",
+    "bible/Phase-2/phase-2.txt"
   ],
   "episode_titles": [
     "Cuộc Gặp Gỡ Định Mệnh",
@@ -17,6 +17,57 @@
     "Xé Bỏ Bản Hợp Đồng",
     "Hợp Đồng Trọn Đời"
   ],
-  "original_bytes_verified": false,
-  "production_lock": false
+  "original_bytes_verified": true,
+  "production_lock": false,
+  "lock_gate": "Final CI and UAT required",
+  "approved_warnings": [
+    {
+      "id": "WARN-01",
+      "decision": "Dùng 30 mã trang phục được liệt kê.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-02",
+      "decision": "GH-03 ưu tiên ảnh đã duyệt.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-03",
+      "decision": "VK-02 ưu tiên ảnh đã duyệt.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-04",
+      "decision": "VK-03 ưu tiên ảnh đã duyệt.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-05",
+      "decision": "LOC-04 phân biệt hai phòng bằng bố cục và continuity.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-06",
+      "decision": "LOC-11 sử dụng lễ đường trong nhà đã duyệt.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-07",
+      "decision": "LOC-12 giữ MASTER, hạn chế chi tiết không phù hợp studio nội thất.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    },
+    {
+      "id": "WARN-08",
+      "decision": "Giữ 10 hồ sơ đạo cụ; hoàn thiện ảnh tham chiếu khi cần ở phase sau.",
+      "status": "APPROVED",
+      "approval_date": "2026-11-30"
+    }
+  ]
 }
