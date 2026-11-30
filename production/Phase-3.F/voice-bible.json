@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "baseline": "0f77b005c87b092f59c45986156080e1aa5fec6a",
+  "source": "bible/Phase-2/phase-2.txt",
+  "voice_lock": "one stable voice_id per character; actual speaker binding and consent in Phase 3.G",
+  "audio_target": {
+    "format": "wav",
+    "sample_rate_hz": 24000,
+    "channels": 1,
+    "pcm_bits": 16,
+    "provisional": true
+  },
+  "profiles": [
+    {
+      "character_id": "CHAR-01",
+      "voice_id": "VOICE-01",
+      "name": "Lục Minh Phong",
+      "age": 30,
+      "gender": "male",
+      "source_description": "Giọng nam trầm, tốc độ vừa phải, phát âm rõ ràng.",
+      "pitch_target": "low",
+      "delivery": "firm, controlled, clear",
+      "relative_rate_target": 1,
+      "emotion_targets": [
+        "lạnh lùng",
+        "nghiêm nghị",
+        "ghen nhẹ",
+        "lo lắng",
+        "dịu dàng",
+        "hạnh phúc"
+      ],
+      "audition_lines": [
+        "Cô ấy là vợ hợp pháp của tôi.",
+        "Anh không đến để đưa em về. Anh đến để xin em một cơ hội."
+      ],
+      "language": "vi-VN",
+      "accent_target": "Vietnamese, clear and regionally consistent; specific accent pending audition",
+      "engine": "VieNeu-TTS",
+      "engine_voice_id": null,
+      "reference_audio": null,
+      "reference_consent": null,
+      "status": "design_only"
+    },
+    {
+      "character_id": "CHAR-02",
+      "voice_id": "VOICE-02",
+      "name": "Hạ An Nhiên",
+      "age": 25,
+      "gender": "female",
+      "source_description": "Giọng nữ trẻ, dịu dàng nhưng dứt khoát.",
+      "pitch_target": "mid_high",
+      "delivery": "warm, clear, quietly determined",
+      "relative_rate_target": 1,
+      "emotion_targets": [
+        "dịu dàng",
+        "bất ngờ",
+        "kiên cường",
+        "đau lòng",
+        "xúc động",
+        "hạnh phúc"
+      ],
+      "audition_lines": [
+        "Tôi cần tiền, nhưng không bán cuộc đời mình.",
+        "Dù con là ai, mẹ vẫn mãi là mẹ của con."
+      ],
+      "language": "vi-VN",
+      "accent_target": "Vietnamese, clear and regionally consistent; specific accent pending audition",
+      "engine": "VieNeu-TTS",
+      "engine_voice_id": null,
+      "reference_audio": null,
+      "reference_consent": null,
+      "status": "design_only"
+    },
+    {
+      "character_id": "CHAR-03",
+      "voice_id": "VOICE-03",
+      "name": "Tống Nhã Kỳ",
+      "age": 27,
+      "gender": "female",
+      "source_description": "Giọng nữ rõ ràng, kiêu ngạo, có sức ép.",
+      "pitch_target": "mid_high",
+      "delivery": "sharp, polished, restrained pressure",
+      "relative_rate_target": 1.03,
+      "emotion_targets": [
+        "kiêu ngạo",
+        "đố kỵ",
+        "mỉa mai",
+        "tức giận",
+        "hoảng hốt"
+      ],
+      "audition_lines": [
+        "Cô là ai mà dám bước vào nhà anh Phong?",
+        "Chỉ cần anh từ bỏ An Nhiên."
+      ],
+      "language": "vi-VN",
+      "accent_target": "Vietnamese, clear and regionally consistent; specific accent pending audition",
+      "engine": "VieNeu-TTS",
+      "engine_voice_id": null,
+      "reference_audio": null,
+      "reference_consent": null,
+      "status": "design_only"
+    },
+    {
+      "character_id": "CHAR-04",
+      "voice_id": "VOICE-04",
+      "name": "Trần Gia Huy",
+      "age": 29,
+      "gender": "male",
+      "source_description": "Giọng nam trẻ, nhẹ nhàng và truyền cảm.",
+      "pitch_target": "mid",
+      "delivery": "gentle, reassuring, professional",
+      "relative_rate_target": 0.98,
+      "emotion_targets": [
+        "quan tâm",
+        "lo lắng",
+        "yêu thương",
+        "thất vọng",
+        "chấp nhận"
+      ],
+      "audition_lines": [
+        "Ca phẫu thuật thành công rồi, Nhiên.",
+        "Anh yêu em, nhưng anh tôn trọng lựa chọn của em."
+      ],
+      "language": "vi-VN",
+      "accent_target": "Vietnamese, clear and regionally consistent; specific accent pending audition",
+      "engine": "VieNeu-TTS",
+      "engine_voice_id": null,
+      "reference_audio": null,
+      "reference_consent": null,
+      "status": "design_only"
+    },
+    {
+      "character_id": "CHAR-05",
+      "voice_id": "VOICE-05",
+      "name": "Lục Chính Nam",
+      "age": 72,
+      "gender": "male",
+      "source_description": "Giọng nam cao tuổi, trầm, nói chậm.",
+      "pitch_target": "low",
+      "delivery": "mature, deliberate, authoritative yet kind",
+      "relative_rate_target": 0.9,
+      "emotion_targets": [
+        "nghiêm khắc",
+        "thất vọng",
+        "suy tư",
+        "xúc động",
+        "phúc hậu"
+      ],
+      "audition_lines": [
+        "Ông muốn cháu kết hôn trong vòng một tháng.",
+        "Ông chỉ mong hai đứa thật lòng yêu thương nhau."
+      ],
+      "language": "vi-VN",
+      "accent_target": "Vietnamese, clear and regionally consistent; specific accent pending audition",
+      "engine": "VieNeu-TTS",
+      "engine_voice_id": null,
+      "reference_audio": null,
+      "reference_consent": null,
+      "status": "design_only"
+    },
+    {
+      "character_id": "CHAR-06",
+      "voice_id": "VOICE-06",
+      "name": "Bà Hạ Thu",
+      "age": 53,
+      "gender": "female",
+      "source_description": "Giọng nữ trung niên, ấm áp, chân chất.",
+      "pitch_target": "mid_low",
+      "delivery": "warm, sincere, maternal",
+      "relative_rate_target": 0.94,
+      "emotion_targets": [
+        "hiền hậu",
+        "lo lắng",
+        "đau lòng",
+        "xúc động",
+        "hạnh phúc"
+      ],
+      "audition_lines": [
+        "Mẹ có chuyện đã giữ kín rất lâu.",
+        "Mẹ đưa con về nuôi để bảo vệ con."
+      ],
+      "language": "vi-VN",
+      "accent_target": "Vietnamese, clear and regionally consistent; specific accent pending audition",
+      "engine": "VieNeu-TTS",
+      "engine_voice_id": null,
+      "reference_audio": null,
+      "reference_consent": null,
+      "status": "design_only"
+    },
+    {
+      "character_id": "CHAR-07",
+      "voice_id": "VOICE-07",
+      "name": "Vũ Khánh",
+      "age": 28,
+      "gender": "male",
+      "source_description": "Giọng nam trẻ, nhanh nhẹn, chuyên nghiệp.",
+      "pitch_target": "mid",
+      "delivery": "precise, energetic, professional",
+      "relative_rate_target": 1.06,
+      "emotion_targets": [
+        "nghiêm túc",
+        "bất ngờ",
+        "hài hước",
+        "tập trung"
+      ],
+      "audition_lines": [
+        "Người đứng sau là cô Tống Nhã Kỳ.",
+        "Một số đối tác đang yêu cầu xem xét lại hợp đồng."
+      ],
+      "language": "vi-VN",
+      "accent_target": "Vietnamese, clear and regionally consistent; specific accent pending audition",
+      "engine": "VieNeu-TTS",
+      "engine_voice_id": null,
+      "reference_audio": null,
+      "reference_consent": null,
+      "status": "design_only"
+    },
+    {
+      "character_id": "CHAR-08",
+      "voice_id": "VOICE-08",
+      "name": "Tống Đức Thành",
+      "age": 56,
+      "gender": "male",
+      "source_description": "Giọng nam trung niên, trầm và đầy uy quyền.",
+      "pitch_target": "low",
+      "delivery": "weighty, calculating, controlled authority",
+      "relative_rate_target": 0.95,
+      "emotion_targets": [
+        "quyền lực",
+        "tính toán",
+        "đe dọa",
+        "tức giận",
+        "hoảng loạn"
+      ],
+      "audition_lines": [
+        "Họ đang lật lại hồ sơ của nhà họ Hạ.",
+        "Hãy cân nhắc lại việc hợp tác với Lục Thịnh."
+      ],
+      "language": "vi-VN",
+      "accent_target": "Vietnamese, clear and regionally consistent; specific accent pending audition",
+      "engine": "VieNeu-TTS",
+      "engine_voice_id": null,
+      "reference_audio": null,
+      "reference_consent": null,
+      "status": "design_only"
+    }
+  ]
+}
