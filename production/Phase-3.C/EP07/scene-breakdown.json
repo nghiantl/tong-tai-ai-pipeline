@@ -1,0 +1,1037 @@
+{
+  "episode": "EP07",
+  "title": "Rời Xa Anh",
+  "scenes": [
+    {
+      "id": "EP07-SC01",
+      "episode": "EP07",
+      "start": 0,
+      "end": 10,
+      "segment": 1,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Nối đêm trước: Minh Phong đứng ở ngưỡng phòng riêng của cô; An Nhiên đưa điện thoại có ảnh cho anh xem.",
+      "emotion": "đau lòng",
+      "lighting": "Đèn vàng dịu, giữ bố cục phòng riêng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Anh giải thích những bức ảnh này thế nào?",
+          "start": 0,
+          "end": 9
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "lip_sync",
+      "render_reason": "Ưu tiên khẩu hình người nói; phản ứng người nghe không cần lip-sync.",
+      "continuity": {
+        "previous": "EP06-SC18",
+        "next": "EP07-SC02",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP06-SC18",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP07-SC02",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP07-SC02",
+      "episode": "EP07",
+      "start": 10,
+      "end": 20,
+      "segment": 1,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Anh nhìn ảnh, giữ khoảng cách và giải thích bình tĩnh.",
+      "emotion": "bình tĩnh",
+      "lighting": "Đèn vàng dịu, giữ bố cục phòng riêng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Đó là cuộc gặp liên quan đến công việc, không phải hẹn hò.",
+          "start": 10,
+          "end": 19
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "lip_sync",
+      "render_reason": "Ưu tiên khẩu hình người nói; phản ứng người nghe không cần lip-sync.",
+      "continuity": {
+        "previous": "EP07-SC01",
+        "next": "EP07-SC03",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP07-SC01",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP07-SC03",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.44,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP07-SC03",
+      "episode": "EP07",
+      "start": 20,
+      "end": 30,
+      "segment": 1,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Cô nhìn anh, vẫn đau lòng; anh cố giải thích nhưng cô chưa thể tin.",
+      "emotion": "nghi ngờ",
+      "lighting": "Đèn vàng dịu, giữ bố cục phòng riêng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Em cần thời gian để suy nghĩ.",
+          "start": 20,
+          "end": 29
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "lip_sync",
+      "render_reason": "Ưu tiên khẩu hình người nói; phản ứng người nghe không cần lip-sync.",
+      "continuity": {
+        "previous": "EP07-SC02",
+        "next": "EP07-SC04",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP07-SC02",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.78,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP07-SC04",
+      "episode": "EP07",
+      "start": 30,
+      "end": 40,
+      "segment": 2,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Sau đó Nhã Kỳ gặp An Nhiên tại phòng khách, nhắc đến thỏa thuận liên hôn giữa hai tập đoàn.",
+      "emotion": "toan tính",
+      "lighting": "Ánh sáng ấm, kem/vàng đồng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-03",
+          "text": "Cô biết hai tập đoàn từng có thỏa thuận liên hôn chứ?",
+          "start": 30,
+          "end": 39
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "lip_sync",
+      "render_reason": "Ưu tiên khẩu hình người nói; phản ứng người nghe không cần lip-sync.",
+      "continuity": {
+        "previous": "EP07-SC03",
+        "next": "EP07-SC05",
+        "entry": "Thiết lập bối cảnh/thời điểm theo hành động đã duyệt.",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP07-SC05",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.33,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP07-SC05",
+      "episode": "EP07",
+      "start": 40,
+      "end": 50,
+      "segment": 2,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Nhã Kỳ cố gieo nghi ngờ, không đưa ra chứng cứ xác thực; An Nhiên giữ im lặng.",
+      "emotion": "mỉa mai",
+      "lighting": "Ánh sáng ấm, kem/vàng đồng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-03",
+          "text": "Cô nghĩ mình có vị trí nào trong những thỏa thuận đó?",
+          "start": 40,
+          "end": 49
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "lip_sync",
+      "render_reason": "Ưu tiên khẩu hình người nói; phản ứng người nghe không cần lip-sync.",
+      "continuity": {
+        "previous": "EP07-SC04",
+        "next": "EP07-SC06",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP07-SC04",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP07-SC06",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.33,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP07-SC06",
+      "episode": "EP07",
+      "start": 50,
+      "end": 60,
+      "segment": 2,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Nhã Kỳ rời đi; An Nhiên nhìn vòng cổ, vẻ tổn thương nhưng dần kiên quyết.",
+      "emotion": "kiên quyết",
+      "lighting": "Ánh sáng ấm, kem/vàng đồng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Mình không muốn trở thành công cụ của bất kỳ ai.",
+          "start": 50,
+          "end": 59
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP07-SC05",
+        "next": "EP07-SC07",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP07-SC05",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.22,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP07-SC07",
+      "episode": "EP07",
+      "start": 60,
+      "end": 70,
+      "segment": 3,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-01"
+      ],
+      "action": "Cô gọi Minh Phong, nhìn bản hợp đồng, nói chậm với giọng nghẹn.",
+      "emotion": "nghẹn ngào",
+      "lighting": "Đèn vàng dịu, giữ bố cục phòng riêng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Em đã từng nghĩ rằng cuộc hôn nhân này có thể trở thành thật. Nhưng có lẽ em đã quên mất mình chỉ là người vợ hợp đồng.",
+          "start": 60,
+          "end": 69
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "lip_sync",
+      "render_reason": "Ưu tiên khẩu hình người nói; phản ứng người nghe không cần lip-sync.",
+      "continuity": {
+        "previous": "EP07-SC06",
+        "next": "EP07-SC08",
+        "entry": "Thiết lập bối cảnh/thời điểm theo hành động đã duyệt.",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP07-SC08",
+        "note": "28 từ/9s dự kiến; cần đo WAV, không tăng tốc tùy tiện."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 3.11,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP07-SC08",
+      "episode": "EP07",
+      "start": 70,
+      "end": 80,
+      "segment": 3,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Cô nghe Minh Phong đáp qua điện thoại ngoài khung hình, nước mắt lưng tròng; giọng anh không xuất hiện trực diện.",
+      "emotion": "tổn thương",
+      "lighting": "Đèn vàng dịu, giữ bố cục phòng riêng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "An Nhiên, anh chưa từng xem em là người thay thế.",
+          "start": 70,
+          "end": 79
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP07-SC07",
+        "next": "EP07-SC09",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP07-SC07",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP07-SC09",
+        "note": "CHAR-01 chỉ có giọng qua điện thoại; không xuất hiện trong phòng."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.22,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP07-SC09",
+      "episode": "EP07",
+      "start": 80,
+      "end": 90,
+      "segment": 3,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-01"
+      ],
+      "action": "Cô kết thúc cuộc gọi, đặt đơn ly hôn chưa hoàn tất cạnh hợp đồng, thu xếp hành lý.",
+      "emotion": "dứt khoát",
+      "lighting": "Đèn vàng dịu, giữ bố cục phòng riêng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Em muốn chấm dứt hợp đồng.",
+          "start": 80,
+          "end": 89
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP07-SC08",
+        "next": "EP07-SC10",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP07-SC08",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.67,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP07-SC10",
+      "episode": "EP07",
+      "start": 90,
+      "end": 100,
+      "segment": 4,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        }
+      ],
+      "props": [
+        "PROP-03"
+      ],
+      "action": "Minh Phong trở về biệt thự, bước nhanh về phía cửa, vẻ bất an.",
+      "emotion": "bất an",
+      "lighting": "Ánh sáng ngoại cảnh theo thời điểm, giữ kiến trúc MASTER",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP07-SC09",
+        "next": "EP07-SC11",
+        "entry": "Thiết lập bối cảnh/thời điểm theo hành động đã duyệt.",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 0,
+        "max_words_per_second": 0,
+        "requires_wav_check": false
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP07-SC11",
+      "episode": "EP07",
+      "start": 100,
+      "end": 110,
+      "segment": 4,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        }
+      ],
+      "props": [
+        "PROP-03"
+      ],
+      "action": "Anh vào phòng An Nhiên, thấy đồ đạc đã được thu dọn và căn phòng trống.",
+      "emotion": "hoảng hốt",
+      "lighting": "Đèn vàng dịu, giữ bố cục phòng riêng",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "An Nhiên?",
+          "start": 100,
+          "end": 109
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP07-SC10",
+        "next": "EP07-SC12",
+        "entry": "Thiết lập bối cảnh/thời điểm theo hành động đã duyệt.",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP07-SC12",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.22,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP07-SC12",
+      "episode": "EP07",
+      "start": 110,
+      "end": 120,
+      "segment": 4,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-04",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        }
+      ],
+      "props": [
+        "PROP-03"
+      ],
+      "action": "Anh nhìn đơn ly hôn chưa hoàn tất, bàn tay khựng lại trên mặt giấy.",
+      "emotion": "hụt hẫng",
+      "lighting": "Đèn vàng dịu, giữ bố cục phòng riêng",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP07-SC11",
+        "next": "EP07-SC13",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP07-SC11",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 0,
+        "max_words_per_second": 0,
+        "requires_wav_check": false
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP07-SC13",
+      "episode": "EP07",
+      "start": 120,
+      "end": 130,
+      "segment": 5,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "An Nhiên trở về nhà mẹ sau khi thay trang phục; cô đỡ mẹ ngồi, cố mỉm cười.",
+      "emotion": "gượng cười",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Mẹ cứ nghỉ ngơi. Con về chăm mẹ đây.",
+          "start": 120,
+          "end": 129
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP07-SC12",
+        "next": "EP07-SC14",
+        "entry": "Thiết lập bối cảnh/thời điểm theo hành động đã duyệt.",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP07-SC14",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP07-SC14",
+      "episode": "EP07",
+      "start": 130,
+      "end": 140,
+      "segment": 5,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Cô mở bản vẽ trên bàn gỗ, tập trung làm việc dù mắt còn đỏ.",
+      "emotion": "quyết tâm",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Con sẽ tiếp tục công việc thiết kế của mình.",
+          "start": 130,
+          "end": 139
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP07-SC13",
+        "next": "EP07-SC15",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP07-SC13",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP07-SC15",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.11,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP07-SC15",
+      "episode": "EP07",
+      "start": 140,
+      "end": 150,
+      "segment": 5,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Mẹ nhìn con gái làm việc, lo lắng; cô nắm tay mẹ, giọng kiên định.",
+      "emotion": "trấn an",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Mẹ đừng lo. Hai mẹ con mình sẽ ổn.",
+          "start": 140,
+          "end": 149
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP07-SC14",
+        "next": "EP07-SC16",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP07-SC14",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP07-SC16",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP07-SC16",
+      "episode": "EP07",
+      "start": 150,
+      "end": 160,
+      "segment": 6,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Bà Hạ Thu nhìn mặt dây chuyền hoa sen, nét mặt chuyển sang suy tư.",
+      "emotion": "suy tư",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP07-SC15",
+        "next": "EP07-SC17",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP07-SC15",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP07-SC17",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 0,
+        "max_words_per_second": 0,
+        "requires_wav_check": false
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP07-SC17",
+      "episode": "EP07",
+      "start": 160,
+      "end": 170,
+      "segment": 6,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Bà đặt tay lên tay con, hít sâu, quyết định nói ra sự thật.",
+      "emotion": "do dự",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-06",
+          "text": "Mẹ có chuyện đã giữ kín rất lâu.",
+          "start": 160,
+          "end": 169
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP07-SC16",
+        "next": "EP07-SC18",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP07-SC16",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP07-SC18",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.89,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP07-SC18",
+      "episode": "EP07",
+      "start": 170,
+      "end": 180,
+      "segment": 6,
+      "source": "episodes/EP07/screenplay.json",
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Bà nhìn thẳng con gái, giọng nghẹn; An Nhiên sững người khi nghe câu cuối.",
+      "emotion": "sững sờ",
+      "lighting": "Ánh sáng ấm, nâu gỗ/kem",
+      "dialogue": [
+        {
+          "speaker": "CHAR-06",
+          "text": "Nhiên à… con không phải con ruột của mẹ.",
+          "start": 170,
+          "end": 179
+        }
+      ],
+      "audio": "Nhạc căng nhẹ, ngắt ở cuối cảnh.",
+      "transition": "cut_black",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP07-SC17",
+        "next": "EP08-SC01",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP07-SC17",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP08-SC01",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    }
+  ]
+}
