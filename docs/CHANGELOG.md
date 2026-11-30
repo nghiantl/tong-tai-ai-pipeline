@@ -6,3 +6,6 @@
 
 ## Phase 3.A.1
 - PR #1: fixed 40 paths, improved validator, added CI. CI 204/204; user UAT 10/10.
+
+### Windows compatibility hotfix
+- Canonical LF checksums for text only; raw and normalized diagnostics; Ubuntu/Windows matrix and regression tests. Windows UAT pending.
