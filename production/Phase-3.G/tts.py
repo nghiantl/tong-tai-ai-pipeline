@@ -27,6 +27,23 @@ def cache_valid(out,meta,key):
         m=load(meta)
         return m.get("key")==key and m.get("sha256")==digest(out) and wav_info(out)["seconds"]>0
     except (OSError,ValueError,EOFError,wave.Error): return False
+def qualified_cache(out,meta,key):
+    if not cache_valid(out,meta,key): return None
+    try:
+        quality=inspect_wav(out)
+        return None if flags(quality) else quality
+    except (OSError,ValueError,EOFError,wave.Error): return None
+
+def synthesize_checked(tts,text,preset,speed,tmp,line_id):
+    for attempt in range(1,MAX_ATTEMPTS+1):
+        audio=tts.infer(text,voice=preset,speed=speed)
+        a,adjustment=prepare_float(audio)
+        write_pcm(tmp,a)
+        quality=inspect_wav(tmp)
+        issues=flags(quality)
+        if not issues: return quality,adjustment,attempt
+    raise ValueError(line_id+": AQ failed after "+str(MAX_ATTEMPTS)+" attempts: "+str(issues))
+
 def run(args):
     config=load(args.config)
     profiles=load(ROOT/"production/Phase-3.F/voice-bible.json")["profiles"]
@@ -76,19 +93,13 @@ def run(args):
         meta=out.with_suffix(".json")
         speed=delivery(b.get("speed",1.0),l["delivery_emotion"])
         key=hashlib.sha256(json.dumps([POLICY,l["line_id"],speed,l["text"],b,config["engine_revision"],config["model_manifest"],l["delivery_emotion"],l["slot_seconds"]],sort_keys=True,ensure_ascii=False).encode()).hexdigest()
-        if not args.force and cache_valid(out,meta,key) and not flags(inspect_wav(out)):
-            cached+=1;report.append({"line_id":l["line_id"],"status":"cached",**inspect_wav(out)});continue
+        cached_quality=None if args.force else qualified_cache(out,meta,key)
+        if cached_quality is not None:
+            cached+=1;report.append({"line_id":l["line_id"],"status":"cached",**cached_quality});continue
         started=time.perf_counter()
         fd,tmp=tempfile.mkstemp(suffix=".wav",dir=out.parent);os.close(fd)
         try:
-            for attempt in range(1,MAX_ATTEMPTS+1):
-                audio=tts.infer(l["text"],voice=b["preset"],speed=speed)
-                a,adjustment=prepare_float(audio)
-                write_pcm(tmp,a)
-                quality=inspect_wav(tmp)
-                issues=flags(quality)
-                if not issues: break
-            else: raise ValueError(l["line_id"]+": AQ failed after 3 attempts: "+str(issues))
+            quality,adjustment,attempt=synthesize_checked(tts,l["text"],b["preset"],speed,tmp,l["line_id"])
             info=wav_info(Path(tmp))
             os.replace(tmp,out)
             record={"key":key,"sha256":digest(out),"line_id":l["line_id"],"voice_id":l["voice_id"],"slot_seconds":l["slot_seconds"],"over_slot":info["seconds"]>l["slot_seconds"],"emotion_applied":False,"requested_emotion":l["delivery_emotion"],"speed":speed,"base_speed":b.get("speed",1.0),"emotion_method":"rate_proxy_only","quality_policy":POLICY,"quality":quality,"adjustment":adjustment,"attempts":attempt,"elapsed_seconds":time.perf_counter()-started,**info}
