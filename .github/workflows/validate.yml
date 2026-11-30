@@ -25,7 +25,7 @@ jobs:
       - name: Validate production document checksums
         run: python production/Phase-3.A/validate-documents.py
       - name: Test LF CRLF and content integrity
-        run: python -m unittest discover -s tests -p test_document_checksums.py
+        run: python -m unittest discover -s tests -p 'test_*.py'
       - name: Protect Phase 2 assets on pull requests
         if: github.event_name == 'pull_request'
         env:
