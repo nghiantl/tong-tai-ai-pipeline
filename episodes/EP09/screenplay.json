@@ -1,0 +1,550 @@
+{
+  "episode": "EP09",
+  "title": "Cái Giá Của Tham Vọng",
+  "duration": 180,
+  "hook": {
+    "start": 0,
+    "end": 5
+  },
+  "source": "story/Phase-1/phase-1.txt",
+  "scenes": [
+    {
+      "id": "EP09-SC01",
+      "segment": 1,
+      "start": 0,
+      "end": 10,
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-05",
+        "PROP-06",
+        "PROP-07"
+      ],
+      "action": "An Nhiên đối chiếu giấy tờ cũ với thông tin luật sư xác nhận.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Con cần xác minh từng giấy tờ trước khi yêu cầu quyền thừa kế.",
+          "start": 0,
+          "end": 9
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP09-SC02",
+      "segment": 1,
+      "start": 10,
+      "end": 20,
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-01"
+        }
+      ],
+      "props": [
+        "PROP-06"
+      ],
+      "action": "Hạ Thu chỉ vào ảnh gia đình, xác nhận ký ức của mình; lời khai nhân chứng khác được thu thập ngoài khung hình.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-06",
+          "text": "Mẹ sẽ kể lại tất cả những gì mẹ biết.",
+          "start": 10,
+          "end": 19
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP09-SC03",
+      "segment": 1,
+      "start": 20,
+      "end": 30,
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Một thời gian sau, cô đọc kết quả giám định và hồ sơ xác minh đã nhận.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Mọi thứ đã rõ hơn. Con sẽ để luật sư tiếp tục làm việc.",
+          "start": 20,
+          "end": 29
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP09-SC04",
+      "segment": 2,
+      "start": 30,
+      "end": 40,
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-08",
+          "wardrobe": "DT-01"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Tống Đức Thành nhận tin cuộc điều tra; ông đặt điện thoại xuống.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-08",
+          "text": "Họ đang lật lại hồ sơ của nhà họ Hạ.",
+          "start": 30,
+          "end": 39
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP09-SC05",
+      "segment": 2,
+      "start": 40,
+      "end": 50,
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-08",
+          "wardrobe": "DT-01"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "props": [],
+      "action": "Ông gọi các đối tác ngoài khung hình, vẻ lạnh lùng.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-08",
+          "text": "Hãy cân nhắc lại việc hợp tác với Lục Thịnh.",
+          "start": 40,
+          "end": 49
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP09-SC06",
+      "segment": 2,
+      "start": 50,
+      "end": 60,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [
+        "PROP-03"
+      ],
+      "action": "Vũ Khánh báo cáo việc đối tác gây sức ép.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-07",
+          "text": "Một số đối tác đang yêu cầu xem xét lại hợp đồng.",
+          "start": 50,
+          "end": 59
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP09-SC07",
+      "segment": 3,
+      "start": 60,
+      "end": 70,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "props": [
+        "PROP-03"
+      ],
+      "action": "Nhã Kỳ bước tới bàn Minh Phong, đặt tập tài liệu xuống.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-03",
+          "text": "Anh vẫn còn cơ hội cứu hợp đồng này.",
+          "start": 60,
+          "end": 69
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP09-SC08",
+      "segment": 3,
+      "start": 70,
+      "end": 80,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "props": [],
+      "action": "Cô nhìn thẳng anh, đưa ra điều kiện.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-03",
+          "text": "Chỉ cần anh từ bỏ An Nhiên.",
+          "start": 70,
+          "end": 79
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP09-SC09",
+      "segment": 3,
+      "start": 80,
+      "end": 90,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "props": [],
+      "action": "Minh Phong không chạm vào tài liệu; Nhã Kỳ mất kiên nhẫn.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-03",
+          "text": "Anh định đánh đổi cả một hợp đồng nghìn tỷ vì cô ta sao?",
+          "start": 80,
+          "end": 89
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP09-SC10",
+      "segment": 4,
+      "start": 90,
+      "end": 100,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "props": [
+        "PROP-03"
+      ],
+      "action": "Minh Phong đứng dậy, điềm tĩnh trả lời.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Tập đoàn mất một hợp đồng vẫn có thể kiếm lại. Nhưng người tôi yêu thì không thể thay thế.",
+          "start": 90,
+          "end": 99
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP09-SC11",
+      "segment": 4,
+      "start": 100,
+      "end": 110,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "props": [],
+      "action": "Anh đẩy tài liệu trở lại phía Nhã Kỳ.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Tôi không chấp nhận điều kiện đó.",
+          "start": 100,
+          "end": 109
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP09-SC12",
+      "segment": 4,
+      "start": 110,
+      "end": 120,
+      "location": "LOC-01",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [],
+      "action": "Sau khi Nhã Kỳ rời đi, Minh Phong giao việc xử lý thiệt hại.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Chuẩn bị phương án kinh doanh khác. Không thỏa hiệp nữa.",
+          "start": 110,
+          "end": 119
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP09-SC13",
+      "segment": 5,
+      "start": 120,
+      "end": 130,
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Vũ Khánh đối chiếu tài liệu gốc nhận từ luật sư; chỉ thấy tay và hồ sơ của người hỗ trợ ngoài khung hình.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-07",
+          "text": "Đây là bản gốc mà chúng ta cần.",
+          "start": 120,
+          "end": 129
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP09-SC14",
+      "segment": 5,
+      "start": 130,
+      "end": 140,
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Anh kiểm tra các điểm khác biệt giữa tài liệu gốc và hồ sơ giả.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-07",
+          "text": "Những sai lệch này chứng minh hồ sơ thừa kế đã bị giả mạo.",
+          "start": 130,
+          "end": 139
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP09-SC15",
+      "segment": 5,
+      "start": 140,
+      "end": 150,
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Vũ Khánh chuyển toàn bộ tài liệu cho Minh Phong.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-07",
+          "text": "Luật sư đã chuẩn bị hồ sơ để chuyển cho cô Hạ.",
+          "start": 140,
+          "end": 149
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP09-SC16",
+      "segment": 6,
+      "start": 150,
+      "end": 160,
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Minh Phong đến nhà An Nhiên, trao tập hồ sơ, giữ khoảng cách.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Đây là toàn bộ bằng chứng. Em có quyền tự quyết định.",
+          "start": 150,
+          "end": 159
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP09-SC17",
+      "segment": 6,
+      "start": 160,
+      "end": 170,
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Anh cúi đầu, An Nhiên nhìn anh trong im lặng.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Anh xin lỗi vì đã không tạo được sự tin tưởng giữa hai chúng ta.",
+          "start": 160,
+          "end": 169
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP09-SC18",
+      "segment": 6,
+      "start": 170,
+      "end": 180,
+      "location": "LOC-06",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Minh Phong nhìn cô chân thành, không tiến lại gần.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Anh không đến để đưa em về. Anh đến để xin em một cơ hội.",
+          "start": 170,
+          "end": 179
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut_black"
+    }
+  ]
+}

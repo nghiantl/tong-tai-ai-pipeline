@@ -1,0 +1,564 @@
+{
+  "episode": "EP11",
+  "title": "Hợp Đồng Trọn Đời",
+  "duration": 180,
+  "hook": {
+    "start": 0,
+    "end": 5
+  },
+  "source": "story/Phase-1/phase-1.txt",
+  "scenes": [
+    {
+      "id": "EP11-SC01",
+      "segment": 1,
+      "start": 0,
+      "end": 10,
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-08"
+      ],
+      "action": "Nối trực tiếp cảnh cầu hôn EP10, Minh Phong vẫn quỳ và chờ câu trả lời.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Em đồng ý.",
+          "start": 0,
+          "end": 9
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP11-SC02",
+      "segment": 1,
+      "start": 10,
+      "end": 20,
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-08"
+      ],
+      "action": "Anh đeo nhẫn cầu hôn cho cô rồi đứng lên, nở nụ cười.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Cảm ơn em đã cho anh một cơ hội.",
+          "start": 10,
+          "end": 19
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP11-SC03",
+      "segment": 1,
+      "start": 20,
+      "end": 30,
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-08"
+      ],
+      "action": "Hai người ôm nhau trong sảnh tiệc, ánh đèn ấm áp.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP11-SC04",
+      "segment": 2,
+      "start": 30,
+      "end": 40,
+      "location": "LOC-12",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Một thời gian sau, An Nhiên đọc hồ sơ xác nhận quyền thừa kế đã được giải quyết theo pháp luật.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Cuối cùng, mọi chuyện đã được giải quyết đúng pháp luật.",
+          "start": 30,
+          "end": 39
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP11-SC05",
+      "segment": 2,
+      "start": 40,
+      "end": 50,
+      "location": "LOC-12",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Cô đặt mẫu vật liệu và bản vẽ lên bàn studio mới của mình.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Đây sẽ là nơi em thực hiện những ước mơ của mình.",
+          "start": 40,
+          "end": 49
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP11-SC06",
+      "segment": 2,
+      "start": 50,
+      "end": 60,
+      "location": "LOC-12",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        }
+      ],
+      "props": [
+        "PROP-03"
+      ],
+      "action": "Minh Phong tới thăm studio, đứng bên bản thiết kế của cô.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Anh tự hào về em.",
+          "start": 50,
+          "end": 59
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP11-SC07",
+      "segment": 3,
+      "start": 60,
+      "end": 70,
+      "location": "LOC-11",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-05"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-03"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-03"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-02"
+        }
+      ],
+      "props": [
+        "PROP-09"
+      ],
+      "action": "Toàn cảnh lễ đường vườn hoa; Minh Phong đợi cô dâu, ông nội và bạn bè có mặt.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP11-SC08",
+      "segment": 3,
+      "start": 70,
+      "end": 80,
+      "location": "LOC-11",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-05"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-04"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "An Nhiên trong váy cưới đứng cạnh mẹ, xúc động chuẩn bị bước vào lễ đường.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Mẹ, hôm nay con thật sự rất hạnh phúc.",
+          "start": 70,
+          "end": 79
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP11-SC09",
+      "segment": 3,
+      "start": 80,
+      "end": 90,
+      "location": "LOC-11",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-05"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-03"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-03"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-02"
+        }
+      ],
+      "props": [],
+      "action": "Minh Phong quay về lối đi, khách mời vỗ tay nhẹ; chưa trao nhẫn.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP11-SC10",
+      "segment": 4,
+      "start": 90,
+      "end": 100,
+      "location": "LOC-11",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-05"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-04"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Hạ Thu dắt con gái đi qua cổng hoa trắng, trao tay cô cho chú rể ngoài mép khung.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-06",
+          "text": "Mẹ chúc con luôn được yêu thương.",
+          "start": 90,
+          "end": 99
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP11-SC11",
+      "segment": 4,
+      "start": 100,
+      "end": 110,
+      "location": "LOC-11",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-05"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-05"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-03"
+        }
+      ],
+      "props": [
+        "PROP-09"
+      ],
+      "action": "Minh Phong và An Nhiên trao nhẫn cưới; ông nội xúc động nhìn hai người.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-05",
+          "text": "Ông chúc hai cháu trọn đời hạnh phúc.",
+          "start": 100,
+          "end": 109
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP11-SC12",
+      "segment": 4,
+      "start": 110,
+      "end": 120,
+      "location": "LOC-11",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-05"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-05"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-04"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-03"
+        }
+      ],
+      "props": [
+        "PROP-09"
+      ],
+      "action": "Hai vợ chồng nắm tay nhau, cúi đầu cảm ơn gia đình; tiếng vỗ tay ngoài khung.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP11-SC13",
+      "segment": 5,
+      "start": 120,
+      "end": 130,
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [],
+      "action": "Một năm sau, trong vườn biệt thự, An Nhiên kéo tay Minh Phong lại gần.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Anh này, em có một tin muốn nói với anh.",
+          "start": 120,
+          "end": 129
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP11-SC14",
+      "segment": 5,
+      "start": 130,
+      "end": 140,
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [],
+      "action": "Cô đặt tay anh lên bụng, mỉm cười.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Chúng ta sắp có con rồi.",
+          "start": 130,
+          "end": 139
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP11-SC15",
+      "segment": 5,
+      "start": 140,
+      "end": 150,
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [],
+      "action": "Minh Phong sững người, vui mừng không nói nên lời rồi ôm cô dịu dàng.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP11-SC16",
+      "segment": 6,
+      "start": 150,
+      "end": 160,
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-10"
+      ],
+      "action": "Dưới ánh hoàng hôn, hai người nắm tay trong vườn; An Nhiên đưa bản hợp đồng mới.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Tổng tài Lục, em có một bản hợp đồng mới muốn anh ký.",
+          "start": 150,
+          "end": 155
+        },
+        {
+          "speaker": "CHAR-01",
+          "text": "Thời hạn bao lâu?",
+          "start": 155,
+          "end": 157
+        },
+        {
+          "speaker": "CHAR-02",
+          "text": "Cả đời. Không được đơn phương chấm dứt.",
+          "start": 157,
+          "end": 160
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP11-SC17",
+      "segment": 6,
+      "start": 160,
+      "end": 170,
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-10"
+      ],
+      "action": "Minh Phong mở hợp đồng, cả hai mỉm cười, đối đáp tự nhiên; anh ký và nhìn cô trìu mến.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Anh ký. Nhưng anh muốn thêm một điều khoản.",
+          "start": 160,
+          "end": 164
+        },
+        {
+          "speaker": "CHAR-02",
+          "text": "Điều khoản gì?",
+          "start": 164,
+          "end": 166
+        },
+        {
+          "speaker": "CHAR-01",
+          "text": "Mỗi ngày đều phải yêu em nhiều hơn ngày hôm qua.",
+          "start": 166,
+          "end": 170
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP11-SC18",
+      "segment": 6,
+      "start": 170,
+      "end": 180,
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-10"
+      ],
+      "action": "Hai người trao lời hứa, ôm nhau dưới hoàng hôn; 170–175s giữ hình đôi vợ chồng. 175–180s chuyển thẻ tri ân: CÔ VỢ HỢP ĐỒNG CỦA TỔNG TÀI — HẾT. Hợp đồng có thể hết hạn, nhưng tình yêu chân thành thì không. Cảm ơn bạn đã đồng hành cùng Minh Phong và An Nhiên suốt 11 tập phim. ❤️",
+      "dialogue": [],
+      "audio": "Nhạc kết ấm áp; 175–180s thẻ tri ân, nhạc hạ dần, không thoại.",
+      "transition": "cut_black"
+    }
+  ]
+}

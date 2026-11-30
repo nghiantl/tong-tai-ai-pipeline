@@ -27,3 +27,6 @@ EP02–EP04 drafted (54 scenes, 540 seconds). REM-01–03 addressed. CI and user
 
 ## Phase 3.B.3
 EP05–EP07 drafted, 54 scenes / 540 seconds. Source beat review and UAT pending. Preserve EP01–EP04 and PR #6 production notes.
+
+## Phase 3.B.4 — 2026-11-30
+PR #7 merged at 75ab5e0; owner confirmed Phase 3.B.3 UAT. EP08–EP11 drafted: 72 scenes / 720 seconds. All eleven episodes now have screenplay MD/JSON (198 scenes / 1980 seconds); final CI and UAT pending. Protect EP01–EP07, Production Lock and all 204 assets. Phase 3.C not started.

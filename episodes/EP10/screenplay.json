@@ -1,0 +1,540 @@
+{
+  "episode": "EP10",
+  "title": "Xé Bỏ Bản Hợp Đồng",
+  "duration": 180,
+  "hook": {
+    "start": 0,
+    "end": 5
+  },
+  "source": "story/Phase-1/phase-1.txt",
+  "scenes": [
+    {
+      "id": "EP10-SC01",
+      "segment": 1,
+      "start": 0,
+      "end": 10,
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Sau cuộc gặp cuối EP09, An Nhiên cùng Minh Phong xem bằng chứng tại phòng họp.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-07",
+          "text": "Đây là hồ sơ nguồn gốc những bức ảnh đã được xác minh.",
+          "start": 0,
+          "end": 9
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP10-SC02",
+      "segment": 1,
+      "start": 10,
+      "end": 20,
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Vũ Khánh giải thích kết quả điều tra, không dựng lại cảnh mua chuộc.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-07",
+          "text": "Cô Nhã Kỳ đã sắp đặt những bức ảnh để gây hiểu lầm.",
+          "start": 10,
+          "end": 19
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP10-SC03",
+      "segment": 1,
+      "start": 20,
+      "end": 30,
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "An Nhiên khép tài liệu, nhìn Minh Phong dịu lại.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Bây giờ em đã hiểu chuyện gì thực sự xảy ra.",
+          "start": 20,
+          "end": 29
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP10-SC04",
+      "segment": 2,
+      "start": 30,
+      "end": 40,
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Vũ Khánh sắp xếp hồ sơ để chuyển cơ quan chức năng qua luật sư.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-07",
+          "text": "Toàn bộ bằng chứng sẽ được chuyển theo đúng thủ tục.",
+          "start": 30,
+          "end": 39
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP10-SC05",
+      "segment": 2,
+      "start": 40,
+      "end": 50,
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-08",
+          "wardrobe": "DT-02"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Tống Đức Thành nhận thông báo về cuộc điều tra; không mô tả bắt giữ hay kết án.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-08",
+          "text": "Họ đã có những tài liệu gốc đó rồi sao?",
+          "start": 40,
+          "end": 49
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP10-SC06",
+      "segment": 2,
+      "start": 50,
+      "end": 60,
+      "location": "LOC-10",
+      "cast": [
+        {
+          "character": "CHAR-03",
+          "wardrobe": "NK-04"
+        }
+      ],
+      "props": [],
+      "action": "Nhã Kỳ đọc thông báo yêu cầu giải trình trên điện thoại; cô lặng người trước hậu quả.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP10-SC07",
+      "segment": 3,
+      "start": 60,
+      "end": 70,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Gia Huy gặp An Nhiên tại phòng khách biệt thự sau khi cô đồng ý đến thăm.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-04",
+          "text": "Anh vẫn luôn mong em được hạnh phúc.",
+          "start": 60,
+          "end": 69
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP10-SC08",
+      "segment": 3,
+      "start": 70,
+      "end": 80,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-02"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Gia Huy thổ lộ lần cuối, không chạm vào cô.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-04",
+          "text": "Anh yêu em, nhưng anh tôn trọng lựa chọn của em.",
+          "start": 70,
+          "end": 79
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP10-SC09",
+      "segment": 3,
+      "start": 80,
+      "end": 90,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-02"
+        }
+      ],
+      "props": [],
+      "action": "An Nhiên mỉm cười biết ơn; Gia Huy gật đầu.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Cảm ơn anh. Trái tim em đã có câu trả lời.",
+          "start": 80,
+          "end": 89
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP10-SC10",
+      "segment": 4,
+      "start": 90,
+      "end": 100,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [],
+      "action": "Ông nội mời An Nhiên ngồi, vẻ ân hận.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-05",
+          "text": "Ông xin lỗi vì đã trách cháu mà chưa hiểu hết sự thật.",
+          "start": 90,
+          "end": 99
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP10-SC11",
+      "segment": 4,
+      "start": 100,
+      "end": 110,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [],
+      "action": "An Nhiên nhẹ nhàng đặt tay lên tay ông.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Cháu chưa từng oán trách ông.",
+          "start": 100,
+          "end": 109
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP10-SC12",
+      "segment": 4,
+      "start": 110,
+      "end": 120,
+      "location": "LOC-03",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-02"
+        }
+      ],
+      "props": [],
+      "action": "Ông nội mỉm cười, xúc động.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-05",
+          "text": "Ông chỉ mong hai đứa thật lòng yêu thương nhau.",
+          "start": 110,
+          "end": 119
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP10-SC13",
+      "segment": 5,
+      "start": 120,
+      "end": 130,
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-02",
+        "PROP-03"
+      ],
+      "action": "Minh Phong đưa An Nhiên trở lại sảnh gala từng khiêu vũ; không có khách khác trong khung.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Em vẫn nhớ lần đầu chúng ta khiêu vũ ở đây.",
+          "start": 120,
+          "end": 129
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP10-SC14",
+      "segment": 5,
+      "start": 130,
+      "end": 140,
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-01"
+      ],
+      "action": "Anh lấy bản hợp đồng cũ ra, nhìn cô.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Ngày trước, anh dùng một bản hợp đồng để đưa em vào cuộc đời mình.",
+          "start": 130,
+          "end": 139
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP10-SC15",
+      "segment": 5,
+      "start": 140,
+      "end": 150,
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-01"
+      ],
+      "action": "Anh xé bản hợp đồng, cô lặng nhìn.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Hôm nay, anh muốn xé bỏ nó. Không còn tiền bạc, không còn thời hạn, không còn điều kiện.",
+          "start": 140,
+          "end": 149
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP10-SC16",
+      "segment": 6,
+      "start": 150,
+      "end": 160,
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-08"
+      ],
+      "action": "Minh Phong quỳ xuống, mở hộp nhẫn cầu hôn.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP10-SC17",
+      "segment": 6,
+      "start": 160,
+      "end": 170,
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-08"
+      ],
+      "action": "Anh ngước nhìn An Nhiên, nói rõ từng lời.",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Hạ An Nhiên, em có đồng ý làm vợ anh một lần nữa không?",
+          "start": 160,
+          "end": 169
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut"
+    },
+    {
+      "id": "EP10-SC18",
+      "segment": 6,
+      "start": 170,
+      "end": 180,
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-08"
+      ],
+      "action": "An Nhiên nhìn chiếc nhẫn, mỉm cười trong nước mắt; giữ câu trả lời đến EP11.",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut_black"
+    }
+  ]
+}
