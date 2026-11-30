@@ -34,3 +34,6 @@ PR #9 merged at 0b60aa6d; owner UAT 100/100. Shot list generator and validator f
 
 ## Phase 3.E — 2026-11-30
 PR #10 merged at 46bcd8f; owner UAT 50/50, CI #28 PASS. Prompt pack generator and validator for 460 approved shots, registered identity/wardrobe/expression/location references, provider-neutral motion instructions, overlays and continuity. CI artifacts generated per episode. No new media or Phase 3.F. CI/UAT pending; prop reference gaps and manual visual review remain.
+
+## Phase 3.F — 2026-11-30
+PR #11 merged at 0f77b00; UAT 3.E 100/100 and 3.E.1 20/20, CI #33 PASS. Eight design-only voice profiles and reproducible registry for 169 dialogue lines, 1322 allocated seconds, 70 lip-sync lines expected. No engine binding, reference audio or synthesis. CI and UAT pending. Phase 3.G requires separate approval.
