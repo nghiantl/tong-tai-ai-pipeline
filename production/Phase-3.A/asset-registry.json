@@ -422,7 +422,7 @@
   {
     "id": "CHAR-03:MASTER.png",
     "owner": "CHAR-03",
-    "path": "characters/CHAR-03-tong-nha-ky/MASTER.png",
+    "path": "characters/CHAR-03-nha-ky/MASTER.png",
     "archive": "Tong-Nha-Ky-Reference-Pack-v2.zip",
     "member": "CHAR-03-tong-nha-ky/MASTER.png",
     "sha256": "3225d04bf34725e9774bf79184013fcc71c955eee3be988d072f43eabc3dce73",
@@ -436,7 +436,7 @@
   {
     "id": "CHAR-03:angles/ANG-01-45.png",
     "owner": "CHAR-03",
-    "path": "characters/CHAR-03-tong-nha-ky/angles/ANG-01-45.png",
+    "path": "characters/CHAR-03-nha-ky/angles/ANG-01-45.png",
     "archive": "Tong-Nha-Ky-Reference-Pack-v2.zip",
     "member": "CHAR-03-tong-nha-ky/angles/ANG-01-45.png",
     "sha256": "2bf04b86a9dab28be491ade25c322c68a8bc334c0fb597c7e026d6e525035367",
@@ -450,7 +450,7 @@
   {
     "id": "CHAR-03:angles/ANG-02-90.png",
     "owner": "CHAR-03",
-    "path": "characters/CHAR-03-tong-nha-ky/angles/ANG-02-90.png",
+    "path": "characters/CHAR-03-nha-ky/angles/ANG-02-90.png",
     "archive": "Tong-Nha-Ky-Reference-Pack-v2.zip",
     "member": "CHAR-03-tong-nha-ky/angles/ANG-02-90.png",
     "sha256": "abe0a7dfebce26b8150f33c77c719fe5d7a4f1bf56020cdf489056d8a8ed6303",
@@ -464,7 +464,7 @@
   {
     "id": "CHAR-03:angles/ANG-03-Full-body.png",
     "owner": "CHAR-03",
-    "path": "characters/CHAR-03-tong-nha-ky/angles/ANG-03-Full-body.png",
+    "path": "characters/CHAR-03-nha-ky/angles/ANG-03-Full-body.png",
     "archive": "Tong-Nha-Ky-Reference-Pack-v2.zip",
     "member": "CHAR-03-tong-nha-ky/angles/ANG-03-Full-body.png",
     "sha256": "06e5281a130b31f1864dbecd4eb0819a8fef9aa72981d9a2a00356e83422d130",
@@ -478,7 +478,7 @@
   {
     "id": "CHAR-03:expressions/EXP-01-Kieu-ngao.png",
     "owner": "CHAR-03",
-    "path": "characters/CHAR-03-tong-nha-ky/expressions/EXP-01-Kieu-ngao.png",
+    "path": "characters/CHAR-03-nha-ky/expressions/EXP-01-Kieu-ngao.png",
     "archive": "Tong-Nha-Ky-Reference-Pack-v2.zip",
     "member": "CHAR-03-tong-nha-ky/expressions/EXP-01-Kieu-ngao.png",
     "sha256": "6f8f927ecc70ff44c2a813933e64e662abafbf41766b48be34ddf93008bab121",
@@ -492,7 +492,7 @@
   {
     "id": "CHAR-03:expressions/EXP-02-Do-ky.png",
     "owner": "CHAR-03",
-    "path": "characters/CHAR-03-tong-nha-ky/expressions/EXP-02-Do-ky.png",
+    "path": "characters/CHAR-03-nha-ky/expressions/EXP-02-Do-ky.png",
     "archive": "Tong-Nha-Ky-Reference-Pack-v2.zip",
     "member": "CHAR-03-tong-nha-ky/expressions/EXP-02-Do-ky.png",
     "sha256": "b9b783392877718e0b00d33c13d56c4eba7a23c3f398697d68ff8cd9170d1ba8",
@@ -506,7 +506,7 @@
   {
     "id": "CHAR-03:expressions/EXP-03-Mia-mai.png",
     "owner": "CHAR-03",
-    "path": "characters/CHAR-03-tong-nha-ky/expressions/EXP-03-Mia-mai.png",
+    "path": "characters/CHAR-03-nha-ky/expressions/EXP-03-Mia-mai.png",
     "archive": "Tong-Nha-Ky-Reference-Pack-v2.zip",
     "member": "CHAR-03-tong-nha-ky/expressions/EXP-03-Mia-mai.png",
     "sha256": "c494fb8b2dc9716065806ec46bcc2b0d762f12235260df47c22b70fb84d81b86",
@@ -520,7 +520,7 @@
   {
     "id": "CHAR-03:expressions/EXP-04-Tuc-gian.png",
     "owner": "CHAR-03",
-    "path": "characters/CHAR-03-tong-nha-ky/expressions/EXP-04-Tuc-gian.png",
+    "path": "characters/CHAR-03-nha-ky/expressions/EXP-04-Tuc-gian.png",
     "archive": "Tong-Nha-Ky-Reference-Pack-v2.zip",
     "member": "CHAR-03-tong-nha-ky/expressions/EXP-04-Tuc-gian.png",
     "sha256": "005ba7433c340e834ac8c65b7c08c7d22655f959b0609a1ebe9ca7eafc99adfc",
@@ -534,7 +534,7 @@
   {
     "id": "CHAR-03:expressions/EXP-05-Hoang-hot.png",
     "owner": "CHAR-03",
-    "path": "characters/CHAR-03-tong-nha-ky/expressions/EXP-05-Hoang-hot.png",
+    "path": "characters/CHAR-03-nha-ky/expressions/EXP-05-Hoang-hot.png",
     "archive": "Tong-Nha-Ky-Reference-Pack-v2.zip",
     "member": "CHAR-03-tong-nha-ky/expressions/EXP-05-Hoang-hot.png",
     "sha256": "0f9b36ffa4d69d1ea34a944defe7e8fe044788de0a937176ce4a4179017eff09",
@@ -548,7 +548,7 @@
   {
     "id": "CHAR-03:expressions/EXP-06-Lanh-lung.png",
     "owner": "CHAR-03",
-    "path": "characters/CHAR-03-tong-nha-ky/expressions/EXP-06-Lanh-lung.png",
+    "path": "characters/CHAR-03-nha-ky/expressions/EXP-06-Lanh-lung.png",
     "archive": "Tong-Nha-Ky-Reference-Pack-v2.zip",
     "member": "CHAR-03-tong-nha-ky/expressions/EXP-06-Lanh-lung.png",
     "sha256": "43ce6ca0220c60cc8c68416801d5ecfe33079d55d96e1b3ac6015c8c02022d5e",
@@ -562,7 +562,7 @@
   {
     "id": "CHAR-03:wardrobe/NK-01-Vay-do.png",
     "owner": "CHAR-03",
-    "path": "characters/CHAR-03-tong-nha-ky/wardrobe/NK-01-Vay-do.png",
+    "path": "characters/CHAR-03-nha-ky/wardrobe/NK-01-Vay-do.png",
     "archive": "Tong-Nha-Ky-Reference-Pack-v2.zip",
     "member": "CHAR-03-tong-nha-ky/wardrobe/NK-01-Vay-do.png",
     "sha256": "1c377db44b3b5e68667153389f152de13c0b7593694636bbe857503d9f6121bf",
@@ -576,7 +576,7 @@
   {
     "id": "CHAR-03:wardrobe/NK-02-Vest-trang.png",
     "owner": "CHAR-03",
-    "path": "characters/CHAR-03-tong-nha-ky/wardrobe/NK-02-Vest-trang.png",
+    "path": "characters/CHAR-03-nha-ky/wardrobe/NK-02-Vest-trang.png",
     "archive": "Tong-Nha-Ky-Reference-Pack-v2.zip",
     "member": "CHAR-03-tong-nha-ky/wardrobe/NK-02-Vest-trang.png",
     "sha256": "32898e65dc9d9c6a26d3dc67c8e508d6e5d6025e63546ea97f9730c67e2a9c7c",
@@ -590,7 +590,7 @@
   {
     "id": "CHAR-03:wardrobe/NK-03-Vay-den.png",
     "owner": "CHAR-03",
-    "path": "characters/CHAR-03-tong-nha-ky/wardrobe/NK-03-Vay-den.png",
+    "path": "characters/CHAR-03-nha-ky/wardrobe/NK-03-Vay-den.png",
     "archive": "Tong-Nha-Ky-Reference-Pack-v2.zip",
     "member": "CHAR-03-tong-nha-ky/wardrobe/NK-03-Vay-den.png",
     "sha256": "ecd499a7fa880c7cec89348e756cd7359e0f861ad39b920a7b69e44ca992176d",
@@ -604,7 +604,7 @@
   {
     "id": "CHAR-03:wardrobe/NK-04-Vest-den.png",
     "owner": "CHAR-03",
-    "path": "characters/CHAR-03-tong-nha-ky/wardrobe/NK-04-Vest-den.png",
+    "path": "characters/CHAR-03-nha-ky/wardrobe/NK-04-Vest-den.png",
     "archive": "Tong-Nha-Ky-Reference-Pack-v2.zip",
     "member": "CHAR-03-tong-nha-ky/wardrobe/NK-04-Vest-den.png",
     "sha256": "8d162c6926dbb7f286391ca116e6a45668645b3649f81f26604c52a70115ac6d",
@@ -800,7 +800,7 @@
   {
     "id": "CHAR-05:MASTER.png",
     "owner": "CHAR-05",
-    "path": "characters/CHAR-05-luc-chinh-nam/MASTER.png",
+    "path": "characters/CHAR-05-chinh-nam/MASTER.png",
     "archive": "Luc-Chinh-Nam-Reference-Pack.zip",
     "member": "CHAR-05-luc-chinh-nam/MASTER.png",
     "sha256": "31477e797fe56ddaf7193fffbe4da7fcdab30e0f82ac987f236a6e1f99356ce6",
@@ -814,7 +814,7 @@
   {
     "id": "CHAR-05:angles/ANG-01-45.png",
     "owner": "CHAR-05",
-    "path": "characters/CHAR-05-luc-chinh-nam/angles/ANG-01-45.png",
+    "path": "characters/CHAR-05-chinh-nam/angles/ANG-01-45.png",
     "archive": "Luc-Chinh-Nam-Reference-Pack.zip",
     "member": "CHAR-05-luc-chinh-nam/angles/ANG-01-45.png",
     "sha256": "c642c165a9e8a7698800b9f2a47a48645915dda2c873729d37040a5c9dbdd089",
@@ -828,7 +828,7 @@
   {
     "id": "CHAR-05:angles/ANG-02-90.png",
     "owner": "CHAR-05",
-    "path": "characters/CHAR-05-luc-chinh-nam/angles/ANG-02-90.png",
+    "path": "characters/CHAR-05-chinh-nam/angles/ANG-02-90.png",
     "archive": "Luc-Chinh-Nam-Reference-Pack.zip",
     "member": "CHAR-05-luc-chinh-nam/angles/ANG-02-90.png",
     "sha256": "5bc21d2e7b942af98e5bb2f67a423e2b33d70293e657c5a50df1be8276c001fa",
@@ -842,7 +842,7 @@
   {
     "id": "CHAR-05:angles/ANG-03-Full-body.png",
     "owner": "CHAR-05",
-    "path": "characters/CHAR-05-luc-chinh-nam/angles/ANG-03-Full-body.png",
+    "path": "characters/CHAR-05-chinh-nam/angles/ANG-03-Full-body.png",
     "archive": "Luc-Chinh-Nam-Reference-Pack.zip",
     "member": "CHAR-05-luc-chinh-nam/angles/ANG-03-Full-body.png",
     "sha256": "6dc1d0ef5c2c0e10585e1fcd43ec6d93f5fc9831b7db4417358c32d4de6f7c35",
@@ -856,7 +856,7 @@
   {
     "id": "CHAR-05:expressions/EXP-01-Nghiem-khac.png",
     "owner": "CHAR-05",
-    "path": "characters/CHAR-05-luc-chinh-nam/expressions/EXP-01-Nghiem-khac.png",
+    "path": "characters/CHAR-05-chinh-nam/expressions/EXP-01-Nghiem-khac.png",
     "archive": "Luc-Chinh-Nam-Reference-Pack.zip",
     "member": "CHAR-05-luc-chinh-nam/expressions/EXP-01-Nghiem-khac.png",
     "sha256": "9e00a134191544a141699603ddb7e30f6c43fcc976637bceeeac0d89c9c1b2f7",
@@ -870,7 +870,7 @@
   {
     "id": "CHAR-05:expressions/EXP-02-That-vong.png",
     "owner": "CHAR-05",
-    "path": "characters/CHAR-05-luc-chinh-nam/expressions/EXP-02-That-vong.png",
+    "path": "characters/CHAR-05-chinh-nam/expressions/EXP-02-That-vong.png",
     "archive": "Luc-Chinh-Nam-Reference-Pack.zip",
     "member": "CHAR-05-luc-chinh-nam/expressions/EXP-02-That-vong.png",
     "sha256": "3d323ebfe245dbc7a19c0c8b14e2d85b863ba7cea9bff9780b627c29b87042e5",
@@ -884,7 +884,7 @@
   {
     "id": "CHAR-05:expressions/EXP-03-Suy-tu.png",
     "owner": "CHAR-05",
-    "path": "characters/CHAR-05-luc-chinh-nam/expressions/EXP-03-Suy-tu.png",
+    "path": "characters/CHAR-05-chinh-nam/expressions/EXP-03-Suy-tu.png",
     "archive": "Luc-Chinh-Nam-Reference-Pack.zip",
     "member": "CHAR-05-luc-chinh-nam/expressions/EXP-03-Suy-tu.png",
     "sha256": "60e0a10c831a6176f9ff8688494b61c3d2e15c028f025759c8b604389ecd3c8f",
@@ -898,7 +898,7 @@
   {
     "id": "CHAR-05:expressions/EXP-04-Xuc-dong.png",
     "owner": "CHAR-05",
-    "path": "characters/CHAR-05-luc-chinh-nam/expressions/EXP-04-Xuc-dong.png",
+    "path": "characters/CHAR-05-chinh-nam/expressions/EXP-04-Xuc-dong.png",
     "archive": "Luc-Chinh-Nam-Reference-Pack.zip",
     "member": "CHAR-05-luc-chinh-nam/expressions/EXP-04-Xuc-dong.png",
     "sha256": "8fe6ff1c84410362f7217b7bc119f2acbbee360ca44f5483105dabdbe9b50a2b",
@@ -912,7 +912,7 @@
   {
     "id": "CHAR-05:expressions/EXP-05-Nhan-hau.png",
     "owner": "CHAR-05",
-    "path": "characters/CHAR-05-luc-chinh-nam/expressions/EXP-05-Nhan-hau.png",
+    "path": "characters/CHAR-05-chinh-nam/expressions/EXP-05-Nhan-hau.png",
     "archive": "Luc-Chinh-Nam-Reference-Pack.zip",
     "member": "CHAR-05-luc-chinh-nam/expressions/EXP-05-Nhan-hau.png",
     "sha256": "b22a01c79ad908cec28dc5bab1d0131bda8ba4e7abd82dafc2e216471a01cfb7",
@@ -926,7 +926,7 @@
   {
     "id": "CHAR-05:expressions/EXP-06-Hanh-phuc.png",
     "owner": "CHAR-05",
-    "path": "characters/CHAR-05-luc-chinh-nam/expressions/EXP-06-Hanh-phuc.png",
+    "path": "characters/CHAR-05-chinh-nam/expressions/EXP-06-Hanh-phuc.png",
     "archive": "Luc-Chinh-Nam-Reference-Pack.zip",
     "member": "CHAR-05-luc-chinh-nam/expressions/EXP-06-Hanh-phuc.png",
     "sha256": "da59c0d7f6ee6dacb46d32ada9d7ce3e9d4627fc8b8432ff1b25d9cb4113af60",
@@ -940,7 +940,7 @@
   {
     "id": "CHAR-05:wardrobe/CN-01-Vest-navy.png",
     "owner": "CHAR-05",
-    "path": "characters/CHAR-05-luc-chinh-nam/wardrobe/CN-01-Vest-navy.png",
+    "path": "characters/CHAR-05-chinh-nam/wardrobe/CN-01-Vest-navy.png",
     "archive": "Luc-Chinh-Nam-Reference-Pack.zip",
     "member": "CHAR-05-luc-chinh-nam/wardrobe/CN-01-Vest-navy.png",
     "sha256": "ad9cec06b745409b5fc1032d31edd93f4082ab84b62db212f43563085bbfff5e",
@@ -954,7 +954,7 @@
   {
     "id": "CHAR-05:wardrobe/CN-02-Cardigan.png",
     "owner": "CHAR-05",
-    "path": "characters/CHAR-05-luc-chinh-nam/wardrobe/CN-02-Cardigan.png",
+    "path": "characters/CHAR-05-chinh-nam/wardrobe/CN-02-Cardigan.png",
     "archive": "Luc-Chinh-Nam-Reference-Pack.zip",
     "member": "CHAR-05-luc-chinh-nam/wardrobe/CN-02-Cardigan.png",
     "sha256": "b7339e9c8b68d043c7b289383b91f28c8fcef532b9c04a50cecb1e569a3139c2",
@@ -968,7 +968,7 @@
   {
     "id": "CHAR-05:wardrobe/CN-03-Vest-den.png",
     "owner": "CHAR-05",
-    "path": "characters/CHAR-05-luc-chinh-nam/wardrobe/CN-03-Vest-den.png",
+    "path": "characters/CHAR-05-chinh-nam/wardrobe/CN-03-Vest-den.png",
     "archive": "Luc-Chinh-Nam-Reference-Pack.zip",
     "member": "CHAR-05-luc-chinh-nam/wardrobe/CN-03-Vest-den.png",
     "sha256": "743f21724488389e27a832ed50b71a67bdfcaa7b53f78f98a589648c927d90f1",
@@ -1360,7 +1360,7 @@
   {
     "id": "CHAR-08:MASTER.png",
     "owner": "CHAR-08",
-    "path": "characters/CHAR-08-tong-duc-thanh/MASTER.png",
+    "path": "characters/CHAR-08-duc-thanh/MASTER.png",
     "archive": "Tong-Duc-Thanh-Reference-Pack.zip",
     "member": "CHAR-08-tong-duc-thanh/MASTER.png",
     "sha256": "97463fa27786610065ad902da46d313929ad1d81f19787c37d7dbcac6e63f4a3",
@@ -1374,7 +1374,7 @@
   {
     "id": "CHAR-08:angles/ANG-01-45.png",
     "owner": "CHAR-08",
-    "path": "characters/CHAR-08-tong-duc-thanh/angles/ANG-01-45.png",
+    "path": "characters/CHAR-08-duc-thanh/angles/ANG-01-45.png",
     "archive": "Tong-Duc-Thanh-Reference-Pack.zip",
     "member": "CHAR-08-tong-duc-thanh/angles/ANG-01-45.png",
     "sha256": "725e0440d07a152f6d7cd191f3e544221ad27e2e9c0e4b32ddeab7768aec7124",
@@ -1388,7 +1388,7 @@
   {
     "id": "CHAR-08:angles/ANG-02-90.png",
     "owner": "CHAR-08",
-    "path": "characters/CHAR-08-tong-duc-thanh/angles/ANG-02-90.png",
+    "path": "characters/CHAR-08-duc-thanh/angles/ANG-02-90.png",
     "archive": "Tong-Duc-Thanh-Reference-Pack.zip",
     "member": "CHAR-08-tong-duc-thanh/angles/ANG-02-90.png",
     "sha256": "9252be12ad6f83fe7185ce9f6062dfc166887a8d5ff2329b743825aed6a4fd95",
@@ -1402,7 +1402,7 @@
   {
     "id": "CHAR-08:angles/ANG-03-Full-body.png",
     "owner": "CHAR-08",
-    "path": "characters/CHAR-08-tong-duc-thanh/angles/ANG-03-Full-body.png",
+    "path": "characters/CHAR-08-duc-thanh/angles/ANG-03-Full-body.png",
     "archive": "Tong-Duc-Thanh-Reference-Pack.zip",
     "member": "CHAR-08-tong-duc-thanh/angles/ANG-03-Full-body.png",
     "sha256": "c1873e4137b3aa534dc679a9cc7a51f4d42ef80eefd4cab0bd430c2d43fd8945",
@@ -1416,7 +1416,7 @@
   {
     "id": "CHAR-08:expressions/EXP-01-Lanh-lung.png",
     "owner": "CHAR-08",
-    "path": "characters/CHAR-08-tong-duc-thanh/expressions/EXP-01-Lanh-lung.png",
+    "path": "characters/CHAR-08-duc-thanh/expressions/EXP-01-Lanh-lung.png",
     "archive": "Tong-Duc-Thanh-Reference-Pack.zip",
     "member": "CHAR-08-tong-duc-thanh/expressions/EXP-01-Lanh-lung.png",
     "sha256": "a23be808a2a00046206909f045a56a6e61149589594aacc2ee0839137a7e3335",
@@ -1430,7 +1430,7 @@
   {
     "id": "CHAR-08:expressions/EXP-02-Tuc-gian.png",
     "owner": "CHAR-08",
-    "path": "characters/CHAR-08-tong-duc-thanh/expressions/EXP-02-Tuc-gian.png",
+    "path": "characters/CHAR-08-duc-thanh/expressions/EXP-02-Tuc-gian.png",
     "archive": "Tong-Duc-Thanh-Reference-Pack.zip",
     "member": "CHAR-08-tong-duc-thanh/expressions/EXP-02-Tuc-gian.png",
     "sha256": "2bd058d4db6bc3aecf210e6132bcf6b6548f9d4f102306f3ce89d547067b272f",
@@ -1444,7 +1444,7 @@
   {
     "id": "CHAR-08:expressions/EXP-03-Muu-mo.png",
     "owner": "CHAR-08",
-    "path": "characters/CHAR-08-tong-duc-thanh/expressions/EXP-03-Muu-mo.png",
+    "path": "characters/CHAR-08-duc-thanh/expressions/EXP-03-Muu-mo.png",
     "archive": "Tong-Duc-Thanh-Reference-Pack.zip",
     "member": "CHAR-08-tong-duc-thanh/expressions/EXP-03-Muu-mo.png",
     "sha256": "17ef90895170c217ef4728a2c242bada757eda7d7ab3a8d5e3a124f379df4e55",
@@ -1458,7 +1458,7 @@
   {
     "id": "CHAR-08:expressions/EXP-04-Dac-y.png",
     "owner": "CHAR-08",
-    "path": "characters/CHAR-08-tong-duc-thanh/expressions/EXP-04-Dac-y.png",
+    "path": "characters/CHAR-08-duc-thanh/expressions/EXP-04-Dac-y.png",
     "archive": "Tong-Duc-Thanh-Reference-Pack.zip",
     "member": "CHAR-08-tong-duc-thanh/expressions/EXP-04-Dac-y.png",
     "sha256": "8945aa20dfd92dfa77307eaba45b29de4e52eabd67b5e6d994afc2487409c036",
@@ -1472,7 +1472,7 @@
   {
     "id": "CHAR-08:expressions/EXP-05-Hoang-hot.png",
     "owner": "CHAR-08",
-    "path": "characters/CHAR-08-tong-duc-thanh/expressions/EXP-05-Hoang-hot.png",
+    "path": "characters/CHAR-08-duc-thanh/expressions/EXP-05-Hoang-hot.png",
     "archive": "Tong-Duc-Thanh-Reference-Pack.zip",
     "member": "CHAR-08-tong-duc-thanh/expressions/EXP-05-Hoang-hot.png",
     "sha256": "d8c4677972be757fb67d125b91f859faa761a0d3274f8ce2fbb405ae8383566d",
@@ -1486,7 +1486,7 @@
   {
     "id": "CHAR-08:expressions/EXP-06-That-bai.png",
     "owner": "CHAR-08",
-    "path": "characters/CHAR-08-tong-duc-thanh/expressions/EXP-06-That-bai.png",
+    "path": "characters/CHAR-08-duc-thanh/expressions/EXP-06-That-bai.png",
     "archive": "Tong-Duc-Thanh-Reference-Pack.zip",
     "member": "CHAR-08-tong-duc-thanh/expressions/EXP-06-That-bai.png",
     "sha256": "a302f2ab85b414004249c4cc039efc505e1216a4d6a7721bde56019e990f4c83",
@@ -1500,7 +1500,7 @@
   {
     "id": "CHAR-08:wardrobe/DT-01-Vest-den-ca-vat-do.png",
     "owner": "CHAR-08",
-    "path": "characters/CHAR-08-tong-duc-thanh/wardrobe/DT-01-Vest-den-ca-vat-do.png",
+    "path": "characters/CHAR-08-duc-thanh/wardrobe/DT-01-Vest-den-ca-vat-do.png",
     "archive": "Tong-Duc-Thanh-Reference-Pack.zip",
     "member": "CHAR-08-tong-duc-thanh/wardrobe/DT-01-Vest-den-ca-vat-do.png",
     "sha256": "65b605fd6aa477c635dcab36efbd21834f9e174566f6ab1c06abd43f2d66cdd4",
@@ -1514,7 +1514,7 @@
   {
     "id": "CHAR-08:wardrobe/DT-02-Vest-xam-dam.png",
     "owner": "CHAR-08",
-    "path": "characters/CHAR-08-tong-duc-thanh/wardrobe/DT-02-Vest-xam-dam.png",
+    "path": "characters/CHAR-08-duc-thanh/wardrobe/DT-02-Vest-xam-dam.png",
     "archive": "Tong-Duc-Thanh-Reference-Pack.zip",
     "member": "CHAR-08-tong-duc-thanh/wardrobe/DT-02-Vest-xam-dam.png",
     "sha256": "5fd21ac0b078ee7148e20ff723a5755f0902a0706ce7dcf1a6db2fba6bfd90e7",
@@ -1528,7 +1528,7 @@
   {
     "id": "CHAR-08:wardrobe/DT-03-So-mi-den.png",
     "owner": "CHAR-08",
-    "path": "characters/CHAR-08-tong-duc-thanh/wardrobe/DT-03-So-mi-den.png",
+    "path": "characters/CHAR-08-duc-thanh/wardrobe/DT-03-So-mi-den.png",
     "archive": "Tong-Duc-Thanh-Reference-Pack.zip",
     "member": "CHAR-08-tong-duc-thanh/wardrobe/DT-03-So-mi-den.png",
     "sha256": "d33d0431ed05c36f15a968f86d07a43a4529f5c162dbf3318d3a81be3ac9b57c",
