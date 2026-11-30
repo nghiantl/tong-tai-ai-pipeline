@@ -10,6 +10,7 @@ def main():
     errors=[];counts=Counter();ids=set();duration=0
     def check(ok,msg):
         if not ok:errors.append(msg)
+    prev=None
     for ep in b.EPISODES:
         d=b.load(HERE/ep/"prompt-pack.json")
         source=b.load(b.ROOT/"production/Phase-3.D"/ep/"shot-list.json")
@@ -17,7 +18,6 @@ def main():
         check(d==expected,ep+": deterministic mismatch")
         flat=[(s,q) for s in source["scenes"] for q in s["shots"]]
         check(len(d["shots"])==len(flat),ep+": coverage")
-        prev=None
         for p,(s,q) in zip(d["shots"],flat):
             sid=q["id"]
             check(p["shot_id"]==sid and sid not in ids,sid+": unique ID")
@@ -35,10 +35,15 @@ def main():
                 check(c["wardrobe_code"]==wardrobe,sid+": wardrobe code")
                 check(c["identity"]["owner"]==c["character"] and c["identity"]["role"].lower()=="master",sid+": identity")
                 check(c["wardrobe"]["owner"]==c["character"] and wardrobe.lower() in c["wardrobe"]["path"].lower(),sid+": wardrobe reference")
+                for key,role in (("expression","expressions"),("angle","angles")):
+                    if c[key]:check(c[key]["owner"]==c["character"] and c[key]["role"]==role,sid+": "+key)
                 refs.extend(x for x in (c["identity"],c["wardrobe"],c["expression"],c["angle"]) if x)
             if p["location_reference"]:
                 check(p["location_reference"]["owner"]==s["location"],sid+": location")
                 refs.append(p["location_reference"])
+            if p["location_detail_reference"]:
+                check(p["location_detail_reference"]["owner"]==s["location"] and p["location_detail_reference"]["role"] in {"angles","variants"},sid+": location detail")
+                refs.append(p["location_detail_reference"])
             for r in refs:
                 check(r["id"] in registered and all(registered[r["id"]][k]==r[k] for k in r),sid+": registered reference")
                 check((b.ROOT/r["path"]).is_file(),sid+": file exists")
