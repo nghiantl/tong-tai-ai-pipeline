@@ -27,10 +27,12 @@ def plan(scene):
         technique="lip_sync" if lip else ("image_to_video" if kind=="action" and moving else "motion_2_5d")
         if kind=="title": technique="text_overlay"
         if kind=="dialogue" and not lip: technique="motion_2_5d"
-        shots.append({"id":f"{s['id']}-SH{len(shots)+1:02d}","start":start,"end":end,"duration":end-start,"kind":kind,"size":size,"angle":"eye_level" if kind not in ("insert","title") else ("object_level" if kind=="insert" else "straight_on"),"camera_movement":movement,"aspect_ratio":"9:16","resolution":[1080,1920],"visible_cast":visible,"focus":focus,"framing":"Center subject safely; preserve headroom and lower subtitle safe zone." if kind!="title" else "Centered text with safe margins.","axis":axis,"eyeline":"Maintain established opposing eyelines; do not cross axis." if len(cast)>1 else "Keep gaze consistent with action.","dialogue_indices":list(indices),"lip_sync":lip,"technique":technique,"description":description,"lighting":s["lighting"],"emotion":s["emotion"],"transition":"cut"})
+        shots.append({"id":f"{s['id']}-SH{len(shots)+1:02d}","start":start,"end":end,"duration":end-start,"kind":kind,"size":size,"angle":"eye_level" if kind not in ("insert","title") else ("object_level" if kind=="insert" else "straight_on"),"camera_movement":movement,"aspect_ratio":"9:16","resolution":[1080,1920],"visible_cast":visible,"focus":focus,"framing":"Center subject safely; preserve headroom and lower subtitle safe zone." if kind!="title" else "Centered text with safe margins.","axis":axis,"eyeline":"Maintain established opposing eyelines; do not cross axis." if len(cast)>1 else "Keep gaze consistent with action.","dialogue_indices":list(indices),"lip_sync":lip,"technique":technique,"mouth_visibility":"visible" if lip else ("hidden_or_not_speaking" if indices else "not_applicable"),"blocking":[{"character":v,"position":("center" if len(visible)==1 else ("left" if j==0 else "right" if j==1 else "background"))} for j,v in enumerate(visible)],"description":description,"lighting":s["lighting"],"emotion":s["emotion"],"transition":"cut"})
     def silent(start,end,tail=False):
         if end<=start:return
-        if tail and cast:
+        if tail and moving:
+            add(start,end,"action",cast,"action",description="Complete physical action and preserve final pose: "+s["action"])
+        elif tail and cast:
             listener=next((c for c in cast if not s["dialogue"] or c!=s["dialogue"][-1]["speaker"]),cast[0])
             add(start,end,"reaction",[listener],listener,description="Hold reaction and final state: "+s["action"])
         elif moving:
@@ -62,7 +64,8 @@ def plan(scene):
             cursor=line["end"]
         silent(cursor,s["end"],True)
     elif s["id"]=="EP08-SC18":
-        add(s["start"],s["end"],"insert",[],"registered_props",description=s["action"])
+        add(s["start"],s["start"]+6,"insert",[],"registered_props",description="Hiện nguyên văn: Cô Hạ, những tài sản này vốn thuộc về gia đình cô.")
+        add(s["start"]+6,s["end"],"reaction",cast,"reaction",description="An Nhiên sững sờ; giữ lời trích dẫn trên hình.")
     else:
         mid=s["start"]+5
         if moving:
