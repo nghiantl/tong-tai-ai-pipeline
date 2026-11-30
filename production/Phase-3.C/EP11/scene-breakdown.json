@@ -1,0 +1,1118 @@
+{
+  "episode": "EP11",
+  "title": "Hợp Đồng Trọn Đời",
+  "scenes": [
+    {
+      "id": "EP11-SC01",
+      "episode": "EP11",
+      "start": 0,
+      "end": 10,
+      "segment": 1,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-08"
+      ],
+      "action": "Nối trực tiếp cảnh cầu hôn EP10, Minh Phong vẫn quỳ và chờ câu trả lời.",
+      "emotion": "hạnh phúc",
+      "lighting": "Ánh sáng gala vàng champagne",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Em đồng ý.",
+          "start": 0,
+          "end": 9
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP10-SC18",
+        "next": "EP11-SC02",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP10-SC18",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP11-SC02",
+        "note": "Nối EP10-SC18 tại LOC-08, ngoại lệ đã nghiệm thu."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.33,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP11-SC02",
+      "episode": "EP11",
+      "start": 10,
+      "end": 20,
+      "segment": 1,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-08"
+      ],
+      "action": "Anh đeo nhẫn cầu hôn cho cô rồi đứng lên, nở nụ cười.",
+      "emotion": "biết ơn",
+      "lighting": "Ánh sáng gala vàng champagne",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Cảm ơn em đã cho anh một cơ hội.",
+          "start": 10,
+          "end": 19
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP11-SC01",
+        "next": "EP11-SC03",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP11-SC01",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP11-SC03",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP11-SC03",
+      "episode": "EP11",
+      "start": 20,
+      "end": 30,
+      "segment": 1,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-08",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-02"
+        }
+      ],
+      "props": [
+        "PROP-08"
+      ],
+      "action": "Hai người ôm nhau trong sảnh tiệc, ánh đèn ấm áp.",
+      "emotion": "hạnh phúc",
+      "lighting": "Ánh sáng gala vàng champagne",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP11-SC02",
+        "next": "EP11-SC04",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP11-SC02",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 0,
+        "max_words_per_second": 0,
+        "requires_wav_check": false
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP11-SC04",
+      "episode": "EP11",
+      "start": 30,
+      "end": 40,
+      "segment": 2,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-12",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-07"
+      ],
+      "action": "Một thời gian sau, An Nhiên đọc hồ sơ xác nhận quyền thừa kế đã được giải quyết theo pháp luật.",
+      "emotion": "nhẹ nhõm",
+      "lighting": "Ánh sáng tự nhiên, giữ MASTER studio",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Cuối cùng, mọi chuyện đã được giải quyết đúng pháp luật.",
+          "start": 30,
+          "end": 39
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP11-SC03",
+        "next": "EP11-SC05",
+        "entry": "Thiết lập bối cảnh/thời điểm theo hành động đã duyệt.",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP11-SC05",
+        "note": "Quyền thừa kế giải quyết theo pháp luật; không tự tạo văn bản pháp lý."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.22,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP11-SC05",
+      "episode": "EP11",
+      "start": 40,
+      "end": 50,
+      "segment": 2,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-12",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Cô đặt mẫu vật liệu và bản vẽ lên bàn studio mới của mình.",
+      "emotion": "hào hứng",
+      "lighting": "Ánh sáng tự nhiên, giữ MASTER studio",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Đây sẽ là nơi em thực hiện những ước mơ của mình.",
+          "start": 40,
+          "end": 49
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP11-SC04",
+        "next": "EP11-SC06",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP11-SC04",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP11-SC06",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.33,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP11-SC06",
+      "episode": "EP11",
+      "start": 50,
+      "end": 60,
+      "segment": 2,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-12",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-02"
+        }
+      ],
+      "props": [
+        "PROP-03"
+      ],
+      "action": "Minh Phong tới thăm studio, đứng bên bản thiết kế của cô.",
+      "emotion": "tự hào",
+      "lighting": "Ánh sáng tự nhiên, giữ MASTER studio",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Anh tự hào về em.",
+          "start": 50,
+          "end": 59
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP11-SC05",
+        "next": "EP11-SC07",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP11-SC05",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.56,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP11-SC07",
+      "episode": "EP11",
+      "start": 60,
+      "end": 70,
+      "segment": 3,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-11",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-05"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-03"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-03"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-05"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-03"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-03"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-02"
+        }
+      ],
+      "props": [
+        "PROP-09"
+      ],
+      "action": "Toàn cảnh lễ đường vườn hoa; Minh Phong đợi cô dâu, ông nội và bạn bè có mặt.",
+      "emotion": "mong chờ",
+      "lighting": "Lễ đường trong nhà MASTER đã duyệt; ánh sáng dịu",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP11-SC06",
+        "next": "EP11-SC08",
+        "entry": "Thiết lập bối cảnh/thời điểm theo hành động đã duyệt.",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP11-SC08",
+        "note": "WARN-06 ưu tiên lễ đường trong nhà MASTER thay vì vườn ngoài trời trong screenplay; cần xác nhận cách dàn dựng."
+      },
+      "speech": {
+        "estimated_seconds": 0,
+        "max_words_per_second": 0,
+        "requires_wav_check": false
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP11-SC08",
+      "episode": "EP11",
+      "start": 70,
+      "end": 80,
+      "segment": 3,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-11",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-05"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-05"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-04"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "An Nhiên trong váy cưới đứng cạnh mẹ, xúc động chuẩn bị bước vào lễ đường.",
+      "emotion": "xúc động",
+      "lighting": "Lễ đường trong nhà MASTER đã duyệt; ánh sáng dịu",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Mẹ, hôm nay con thật sự rất hạnh phúc.",
+          "start": 70,
+          "end": 79
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP11-SC07",
+        "next": "EP11-SC09",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP11-SC07",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP11-SC09",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP11-SC09",
+      "episode": "EP11",
+      "start": 80,
+      "end": 90,
+      "segment": 3,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-11",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-05"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-03"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-03"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-02"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-05"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-03"
+        },
+        {
+          "character": "CHAR-04",
+          "wardrobe": "GH-03"
+        },
+        {
+          "character": "CHAR-07",
+          "wardrobe": "VK-02"
+        }
+      ],
+      "props": [],
+      "action": "Minh Phong quay về lối đi, khách mời vỗ tay nhẹ; chưa trao nhẫn.",
+      "emotion": "hạnh phúc",
+      "lighting": "Lễ đường trong nhà MASTER đã duyệt; ánh sáng dịu",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP11-SC08",
+        "next": "EP11-SC10",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP11-SC08",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP11-SC10",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 0,
+        "max_words_per_second": 0,
+        "requires_wav_check": false
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP11-SC10",
+      "episode": "EP11",
+      "start": 90,
+      "end": 100,
+      "segment": 4,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-11",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-05"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-05"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-04"
+        }
+      ],
+      "props": [
+        "PROP-02"
+      ],
+      "action": "Hạ Thu dắt con gái đi qua cổng hoa trắng, trao tay cô cho chú rể ngoài mép khung.",
+      "emotion": "yêu thương",
+      "lighting": "Lễ đường trong nhà MASTER đã duyệt; ánh sáng dịu",
+      "dialogue": [
+        {
+          "speaker": "CHAR-06",
+          "text": "Mẹ chúc con luôn được yêu thương.",
+          "start": 90,
+          "end": 99
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP11-SC09",
+        "next": "EP11-SC11",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP11-SC09",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP11-SC11",
+        "note": "WARN-06 giữ lễ đường trong nhà, cổng hoa trong nhà; không sửa screenplay."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.78,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP11-SC11",
+      "episode": "EP11",
+      "start": 100,
+      "end": 110,
+      "segment": 4,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-11",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-05"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-05"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-03"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-05"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-05"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-03"
+        }
+      ],
+      "props": [
+        "PROP-09"
+      ],
+      "action": "Minh Phong và An Nhiên trao nhẫn cưới; ông nội xúc động nhìn hai người.",
+      "emotion": "xúc động",
+      "lighting": "Lễ đường trong nhà MASTER đã duyệt; ánh sáng dịu",
+      "dialogue": [
+        {
+          "speaker": "CHAR-05",
+          "text": "Ông chúc hai cháu trọn đời hạnh phúc.",
+          "start": 100,
+          "end": 109
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP11-SC10",
+        "next": "EP11-SC12",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP11-SC10",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP11-SC12",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.89,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP11-SC12",
+      "episode": "EP11",
+      "start": 110,
+      "end": 120,
+      "segment": 4,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-11",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-05"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-05"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-04"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-03"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-05"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-05"
+        },
+        {
+          "character": "CHAR-06",
+          "wardrobe": "HT-04"
+        },
+        {
+          "character": "CHAR-05",
+          "wardrobe": "CN-03"
+        }
+      ],
+      "props": [
+        "PROP-09"
+      ],
+      "action": "Hai vợ chồng nắm tay nhau, cúi đầu cảm ơn gia đình; tiếng vỗ tay ngoài khung.",
+      "emotion": "biết ơn",
+      "lighting": "Lễ đường trong nhà MASTER đã duyệt; ánh sáng dịu",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP11-SC11",
+        "next": "EP11-SC13",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP11-SC11",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 0,
+        "max_words_per_second": 0,
+        "requires_wav_check": false
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP11-SC13",
+      "episode": "EP11",
+      "start": 120,
+      "end": 130,
+      "segment": 5,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [],
+      "action": "Một năm sau, trong vườn biệt thự, An Nhiên kéo tay Minh Phong lại gần.",
+      "emotion": "tinh nghịch",
+      "lighting": "Ánh sáng ngoại cảnh theo thời điểm, giữ kiến trúc MASTER",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Anh này, em có một tin muốn nói với anh.",
+          "start": 120,
+          "end": 129
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "motion_2_5d",
+      "render_reason": "Ưu tiên ảnh ổn định, chuyển động nhẹ/parallax; không giả lập hành động phức tạp.",
+      "continuity": {
+        "previous": "EP11-SC12",
+        "next": "EP11-SC14",
+        "entry": "Thiết lập bối cảnh/thời điểm theo hành động đã duyệt.",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP11-SC14",
+        "note": "Mốc một năm sau; không thể hiện em bé đã sinh."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 1.11,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP11-SC14",
+      "episode": "EP11",
+      "start": 130,
+      "end": 140,
+      "segment": 5,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [],
+      "action": "Cô đặt tay anh lên bụng, mỉm cười.",
+      "emotion": "hạnh phúc",
+      "lighting": "Ánh sáng ngoại cảnh theo thời điểm, giữ kiến trúc MASTER",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Chúng ta sắp có con rồi.",
+          "start": 130,
+          "end": 139
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP11-SC13",
+        "next": "EP11-SC15",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP11-SC13",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP11-SC15",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 9,
+        "max_words_per_second": 0.67,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP11-SC15",
+      "episode": "EP11",
+      "start": 140,
+      "end": 150,
+      "segment": 5,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [],
+      "action": "Minh Phong sững người, vui mừng không nói nên lời rồi ôm cô dịu dàng.",
+      "emotion": "vỡ òa",
+      "lighting": "Ánh sáng ngoại cảnh theo thời điểm, giữ kiến trúc MASTER",
+      "dialogue": [],
+      "audio": "Âm thanh môi trường, nhạc nền nhẹ.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP11-SC14",
+        "next": "EP11-SC16",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP11-SC14",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP11-SC16",
+        "note": "Giữ nhận diện, trang phục và mã đạo cụ; đối chiếu cảnh liền kề trước khi render."
+      },
+      "speech": {
+        "estimated_seconds": 0,
+        "max_words_per_second": 0,
+        "requires_wav_check": false
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP11-SC16",
+      "episode": "EP11",
+      "start": 150,
+      "end": 160,
+      "segment": 6,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-10"
+      ],
+      "action": "Dưới ánh hoàng hôn, hai người nắm tay trong vườn; An Nhiên đưa bản hợp đồng mới.",
+      "emotion": "dịu dàng",
+      "lighting": "Ánh sáng ngoại cảnh theo thời điểm, giữ kiến trúc MASTER",
+      "dialogue": [
+        {
+          "speaker": "CHAR-02",
+          "text": "Tổng tài Lục, em có một bản hợp đồng mới muốn anh ký.",
+          "start": 150,
+          "end": 155
+        },
+        {
+          "speaker": "CHAR-01",
+          "text": "Thời hạn bao lâu?",
+          "start": 155,
+          "end": 157
+        },
+        {
+          "speaker": "CHAR-02",
+          "text": "Cả đời. Không được đơn phương chấm dứt.",
+          "start": 157,
+          "end": 160
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP11-SC15",
+        "next": "EP11-SC17",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP11-SC15",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP11-SC17",
+        "note": "Ba câu thoại trong 10s; đo WAV thật trước khi khóa nhịp."
+      },
+      "speech": {
+        "estimated_seconds": 10,
+        "max_words_per_second": 2.67,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP11-SC17",
+      "episode": "EP11",
+      "start": 160,
+      "end": 170,
+      "segment": 6,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-10"
+      ],
+      "action": "Minh Phong mở hợp đồng, cả hai mỉm cười, đối đáp tự nhiên; anh ký và nhìn cô trìu mến.",
+      "emotion": "hạnh phúc",
+      "lighting": "Ánh sáng ngoại cảnh theo thời điểm, giữ kiến trúc MASTER",
+      "dialogue": [
+        {
+          "speaker": "CHAR-01",
+          "text": "Anh ký. Nhưng anh muốn thêm một điều khoản.",
+          "start": 160,
+          "end": 164
+        },
+        {
+          "speaker": "CHAR-02",
+          "text": "Điều khoản gì?",
+          "start": 164,
+          "end": 166
+        },
+        {
+          "speaker": "CHAR-01",
+          "text": "Mỗi ngày đều phải yêu em nhiều hơn ngày hôm qua.",
+          "start": 166,
+          "end": 170
+        }
+      ],
+      "audio": "Âm nền nhẹ, ưu tiên lời thoại.",
+      "transition": "cut",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP11-SC16",
+        "next": "EP11-SC18",
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP11-SC16",
+        "exit": "Bảo toàn vị trí và trạng thái nhân vật/đạo cụ sang EP11-SC18",
+        "note": "Ba câu thoại trong 10s; đo WAV thật trước khi khóa nhịp."
+      },
+      "speech": {
+        "estimated_seconds": 10,
+        "max_words_per_second": 2.75,
+        "requires_wav_check": true
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    },
+    {
+      "id": "EP11-SC18",
+      "episode": "EP11",
+      "start": 170,
+      "end": 180,
+      "segment": 6,
+      "source": "episodes/EP11/screenplay.json",
+      "location": "LOC-02",
+      "cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "visual_cast": [
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-04"
+        },
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-04"
+        }
+      ],
+      "props": [
+        "PROP-10"
+      ],
+      "action": "Hai người trao lời hứa, ôm nhau dưới hoàng hôn; 170–175s giữ hình đôi vợ chồng. 175–180s chuyển thẻ tri ân: CÔ VỢ HỢP ĐỒNG CỦA TỔNG TÀI — HẾT. Hợp đồng có thể hết hạn, nhưng tình yêu chân thành thì không. Cảm ơn bạn đã đồng hành cùng Minh Phong và An Nhiên suốt 11 tập phim. ❤️",
+      "emotion": "viên mãn",
+      "lighting": "Ánh sáng ngoại cảnh theo thời điểm, giữ kiến trúc MASTER",
+      "dialogue": [],
+      "audio": "Nhạc kết ấm áp; 175–180s thẻ tri ân, nhạc hạ dần, không thoại.",
+      "transition": "cut_black",
+      "render_mode": "image_to_video",
+      "render_reason": "Ưu tiên diễn xuất/chuyển động hoặc phản ứng; thoại nếu có cần bố trí ngoài hình hoặc kiểm tra khẩu hình ở Phase 3.D.",
+      "continuity": {
+        "previous": "EP11-SC17",
+        "next": null,
+        "entry": "Giữ bố cục và trạng thái đạo cụ từ EP11-SC17",
+        "exit": "Kết thúc nhịp hiện tại, không thêm tình tiết.",
+        "note": "170–175s ôm nhau; 175–180s thẻ tri ân; kiểm tra độ đọc, không tự rút nội dung."
+      },
+      "speech": {
+        "estimated_seconds": 0,
+        "max_words_per_second": 0,
+        "requires_wav_check": false
+      },
+      "asset_status": "reference_selection_pending_phase_3e",
+      "production_status": "planned"
+    }
+  ]
+}
