@@ -37,7 +37,12 @@ def run(args):
     if not lines: raise ValueError("No matching lines")
     if args.dry_run:
         print(json.dumps({"lines":len(lines),"voices":sorted({l["voice_id"] for l in lines}),"mode":"dry-run"},ensure_ascii=False));return
+    approved=load(HERE/"voices.approved.json")
+    for field in ("voices","engine_revision","model_repo","model_revision"):
+        if config.get(field)!=approved[field]: raise ValueError("Voice Lock mismatch: "+field)
     for v in config["voices"]: binding(config,v)
+    if not config.get("model_folder") or not config.get("model_manifest"): raise ValueError("Run lock-model.py first")
+    if Path(config["model_folder"]).name!=config["model_revision"]: raise ValueError("Model snapshot revision mismatch")
     if model_manifest(config["model_folder"])!=config["model_manifest"]: raise ValueError("Model checksum mismatch")
     os.environ["HF_HUB_OFFLINE"]="1"
     os.environ["TRANSFORMERS_OFFLINE"]="1"
