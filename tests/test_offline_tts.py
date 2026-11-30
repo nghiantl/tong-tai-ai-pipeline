@@ -24,3 +24,25 @@ class OfflineTests(unittest.TestCase):
             with wave.open(str(p),"wb") as w:
                 w.setnchannels(1);w.setsampwidth(2);w.setframerate(48000);w.writeframes(b"\x00\x00"*10)
             with self.assertRaises(ValueError):t.wav_info(p)
+
+    def test_cache_resume(self):
+        import json
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"a.wav";m=p.with_suffix(".json")
+            with wave.open(str(p),"wb") as w:
+                w.setnchannels(1);w.setsampwidth(2);w.setframerate(24000);w.writeframes(b"\x00\x00"*10)
+            m.write_text(json.dumps({"key":"a","sha256":t.digest(p)}))
+            self.assertTrue(t.cache_valid(p,m,"a"))
+            self.assertFalse(t.cache_valid(p,m,"b"))
+            p.write_bytes(b"corrupt")
+            self.assertFalse(t.cache_valid(p,m,"a"))
+            m.write_text("invalid json")
+            self.assertFalse(t.cache_valid(p,m,"a"))
+    def test_model_manifest(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"model.onnx"
+            with self.assertRaises(ValueError):t.model_manifest(d)
+            p.write_bytes(b"one")
+            first=t.model_manifest(d)
+            p.write_bytes(b"two")
+            self.assertNotEqual(first,t.model_manifest(d))
