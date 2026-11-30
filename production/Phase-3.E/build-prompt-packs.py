@@ -1,0 +1,71 @@
+"""Generate provider-neutral prompts from approved shot lists and asset registry."""
+import json
+from pathlib import Path
+from collections import Counter
+ROOT=Path(__file__).resolve().parents[2]
+HERE=Path(__file__).resolve().parent
+BASELINE="46bcd8f3908e1299d21e2563ff7960f4001fe4b1"
+EPISODES=[f"EP{i:02d}" for i in range(1,12)]
+NAMES=dict(zip([f"CHAR-{i:02d}" for i in range(1,9)],["Lục Minh Phong","Hạ An Nhiên","Tống Nhã Kỳ","Trần Gia Huy","Lục Chính Nam","Bà Hạ Thu","Vũ Khánh","Tống Đức Thành"]))
+NEGATIVE="identity drift, face swap, age drift, wrong wardrobe, duplicate character, extra person, extra fingers, distorted hands, inconsistent architecture, flicker, warped props, logos, watermark, generated subtitles, unrequested text"
+def load(p):return json.loads(p.read_text(encoding="utf-8"))
+def registry():return load(ROOT/"production/Phase-3.A/asset-registry.json")
+def pick(rows,owner,role,needle=None):
+    options=[r for r in rows if r["owner"]==owner and r["role"].lower()==role.lower() and (needle is None or needle.lower() in r["path"].split("/")[-1].lower())]
+    if len(options)!=1:raise ValueError(f"Expected unique reference: {owner}/{role}/{needle}: {len(options)}")
+    r=options[0]
+    return {k:r[k] for k in ("id","path","sha256","owner","role")}
+def emotion_ref(rows,owner,emotion):
+    groups=[(("hạnh phúc","vui","viên mãn","vỡ òa"),["happy","hanh-phuc","vui-ve"]),(("ghen","đố kỵ"),["jealous","do-ky"]),(("lo","bất an","hồi hộp"),["worried","lo-lang"]),(("đau","tổn thương","buồn","nghẹn"),["heartbroken","dau-long","buon","that-vong"]),(("kinh ngạc","bất ngờ","sững","hoảng"),["surprised","bat-ngo","hoang-hot"]),(("xúc động","biết ơn"),["moved","xuc-dong"]),(("kiên","quyết"),["determined","quyet-doan","kien-cuong"]),(("lạnh"),["cold","lanh-lung"]),(("nghiêm","tập trung"),["serious","nghiem-tuc","nghiem-khac","tap-trung"]),(("dịu","ấm","yêu thương"),["gentle","diu-dang","hien-hau","nhan-hau"]),(("giận","phẫn"),["tuc-gian"]),(("mỉa","khinh"),["mia-mai","kieu-ngao"]),(("toan tính","đắc ý"),["muu-mo","dac-y"])]
+    for keys,tokens in groups:
+        if any(k in emotion.lower() for k in keys):
+            for t in tokens:
+                matches=[r for r in rows if r["owner"]==owner and r["role"].lower()=="expressions" and t in r["path"].lower() and "candidate" not in r["path"].lower()]
+                if len(matches)==1:return pick(rows,owner,"expressions",matches[0]["path"].split("/")[-1])
+    return None
+def build(ep,rows):
+    d=load(ROOT/"production/Phase-3.D"/ep/"shot-list.json")
+    src=load(ROOT/"production/Phase-3.C"/ep/"scene-breakdown.json")
+    result=[]; previous=None
+    for scene,s in zip(d["scenes"],src["scenes"]):
+        wardrobe={c["character"]:c["wardrobe"] for c in s["visual_cast"]}
+        for q in scene["shots"]:
+            title=q["technique"]=="text_overlay"
+            refs=[]; flags=[]
+            for char in q["visible_cast"]:
+                master=pick(rows,char,"MASTER")
+                costume=pick(rows,char,"wardrobe",wardrobe[char])
+                expression=emotion_ref(rows,char,q["emotion"])
+                angle=pick(rows,char,"angles","full-body") if q["size"]=="WS" else None
+                refs.append({"character":char,"name":NAMES[char],"wardrobe_code":wardrobe[char],"identity":master,"wardrobe":costume,"expression":expression,"angle":angle})
+                if expression is None:flags.append(char+": expression text only; MASTER identity prevails")
+                if wardrobe[char] in {"GH-03","VK-02","VK-03"}:flags.append(wardrobe[char]+": approved wardrobe image prevails over textual discrepancy (WARN-02/03/04)")
+            location=None if title else pick(rows,s["location"],"MASTER")
+            constraints=[s["continuity"]["note"],"Preserve source timeline, wardrobe, layout and shot axis. No additional visible cast."]
+            if s["location"]=="LOC-11":constraints.append("WARN-06: indoor wedding MASTER; no outdoor ceremony.")
+            if s["location"]=="LOC-04":constraints.append("WARN-05: preserve separate bedrooms; do not merge layouts.")
+            if s["location"]=="LOC-12":constraints.append("WARN-07: preserve MASTER; avoid unsuitable fashion-studio details.")
+            if s["props"]:flags.append("WARN-08: prop IDs only; dedicated reference images not verified. Do not invent paths.")
+            lines=[s["dialogue"][i] for i in q["dialogue_indices"]]
+            people="; ".join(f"{r['name']} ({r['character']}, {r['wardrobe_code']})" for r in refs) or "No visible people"
+            visual=None if title else f"Cinematic realistic Vietnamese romantic drama, vertical 9:16, 1080x1920. {people}. Location {s['location']}; preserve MASTER architecture. {q['size']}, {q['angle']}. {q['framing']} Lighting: {q['lighting']}. Emotion: {q['emotion']}. Shot action: {q['description']} Blocking: {json.dumps(q['blocking'],ensure_ascii=False)}. Mouth: {q['mouth_visibility']}. " + " ".join(constraints)
+            technique=q["technique"]
+            motion=None
+            if technique=="image_to_video":motion=f"Duration {q['duration']}s. {q['description']} Camera {q['camera_movement']}. Natural physically plausible movement; preserve identity, hands, clothes, background and final pose. No new speech or people."
+            elif technique=="motion_2_5d":motion=f"Duration {q['duration']}s. {q['camera_movement']}; subtle depth parallax, stable masks and no facial deformation. Do not synthesize mouth movement."
+            elif technique=="lip_sync":motion="Use only approved speaker WAV when available; animate visible speaker mouth naturally, keep other facial features stable. No voice generation yet."
+            overlay=None
+            if title:overlay={"start":175,"end":180,"text":"CÔ VỢ HỢP ĐỒNG CỦA TỔNG TÀI\nHẾT\nHợp đồng có thể hết hạn, nhưng tình yêu chân thành thì không.\nCảm ơn bạn đã đồng hành cùng Minh Phong và An Nhiên suốt 11 tập phim. ❤️","method":"editor_text","readability_review":True}
+            elif s["id"]=="EP08-SC18":overlay={"start":q["start"],"end":q["end"],"text":"Cô Hạ, những tài sản này vốn thuộc về gia đình cô.","method":"editor_text","readability_review":True}
+            result.append({"shot_id":q["id"],"scene_id":s["id"],"start":q["start"],"end":q["end"],"technique":technique,"aspect_ratio":"9:16","resolution":[1080,1920],"characters":refs,"location_reference":location,"prop_ids":s["props"],"image_prompt":visual,"negative_prompt":None if title else NEGATIVE,"motion_instruction":motion,"dialogue":lines,"lip_sync":q["lip_sync"],"overlay":overlay,"continuity":{"previous_shot":previous,"previous_scene":s["continuity"]["previous"],"next_scene":s["continuity"]["next"],"constraints":constraints},"review_flags":flags,"status":"planned"})
+            previous=q["id"]
+    return {"episode":ep,"title":d["title"],"baseline":BASELINE,"shots":result}
+def main():
+    rows=registry();counts=Counter()
+    for ep in EPISODES:
+        d=build(ep,rows)
+        out=HERE/ep/"prompt-pack.json";out.parent.mkdir(parents=True,exist_ok=True)
+        out.write_text(json.dumps(d,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        counts.update(q["technique"] for q in d["shots"])
+    print(dict(counts))
+if __name__=="__main__":main()
