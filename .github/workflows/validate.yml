@@ -32,9 +32,18 @@ jobs:
         run: python production/Phase-3.B/validate-screenplays.py --all --require-complete
       - name: Validate Phase 3.C scene breakdown
         run: python production/Phase-3.C/validate-scene-breakdown.py
+      - name: Generate Phase 3.D shot lists
+        run: python production/Phase-3.D/build-shot-list.py --write
+      - name: Validate Phase 3.D shot lists
+        run: python production/Phase-3.D/validate-shot-list.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shot-lists-${{ matrix.os }}
+          path: production/Phase-3.D/EP*/shot-list.json
+          if-no-files-found: error
       - name: Protect approved assets and screenplays on pull requests
         if: github.event_name == 'pull_request'
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         shell: bash
-        run: git diff --exit-code "$BASE_SHA" HEAD -- characters/ locations/ story/ bible/ production/Phase-3.A/ episodes/EP01/ episodes/EP02/ episodes/EP03/ episodes/EP04/ episodes/EP05/ episodes/EP06/ episodes/EP07/ episodes/EP08/ episodes/EP09/ episodes/EP10/ episodes/EP11/ production/Phase-3.B/
+        run: git diff --exit-code "$BASE_SHA" HEAD -- characters/ locations/ story/ bible/ production/Phase-3.A/ episodes/EP01/ episodes/EP02/ episodes/EP03/ episodes/EP04/ episodes/EP05/ episodes/EP06/ episodes/EP07/ episodes/EP08/ episodes/EP09/ episodes/EP10/ episodes/EP11/ production/Phase-3.B/ production/Phase-3.C/
