@@ -50,9 +50,20 @@ jobs:
           name: prompt-packs-${{ matrix.os }}
           path: production/Phase-3.E/EP*/prompt-pack.json
           if-no-files-found: error
+      - name: Generate Phase 3.F dialogue registry
+        run: python production/Phase-3.F/build-dialogue-registry.py
+      - name: Validate Phase 3.F voice bible
+        run: python production/Phase-3.F/validate-voice-bible.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-bible-${{ matrix.os }}
+          path: |
+            production/Phase-3.F/voice-bible.json
+            production/Phase-3.F/EP*/dialogue-registry.json
+          if-no-files-found: error
       - name: Protect approved assets and screenplays on pull requests
         if: github.event_name == 'pull_request'
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         shell: bash
-        run: git diff --exit-code "$BASE_SHA" HEAD -- characters/ locations/ story/ bible/ production/Phase-3.A/ episodes/EP01/ episodes/EP02/ episodes/EP03/ episodes/EP04/ episodes/EP05/ episodes/EP06/ episodes/EP07/ episodes/EP08/ episodes/EP09/ episodes/EP10/ episodes/EP11/ production/Phase-3.B/ production/Phase-3.C/ production/Phase-3.D/
+        run: git diff --exit-code "$BASE_SHA" HEAD -- characters/ locations/ story/ bible/ production/Phase-3.A/ episodes/EP01/ episodes/EP02/ episodes/EP03/ episodes/EP04/ episodes/EP05/ episodes/EP06/ episodes/EP07/ episodes/EP08/ episodes/EP09/ episodes/EP10/ episodes/EP11/ production/Phase-3.B/ production/Phase-3.C/ production/Phase-3.D/ production/Phase-3.E/
