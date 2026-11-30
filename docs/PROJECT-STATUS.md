@@ -16,3 +16,6 @@ EP01 screenplay framework and draft added; CI and UAT pending. No media generati
 
 ## Phase 3.B.1.1
 EP01 accepted 18/18 at fd31684; PR #4 merged. Validator hardening implemented, pending CI and UAT. EP02–EP04 not started.
+
+## Phase 3.B.2
+EP02–EP04 drafted (54 scenes, 540 seconds). REM-01–03 addressed. CI and user acceptance pending. EP01 and Phase 3.A protected.
