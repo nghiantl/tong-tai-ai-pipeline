@@ -9,3 +9,6 @@
 
 ### Windows compatibility hotfix
 - Canonical LF checksums for text only; raw and normalized diagnostics; Ubuntu/Windows matrix and regression tests. Windows UAT pending.
+
+## Update 2026-11-30 — Phase 3.A.3.1 (supersedes earlier status)
+Original source bytes reconstructed and verified against uploaded SHA-256; WARN-01–08 approved. Final CI/UAT pending; Production Lock not yet declared. No Phase 2 asset changes.

@@ -7,3 +7,6 @@
 - Phase 4: thử image-to-video/lip-sync; Phase 5: pilot 30 giây; Phase 6: EP01; Phase 7: EP02–11; Phase 8: QA hậu kỳ và phát hành (kế hoạch).
 
 Mỗi bước cần phê duyệt trước khi chuyển tiếp. Không tạo ảnh trong Phase 3.A.2.
+
+## Update 2026-11-30 — Phase 3.A.3.1 (supersedes earlier status)
+Original source bytes reconstructed and verified against uploaded SHA-256; WARN-01–08 approved. Final CI/UAT pending; Production Lock not yet declared. No Phase 2 asset changes.
