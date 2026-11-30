@@ -1,0 +1,602 @@
+[
+  {
+    "id": "QA-001",
+    "group": "Source integrity",
+    "criterion": "11 registry files",
+    "status": "pending"
+  },
+  {
+    "id": "QA-002",
+    "group": "Source integrity",
+    "criterion": "11 shot-list files",
+    "status": "pending"
+  },
+  {
+    "id": "QA-003",
+    "group": "Source integrity",
+    "criterion": "169 line IDs",
+    "status": "pending"
+  },
+  {
+    "id": "QA-004",
+    "group": "Source integrity",
+    "criterion": "unique line IDs",
+    "status": "pending"
+  },
+  {
+    "id": "QA-005",
+    "group": "Source integrity",
+    "criterion": "169 WAV files",
+    "status": "pending"
+  },
+  {
+    "id": "QA-006",
+    "group": "Source integrity",
+    "criterion": "169 metadata files",
+    "status": "pending"
+  },
+  {
+    "id": "QA-007",
+    "group": "Source integrity",
+    "criterion": "no unexpected WAVs",
+    "status": "pending"
+  },
+  {
+    "id": "QA-008",
+    "group": "Source integrity",
+    "criterion": "no unexpected metadata",
+    "status": "pending"
+  },
+  {
+    "id": "QA-009",
+    "group": "Source integrity",
+    "criterion": "text SHA256",
+    "status": "pending"
+  },
+  {
+    "id": "QA-010",
+    "group": "Source integrity",
+    "criterion": "WAV SHA256",
+    "status": "pending"
+  },
+  {
+    "id": "QA-011",
+    "group": "Voice lock",
+    "criterion": "8 voice IDs",
+    "status": "pending"
+  },
+  {
+    "id": "QA-012",
+    "group": "Voice lock",
+    "criterion": "VOICE-01 count 50",
+    "status": "pending"
+  },
+  {
+    "id": "QA-013",
+    "group": "Voice lock",
+    "criterion": "VOICE-02 count 64",
+    "status": "pending"
+  },
+  {
+    "id": "QA-014",
+    "group": "Voice lock",
+    "criterion": "VOICE-03 count 13",
+    "status": "pending"
+  },
+  {
+    "id": "QA-015",
+    "group": "Voice lock",
+    "criterion": "VOICE-04 count 7",
+    "status": "pending"
+  },
+  {
+    "id": "QA-016",
+    "group": "Voice lock",
+    "criterion": "VOICE-05 count 10",
+    "status": "pending"
+  },
+  {
+    "id": "QA-017",
+    "group": "Voice lock",
+    "criterion": "VOICE-06 count 11",
+    "status": "pending"
+  },
+  {
+    "id": "QA-018",
+    "group": "Voice lock",
+    "criterion": "VOICE-07 count 11",
+    "status": "pending"
+  },
+  {
+    "id": "QA-019",
+    "group": "Voice lock",
+    "criterion": "VOICE-08 count 3",
+    "status": "pending"
+  },
+  {
+    "id": "QA-020",
+    "group": "Voice lock",
+    "criterion": "approved cache identity",
+    "status": "pending"
+  },
+  {
+    "id": "QA-021",
+    "group": "PCM quality",
+    "criterion": "mono",
+    "status": "pending"
+  },
+  {
+    "id": "QA-022",
+    "group": "PCM quality",
+    "criterion": "PCM16",
+    "status": "pending"
+  },
+  {
+    "id": "QA-023",
+    "group": "PCM quality",
+    "criterion": "24 kHz",
+    "status": "pending"
+  },
+  {
+    "id": "QA-024",
+    "group": "PCM quality",
+    "criterion": "nonempty",
+    "status": "pending"
+  },
+  {
+    "id": "QA-025",
+    "group": "PCM quality",
+    "criterion": "not truncated",
+    "status": "pending"
+  },
+  {
+    "id": "QA-026",
+    "group": "PCM quality",
+    "criterion": "peak ceiling",
+    "status": "pending"
+  },
+  {
+    "id": "QA-027",
+    "group": "PCM quality",
+    "criterion": "zero clipping",
+    "status": "pending"
+  },
+  {
+    "id": "QA-028",
+    "group": "PCM quality",
+    "criterion": "RMS lower limit",
+    "status": "pending"
+  },
+  {
+    "id": "QA-029",
+    "group": "PCM quality",
+    "criterion": "RMS upper limit",
+    "status": "pending"
+  },
+  {
+    "id": "QA-030",
+    "group": "PCM quality",
+    "criterion": "quiet run limit",
+    "status": "pending"
+  },
+  {
+    "id": "QA-031",
+    "group": "Timing",
+    "criterion": "duration from frames",
+    "status": "pending"
+  },
+  {
+    "id": "QA-032",
+    "group": "Timing",
+    "criterion": "metadata duration match",
+    "status": "pending"
+  },
+  {
+    "id": "QA-033",
+    "group": "Timing",
+    "criterion": "10ms activity window",
+    "status": "pending"
+  },
+  {
+    "id": "QA-034",
+    "group": "Timing",
+    "criterion": "activity start inside WAV",
+    "status": "pending"
+  },
+  {
+    "id": "QA-035",
+    "group": "Timing",
+    "criterion": "activity end inside WAV",
+    "status": "pending"
+  },
+  {
+    "id": "QA-036",
+    "group": "Timing",
+    "criterion": "leading silence estimate",
+    "status": "pending"
+  },
+  {
+    "id": "QA-037",
+    "group": "Timing",
+    "criterion": "trailing silence estimate",
+    "status": "pending"
+  },
+  {
+    "id": "QA-038",
+    "group": "Timing",
+    "criterion": "nonnegative pre-roll",
+    "status": "pending"
+  },
+  {
+    "id": "QA-039",
+    "group": "Timing",
+    "criterion": "nonnegative post-roll",
+    "status": "pending"
+  },
+  {
+    "id": "QA-040",
+    "group": "Timing",
+    "criterion": "no slot overrun",
+    "status": "pending"
+  },
+  {
+    "id": "QA-041",
+    "group": "Shot alignment",
+    "criterion": "shot ID exists",
+    "status": "pending"
+  },
+  {
+    "id": "QA-042",
+    "group": "Shot alignment",
+    "criterion": "lip flag matches",
+    "status": "pending"
+  },
+  {
+    "id": "QA-043",
+    "group": "Shot alignment",
+    "criterion": "slot within shot",
+    "status": "pending"
+  },
+  {
+    "id": "QA-044",
+    "group": "Shot alignment",
+    "criterion": "shot start unchanged",
+    "status": "pending"
+  },
+  {
+    "id": "QA-045",
+    "group": "Shot alignment",
+    "criterion": "shot end unchanged",
+    "status": "pending"
+  },
+  {
+    "id": "QA-046",
+    "group": "Shot alignment",
+    "criterion": "no overlapping dialogue",
+    "status": "pending"
+  },
+  {
+    "id": "QA-047",
+    "group": "Shot alignment",
+    "criterion": "198 scenes",
+    "status": "pending"
+  },
+  {
+    "id": "QA-048",
+    "group": "Shot alignment",
+    "criterion": "460 shots",
+    "status": "pending"
+  },
+  {
+    "id": "QA-049",
+    "group": "Shot alignment",
+    "criterion": "11 episode boundaries",
+    "status": "pending"
+  },
+  {
+    "id": "QA-050",
+    "group": "Shot alignment",
+    "criterion": "180 seconds each",
+    "status": "pending"
+  },
+  {
+    "id": "QA-051",
+    "group": "Lip sync",
+    "criterion": "70 records",
+    "status": "pending"
+  },
+  {
+    "id": "QA-052",
+    "group": "Lip sync",
+    "criterion": "only lip flagged lines",
+    "status": "pending"
+  },
+  {
+    "id": "QA-053",
+    "group": "Lip sync",
+    "criterion": "unique lip line IDs",
+    "status": "pending"
+  },
+  {
+    "id": "QA-054",
+    "group": "Lip sync",
+    "criterion": "correct voice ID",
+    "status": "pending"
+  },
+  {
+    "id": "QA-055",
+    "group": "Lip sync",
+    "criterion": "correct shot ID",
+    "status": "pending"
+  },
+  {
+    "id": "QA-056",
+    "group": "Lip sync",
+    "criterion": "source WAV reference",
+    "status": "pending"
+  },
+  {
+    "id": "QA-057",
+    "group": "Lip sync",
+    "criterion": "source hash",
+    "status": "pending"
+  },
+  {
+    "id": "QA-058",
+    "group": "Lip sync",
+    "criterion": "activity start timeline",
+    "status": "pending"
+  },
+  {
+    "id": "QA-059",
+    "group": "Lip sync",
+    "criterion": "activity end timeline",
+    "status": "pending"
+  },
+  {
+    "id": "QA-060",
+    "group": "Lip sync",
+    "criterion": "no claimed phoneme alignment",
+    "status": "pending"
+  },
+  {
+    "id": "QA-061",
+    "group": "Listening QA",
+    "criterion": "all lines have review record",
+    "status": "pending"
+  },
+  {
+    "id": "QA-062",
+    "group": "Listening QA",
+    "criterion": "original text visible",
+    "status": "pending"
+  },
+  {
+    "id": "QA-063",
+    "group": "Listening QA",
+    "criterion": "voice ID visible",
+    "status": "pending"
+  },
+  {
+    "id": "QA-064",
+    "group": "Listening QA",
+    "criterion": "emotion request visible",
+    "status": "pending"
+  },
+  {
+    "id": "QA-065",
+    "group": "Listening QA",
+    "criterion": "pronunciation review",
+    "status": "pending"
+  },
+  {
+    "id": "QA-066",
+    "group": "Listening QA",
+    "criterion": "acting review",
+    "status": "pending"
+  },
+  {
+    "id": "QA-067",
+    "group": "Listening QA",
+    "criterion": "emotion review",
+    "status": "pending"
+  },
+  {
+    "id": "QA-068",
+    "group": "Listening QA",
+    "criterion": "continuity review",
+    "status": "pending"
+  },
+  {
+    "id": "QA-069",
+    "group": "Listening QA",
+    "criterion": "decision review",
+    "status": "pending"
+  },
+  {
+    "id": "QA-070",
+    "group": "Listening QA",
+    "criterion": "review notes",
+    "status": "pending"
+  },
+  {
+    "id": "QA-071",
+    "group": "Output safety",
+    "criterion": "no TTS invocation",
+    "status": "pending"
+  },
+  {
+    "id": "QA-072",
+    "group": "Output safety",
+    "criterion": "no original WAV overwrite",
+    "status": "pending"
+  },
+  {
+    "id": "QA-073",
+    "group": "Output safety",
+    "criterion": "no metadata overwrite",
+    "status": "pending"
+  },
+  {
+    "id": "QA-074",
+    "group": "Output safety",
+    "criterion": "no screenplay edits",
+    "status": "pending"
+  },
+  {
+    "id": "QA-075",
+    "group": "Output safety",
+    "criterion": "no reference asset edits",
+    "status": "pending"
+  },
+  {
+    "id": "QA-076",
+    "group": "Output safety",
+    "criterion": "no voice lock edits",
+    "status": "pending"
+  },
+  {
+    "id": "QA-077",
+    "group": "Output safety",
+    "criterion": "no prior phase edits",
+    "status": "pending"
+  },
+  {
+    "id": "QA-078",
+    "group": "Output safety",
+    "criterion": "fixture clearly labeled",
+    "status": "pending"
+  },
+  {
+    "id": "QA-079",
+    "group": "Output safety",
+    "criterion": "no fixture release",
+    "status": "pending"
+  },
+  {
+    "id": "QA-080",
+    "group": "Output safety",
+    "criterion": "no automatic merge",
+    "status": "pending"
+  },
+  {
+    "id": "QA-081",
+    "group": "Regression",
+    "criterion": "energy fixture",
+    "status": "pending"
+  },
+  {
+    "id": "QA-082",
+    "group": "Regression",
+    "criterion": "slot fixture",
+    "status": "pending"
+  },
+  {
+    "id": "QA-083",
+    "group": "Regression",
+    "criterion": "overrun rejected",
+    "status": "pending"
+  },
+  {
+    "id": "QA-084",
+    "group": "Regression",
+    "criterion": "shot boundary rejected",
+    "status": "pending"
+  },
+  {
+    "id": "QA-085",
+    "group": "Regression",
+    "criterion": "missing WAV rejected",
+    "status": "pending"
+  },
+  {
+    "id": "QA-086",
+    "group": "Regression",
+    "criterion": "bad hash rejected",
+    "status": "pending"
+  },
+  {
+    "id": "QA-087",
+    "group": "Regression",
+    "criterion": "bad format rejected",
+    "status": "pending"
+  },
+  {
+    "id": "QA-088",
+    "group": "Regression",
+    "criterion": "unknown voice rejected",
+    "status": "pending"
+  },
+  {
+    "id": "QA-089",
+    "group": "Regression",
+    "criterion": "bad cache identity rejected",
+    "status": "pending"
+  },
+  {
+    "id": "QA-090",
+    "group": "Regression",
+    "criterion": "overlap rejected",
+    "status": "pending"
+  },
+  {
+    "id": "QA-091",
+    "group": "Final UAT",
+    "criterion": "11 dialogue reports",
+    "status": "pending"
+  },
+  {
+    "id": "QA-092",
+    "group": "Final UAT",
+    "criterion": "11 lip reports",
+    "status": "pending"
+  },
+  {
+    "id": "QA-093",
+    "group": "Final UAT",
+    "criterion": "11 audio timelines",
+    "status": "pending"
+  },
+  {
+    "id": "QA-094",
+    "group": "Final UAT",
+    "criterion": "11 review reports",
+    "status": "pending"
+  },
+  {
+    "id": "QA-095",
+    "group": "Final UAT",
+    "criterion": "summary counts",
+    "status": "pending"
+  },
+  {
+    "id": "QA-096",
+    "group": "Final UAT",
+    "criterion": "original hashes retained",
+    "status": "pending"
+  },
+  {
+    "id": "QA-097",
+    "group": "Final UAT",
+    "criterion": "all listening decisions recorded",
+    "status": "pending"
+  },
+  {
+    "id": "QA-098",
+    "group": "Final UAT",
+    "criterion": "regeneration queue reviewed",
+    "status": "pending"
+  },
+  {
+    "id": "QA-099",
+    "group": "Final UAT",
+    "criterion": "Ubuntu CI",
+    "status": "pending"
+  },
+  {
+    "id": "QA-100",
+    "group": "Final UAT",
+    "criterion": "Windows CI",
+    "status": "pending"
+  }
+]
