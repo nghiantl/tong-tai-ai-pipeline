@@ -37,6 +37,14 @@ class MotionTests(unittest.TestCase):
         for index,value in ((1,"unknown"),(2,"--enable-nonfree"),(3,""),(4,"")):
             a=list(args);a[index]=value
             with self.assertRaises(ValueError):r.runtime_gate(*a)
+    def test_sample_args_ffmpeg9(self):
+        a=v.sample_args("ffmpeg",Path("clip.mp4"),75)
+        self.assertNotIn("-vsync",a)
+        self.assertEqual(a[a.index("-fps_mode")+1],"passthrough")
+        self.assertEqual(a[a.index("-c:v")+1],"rawvideo")
+        self.assertEqual(a[a.index("-threads:v")+1],"1")
+        self.assertEqual(a[-1],"pipe:1")
+        self.assertIn("eq(n\\,0)+eq(n\\,37)+eq(n\\,74)",a[a.index("-vf")+1])
     def test_probe(self):
         p={"streams":[{"codec_type":"video","codec_name":"h264","width":1080,"height":1920,"pix_fmt":"yuv420p","avg_frame_rate":"25/1","nb_read_frames":"75"}],"format":{"duration":"3.0"}}
         v.probe_ok(p,75)
