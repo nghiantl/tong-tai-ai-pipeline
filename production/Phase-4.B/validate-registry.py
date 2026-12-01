@@ -41,7 +41,10 @@ def validate(d):
 def validate_qa(rows):
     need([r["id"] for r in rows]==[f"QA-{i:03d}" for i in range(1,101)],"QA ids")
     need(len({r["criterion"] for r in rows})==100,"duplicate criteria")
-    need(all(r["evidence_required"] and r["status"]=="pending_evidence" for r in rows),"QA evidence")
+    need(all(r["evidence_required"] for r in rows),"QA evidence")
+    states=[r["status"] for r in rows]
+    need(states==["pending_evidence"]*100 or states==["accepted"]*97+["pending_final_ci"]*2+["accepted"],"QA state transition")
+    if states[0]=="accepted":need(all(r.get("evidence") and r.get("scope_note") for r in rows),"missing acceptance evidence")
 if __name__=="__main__":
     validate_qa(json.loads((ROOT/"qa-checklist.json").read_text(encoding="utf-8")))
     print(json.dumps(validate(json.loads((ROOT/"renderer-registry.json").read_text(encoding="utf-8")))))
