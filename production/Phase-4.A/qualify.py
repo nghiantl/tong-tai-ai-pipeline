@@ -1,5 +1,5 @@
 """Synthetic-only encoder qualification. No film inputs, downloads or deletion."""
-import platform, tempfile, argparse, importlib.util, json, os, subprocess, time, uuid, hashlib
+import platform, argparse, importlib.util, json, os, subprocess, time, uuid, hashlib
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 s=importlib.util.spec_from_file_location("hw",ROOT/"production/Phase-3.I/hardware-preflight.py")
@@ -40,7 +40,8 @@ def execute(args,env,guard=lambda:True,timeout=180,metrics=None):
     start=time.monotonic()
     if not guard():return -2,"","disk_blocked",0
     try:
-        with tempfile.TemporaryFile(dir=env.get("TEMP")) as stdout, tempfile.TemporaryFile(dir=env.get("TEMP")) as stderr:
+        logs=Path(env["TEMP"]); token=uuid.uuid4().hex
+        with (logs/(token+".stdout.log")).open("x+b") as stdout, (logs/(token+".stderr.log")).open("x+b") as stderr:
             with subprocess.Popen(args,env=env,stdout=stdout,stderr=stderr) as p:
                 reason=None
                 try:
@@ -52,6 +53,7 @@ def execute(args,env,guard=lambda:True,timeout=180,metrics=None):
                         except subprocess.TimeoutExpired:pass
                 finally:
                     if p.poll() is None:p.kill();p.wait()
+                if not guard():reason="disk_blocked"
                 stdout.seek(0);stderr.seek(0)
                 return (-2 if reason=="disk_blocked" else -1 if reason else p.returncode),stdout.read().decode("utf-8","replace"),reason or stderr.read().decode("utf-8","replace"),time.monotonic()-start
     except OSError as e:return -1,"",str(e),time.monotonic()-start
@@ -64,6 +66,35 @@ def sample_process(pid,metrics):
         metrics["peak_rss_sampled_bytes"]=max(metrics.get("peak_rss_sampled_bytes",0),p.memory_info().rss)
     except Exception:
         metrics["sampling_unavailable_or_process_exited"]=True
+    if platform.system()=="Windows":
+        try:
+            import ctypes
+            from ctypes import wintypes
+            class Counters(ctypes.Structure):
+                _fields_=[("cb",wintypes.DWORD),("PageFaultCount",wintypes.DWORD)]+[(name,ctypes.c_size_t) for name in ("PeakWorkingSetSize","WorkingSetSize","QuotaPeakPagedPoolUsage","QuotaPagedPoolUsage","QuotaPeakNonPagedPoolUsage","QuotaNonPagedPoolUsage","PagefileUsage","PeakPagefileUsage")]
+            k=ctypes.WinDLL("kernel32",use_last_error=True)
+            k.OpenProcess.argtypes=[wintypes.DWORD,wintypes.BOOL,wintypes.DWORD];k.OpenProcess.restype=wintypes.HANDLE
+            k.CloseHandle.argtypes=[wintypes.HANDLE]
+            k.GetProcessTimes.argtypes=[wintypes.HANDLE]+[ctypes.POINTER(wintypes.FILETIME)]*4
+            handle=k.OpenProcess(0x1000|0x0010,False,pid)
+            if not handle:return
+            try:
+                times=[wintypes.FILETIME() for _ in range(4)]
+                if k.GetProcessTimes(handle,*[ctypes.byref(t) for t in times]):
+                    seconds=sum((t.dwHighDateTime<<32)+t.dwLowDateTime for t in times[2:])/1e7
+                    metrics["cpu_seconds_sampled"]=max(metrics.get("cpu_seconds_sampled",0),seconds)
+                counters=Counters();counters.cb=ctypes.sizeof(counters)
+                p=ctypes.WinDLL("psapi",use_last_error=True)
+                p.GetProcessMemoryInfo.argtypes=[wintypes.HANDLE,ctypes.POINTER(Counters),wintypes.DWORD]
+                if p.GetProcessMemoryInfo(handle,ctypes.byref(counters),counters.cb):
+                    metrics["peak_working_set_observed_bytes"]=max(metrics.get("peak_working_set_observed_bytes",0),counters.PeakWorkingSetSize)
+            finally:k.CloseHandle(handle)
+        except (OSError,ValueError,AttributeError):
+            metrics["windows_metrics_unavailable"]=True
+def save_report(folder,report):
+    # Unique snapshots preserve evidence even if a later operation is interrupted.
+    path=folder/("checkpoint-"+uuid.uuid4().hex+".json")
+    with path.open("x",encoding="utf-8") as f:json.dump(report,f,indent=2)
 def run(out,benchmark=False):
     out=safe_root(out);out.mkdir(parents=True,exist_ok=True)
     folder=out/("run-"+uuid.uuid4().hex);folder.mkdir()
@@ -71,24 +102,29 @@ def run(out,benchmark=False):
     inventory["legacy_findings"]=inventory["findings"]
     inventory["findings"]=findings_for(inventory)
     inventory["system_recommended_gib"]=5
+    inventory["disk_policy"]={"system_min_gib":3,"production_min_gib":30,"system_recommended_gib":5}
+    inventory["system_warning"]=inventory["system_disk"]["available"] and inventory["system_disk"]["free_bytes"]<5*hw.GIB
     guard=lambda:disk_ok(inventory["system_disk"]["path"],folder)
     stopped=False
-    report={"mode":"synthetic_runtime" if benchmark else "inventory_only","inventory":inventory,"results":[],"recommended_profile":None,"render_authorized":False,"resource_metrics":"wall time and output bytes; optional installed psutil sampled CPU/RSS, not true peak; VRAM unavailable; no dependency downloads"}
+    report={"mode":"synthetic_runtime" if benchmark else "inventory_only","inventory":inventory,"results":[],"recommended_profile":None,"render_authorized":False,"resource_metrics":"wall time and bytes; native Windows CPU times and observed peak working set, optional psutil sampled RSS; sampling may miss final activity; VRAM unavailable; no dependency downloads"}
+    report["status"]="incomplete"
+    save_report(folder,report)
     if benchmark and not inventory["findings"]:
         temp=folder/"temp";temp.mkdir();cache=folder/"cache";cache.mkdir();env=dict(os.environ,TEMP=str(temp),TMP=str(temp),TMPDIR=str(temp),XDG_CACHE_HOME=str(cache),HF_HOME=str(cache/"hf"),HF_HUB_OFFLINE="1",TRANSFORMERS_OFFLINE="1")
         for enc in ENCODERS:
             for w,h in SIZES:
+                save_report(folder,report)
                 r={"encoder":enc,"width":w,"height":h,"status":"not_advertised"}
                 report["results"].append(r)
-                if enc not in inventory["ffmpeg"]["encoders"]:continue
                 if stopped or not guard():
                     stopped=True;r["status"]="disk_blocked";continue
+                if enc not in inventory["ffmpeg"]["encoders"]:continue
                 target=folder/f"{enc}-{w}.mp4"
                 metrics={};rc,_,err,elapsed=execute(args_for(inventory["ffmpeg"]["path"],enc,w,h,target),env,guard,metrics=metrics)
                 r["resource_samples"]=metrics
                 if "cpu_seconds_sampled" in metrics:metrics["average_cpu_percent_sampled"]=100*metrics["cpu_seconds_sampled"]/max(elapsed,0.001)
                 if rc==-2:stopped=True
-                r.update(elapsed_seconds=elapsed,returncode=rc,status="encode_failed",error=err[-4000:])
+                r.update(elapsed_seconds=elapsed,returncode=rc,status="timeout" if err=="timeout" else "encode_failed",error=err[-4000:])
                 if rc:
                     if stopped:r["status"]="disk_blocked"
                     continue
@@ -98,12 +134,16 @@ def run(out,benchmark=False):
                     probe=json.loads(stdout);validate_probe(probe,w,h)
                     rc,_,err,_=execute([inventory["ffmpeg"]["path"],"-nostdin","-v","error","-xerror","-i",str(target),"-f","null","-"],env,guard)
                     require(rc==0,"decode failed: "+err)
+                    require(guard(),"disk_blocked")
                     r.update(status="pass",bytes=target.stat().st_size,sha256=hashlib.sha256(target.read_bytes()).hexdigest(),probe=probe,filename=target.name,encoding_fps=75/max(elapsed,0.001))
                 except (ValueError,KeyError,OSError) as e:
                     if rc==-2 or not guard():stopped=True
                     r.update(status="disk_blocked" if stopped else "validation_failed",error=str(e))
         if not stopped and guard() and sum(r["status"]=="pass" and r["encoder"]=="libx264" for r in report["results"])==2:
             report["recommended_profile"]={"encoder":"libx264","fps":25,"audio":"aac","status":"pending_owner_approval"}
+    report["disk_stop"]=stopped or not guard()
+    if report["disk_stop"]:report["recommended_profile"]=None
+    report["final_disks"]={"system":hw.disk(inventory["system_disk"]["path"]),"production":hw.disk(folder)}
     report["status"]="qualified_pending_review" if report["recommended_profile"] else "blocked_or_not_qualified"
     (folder/"qualification.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
     print(json.dumps({"report":str(folder/"qualification.json"),"status":report["status"],"findings":inventory["findings"],"results":[{k:v for k,v in r.items() if k!="probe"} for r in report["results"]]}))
