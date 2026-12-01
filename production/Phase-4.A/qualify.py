@@ -93,10 +93,26 @@ def sample_process(pid,metrics):
             metrics["windows_metrics_unavailable"]=True
 def save_report(folder,report):
     # Unique snapshots preserve evidence even if a later operation is interrupted.
-    path=folder/("checkpoint-"+uuid.uuid4().hex+".json")
-    with path.open("x",encoding="utf-8") as f:json.dump(report,f,indent=2)
-def run(out,benchmark=False):
-    out=safe_root(out);out.mkdir(parents=True,exist_ok=True)
+    path=folder/("checkpoint-"+str(time.time_ns())+"-"+uuid.uuid4().hex+".json")
+    with path.open("x",encoding="utf-8") as f:
+        json.dump(report,f,indent=2);f.flush();os.fsync(f.fileno())
+def recover(previous):
+    """Read checkpoint only; never trust prior output as qualified. Restart in a new run."""
+    previous=Path(previous).resolve()
+    require(previous.is_dir() and previous.name.startswith("run-"),"expected prior run directory")
+    require(not (previous/"qualification.json").exists(),"completed run; start a new benchmark normally")
+    for p in sorted(previous.glob("checkpoint-*.json"),reverse=True):
+        try:
+            d=json.loads(p.read_text(encoding="utf-8"))
+            if d["status"]=="incomplete" and d["render_authorized"] is False and d["mode"]=="synthetic_runtime":
+                return {"previous_run":str(previous),"checkpoint":p.name,"recorded_results":len(d["results"]),"policy":"restart_all_no_reuse"}
+        except (ValueError,KeyError,OSError):continue
+    raise ValueError("no readable incomplete synthetic benchmark checkpoint")
+def run(out,benchmark=False,restart_from=None):
+    out=safe_root(out)
+    recovery=recover(restart_from) if restart_from else None
+    if recovery:require(benchmark and Path(recovery["previous_run"]).parent==out,"restart requires same output root and --benchmark")
+    out.mkdir(parents=True,exist_ok=True)
     folder=out/("run-"+uuid.uuid4().hex);folder.mkdir()
     inventory=hw.inventory(folder)
     inventory["legacy_findings"]=inventory["findings"]
@@ -107,6 +123,7 @@ def run(out,benchmark=False):
     guard=lambda:disk_ok(inventory["system_disk"]["path"],folder)
     stopped=False
     report={"mode":"synthetic_runtime" if benchmark else "inventory_only","inventory":inventory,"results":[],"recommended_profile":None,"render_authorized":False,"resource_metrics":"wall time and bytes; native Windows CPU times and observed peak working set, optional psutil sampled RSS; sampling may miss final activity; VRAM unavailable; no dependency downloads"}
+    report["recovery"]=recovery
     report["status"]="incomplete"
     save_report(folder,report)
     if benchmark and not inventory["findings"]:
@@ -145,8 +162,9 @@ def run(out,benchmark=False):
     if report["disk_stop"]:report["recommended_profile"]=None
     report["final_disks"]={"system":hw.disk(inventory["system_disk"]["path"]),"production":hw.disk(folder)}
     report["status"]="qualified_pending_review" if report["recommended_profile"] else "blocked_or_not_qualified"
-    (folder/"qualification.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
+    with (folder/"qualification.json").open("x",encoding="utf-8") as f:
+        json.dump(report,f,indent=2);f.flush();os.fsync(f.fileno())
     print(json.dumps({"report":str(folder/"qualification.json"),"status":report["status"],"findings":inventory["findings"],"results":[{k:v for k,v in r.items() if k!="probe"} for r in report["results"]]}))
     return report
 if __name__=="__main__":
-    p=argparse.ArgumentParser();p.add_argument("--out",required=True,type=Path);p.add_argument("--benchmark",action="store_true");a=p.parse_args();run(a.out,a.benchmark)
+    p=argparse.ArgumentParser();p.add_argument("--out",required=True,type=Path);p.add_argument("--benchmark",action="store_true");p.add_argument("--restart-from",type=Path);a=p.parse_args();run(a.out,a.benchmark,a.restart_from)
