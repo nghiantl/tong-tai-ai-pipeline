@@ -3,600 +3,800 @@
     "id": "QA-001",
     "criterion": "State research-only scope",
     "evidence_required": "registry scope/routes and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry.scope research_and_configuration_only",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-002",
     "criterion": "Record exact Phase 4.A merge baseline",
     "evidence_required": "registry scope/routes and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry.baseline 14b688e10a06ac4bb4b3f6023e3e52427d537266",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-003",
     "criterion": "Preserve four source technique identifiers",
     "evidence_required": "registry scope/routes and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry.routes and COUNTS",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-004",
     "criterion": "Preserve 295 motion shots",
     "evidence_required": "registry scope/routes and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "motion_2_5d 295",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-005",
     "criterion": "Preserve 94 image-to-video shots",
     "evidence_required": "registry scope/routes and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "image_to_video 94",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-006",
     "criterion": "Preserve 70 lip-sync shots",
     "evidence_required": "registry scope/routes and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "lip_sync 70",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-007",
     "criterion": "Preserve one text-overlay shot",
     "evidence_required": "registry scope/routes and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "text_overlay 1",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-008",
     "criterion": "Preserve total 460",
     "evidence_required": "registry scope/routes and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "local validator shots 460",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-009",
     "criterion": "Keep render_ready zero",
     "evidence_required": "registry scope/routes and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "local validator render_ready 0",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-010",
     "criterion": "Keep all 460 blocked",
     "evidence_required": "registry scope/routes and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "local validator blocked 460",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-011",
     "criterion": "Record CPU identity",
     "evidence_required": "Phase 4.A acceptance + compatibility matrix",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "Phase 4.A ACCEPTANCE.md i7-6700HQ 4C/8T",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-012",
     "criterion": "Record RAM bytes",
     "evidence_required": "Phase 4.A acceptance + compatibility matrix",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry.hardware.ram_bytes 34234535936",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-013",
     "criterion": "Record Intel VRAM capacity",
     "evidence_required": "Phase 4.A acceptance + compatibility matrix",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "HD530 capacity 1 GiB (inventory, not usage)",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-014",
     "criterion": "Record AMD VRAM capacity",
     "evidence_required": "Phase 4.A acceptance + compatibility matrix",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "W5170M capacity 2 GiB (inventory, not usage)",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-015",
     "criterion": "Distinguish CUDA availability",
     "evidence_required": "Phase 4.A acceptance + compatibility matrix",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry.hardware.cuda_available false; hardware lacks NVIDIA CUDA GPU",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-016",
     "criterion": "Distinguish GPU encode from inference",
     "evidence_required": "Phase 4.A acceptance + compatibility matrix",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "COMPATIBILITY.md distinguishes inference from H264 encoding",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-017",
     "criterion": "Preserve libx264 baseline",
     "evidence_required": "Phase 4.A acceptance + compatibility matrix",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry.hardware.encoder_baseline libx264",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-018",
     "criterion": "Preserve QSV acceleration candidate",
     "evidence_required": "Phase 4.A acceptance + compatibility matrix",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry.hardware.acceleration_candidate h264_qsv",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-019",
     "criterion": "Preserve AMF alternative",
     "evidence_required": "Phase 4.A acceptance + compatibility matrix",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry.hardware.alternative h264_amf",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-020",
     "criterion": "Mark runtime memory estimates unmeasured",
     "evidence_required": "Phase 4.A acceptance + compatibility matrix",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "COMPATIBILITY.md estimates explicitly not measured",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-021",
     "criterion": "Set system minimum 3 GiB",
     "evidence_required": "registry policy + decision report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry.policy system_min_gib 3",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-022",
     "criterion": "Set system recommendation 5 GiB",
     "evidence_required": "registry policy + decision report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry.policy system_recommended_gib 5",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-023",
     "criterion": "Set production minimum 30 GiB",
     "evidence_required": "registry policy + decision report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry.policy production_min_gib 30",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-024",
     "criterion": "Require sequential tasks",
     "evidence_required": "registry policy + decision report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry.policy parallel_tasks 1",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-025",
     "criterion": "Prefer offline execution",
     "evidence_required": "registry policy + decision report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry.policy offline_first true",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-026",
     "criterion": "Prohibit paid service",
     "evidence_required": "registry policy + decision report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry.policy paid_services_authorized false",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-027",
     "criterion": "Prohibit model downloads",
     "evidence_required": "registry policy + decision report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry.policy downloads_authorized false",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-028",
     "criterion": "Prohibit production rendering",
     "evidence_required": "registry policy + decision report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry.policy render_authorized false",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-029",
     "criterion": "Require D-local work/cache",
     "evidence_required": "registry policy + decision report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "COMPATIBILITY.md D-local temporary/cache/output requirement",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-030",
     "criterion": "Require runtime disk recheck",
     "evidence_required": "registry policy + decision report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "COMPATIBILITY.md runtime disk recheck requirement",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-031",
     "criterion": "Select FFmpeg motion candidate",
     "evidence_required": "registry + official filters/license + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry motion primary ffmpeg-motion; owner approved",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-032",
     "criterion": "Select OpenCV motion fallback",
     "evidence_required": "registry + official filters/license + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry motion fallback opencv-motion; owner approved",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-033",
     "criterion": "Defer Blender",
     "evidence_required": "registry + official filters/license + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry blender-motion deferred",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-034",
     "criterion": "Require filter availability",
     "evidence_required": "registry + official filters/license + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "owner FFmpeg filter listing zoompan overlay scale crop perspective xfade drawtext 7/7; runtime deferred",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-035",
     "criterion": "Require exact FFmpeg build audit",
     "evidence_required": "registry + official filters/license + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "owner ffmpeg -version/-buildconf/-L: 9.0.2 Gyan full GPL-3.0-or-later, static GPL/version3; binary hash and complete BOM pending",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-036",
     "criterion": "Require foreground/background separation for parallax",
     "evidence_required": "registry + official filters/license + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "DECISION.md requires foreground/background separation and disocclusion handling",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-037",
     "criterion": "Distinguish zoom from true parallax",
     "evidence_required": "registry + official filters/license + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "DECISION.md zoom/pan not full parallax",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-038",
     "criterion": "Require visual continuity QA",
     "evidence_required": "registry + official filters/license + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry ffmpeg-motion visual continuity blocker",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-039",
     "criterion": "Require CPU benchmark",
     "evidence_required": "registry + official filters/license + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry opencv-motion CPU compositing benchmark blocker; COMPATIBILITY.md",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-040",
     "criterion": "Preserve shot intent",
     "evidence_required": "registry + official filters/license + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "DECISION.md preserve shot techniques and intent",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-041",
     "criterion": "Select FFmpeg text candidate",
     "evidence_required": "registry + font/license sources + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry text primary ffmpeg-text; owner approved",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-042",
     "criterion": "Select Pillow text fallback",
     "evidence_required": "registry + font/license sources + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry text fallback pillow-text; owner approved",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-043",
     "criterion": "Identify Noto font candidate",
     "evidence_required": "registry + font/license sources + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry ffmpeg-text Noto font candidate",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-044",
     "criterion": "Review OFL font rights",
     "evidence_required": "registry + font/license sources + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "LICENSE-REVIEW.md upstream Noto OFL screening; exact font deferred",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-045",
     "criterion": "Require font hash",
     "evidence_required": "registry + font/license sources + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry ffmpeg-text font OFL file/hash blocker",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-046",
     "criterion": "Require Vietnamese glyph coverage",
     "evidence_required": "registry + font/license sources + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry pillow-text Vietnamese glyph verification blocker",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-047",
     "criterion": "Require text shaping validation",
     "evidence_required": "registry + font/license sources + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "owner build flags freetype fribidi harfbuzz and drawtext listing; actual shaping test deferred",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-048",
     "criterion": "Require readability and safe zones",
     "evidence_required": "registry + font/license sources + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "DECISION.md readability and safe zone requirements",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-049",
     "criterion": "Require exact title duration",
     "evidence_required": "registry + font/license sources + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "locked title shot duration preserved; DECISION.md duration requirement",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-050",
     "criterion": "Distinguish other prompt overlay review",
     "evidence_required": "registry + font/license sources + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "DECISION.md other prompt overlays still require review",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-051",
     "criterion": "Review Wan upstream code license",
     "evidence_required": "official model sources + compatibility + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "LICENSE-REVIEW.md Wan upstream Apache declaration screening",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-052",
     "criterion": "Review Wan exact I2V model card",
     "evidence_required": "official model sources + compatibility + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry Wan I2V 14B 480P pinned model-card URL; not installed weight audit",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-053",
     "criterion": "Block Wan on owner hardware",
     "evidence_required": "official model sources + compatibility + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry wan-i2v blocked_hardware",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-054",
     "criterion": "Document FP16 parameter estimate limitations",
     "evidence_required": "official model sources + compatibility + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "COMPATIBILITY.md 14B FP16 ~28GB decimal parameters alone, not measured pipeline",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-055",
     "criterion": "Review LTX upstream code separately",
     "evidence_required": "official model sources + compatibility + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "LICENSE-REVIEW.md LTX code separate from weights",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-056",
     "criterion": "Record LTX specific weights license URL",
     "evidence_required": "official model sources + compatibility + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry exact LTX v0.9 license URL revision a71a8c466879b8132b109dee93dbd806e69a47e1",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-057",
     "criterion": "Reject LTX 2B v0.9 commercial use; other versions require separate review",
     "evidence_required": "official model sources + compatibility + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry ltx-i2v rejected/prohibited for exact research-only version; other versions not cleared",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-058",
     "criterion": "Keep local I2V route blocked",
     "evidence_required": "official model sources + compatibility + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry I2V primary/fallback null",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-059",
     "criterion": "Disallow silent I2V downgrade",
     "evidence_required": "official model sources + compatibility + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "validator I2V route gate and test_downgrade",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-060",
     "criterion": "Require owner approval of alternate hardware/service",
     "evidence_required": "official model sources + compatibility + decision",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "DECISION.md alternate hardware/service requires approval",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-061",
     "criterion": "Reject Wav2Lip public commercial use",
     "evidence_required": "official upstream sources + license screening",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry wav2lip rejected/prohibited",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-062",
     "criterion": "Record official Wav2Lip source",
     "evidence_required": "official upstream sources + license screening",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry official github.com/Rudrabha/Wav2Lip",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-063",
     "criterion": "Review SadTalker code license exceptions",
     "evidence_required": "official upstream sources + license screening",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "LICENSE-REVIEW.md SadTalker Apache with third-party exceptions; exact dependency audit pending",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-064",
     "criterion": "Keep SadTalker exact weight rights unresolved",
     "evidence_required": "official upstream sources + license screening",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry sadtalker unresolved/deferred",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-065",
     "criterion": "Review MuseTalk MIT code declaration",
     "evidence_required": "official upstream sources + license screening",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "LICENSE-REVIEW.md MuseTalk MIT declaration screening",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-066",
     "criterion": "Review MuseTalk weights declaration",
     "evidence_required": "official upstream sources + license screening",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry MuseTalk model notice source; exact weights not audited",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-067",
     "criterion": "Record HDTF commercialization caveat",
     "evidence_required": "official upstream sources + license screening",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry MuseTalk HDTF caveat blocker",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-068",
     "criterion": "Require MuseTalk dependency review",
     "evidence_required": "official upstream sources + license screening",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "LICENSE-REVIEW.md Whisper/VAE/DWPose/S3FD review required",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-069",
     "criterion": "Keep local lip-sync route blocked",
     "evidence_required": "official upstream sources + license screening",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry lip_sync primary/fallback null",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-070",
     "criterion": "Disallow silent audio-over-still substitution",
     "evidence_required": "official upstream sources + license screening",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "DECISION.md audio-over-still not lip-sync, owner approval required",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-071",
     "criterion": "Record review date",
     "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry.review_date 2026-12-01",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-072",
     "criterion": "Separate code and weights terms",
     "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry separate code_license and weights_license fields",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-073",
     "criterion": "Record official HTTPS evidence links",
     "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry sources HTTPS and validator source host check; not proof of live URL validation",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-074",
     "criterion": "Distinguish binary redistribution from film output",
     "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "LICENSE-REVIEW.md output versus software redistribution distinction",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-075",
     "criterion": "Record codec patent caveat",
     "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "LICENSE-REVIEW.md separate H264/AAC patent caveat",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-076",
     "criterion": "Require exact dependency bill of materials",
     "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "LICENSE-REVIEW.md exact dependency BOM requirement, not completed audit",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-077",
     "criterion": "Require notices and attribution",
     "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "LICENSE-REVIEW.md notice/attribution requirement",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-078",
     "criterion": "Require rights-holder evidence for assets/voices",
     "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "LICENSE-REVIEW.md asset/voice/font rights distinct release gates",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-079",
     "criterion": "Review existing TTS model card without changing voice lock",
     "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "LICENSE-REVIEW.md existing VieNeu-TTS model-card screening; exact deployed revision and independent rights audit pending",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-080",
     "criterion": "Disclaim universal commercial clearance",
     "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "LICENSE-REVIEW.md expressly no universal clearance",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-081",
     "criterion": "Validate unique candidate IDs",
     "evidence_required": "regression tests and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_duplicate",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-082",
     "criterion": "Validate exact route coverage",
     "evidence_required": "regression tests and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_bad_count and test_registry",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-083",
     "criterion": "Reject authorization mutation",
     "evidence_required": "regression tests and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_authorize",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-084",
     "criterion": "Reject unapproved policy change",
     "evidence_required": "regression tests and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_policy and test_paid",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-085",
     "criterion": "Reject Wav2Lip commercial approval",
     "evidence_required": "regression tests and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_noncommercial",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-086",
     "criterion": "Reject unresolved rights bypass",
     "evidence_required": "regression tests and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_unresolved",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-087",
     "criterion": "Reject hardware gate bypass",
     "evidence_required": "regression tests and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_hardware",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-088",
     "criterion": "Reject silent route replacement",
     "evidence_required": "regression tests and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_downgrade",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-089",
     "criterion": "Reject missing source evidence",
     "evidence_required": "regression tests and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_missing_evidence",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-090",
     "criterion": "Validate 100 distinct QA criteria",
     "evidence_required": "regression tests and validator",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_qa and 100 unique ordered criteria",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-091",
     "criterion": "Document read-only local commands",
     "evidence_required": "README, CI logs, owner acceptance",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "README.md and owner PowerShell outputs",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-092",
     "criterion": "Document offline/privacy constraints",
     "evidence_required": "README, CI logs, owner acceptance",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry offline policy and LICENSE-REVIEW.md no third-party upload authorized",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-093",
     "criterion": "Document no paid provider selection",
     "evidence_required": "README, CI logs, owner acceptance",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "registry paid service false",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-094",
     "criterion": "Document unresolved fallback owner review",
     "evidence_required": "README, CI logs, owner acceptance",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "DECISION.md blocked tasks require owner review",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-095",
     "criterion": "Verify prior-phase protected paths in CI",
     "evidence_required": "README, CI logs, owner acceptance",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "CI #96 protected-source step 27 both OS PASS",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-096",
     "criterion": "Verify 204 asset integrity in CI",
     "evidence_required": "README, CI logs, owner acceptance",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "CI #96 204 asset step 4 both OS PASS",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-097",
     "criterion": "Retain prior 169 WAV audit without rerun claim",
     "evidence_required": "README, CI logs, owner acceptance",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "prior Phase 3.H/4.A acceptance retained; no new actual WAV audit",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-098",
     "criterion": "Ubuntu CI final head",
     "evidence_required": "README, CI logs, owner acceptance",
-    "status": "pending_evidence"
+    "status": "pending_final_ci",
+    "evidence": "CI #96 Ubuntu 101/101 baseline; final head pending",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-099",
     "criterion": "Windows CI final head",
     "evidence_required": "README, CI logs, owner acceptance",
-    "status": "pending_evidence"
+    "status": "pending_final_ci",
+    "evidence": "CI #96 Windows 101/101 baseline; final head pending",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   },
   {
     "id": "QA-100",
     "criterion": "Owner accepts research-only decision and PR remains unmerged",
     "evidence_required": "README, CI logs, owner acceptance",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "owner approval 2026-12-01 research scope, 164 unresolved shots remain blocked; PR #17 unmerged",
+    "scope_note": "Research/configuration acceptance only; no runtime qualification, full dependency clearance or production authorization."
   }
 ]
