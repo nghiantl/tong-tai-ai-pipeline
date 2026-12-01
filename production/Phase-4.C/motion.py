@@ -44,3 +44,10 @@ def plan(manifest):
             check(r["resolution"]==[W,H] and r["aspect_ratio"]=="9:16" and r["end"]-r["start"]==r["duration"],"source format")
             out.append({"shot_id":r["shot_id"],"input_key":r["input_key"],"duration":r["duration"],"frames":frames(r["duration"]),"state":"blocked","blockers":r["blockers"]+["approved_shot_image_missing","motion_direction_review_required","subject_box_review_required","visual_qa_required"],"effect":None})
     return {"mode":"planning_only","manifest_sha256":digest(manifest),"plans":out,"render_authorized":False,"render_ready":0}
+
+if __name__=="__main__":
+    import argparse
+    from pathlib import Path
+    p=argparse.ArgumentParser();p.add_argument("--manifest",type=Path,required=True);a=p.parse_args()
+    report=plan(json.loads(a.manifest.read_text(encoding="utf-8")))
+    print(json.dumps({"plans":len(report["plans"]),"render_authorized":False,"render_ready":0,"manifest_sha256":report["manifest_sha256"]}))
