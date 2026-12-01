@@ -65,6 +65,8 @@ jobs:
         run: python production/Phase-3.G/tts.py --dry-run
       - name: Validate Phase 3.H timing against synthetic fixture
         run: python production/Phase-3.H/build-dialogue-timing.py --fixture --out phase3h-ci
+      - name: Independently validate Phase 3.H reports
+        run: python production/Phase-3.H/validate-dialogue-timing.py --fixture --out phase3h-ci
       - name: Protect approved assets and screenplays on pull requests
         if: github.event_name == 'pull_request'
         env:
