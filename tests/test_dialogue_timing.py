@@ -53,3 +53,22 @@ class TimingTests(unittest.TestCase):
         self.assertEqual(m.queue([r],state)[0]["status"],"awaiting_owner_approval")
         self.assertEqual(m.queue([{**r,"audio_sha256":"changed"}],state),[])
         with self.assertRaises(ValueError):m.normalize({"emotion":"invalid"})
+
+    def test_correction_selection_gate(self):
+        import sys
+        folder=p=Path(__file__).resolve().parents[1]/"production/Phase-3.H"
+        sys.path.insert(0,str(folder))
+        try:
+            import correction as c
+            spec=importlib.util.spec_from_file_location("finalize",folder/"finalize-correction.py")
+            f=importlib.util.module_from_spec(spec);spec.loader.exec_module(f)
+            self.assertEqual(c.speeds(.9),[.9,.873,.85])
+            self.assertEqual(c.speeds(.85),[.85,.85,.85])
+            b={lid:{"sha256":"old"} for lid in c.FAIL_IDS}
+            manifest=[{"line_id":lid,"candidate":"A","sha256":"new"} for lid in c.FAIL_IDS]
+            s={lid:{"candidate":"A","sha256":"new","original_sha256":"old","status":"selected_pending_apply","review":dict.fromkeys(("pronunciation","acting","emotion","continuity"),"pass")} for lid in c.FAIL_IDS}
+            self.assertEqual(len(f.validate_selection(b,manifest,s)),6)
+            with self.assertRaises(ValueError):f.validate_selection(b,manifest,{})
+            lid=next(iter(s));s[lid]["sha256"]="wrong"
+            with self.assertRaises(ValueError):f.validate_selection(b,manifest,s)
+        finally:sys.path.remove(str(folder))
