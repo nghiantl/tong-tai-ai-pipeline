@@ -4,799 +4,899 @@
     "scope": "PR-01",
     "group": "Production Lock",
     "criterion": "document checksums",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-002",
     "scope": "PR-01",
     "group": "Production Lock",
     "criterion": "baseline commit",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-003",
     "scope": "PR-01",
     "group": "Production Lock",
     "criterion": "no screenplay changes",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-004",
     "scope": "PR-01",
     "group": "Production Lock",
     "criterion": "prior phases protected",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-005",
     "scope": "PR-01",
     "group": "Production Lock",
     "criterion": "source validation",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-006",
     "scope": "PR-02",
     "group": "Assets",
     "criterion": "204 entries",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-007",
     "scope": "PR-02",
     "group": "Assets",
     "criterion": "unique IDs",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-008",
     "scope": "PR-02",
     "group": "Assets",
     "criterion": "existing paths",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-009",
     "scope": "PR-02",
     "group": "Assets",
     "criterion": "byte SHA256",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-010",
     "scope": "PR-02",
     "group": "Assets",
     "criterion": "asset path containment",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-011",
     "scope": "PR-03",
     "group": "Identity",
     "criterion": "visible cast matches",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-012",
     "scope": "PR-03",
     "group": "Identity",
     "criterion": "character owner",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-013",
     "scope": "PR-03",
     "group": "Identity",
     "criterion": "mandatory identity",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-014",
     "scope": "PR-03",
     "group": "Identity",
     "criterion": "mandatory wardrobe",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-015",
     "scope": "PR-03",
     "group": "Identity",
     "criterion": "optional expression fallback",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-016",
     "scope": "PR-04",
     "group": "Location and wardrobe",
     "criterion": "location owner",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-017",
     "scope": "PR-04",
     "group": "Location and wardrobe",
     "criterion": "location detail owner",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-018",
     "scope": "PR-04",
     "group": "Location and wardrobe",
     "criterion": "wardrobe code",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-019",
     "scope": "PR-04",
     "group": "Location and wardrobe",
     "criterion": "source continuity preserved",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-020",
     "scope": "PR-04",
     "group": "Location and wardrobe",
     "criterion": "visual review pending",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Deferred visual or renderer qualification explicitly preserved; not a claim of render quality"
   },
   {
     "id": "QA-021",
     "scope": "PR-05",
     "group": "Screenplay",
     "criterion": "11 scripts",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-022",
     "scope": "PR-05",
     "group": "Screenplay",
     "criterion": "18 scenes per episode",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-023",
     "scope": "PR-05",
     "group": "Screenplay",
     "criterion": "locked dialogue",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-024",
     "scope": "PR-05",
     "group": "Screenplay",
     "criterion": "source validator",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-025",
     "scope": "PR-05",
     "group": "Screenplay",
     "criterion": "no plot modifications",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-026",
     "scope": "PR-06",
     "group": "Shots",
     "criterion": "198 scenes",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-027",
     "scope": "PR-06",
     "group": "Shots",
     "criterion": "460 shots",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-028",
     "scope": "PR-06",
     "group": "Shots",
     "criterion": "unique shot IDs",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-029",
     "scope": "PR-06",
     "group": "Shots",
     "criterion": "continuous timeline",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-030",
     "scope": "PR-06",
     "group": "Shots",
     "criterion": "180 seconds per episode",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-031",
     "scope": "PR-07",
     "group": "Prompts",
     "criterion": "460 prompt records",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-032",
     "scope": "PR-07",
     "group": "Prompts",
     "criterion": "459 visual prompts",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-033",
     "scope": "PR-07",
     "group": "Prompts",
     "criterion": "title exception",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-034",
     "scope": "PR-07",
     "group": "Prompts",
     "criterion": "technique match",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-035",
     "scope": "PR-07",
     "group": "Prompts",
     "criterion": "source prompt preserved",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-036",
     "scope": "PR-08",
     "group": "Reference linkage",
     "criterion": "registered IDs",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-037",
     "scope": "PR-08",
     "group": "Reference linkage",
     "criterion": "reference paths",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-038",
     "scope": "PR-08",
     "group": "Reference linkage",
     "criterion": "reference checksums",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-039",
     "scope": "PR-08",
     "group": "Reference linkage",
     "criterion": "reference owner",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-040",
     "scope": "PR-08",
     "group": "Reference linkage",
     "criterion": "reference role",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-041",
     "scope": "PR-09",
     "group": "Final WAV",
     "criterion": "169 lines",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-042",
     "scope": "PR-09",
     "group": "Final WAV",
     "criterion": "final workspace required",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-043",
     "scope": "PR-09",
     "group": "Final WAV",
     "criterion": "owner review 169",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-044",
     "scope": "PR-09",
     "group": "Final WAV",
     "criterion": "release audit",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-045",
     "scope": "PR-09",
     "group": "Final WAV",
     "criterion": "audio hashes",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-046",
     "scope": "PR-10",
     "group": "Lip timing",
     "criterion": "70 records",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-047",
     "scope": "PR-10",
     "group": "Lip timing",
     "criterion": "lip flags",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-048",
     "scope": "PR-10",
     "group": "Lip timing",
     "criterion": "voice identity",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-049",
     "scope": "PR-10",
     "group": "Lip timing",
     "criterion": "audio bounds",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-050",
     "scope": "PR-10",
     "group": "Lip timing",
     "criterion": "activity bounds preserved",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-051",
     "scope": "PR-11",
     "group": "Cinematic timing",
     "criterion": "beats preserved",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-052",
     "scope": "PR-11",
     "group": "Cinematic timing",
     "criterion": "pacing flags",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-053",
     "scope": "PR-11",
     "group": "Cinematic timing",
     "criterion": "long post-roll warning",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-054",
     "scope": "PR-11",
     "group": "Cinematic timing",
     "criterion": "short shot warning",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-055",
     "scope": "PR-11",
     "group": "Cinematic timing",
     "criterion": "no phoneme claim",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-056",
     "scope": "PR-12",
     "group": "Props",
     "criterion": "prop IDs match",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-057",
     "scope": "PR-12",
     "group": "Props",
     "criterion": "source notes retained",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-058",
     "scope": "PR-12",
     "group": "Props",
     "criterion": "WARN-08 retained",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-059",
     "scope": "PR-12",
     "group": "Props",
     "criterion": "no invented refs",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-060",
     "scope": "PR-12",
     "group": "Props",
     "criterion": "visual prop review pending",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Deferred visual or renderer qualification explicitly preserved; not a claim of render quality"
   },
   {
     "id": "QA-061",
     "scope": "PR-13",
     "group": "Techniques",
     "criterion": "295 motion",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-062",
     "scope": "PR-13",
     "group": "Techniques",
     "criterion": "94 I2V",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-063",
     "scope": "PR-13",
     "group": "Techniques",
     "criterion": "70 lip",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-064",
     "scope": "PR-13",
     "group": "Techniques",
     "criterion": "1 overlay",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-065",
     "scope": "PR-13",
     "group": "Techniques",
     "criterion": "renderer qualification deferred",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Deferred visual or renderer qualification explicitly preserved; not a claim of render quality"
   },
   {
     "id": "QA-066",
     "scope": "PR-14",
     "group": "Manifest",
     "criterion": "460 records",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-067",
     "scope": "PR-14",
     "group": "Manifest",
     "criterion": "episode IDs",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-068",
     "scope": "PR-14",
     "group": "Manifest",
     "criterion": "source shots",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-069",
     "scope": "PR-14",
     "group": "Manifest",
     "criterion": "source prompts",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-070",
     "scope": "PR-14",
     "group": "Manifest",
     "criterion": "canonical manifest digest",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-071",
     "scope": "PR-15",
     "group": "Queue",
     "criterion": "460 tasks",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-072",
     "scope": "PR-15",
     "group": "Queue",
     "criterion": "unique task IDs",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-073",
     "scope": "PR-15",
     "group": "Queue",
     "criterion": "input keys",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-074",
     "scope": "PR-15",
     "group": "Queue",
     "criterion": "dependency gates",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-075",
     "scope": "PR-15",
     "group": "Queue",
     "criterion": "blocked until qualification",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-076",
     "scope": "PR-16",
     "group": "Output conventions",
     "criterion": "episode paths",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-077",
     "scope": "PR-16",
     "group": "Output conventions",
     "criterion": "shot filenames",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-078",
     "scope": "PR-16",
     "group": "Output conventions",
     "criterion": "MP4 target",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-079",
     "scope": "PR-16",
     "group": "Output conventions",
     "criterion": "9:16",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-080",
     "scope": "PR-16",
     "group": "Output conventions",
     "criterion": "1080x1920 target",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-081",
     "scope": "PR-17",
     "group": "Cache policy",
     "criterion": "renderer fingerprint",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner local 5/5 tests and CI #74; new negative-path tests pending"
   },
   {
     "id": "QA-082",
     "scope": "PR-17",
     "group": "Cache policy",
     "criterion": "input invalidation",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner local 5/5 tests and CI #74; new negative-path tests pending"
   },
   {
     "id": "QA-083",
     "scope": "PR-17",
     "group": "Cache policy",
     "criterion": "file hash",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner local 5/5 tests and CI #74; new negative-path tests pending"
   },
   {
     "id": "QA-084",
     "scope": "PR-17",
     "group": "Cache policy",
     "criterion": "visual QA required",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner local 5/5 tests and CI #74; new negative-path tests pending"
   },
   {
     "id": "QA-085",
     "scope": "PR-17",
     "group": "Cache policy",
     "criterion": "retry budget",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner local 5/5 tests and CI #74; new negative-path tests pending"
   },
   {
     "id": "QA-086",
     "scope": "PR-18",
     "group": "Hardware",
     "criterion": "CPU inventory",
-    "status": "pending",
-    "evidence_required": "Local hardware report and owner confirmation; actual render benchmark deferred"
+    "status": "pending_preflight",
+    "evidence_required": "Local hardware report and owner confirmation; actual render benchmark deferred",
+    "evidence": "Owner provided Windows CIM and disk inventory on 2026-12-01; new hardware-preflight.json required"
   },
   {
     "id": "QA-087",
     "scope": "PR-18",
     "group": "Hardware",
     "criterion": "RAM inventory",
-    "status": "pending",
-    "evidence_required": "Local hardware report and owner confirmation; actual render benchmark deferred"
+    "status": "pending_preflight",
+    "evidence_required": "Local hardware report and owner confirmation; actual render benchmark deferred",
+    "evidence": "Owner provided Windows CIM and disk inventory on 2026-12-01; new hardware-preflight.json required"
   },
   {
     "id": "QA-088",
     "scope": "PR-18",
     "group": "Hardware",
     "criterion": "GPU inventory",
-    "status": "pending",
-    "evidence_required": "Local hardware report and owner confirmation; actual render benchmark deferred"
+    "status": "pending_preflight",
+    "evidence_required": "Local hardware report and owner confirmation; actual render benchmark deferred",
+    "evidence": "Owner provided Windows CIM and disk inventory on 2026-12-01; new hardware-preflight.json required"
   },
   {
     "id": "QA-089",
     "scope": "PR-18",
     "group": "Hardware",
     "criterion": "disk inventory",
-    "status": "pending",
-    "evidence_required": "Local hardware report and owner confirmation; actual render benchmark deferred"
+    "status": "pending_preflight",
+    "evidence_required": "Local hardware report and owner confirmation; actual render benchmark deferred",
+    "evidence": "Owner provided Windows CIM and disk inventory on 2026-12-01; new hardware-preflight.json required"
   },
   {
     "id": "QA-090",
     "scope": "PR-18",
     "group": "Hardware",
     "criterion": "qualification benchmarks deferred",
-    "status": "pending",
-    "evidence_required": "Local hardware report and owner confirmation; actual render benchmark deferred"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Local hardware report and owner confirmation; actual render benchmark deferred",
+    "evidence": "Deferred visual or renderer qualification explicitly preserved; not a claim of render quality"
   },
   {
     "id": "QA-091",
     "scope": "PR-19",
     "group": "Validator",
     "criterion": "independent source comparison",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-092",
     "scope": "PR-19",
     "group": "Validator",
     "criterion": "manifest digest",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-093",
     "scope": "PR-19",
     "group": "Validator",
     "criterion": "queue match",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-094",
     "scope": "PR-19",
     "group": "Validator",
     "criterion": "episode coverage",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-095",
     "scope": "PR-19",
     "group": "Validator",
     "criterion": "fixture gating",
-    "status": "pending",
-    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-096",
     "scope": "PR-20",
     "group": "QA and CI",
     "criterion": "100 criteria",
-    "status": "pending",
-    "evidence_required": "CI logs and measured local UAT"
+    "status": "baseline_evidence_recorded",
+    "evidence_required": "CI logs and measured local UAT",
+    "evidence": "Owner terminal at 1d7f22e and CI #74: 204/204 assets, 16/16 documents, final audio audit 169, manifest and validator 460/460, errors 0; criterion-specific source checks and new UAT to be reviewed"
   },
   {
     "id": "QA-097",
     "scope": "PR-20",
     "group": "QA and CI",
     "criterion": "regression execution",
-    "status": "pending",
-    "evidence_required": "CI logs and measured local UAT"
+    "status": "pending_final_ci_or_uat",
+    "evidence_required": "CI logs and measured local UAT",
+    "evidence": "Latest CI #74 passed baseline; new preflight CI and measured UAT required"
   },
   {
     "id": "QA-098",
     "scope": "PR-20",
     "group": "QA and CI",
     "criterion": "Ubuntu CI",
-    "status": "pending",
-    "evidence_required": "CI logs and measured local UAT"
+    "status": "pending_final_ci_or_uat",
+    "evidence_required": "CI logs and measured local UAT",
+    "evidence": "Latest CI #74 passed baseline; new preflight CI and measured UAT required"
   },
   {
     "id": "QA-099",
     "scope": "PR-20",
     "group": "QA and CI",
     "criterion": "Windows CI",
-    "status": "pending",
-    "evidence_required": "CI logs and measured local UAT"
+    "status": "pending_final_ci_or_uat",
+    "evidence_required": "CI logs and measured local UAT",
+    "evidence": "Latest CI #74 passed baseline; new preflight CI and measured UAT required"
   },
   {
     "id": "QA-100",
     "scope": "PR-20",
     "group": "QA and CI",
     "criterion": "owner local UAT",
-    "status": "pending",
-    "evidence_required": "CI logs and measured local UAT"
+    "status": "pending_final_ci_or_uat",
+    "evidence_required": "CI logs and measured local UAT",
+    "evidence": "Latest CI #74 passed baseline; new preflight CI and measured UAT required"
   }
 ]
