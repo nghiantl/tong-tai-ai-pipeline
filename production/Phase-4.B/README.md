@@ -1,0 +1,3 @@
+# Phase 4.B – Renderer Selection & License Review
+Research/configuration only. Read renderer-registry.json, COMPATIBILITY.md, LICENSE-REVIEW.md and DECISION.md. Run python production/Phase-4.B/validate-registry.py and python -m unittest discover -s tests -p test_renderer_registry.py -v. Read-only local inspection can use ffmpeg -version, ffmpeg -buildconf, ffmpeg -L, ffmpeg -filters. No installs, downloads or encoding required.
+QA checklist 100 criteria, pending evidence/owner acceptance. Main push CI unavailable through PR-only connector; baseline PR #16 final CI #89 passed. No merge until acceptance. Preserve Phase 4.A and all earlier source and media locks.

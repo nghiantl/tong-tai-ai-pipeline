@@ -1,0 +1,37 @@
+{
+  "review_date": "2026-12-01",
+  "scope": "supplemental_screening_only",
+  "render_authorized": false,
+  "entries": [
+    {
+      "id": "liveportrait",
+      "source": "https://github.com/KlingAIResearch/LivePortrait/blob/main/LICENSE",
+      "finding": "Default InsightFace pretrained models noncommercial; alternative detector and exact dependency rights require audit.",
+      "decision": "blocked_rights"
+    },
+    {
+      "id": "rhubarb",
+      "source": "https://github.com/DanielSWolf/rhubarb-lip-sync/blob/master/LICENSE.md",
+      "finding": "MIT mouth-cue generator, not photorealistic face renderer; Vietnamese accuracy not established.",
+      "decision": "auxiliary_only"
+    },
+    {
+      "id": "hunyuan-i2v",
+      "source": "https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V/blob/main/README.md",
+      "finding": "Upstream minimum 60 GB GPU memory for 720p; incompatible with owner hardware.",
+      "decision": "blocked_hardware"
+    },
+    {
+      "id": "ltx-2b-v09",
+      "source": "https://huggingface.co/Lightricks/LTX-Video/blob/a71a8c466879b8132b109dee93dbd806e69a47e1/ltx-video-2b-v0.9.license.txt",
+      "finding": "Permitted Purpose restricted to academic/research. Do not use this exact version for monetized film; other revisions not covered.",
+      "decision": "blocked_rights"
+    },
+    {
+      "id": "sadtalker",
+      "source": "https://github.com/OpenTalker/SadTalker/blob/main/LICENSE",
+      "finding": "Apache 2.0 except listed third-party components; checkpoint and runtime dependency clearance still required.",
+      "decision": "deferred"
+    }
+  ]
+}
