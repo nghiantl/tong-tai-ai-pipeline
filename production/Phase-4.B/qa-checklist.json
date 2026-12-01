@@ -1,0 +1,602 @@
+[
+  {
+    "id": "QA-001",
+    "criterion": "State research-only scope",
+    "evidence_required": "registry scope/routes and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-002",
+    "criterion": "Record exact Phase 4.A merge baseline",
+    "evidence_required": "registry scope/routes and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-003",
+    "criterion": "Preserve four source technique identifiers",
+    "evidence_required": "registry scope/routes and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-004",
+    "criterion": "Preserve 295 motion shots",
+    "evidence_required": "registry scope/routes and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-005",
+    "criterion": "Preserve 94 image-to-video shots",
+    "evidence_required": "registry scope/routes and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-006",
+    "criterion": "Preserve 70 lip-sync shots",
+    "evidence_required": "registry scope/routes and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-007",
+    "criterion": "Preserve one text-overlay shot",
+    "evidence_required": "registry scope/routes and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-008",
+    "criterion": "Preserve total 460",
+    "evidence_required": "registry scope/routes and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-009",
+    "criterion": "Keep render_ready zero",
+    "evidence_required": "registry scope/routes and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-010",
+    "criterion": "Keep all 460 blocked",
+    "evidence_required": "registry scope/routes and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-011",
+    "criterion": "Record CPU identity",
+    "evidence_required": "Phase 4.A acceptance + compatibility matrix",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-012",
+    "criterion": "Record RAM bytes",
+    "evidence_required": "Phase 4.A acceptance + compatibility matrix",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-013",
+    "criterion": "Record Intel VRAM capacity",
+    "evidence_required": "Phase 4.A acceptance + compatibility matrix",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-014",
+    "criterion": "Record AMD VRAM capacity",
+    "evidence_required": "Phase 4.A acceptance + compatibility matrix",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-015",
+    "criterion": "Distinguish CUDA availability",
+    "evidence_required": "Phase 4.A acceptance + compatibility matrix",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-016",
+    "criterion": "Distinguish GPU encode from inference",
+    "evidence_required": "Phase 4.A acceptance + compatibility matrix",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-017",
+    "criterion": "Preserve libx264 baseline",
+    "evidence_required": "Phase 4.A acceptance + compatibility matrix",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-018",
+    "criterion": "Preserve QSV acceleration candidate",
+    "evidence_required": "Phase 4.A acceptance + compatibility matrix",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-019",
+    "criterion": "Preserve AMF alternative",
+    "evidence_required": "Phase 4.A acceptance + compatibility matrix",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-020",
+    "criterion": "Mark runtime memory estimates unmeasured",
+    "evidence_required": "Phase 4.A acceptance + compatibility matrix",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-021",
+    "criterion": "Set system minimum 3 GiB",
+    "evidence_required": "registry policy + decision report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-022",
+    "criterion": "Set system recommendation 5 GiB",
+    "evidence_required": "registry policy + decision report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-023",
+    "criterion": "Set production minimum 30 GiB",
+    "evidence_required": "registry policy + decision report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-024",
+    "criterion": "Require sequential tasks",
+    "evidence_required": "registry policy + decision report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-025",
+    "criterion": "Prefer offline execution",
+    "evidence_required": "registry policy + decision report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-026",
+    "criterion": "Prohibit paid service",
+    "evidence_required": "registry policy + decision report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-027",
+    "criterion": "Prohibit model downloads",
+    "evidence_required": "registry policy + decision report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-028",
+    "criterion": "Prohibit production rendering",
+    "evidence_required": "registry policy + decision report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-029",
+    "criterion": "Require D-local work/cache",
+    "evidence_required": "registry policy + decision report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-030",
+    "criterion": "Require runtime disk recheck",
+    "evidence_required": "registry policy + decision report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-031",
+    "criterion": "Select FFmpeg motion candidate",
+    "evidence_required": "registry + official filters/license + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-032",
+    "criterion": "Select OpenCV motion fallback",
+    "evidence_required": "registry + official filters/license + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-033",
+    "criterion": "Defer Blender",
+    "evidence_required": "registry + official filters/license + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-034",
+    "criterion": "Require filter availability",
+    "evidence_required": "registry + official filters/license + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-035",
+    "criterion": "Require exact FFmpeg build audit",
+    "evidence_required": "registry + official filters/license + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-036",
+    "criterion": "Require foreground/background separation for parallax",
+    "evidence_required": "registry + official filters/license + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-037",
+    "criterion": "Distinguish zoom from true parallax",
+    "evidence_required": "registry + official filters/license + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-038",
+    "criterion": "Require visual continuity QA",
+    "evidence_required": "registry + official filters/license + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-039",
+    "criterion": "Require CPU benchmark",
+    "evidence_required": "registry + official filters/license + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-040",
+    "criterion": "Preserve shot intent",
+    "evidence_required": "registry + official filters/license + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-041",
+    "criterion": "Select FFmpeg text candidate",
+    "evidence_required": "registry + font/license sources + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-042",
+    "criterion": "Select Pillow text fallback",
+    "evidence_required": "registry + font/license sources + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-043",
+    "criterion": "Identify Noto font candidate",
+    "evidence_required": "registry + font/license sources + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-044",
+    "criterion": "Review OFL font rights",
+    "evidence_required": "registry + font/license sources + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-045",
+    "criterion": "Require font hash",
+    "evidence_required": "registry + font/license sources + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-046",
+    "criterion": "Require Vietnamese glyph coverage",
+    "evidence_required": "registry + font/license sources + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-047",
+    "criterion": "Require text shaping validation",
+    "evidence_required": "registry + font/license sources + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-048",
+    "criterion": "Require readability and safe zones",
+    "evidence_required": "registry + font/license sources + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-049",
+    "criterion": "Require exact title duration",
+    "evidence_required": "registry + font/license sources + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-050",
+    "criterion": "Distinguish other prompt overlay review",
+    "evidence_required": "registry + font/license sources + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-051",
+    "criterion": "Review Wan upstream code license",
+    "evidence_required": "official model sources + compatibility + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-052",
+    "criterion": "Review Wan exact I2V model card",
+    "evidence_required": "official model sources + compatibility + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-053",
+    "criterion": "Block Wan on owner hardware",
+    "evidence_required": "official model sources + compatibility + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-054",
+    "criterion": "Document FP16 parameter estimate limitations",
+    "evidence_required": "official model sources + compatibility + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-055",
+    "criterion": "Review LTX upstream code separately",
+    "evidence_required": "official model sources + compatibility + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-056",
+    "criterion": "Record LTX specific weights license URL",
+    "evidence_required": "official model sources + compatibility + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-057",
+    "criterion": "Keep LTX rights unresolved",
+    "evidence_required": "official model sources + compatibility + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-058",
+    "criterion": "Keep local I2V route blocked",
+    "evidence_required": "official model sources + compatibility + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-059",
+    "criterion": "Disallow silent I2V downgrade",
+    "evidence_required": "official model sources + compatibility + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-060",
+    "criterion": "Require owner approval of alternate hardware/service",
+    "evidence_required": "official model sources + compatibility + decision",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-061",
+    "criterion": "Reject Wav2Lip public commercial use",
+    "evidence_required": "official upstream sources + license screening",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-062",
+    "criterion": "Record official Wav2Lip source",
+    "evidence_required": "official upstream sources + license screening",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-063",
+    "criterion": "Review SadTalker code license exceptions",
+    "evidence_required": "official upstream sources + license screening",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-064",
+    "criterion": "Keep SadTalker exact weight rights unresolved",
+    "evidence_required": "official upstream sources + license screening",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-065",
+    "criterion": "Review MuseTalk MIT code declaration",
+    "evidence_required": "official upstream sources + license screening",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-066",
+    "criterion": "Review MuseTalk weights declaration",
+    "evidence_required": "official upstream sources + license screening",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-067",
+    "criterion": "Record HDTF commercialization caveat",
+    "evidence_required": "official upstream sources + license screening",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-068",
+    "criterion": "Require MuseTalk dependency review",
+    "evidence_required": "official upstream sources + license screening",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-069",
+    "criterion": "Keep local lip-sync route blocked",
+    "evidence_required": "official upstream sources + license screening",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-070",
+    "criterion": "Disallow silent audio-over-still substitution",
+    "evidence_required": "official upstream sources + license screening",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-071",
+    "criterion": "Record review date",
+    "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-072",
+    "criterion": "Separate code and weights terms",
+    "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-073",
+    "criterion": "Record official HTTPS evidence links",
+    "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-074",
+    "criterion": "Distinguish binary redistribution from film output",
+    "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-075",
+    "criterion": "Record codec patent caveat",
+    "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-076",
+    "criterion": "Require exact dependency bill of materials",
+    "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-077",
+    "criterion": "Require notices and attribution",
+    "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-078",
+    "criterion": "Require rights-holder evidence for assets/voices",
+    "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-079",
+    "criterion": "Review existing TTS model card without changing voice lock",
+    "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-080",
+    "criterion": "Disclaim universal commercial clearance",
+    "evidence_required": "LICENSE-REVIEW.md and registry sources; exact artifacts remain pending",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-081",
+    "criterion": "Validate unique candidate IDs",
+    "evidence_required": "regression tests and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-082",
+    "criterion": "Validate exact route coverage",
+    "evidence_required": "regression tests and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-083",
+    "criterion": "Reject authorization mutation",
+    "evidence_required": "regression tests and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-084",
+    "criterion": "Reject unapproved policy change",
+    "evidence_required": "regression tests and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-085",
+    "criterion": "Reject Wav2Lip commercial approval",
+    "evidence_required": "regression tests and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-086",
+    "criterion": "Reject unresolved rights bypass",
+    "evidence_required": "regression tests and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-087",
+    "criterion": "Reject hardware gate bypass",
+    "evidence_required": "regression tests and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-088",
+    "criterion": "Reject silent route replacement",
+    "evidence_required": "regression tests and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-089",
+    "criterion": "Reject missing source evidence",
+    "evidence_required": "regression tests and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-090",
+    "criterion": "Validate 100 distinct QA criteria",
+    "evidence_required": "regression tests and validator",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-091",
+    "criterion": "Document read-only local commands",
+    "evidence_required": "README, CI logs, owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-092",
+    "criterion": "Document offline/privacy constraints",
+    "evidence_required": "README, CI logs, owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-093",
+    "criterion": "Document no paid provider selection",
+    "evidence_required": "README, CI logs, owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-094",
+    "criterion": "Document unresolved fallback owner review",
+    "evidence_required": "README, CI logs, owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-095",
+    "criterion": "Verify prior-phase protected paths in CI",
+    "evidence_required": "README, CI logs, owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-096",
+    "criterion": "Verify 204 asset integrity in CI",
+    "evidence_required": "README, CI logs, owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-097",
+    "criterion": "Retain prior 169 WAV audit without rerun claim",
+    "evidence_required": "README, CI logs, owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-098",
+    "criterion": "Ubuntu CI final head",
+    "evidence_required": "README, CI logs, owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-099",
+    "criterion": "Windows CI final head",
+    "evidence_required": "README, CI logs, owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-100",
+    "criterion": "Owner accepts research-only decision and PR remains unmerged",
+    "evidence_required": "README, CI logs, owner acceptance",
+    "status": "pending_evidence"
+  }
+]
