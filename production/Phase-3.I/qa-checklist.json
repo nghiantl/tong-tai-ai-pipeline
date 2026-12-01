@@ -1,0 +1,906 @@
+[
+  {
+    "id": "QA-001",
+    "scope": "PR-01",
+    "group": "Production Lock",
+    "criterion": "document checksums",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local document validation 16/16; CI #78 prior source validators and protection; PR #15 base f072e95; criterion: document checksums"
+  },
+  {
+    "id": "QA-002",
+    "scope": "PR-01",
+    "group": "Production Lock",
+    "criterion": "baseline commit",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local document validation 16/16; CI #78 prior source validators and protection; PR #15 base f072e95; criterion: baseline commit"
+  },
+  {
+    "id": "QA-003",
+    "scope": "PR-01",
+    "group": "Production Lock",
+    "criterion": "no screenplay changes",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local document validation 16/16; CI #78 prior source validators and protection; PR #15 base f072e95; criterion: no screenplay changes"
+  },
+  {
+    "id": "QA-004",
+    "scope": "PR-01",
+    "group": "Production Lock",
+    "criterion": "prior phases protected",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local document validation 16/16; CI #78 prior source validators and protection; PR #15 base f072e95; criterion: prior phases protected"
+  },
+  {
+    "id": "QA-005",
+    "scope": "PR-01",
+    "group": "Production Lock",
+    "criterion": "source validation",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local document validation 16/16; CI #78 prior source validators and protection; PR #15 base f072e95; criterion: source validation"
+  },
+  {
+    "id": "QA-006",
+    "scope": "PR-02",
+    "group": "Assets",
+    "criterion": "204 entries",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local asset validation 204/204; builder checks registry uniqueness, contained paths and byte hashes; criterion: 204 entries"
+  },
+  {
+    "id": "QA-007",
+    "scope": "PR-02",
+    "group": "Assets",
+    "criterion": "unique IDs",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local asset validation 204/204; builder checks registry uniqueness, contained paths and byte hashes; criterion: unique IDs"
+  },
+  {
+    "id": "QA-008",
+    "scope": "PR-02",
+    "group": "Assets",
+    "criterion": "existing paths",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local asset validation 204/204; builder checks registry uniqueness, contained paths and byte hashes; criterion: existing paths"
+  },
+  {
+    "id": "QA-009",
+    "scope": "PR-02",
+    "group": "Assets",
+    "criterion": "byte SHA256",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local asset validation 204/204; builder checks registry uniqueness, contained paths and byte hashes; criterion: byte SHA256"
+  },
+  {
+    "id": "QA-010",
+    "scope": "PR-02",
+    "group": "Assets",
+    "criterion": "asset path containment",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local asset validation 204/204; builder checks registry uniqueness, contained paths and byte hashes; criterion: asset path containment"
+  },
+  {
+    "id": "QA-011",
+    "scope": "PR-03",
+    "group": "Identity",
+    "criterion": "visible cast matches",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Manifest builder cast/owner/identity/wardrobe checks and optional expression fallback; local measured validator errors 0; criterion: visible cast matches"
+  },
+  {
+    "id": "QA-012",
+    "scope": "PR-03",
+    "group": "Identity",
+    "criterion": "character owner",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Manifest builder cast/owner/identity/wardrobe checks and optional expression fallback; local measured validator errors 0; criterion: character owner"
+  },
+  {
+    "id": "QA-013",
+    "scope": "PR-03",
+    "group": "Identity",
+    "criterion": "mandatory identity",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Manifest builder cast/owner/identity/wardrobe checks and optional expression fallback; local measured validator errors 0; criterion: mandatory identity"
+  },
+  {
+    "id": "QA-014",
+    "scope": "PR-03",
+    "group": "Identity",
+    "criterion": "mandatory wardrobe",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Manifest builder cast/owner/identity/wardrobe checks and optional expression fallback; local measured validator errors 0; criterion: mandatory wardrobe"
+  },
+  {
+    "id": "QA-015",
+    "scope": "PR-03",
+    "group": "Identity",
+    "criterion": "optional expression fallback",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Manifest builder cast/owner/identity/wardrobe checks and optional expression fallback; local measured validator errors 0; criterion: optional expression fallback"
+  },
+  {
+    "id": "QA-016",
+    "scope": "PR-04",
+    "group": "Location and wardrobe",
+    "criterion": "location owner",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Manifest builder location/detail ownership and wardrobe checks; locked prompt continuity; visual QA deferred; criterion: location owner"
+  },
+  {
+    "id": "QA-017",
+    "scope": "PR-04",
+    "group": "Location and wardrobe",
+    "criterion": "location detail owner",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Manifest builder location/detail ownership and wardrobe checks; locked prompt continuity; visual QA deferred; criterion: location detail owner"
+  },
+  {
+    "id": "QA-018",
+    "scope": "PR-04",
+    "group": "Location and wardrobe",
+    "criterion": "wardrobe code",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Manifest builder location/detail ownership and wardrobe checks; locked prompt continuity; visual QA deferred; criterion: wardrobe code"
+  },
+  {
+    "id": "QA-019",
+    "scope": "PR-04",
+    "group": "Location and wardrobe",
+    "criterion": "source continuity preserved",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Manifest builder location/detail ownership and wardrobe checks; locked prompt continuity; visual QA deferred; criterion: source continuity preserved"
+  },
+  {
+    "id": "QA-020",
+    "scope": "PR-04",
+    "group": "Location and wardrobe",
+    "criterion": "visual review pending",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Manifest builder location/detail ownership and wardrobe checks; locked prompt continuity; visual QA deferred; criterion: visual review pending",
+    "scope_note": "Acceptance of documented deferral only, not successful rendering."
+  },
+  {
+    "id": "QA-021",
+    "scope": "PR-05",
+    "group": "Screenplay",
+    "criterion": "11 scripts",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "CI #78 screenplay/source validation and prior-phase protection; 11 episodes, 18 scenes each; criterion: 11 scripts"
+  },
+  {
+    "id": "QA-022",
+    "scope": "PR-05",
+    "group": "Screenplay",
+    "criterion": "18 scenes per episode",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "CI #78 screenplay/source validation and prior-phase protection; 11 episodes, 18 scenes each; criterion: 18 scenes per episode"
+  },
+  {
+    "id": "QA-023",
+    "scope": "PR-05",
+    "group": "Screenplay",
+    "criterion": "locked dialogue",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "CI #78 screenplay/source validation and prior-phase protection; 11 episodes, 18 scenes each; criterion: locked dialogue"
+  },
+  {
+    "id": "QA-024",
+    "scope": "PR-05",
+    "group": "Screenplay",
+    "criterion": "source validator",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "CI #78 screenplay/source validation and prior-phase protection; 11 episodes, 18 scenes each; criterion: source validator"
+  },
+  {
+    "id": "QA-025",
+    "scope": "PR-05",
+    "group": "Screenplay",
+    "criterion": "no plot modifications",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "CI #78 screenplay/source validation and prior-phase protection; 11 episodes, 18 scenes each; criterion: no plot modifications"
+  },
+  {
+    "id": "QA-026",
+    "scope": "PR-06",
+    "group": "Shots",
+    "criterion": "198 scenes",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local measured builder and validator 198 scenes, 460 shots, continuous 11 x 180s; criterion: 198 scenes"
+  },
+  {
+    "id": "QA-027",
+    "scope": "PR-06",
+    "group": "Shots",
+    "criterion": "460 shots",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local measured builder and validator 198 scenes, 460 shots, continuous 11 x 180s; criterion: 460 shots"
+  },
+  {
+    "id": "QA-028",
+    "scope": "PR-06",
+    "group": "Shots",
+    "criterion": "unique shot IDs",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local measured builder and validator 198 scenes, 460 shots, continuous 11 x 180s; criterion: unique shot IDs"
+  },
+  {
+    "id": "QA-029",
+    "scope": "PR-06",
+    "group": "Shots",
+    "criterion": "continuous timeline",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local measured builder and validator 198 scenes, 460 shots, continuous 11 x 180s; criterion: continuous timeline"
+  },
+  {
+    "id": "QA-030",
+    "scope": "PR-06",
+    "group": "Shots",
+    "criterion": "180 seconds per episode",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local measured builder and validator 198 scenes, 460 shots, continuous 11 x 180s; criterion: 180 seconds per episode"
+  },
+  {
+    "id": "QA-031",
+    "scope": "PR-07",
+    "group": "Prompts",
+    "criterion": "460 prompt records",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Locked prompt pack linkage and technique checks; 459 visual prompts plus one title; criterion: 460 prompt records"
+  },
+  {
+    "id": "QA-032",
+    "scope": "PR-07",
+    "group": "Prompts",
+    "criterion": "459 visual prompts",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Locked prompt pack linkage and technique checks; 459 visual prompts plus one title; criterion: 459 visual prompts"
+  },
+  {
+    "id": "QA-033",
+    "scope": "PR-07",
+    "group": "Prompts",
+    "criterion": "title exception",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Locked prompt pack linkage and technique checks; 459 visual prompts plus one title; criterion: title exception"
+  },
+  {
+    "id": "QA-034",
+    "scope": "PR-07",
+    "group": "Prompts",
+    "criterion": "technique match",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Locked prompt pack linkage and technique checks; 459 visual prompts plus one title; criterion: technique match"
+  },
+  {
+    "id": "QA-035",
+    "scope": "PR-07",
+    "group": "Prompts",
+    "criterion": "source prompt preserved",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Locked prompt pack linkage and technique checks; 459 visual prompts plus one title; criterion: source prompt preserved"
+  },
+  {
+    "id": "QA-036",
+    "scope": "PR-08",
+    "group": "Reference linkage",
+    "criterion": "registered IDs",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Builder and independent validator reference identity and byte hashes; preflight 109 used of 204; criterion: registered IDs"
+  },
+  {
+    "id": "QA-037",
+    "scope": "PR-08",
+    "group": "Reference linkage",
+    "criterion": "reference paths",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Builder and independent validator reference identity and byte hashes; preflight 109 used of 204; criterion: reference paths"
+  },
+  {
+    "id": "QA-038",
+    "scope": "PR-08",
+    "group": "Reference linkage",
+    "criterion": "reference checksums",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Builder and independent validator reference identity and byte hashes; preflight 109 used of 204; criterion: reference checksums"
+  },
+  {
+    "id": "QA-039",
+    "scope": "PR-08",
+    "group": "Reference linkage",
+    "criterion": "reference owner",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Builder and independent validator reference identity and byte hashes; preflight 109 used of 204; criterion: reference owner"
+  },
+  {
+    "id": "QA-040",
+    "scope": "PR-08",
+    "group": "Reference linkage",
+    "criterion": "reference role",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Builder and independent validator reference identity and byte hashes; preflight 109 used of 204; criterion: reference role"
+  },
+  {
+    "id": "QA-041",
+    "scope": "PR-09",
+    "group": "Final WAV",
+    "criterion": "169 lines",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Phase 3.H local release audit 169 verified, 163 unchanged, six corrected; measured builder and validator; criterion: 169 lines"
+  },
+  {
+    "id": "QA-042",
+    "scope": "PR-09",
+    "group": "Final WAV",
+    "criterion": "final workspace required",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Phase 3.H local release audit 169 verified, 163 unchanged, six corrected; measured builder and validator; criterion: final workspace required"
+  },
+  {
+    "id": "QA-043",
+    "scope": "PR-09",
+    "group": "Final WAV",
+    "criterion": "owner review 169",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Phase 3.H local release audit 169 verified, 163 unchanged, six corrected; measured builder and validator; criterion: owner review 169"
+  },
+  {
+    "id": "QA-044",
+    "scope": "PR-09",
+    "group": "Final WAV",
+    "criterion": "release audit",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Phase 3.H local release audit 169 verified, 163 unchanged, six corrected; measured builder and validator; criterion: release audit"
+  },
+  {
+    "id": "QA-045",
+    "scope": "PR-09",
+    "group": "Final WAV",
+    "criterion": "audio hashes",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Phase 3.H local release audit 169 verified, 163 unchanged, six corrected; measured builder and validator; criterion: audio hashes"
+  },
+  {
+    "id": "QA-046",
+    "scope": "PR-10",
+    "group": "Lip timing",
+    "criterion": "70 records",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured validator 70 lip records, source identity and bounds; RMS estimates only; criterion: 70 records"
+  },
+  {
+    "id": "QA-047",
+    "scope": "PR-10",
+    "group": "Lip timing",
+    "criterion": "lip flags",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured validator 70 lip records, source identity and bounds; RMS estimates only; criterion: lip flags"
+  },
+  {
+    "id": "QA-048",
+    "scope": "PR-10",
+    "group": "Lip timing",
+    "criterion": "voice identity",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured validator 70 lip records, source identity and bounds; RMS estimates only; criterion: voice identity"
+  },
+  {
+    "id": "QA-049",
+    "scope": "PR-10",
+    "group": "Lip timing",
+    "criterion": "audio bounds",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured validator 70 lip records, source identity and bounds; RMS estimates only; criterion: audio bounds"
+  },
+  {
+    "id": "QA-050",
+    "scope": "PR-10",
+    "group": "Lip timing",
+    "criterion": "activity bounds preserved",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured validator 70 lip records, source identity and bounds; RMS estimates only; criterion: activity bounds preserved"
+  },
+  {
+    "id": "QA-051",
+    "scope": "PR-11",
+    "group": "Cinematic timing",
+    "criterion": "beats preserved",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured audio linkage and preflight reports: 82 long post-roll, 156 short shots; cinematic beats retained; criterion: beats preserved"
+  },
+  {
+    "id": "QA-052",
+    "scope": "PR-11",
+    "group": "Cinematic timing",
+    "criterion": "pacing flags",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured audio linkage and preflight reports: 82 long post-roll, 156 short shots; cinematic beats retained; criterion: pacing flags"
+  },
+  {
+    "id": "QA-053",
+    "scope": "PR-11",
+    "group": "Cinematic timing",
+    "criterion": "long post-roll warning",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured audio linkage and preflight reports: 82 long post-roll, 156 short shots; cinematic beats retained; criterion: long post-roll warning"
+  },
+  {
+    "id": "QA-054",
+    "scope": "PR-11",
+    "group": "Cinematic timing",
+    "criterion": "short shot warning",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured audio linkage and preflight reports: 82 long post-roll, 156 short shots; cinematic beats retained; criterion: short shot warning"
+  },
+  {
+    "id": "QA-055",
+    "scope": "PR-11",
+    "group": "Cinematic timing",
+    "criterion": "no phoneme claim",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured audio linkage and preflight reports: 82 long post-roll, 156 short shots; cinematic beats retained; criterion: no phoneme claim"
+  },
+  {
+    "id": "QA-056",
+    "scope": "PR-12",
+    "group": "Props",
+    "criterion": "prop IDs match",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Source prop IDs, notes and WARN-08 retained; 425 prop warnings; visual verification deferred; criterion: prop IDs match"
+  },
+  {
+    "id": "QA-057",
+    "scope": "PR-12",
+    "group": "Props",
+    "criterion": "source notes retained",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Source prop IDs, notes and WARN-08 retained; 425 prop warnings; visual verification deferred; criterion: source notes retained"
+  },
+  {
+    "id": "QA-058",
+    "scope": "PR-12",
+    "group": "Props",
+    "criterion": "WARN-08 retained",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Source prop IDs, notes and WARN-08 retained; 425 prop warnings; visual verification deferred; criterion: WARN-08 retained"
+  },
+  {
+    "id": "QA-059",
+    "scope": "PR-12",
+    "group": "Props",
+    "criterion": "no invented refs",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Source prop IDs, notes and WARN-08 retained; 425 prop warnings; visual verification deferred; criterion: no invented refs"
+  },
+  {
+    "id": "QA-060",
+    "scope": "PR-12",
+    "group": "Props",
+    "criterion": "visual prop review pending",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Source prop IDs, notes and WARN-08 retained; 425 prop warnings; visual verification deferred; criterion: visual prop review pending",
+    "scope_note": "Acceptance of documented deferral only, not successful rendering."
+  },
+  {
+    "id": "QA-061",
+    "scope": "PR-13",
+    "group": "Techniques",
+    "criterion": "295 motion",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local manifest 295 motion, 94 I2V, 70 lip, one overlay; all blocked; criterion: 295 motion"
+  },
+  {
+    "id": "QA-062",
+    "scope": "PR-13",
+    "group": "Techniques",
+    "criterion": "94 I2V",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local manifest 295 motion, 94 I2V, 70 lip, one overlay; all blocked; criterion: 94 I2V"
+  },
+  {
+    "id": "QA-063",
+    "scope": "PR-13",
+    "group": "Techniques",
+    "criterion": "70 lip",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local manifest 295 motion, 94 I2V, 70 lip, one overlay; all blocked; criterion: 70 lip"
+  },
+  {
+    "id": "QA-064",
+    "scope": "PR-13",
+    "group": "Techniques",
+    "criterion": "1 overlay",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local manifest 295 motion, 94 I2V, 70 lip, one overlay; all blocked; criterion: 1 overlay"
+  },
+  {
+    "id": "QA-065",
+    "scope": "PR-13",
+    "group": "Techniques",
+    "criterion": "renderer qualification deferred",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local manifest 295 motion, 94 I2V, 70 lip, one overlay; all blocked; criterion: renderer qualification deferred",
+    "scope_note": "Acceptance of documented deferral only, not successful rendering."
+  },
+  {
+    "id": "QA-066",
+    "scope": "PR-14",
+    "group": "Manifest",
+    "criterion": "460 records",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured manifest 460 records; canonical digest 4ec627c07047cf1db1690e23374948ac7fb84855bba154883e08d3848c13116e; criterion: 460 records"
+  },
+  {
+    "id": "QA-067",
+    "scope": "PR-14",
+    "group": "Manifest",
+    "criterion": "episode IDs",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured manifest 460 records; canonical digest 4ec627c07047cf1db1690e23374948ac7fb84855bba154883e08d3848c13116e; criterion: episode IDs"
+  },
+  {
+    "id": "QA-068",
+    "scope": "PR-14",
+    "group": "Manifest",
+    "criterion": "source shots",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured manifest 460 records; canonical digest 4ec627c07047cf1db1690e23374948ac7fb84855bba154883e08d3848c13116e; criterion: source shots"
+  },
+  {
+    "id": "QA-069",
+    "scope": "PR-14",
+    "group": "Manifest",
+    "criterion": "source prompts",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured manifest 460 records; canonical digest 4ec627c07047cf1db1690e23374948ac7fb84855bba154883e08d3848c13116e; criterion: source prompts"
+  },
+  {
+    "id": "QA-070",
+    "scope": "PR-14",
+    "group": "Manifest",
+    "criterion": "canonical manifest digest",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured manifest 460 records; canonical digest 4ec627c07047cf1db1690e23374948ac7fb84855bba154883e08d3848c13116e; criterion: canonical manifest digest"
+  },
+  {
+    "id": "QA-071",
+    "scope": "PR-15",
+    "group": "Queue",
+    "criterion": "460 tasks",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured queue 460 tasks, input keys and gates checked; zero authorized; criterion: 460 tasks"
+  },
+  {
+    "id": "QA-072",
+    "scope": "PR-15",
+    "group": "Queue",
+    "criterion": "unique task IDs",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured queue 460 tasks, input keys and gates checked; zero authorized; criterion: unique task IDs"
+  },
+  {
+    "id": "QA-073",
+    "scope": "PR-15",
+    "group": "Queue",
+    "criterion": "input keys",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured queue 460 tasks, input keys and gates checked; zero authorized; criterion: input keys"
+  },
+  {
+    "id": "QA-074",
+    "scope": "PR-15",
+    "group": "Queue",
+    "criterion": "dependency gates",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured queue 460 tasks, input keys and gates checked; zero authorized; criterion: dependency gates"
+  },
+  {
+    "id": "QA-075",
+    "scope": "PR-15",
+    "group": "Queue",
+    "criterion": "blocked until qualification",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Measured queue 460 tasks, input keys and gates checked; zero authorized; criterion: blocked until qualification"
+  },
+  {
+    "id": "QA-076",
+    "scope": "PR-16",
+    "group": "Output conventions",
+    "criterion": "episode paths",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Independent validator output path and format checks; proposed MP4 targets only; criterion: episode paths"
+  },
+  {
+    "id": "QA-077",
+    "scope": "PR-16",
+    "group": "Output conventions",
+    "criterion": "shot filenames",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Independent validator output path and format checks; proposed MP4 targets only; criterion: shot filenames"
+  },
+  {
+    "id": "QA-078",
+    "scope": "PR-16",
+    "group": "Output conventions",
+    "criterion": "MP4 target",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Independent validator output path and format checks; proposed MP4 targets only; criterion: MP4 target"
+  },
+  {
+    "id": "QA-079",
+    "scope": "PR-16",
+    "group": "Output conventions",
+    "criterion": "9:16",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Independent validator output path and format checks; proposed MP4 targets only; criterion: 9:16"
+  },
+  {
+    "id": "QA-080",
+    "scope": "PR-16",
+    "group": "Output conventions",
+    "criterion": "1080x1920 target",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Independent validator output path and format checks; proposed MP4 targets only; criterion: 1080x1920 target"
+  },
+  {
+    "id": "QA-081",
+    "scope": "PR-17",
+    "group": "Cache policy",
+    "criterion": "renderer fingerprint",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local 10 tests PASS including cache/resume, canonical key, retry budget and path escape; policy only; criterion: renderer fingerprint"
+  },
+  {
+    "id": "QA-082",
+    "scope": "PR-17",
+    "group": "Cache policy",
+    "criterion": "input invalidation",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local 10 tests PASS including cache/resume, canonical key, retry budget and path escape; policy only; criterion: input invalidation"
+  },
+  {
+    "id": "QA-083",
+    "scope": "PR-17",
+    "group": "Cache policy",
+    "criterion": "file hash",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local 10 tests PASS including cache/resume, canonical key, retry budget and path escape; policy only; criterion: file hash"
+  },
+  {
+    "id": "QA-084",
+    "scope": "PR-17",
+    "group": "Cache policy",
+    "criterion": "visual QA required",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local 10 tests PASS including cache/resume, canonical key, retry budget and path escape; policy only; criterion: visual QA required"
+  },
+  {
+    "id": "QA-085",
+    "scope": "PR-17",
+    "group": "Cache policy",
+    "criterion": "retry budget",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local 10 tests PASS including cache/resume, canonical key, retry budget and path escape; policy only; criterion: retry budget"
+  },
+  {
+    "id": "QA-086",
+    "scope": "PR-18",
+    "group": "Hardware",
+    "criterion": "CPU inventory",
+    "status": "accepted",
+    "evidence_required": "Local hardware report and owner confirmation; actual render benchmark deferred",
+    "evidence": "Measured hardware-preflight inventory; CPU 4/8, RAM 34234535936 bytes, two GPUs, disk blocker retained; benchmarks deferred; criterion: CPU inventory"
+  },
+  {
+    "id": "QA-087",
+    "scope": "PR-18",
+    "group": "Hardware",
+    "criterion": "RAM inventory",
+    "status": "accepted",
+    "evidence_required": "Local hardware report and owner confirmation; actual render benchmark deferred",
+    "evidence": "Measured hardware-preflight inventory; CPU 4/8, RAM 34234535936 bytes, two GPUs, disk blocker retained; benchmarks deferred; criterion: RAM inventory"
+  },
+  {
+    "id": "QA-088",
+    "scope": "PR-18",
+    "group": "Hardware",
+    "criterion": "GPU inventory",
+    "status": "accepted",
+    "evidence_required": "Local hardware report and owner confirmation; actual render benchmark deferred",
+    "evidence": "Measured hardware-preflight inventory; CPU 4/8, RAM 34234535936 bytes, two GPUs, disk blocker retained; benchmarks deferred; criterion: GPU inventory"
+  },
+  {
+    "id": "QA-089",
+    "scope": "PR-18",
+    "group": "Hardware",
+    "criterion": "disk inventory",
+    "status": "accepted",
+    "evidence_required": "Local hardware report and owner confirmation; actual render benchmark deferred",
+    "evidence": "Measured hardware-preflight inventory; CPU 4/8, RAM 34234535936 bytes, two GPUs, disk blocker retained; benchmarks deferred; criterion: disk inventory"
+  },
+  {
+    "id": "QA-090",
+    "scope": "PR-18",
+    "group": "Hardware",
+    "criterion": "qualification benchmarks deferred",
+    "status": "accepted",
+    "evidence_required": "Local hardware report and owner confirmation; actual render benchmark deferred",
+    "evidence": "Measured hardware-preflight inventory; CPU 4/8, RAM 34234535936 bytes, two GPUs, disk blocker retained; benchmarks deferred; criterion: qualification benchmarks deferred",
+    "scope_note": "Acceptance of documented deferral only, not successful rendering."
+  },
+  {
+    "id": "QA-091",
+    "scope": "PR-19",
+    "group": "Validator",
+    "criterion": "independent source comparison",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local measured independent validator and preflight verify errors 0; CI #78 synthetic mode validated; criterion: independent source comparison"
+  },
+  {
+    "id": "QA-092",
+    "scope": "PR-19",
+    "group": "Validator",
+    "criterion": "manifest digest",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local measured independent validator and preflight verify errors 0; CI #78 synthetic mode validated; criterion: manifest digest"
+  },
+  {
+    "id": "QA-093",
+    "scope": "PR-19",
+    "group": "Validator",
+    "criterion": "queue match",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local measured independent validator and preflight verify errors 0; CI #78 synthetic mode validated; criterion: queue match"
+  },
+  {
+    "id": "QA-094",
+    "scope": "PR-19",
+    "group": "Validator",
+    "criterion": "episode coverage",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local measured independent validator and preflight verify errors 0; CI #78 synthetic mode validated; criterion: episode coverage"
+  },
+  {
+    "id": "QA-095",
+    "scope": "PR-19",
+    "group": "Validator",
+    "criterion": "fixture gating",
+    "status": "accepted",
+    "evidence_required": "Source validators, manifest/queue audit and local UAT as applicable",
+    "evidence": "Local measured independent validator and preflight verify errors 0; CI #78 synthetic mode validated; criterion: fixture gating"
+  },
+  {
+    "id": "QA-096",
+    "scope": "PR-20",
+    "group": "QA and CI",
+    "criterion": "100 criteria",
+    "status": "accepted",
+    "evidence_required": "CI logs and measured local UAT",
+    "evidence": "Owner accepted UAT 16/16, 19 reports, local 10 tests; CI #78 65 tests/platform; criterion: 100 criteria"
+  },
+  {
+    "id": "QA-097",
+    "scope": "PR-20",
+    "group": "QA and CI",
+    "criterion": "regression execution",
+    "status": "accepted",
+    "evidence_required": "CI logs and measured local UAT",
+    "evidence": "Owner accepted UAT 16/16, 19 reports, local 10 tests; CI #78 65 tests/platform; criterion: regression execution"
+  },
+  {
+    "id": "QA-098",
+    "scope": "PR-20",
+    "group": "QA and CI",
+    "criterion": "Ubuntu CI",
+    "status": "pending_final_ci",
+    "evidence_required": "CI logs and measured local UAT",
+    "evidence": "Owner accepted UAT 16/16, 19 reports, local 10 tests; CI #78 65 tests/platform; criterion: Ubuntu CI"
+  },
+  {
+    "id": "QA-099",
+    "scope": "PR-20",
+    "group": "QA and CI",
+    "criterion": "Windows CI",
+    "status": "pending_final_ci",
+    "evidence_required": "CI logs and measured local UAT",
+    "evidence": "Owner accepted UAT 16/16, 19 reports, local 10 tests; CI #78 65 tests/platform; criterion: Windows CI"
+  },
+  {
+    "id": "QA-100",
+    "scope": "PR-20",
+    "group": "QA and CI",
+    "criterion": "owner local UAT",
+    "status": "accepted",
+    "evidence_required": "CI logs and measured local UAT",
+    "evidence": "Owner accepted UAT 16/16, 19 reports, local 10 tests; CI #78 65 tests/platform; criterion: owner local UAT"
+  }
+]
