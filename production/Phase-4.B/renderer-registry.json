@@ -1,0 +1,314 @@
+{
+  "schema": 1,
+  "review_date": "2026-12-01",
+  "baseline": "14b688e10a06ac4bb4b3f6023e3e52427d537266",
+  "scope": "research_and_configuration_only",
+  "policy": {
+    "system_min_gib": 3,
+    "system_recommended_gib": 5,
+    "production_min_gib": 30,
+    "parallel_tasks": 1,
+    "offline_first": true,
+    "paid_services_authorized": false,
+    "downloads_authorized": false,
+    "render_authorized": false
+  },
+  "hardware": {
+    "cpu": "i7-6700HQ 4C/8T",
+    "ram_bytes": 34234535936,
+    "gpus": [
+      {
+        "name": "Intel HD 530",
+        "vram_gib": 1
+      },
+      {
+        "name": "AMD FirePro W5170M",
+        "vram_gib": 2
+      }
+    ],
+    "cuda_available": false,
+    "observed_c_free_gib": 18.59,
+    "observed_d_free_gib": 84.37,
+    "encoder_baseline": "libx264",
+    "acceleration_candidate": "h264_qsv",
+    "alternative": "h264_amf"
+  },
+  "candidates": [
+    {
+      "id": "ffmpeg-motion",
+      "technique": "motion_2_5d",
+      "version": "FFmpeg 9.0.2",
+      "code_license": "LGPL/GPL build-dependent",
+      "weights_license": "not_applicable",
+      "commercial_status": "conditional",
+      "decision": "candidate_primary",
+      "compatibility": "CPU filters; existing encoder runtime only",
+      "resources": "No model; bounded frame buffers; actual filter RAM/time unknown",
+      "sources": [
+        "https://ffmpeg.org/legal.html",
+        "https://ffmpeg.org/ffmpeg-filters.html"
+      ],
+      "blockers": [
+        "exact build configuration and license",
+        "filter availability and synthetic benchmark",
+        "visual continuity and layered parallax QA"
+      ],
+      "offline_candidate": true,
+      "estimated_service_cost": "no purchase authorized",
+      "pinned_revision": null,
+      "runtime_qualified": false,
+      "render_authorized": false
+    },
+    {
+      "id": "opencv-motion",
+      "technique": "motion_2_5d",
+      "version": "OpenCV >=4.5",
+      "code_license": "Apache-2.0 upstream",
+      "weights_license": "not_applicable",
+      "commercial_status": "conditional",
+      "decision": "candidate_fallback",
+      "compatibility": "CPU warp/composite; package not verified",
+      "resources": "No model required; RAM and package size unmeasured",
+      "sources": [
+        "https://opencv.org/license/"
+      ],
+      "blockers": [
+        "pin version and binary dependencies",
+        "benchmark CPU compositing"
+      ],
+      "offline_candidate": true,
+      "estimated_service_cost": "no purchase authorized",
+      "pinned_revision": null,
+      "runtime_qualified": false,
+      "render_authorized": false
+    },
+    {
+      "id": "blender-motion",
+      "technique": "motion_2_5d",
+      "version": "Blender",
+      "code_license": "GPL-2.0-or-later core",
+      "weights_license": "not_applicable",
+      "commercial_status": "conditional",
+      "decision": "deferred",
+      "compatibility": "CPU rendering possible; prior GPU compatibility not established",
+      "resources": "No neural weights required; renderer resources unmeasured",
+      "sources": [
+        "https://www.blender.org/about/license/"
+      ],
+      "blockers": [
+        "verify compatible version and add-ons",
+        "CPU render benchmark"
+      ],
+      "offline_candidate": true,
+      "estimated_service_cost": "no purchase authorized",
+      "pinned_revision": null,
+      "runtime_qualified": false,
+      "render_authorized": false
+    },
+    {
+      "id": "ffmpeg-text",
+      "technique": "text_overlay",
+      "version": "FFmpeg drawtext + Noto font",
+      "code_license": "LGPL/GPL build-dependent",
+      "weights_license": "not_applicable",
+      "commercial_status": "conditional",
+      "decision": "candidate_primary",
+      "compatibility": "CPU text filters; drawtext availability not established",
+      "resources": "No model; font file and dependencies to pin",
+      "sources": [
+        "https://ffmpeg.org/legal.html",
+        "https://ffmpeg.org/ffmpeg-filters.html",
+        "https://github.com/notofonts/noto-fonts"
+      ],
+      "blockers": [
+        "font OFL file and hash",
+        "drawtext shaping/build inspection",
+        "Vietnamese typography QA"
+      ],
+      "offline_candidate": true,
+      "estimated_service_cost": "no purchase authorized",
+      "pinned_revision": null,
+      "runtime_qualified": false,
+      "render_authorized": false
+    },
+    {
+      "id": "pillow-text",
+      "technique": "text_overlay",
+      "version": "Pillow + Noto font",
+      "code_license": "Pillow permissive license (PIL-derived)",
+      "weights_license": "not_applicable",
+      "commercial_status": "conditional",
+      "decision": "candidate_fallback",
+      "compatibility": "CPU raster text; package not verified",
+      "resources": "No model; package/font footprint unmeasured",
+      "sources": [
+        "https://github.com/python-pillow/Pillow/blob/main/LICENSE",
+        "https://github.com/notofonts/noto-fonts"
+      ],
+      "blockers": [
+        "pin Pillow and native dependencies",
+        "pin font and verify Vietnamese glyphs"
+      ],
+      "offline_candidate": true,
+      "estimated_service_cost": "no purchase authorized",
+      "pinned_revision": null,
+      "runtime_qualified": false,
+      "render_authorized": false
+    },
+    {
+      "id": "wan-i2v",
+      "technique": "image_to_video",
+      "version": "Wan2.1 I2V 14B 480P",
+      "code_license": "Apache-2.0 upstream",
+      "weights_license": "Apache-2.0 model card",
+      "commercial_status": "conditional",
+      "decision": "blocked_hardware",
+      "compatibility": "CUDA-oriented upstream; no compatible CUDA GPU on owner machine",
+      "resources": "14B parameters alone ~28 GB decimal at 16-bit, excludes other models/activations; no local runtime evidence",
+      "sources": [
+        "https://github.com/Wan-Video/Wan2.1",
+        "https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-480P/blob/e967dc1c3708e7506f9c3c57a5b8c16c50cc45dd/README.md"
+      ],
+      "blockers": [
+        "complete dependency and weight audit",
+        "compatible hardware or separately authorized service",
+        "disk/RAM runtime qualification"
+      ],
+      "offline_candidate": true,
+      "estimated_service_cost": "no purchase authorized",
+      "pinned_revision": null,
+      "runtime_qualified": false,
+      "render_authorized": false
+    },
+    {
+      "id": "ltx-i2v",
+      "technique": "image_to_video",
+      "version": "LTX-Video 2B v0.9",
+      "code_license": "Apache-2.0 repository (verify pinned revision)",
+      "weights_license": "version-specific custom terms",
+      "commercial_status": "unresolved",
+      "decision": "deferred",
+      "compatibility": "CPU feasibility unverified; 1-2GiB VRAM not qualified",
+      "resources": "2B parameter count is not full pipeline memory; exact footprint unknown",
+      "sources": [
+        "https://github.com/Lightricks/LTX-Video",
+        "https://huggingface.co/Lightricks/LTX-Video/blob/main/ltx-video-2b-v0.9.license.txt"
+      ],
+      "blockers": [
+        "review exact weight terms and eligibility",
+        "pin dependencies",
+        "compatible runtime and disk evidence"
+      ],
+      "offline_candidate": true,
+      "estimated_service_cost": "no purchase authorized",
+      "pinned_revision": null,
+      "runtime_qualified": false,
+      "render_authorized": false
+    },
+    {
+      "id": "wav2lip",
+      "technique": "lip_sync",
+      "version": "Wav2Lip public release",
+      "code_license": "non-commercial upstream restriction",
+      "weights_license": "non-commercial public model",
+      "commercial_status": "prohibited",
+      "decision": "rejected",
+      "compatibility": "CPU/GPU compatibility irrelevant until separate rights granted",
+      "resources": "No install or download",
+      "sources": [
+        "https://github.com/Rudrabha/Wav2Lip"
+      ],
+      "blockers": [
+        "separate written commercial permission and new approval"
+      ],
+      "offline_candidate": true,
+      "estimated_service_cost": "no purchase authorized",
+      "pinned_revision": null,
+      "runtime_qualified": false,
+      "render_authorized": false
+    },
+    {
+      "id": "sadtalker",
+      "technique": "lip_sync",
+      "version": "SadTalker",
+      "code_license": "Apache-2.0 with third-party exceptions",
+      "weights_license": "not fully verified for exact checkpoints",
+      "commercial_status": "unresolved",
+      "decision": "deferred",
+      "compatibility": "CPU feasibility not established from upstream evidence",
+      "resources": "RAM/VRAM/disk unknown; portrait animation not equivalent to full shot lip sync",
+      "sources": [
+        "https://github.com/OpenTalker/SadTalker",
+        "https://github.com/OpenTalker/SadTalker/blob/main/LICENSE"
+      ],
+      "blockers": [
+        "audit each checkpoint and third-party face/enhancement component",
+        "Vietnamese lip sync and identity tests",
+        "CPU runtime qualification"
+      ],
+      "offline_candidate": true,
+      "estimated_service_cost": "no purchase authorized",
+      "pinned_revision": null,
+      "runtime_qualified": false,
+      "render_authorized": false
+    },
+    {
+      "id": "musetalk",
+      "technique": "lip_sync",
+      "version": "MuseTalk 1.5",
+      "code_license": "MIT",
+      "weights_license": "MIT model declaration; HDTF caveat",
+      "commercial_status": "unresolved",
+      "decision": "blocked_hardware",
+      "compatibility": "Upstream speed on NVIDIA V100, not owner GPU; CPU unqualified",
+      "resources": "Full dependency footprint unknown",
+      "sources": [
+        "https://github.com/TMElyralab/MuseTalk",
+        "https://huggingface.co/TMElyralab/MuseTalk/blob/main/NOTICE"
+      ],
+      "blockers": [
+        "resolve HDTF commercialization caveat",
+        "audit Whisper/VAE/DWPose/S3FD and exact weights",
+        "compatible runtime and Vietnamese lip QA"
+      ],
+      "offline_candidate": true,
+      "estimated_service_cost": "no purchase authorized",
+      "pinned_revision": null,
+      "runtime_qualified": false,
+      "render_authorized": false
+    }
+  ],
+  "routes": [
+    {
+      "technique": "motion_2_5d",
+      "shots": 295,
+      "primary": "ffmpeg-motion",
+      "fallback": "opencv-motion",
+      "state": "planning_candidate"
+    },
+    {
+      "technique": "text_overlay",
+      "shots": 1,
+      "primary": "ffmpeg-text",
+      "fallback": "pillow-text",
+      "state": "planning_candidate"
+    },
+    {
+      "technique": "image_to_video",
+      "shots": 94,
+      "primary": null,
+      "fallback": null,
+      "state": "blocked_no_qualified_renderer"
+    },
+    {
+      "technique": "lip_sync",
+      "shots": 70,
+      "primary": null,
+      "fallback": null,
+      "state": "blocked_no_qualified_renderer"
+    }
+  ],
+  "total_shots": 460,
+  "render_ready": 0,
+  "blocked": 460
+}
