@@ -72,3 +72,62 @@ class TimingTests(unittest.TestCase):
             lid=next(iter(s));s[lid]["sha256"]="wrong"
             with self.assertRaises(ValueError):f.validate_selection(b,manifest,s)
         finally:sys.path.remove(str(folder))
+
+    def measured_fixture(self, root):
+        import hashlib, json
+        approved={"voices":{"VOICE-01":{"speed":1.0}},"engine_revision":"fixture","model_manifest":{}}
+        l={"line_id":"L","voice_id":"VOICE-01","shot_id":"S01","lip_sync":False,"start":0,"end":5,"slot_seconds":5,"text":"fixture","delivery_emotion":"neutral","audio_path":"voices/output/EP01/L.wav"}
+        l["text_sha256"]=hashlib.sha256(l["text"].encode()).hexdigest()
+        shots=[{"id":f"S{i:02d}","start":i*10-10,"end":i*10,"lip_sync":False} for i in range(1,19)]
+        t.save(root/"production/Phase-3.G/voices.approved.json",approved)
+        t.save(root/"production/Phase-3.F/EP01/dialogue-registry.json",{"lines":[l]})
+        t.save(root/"production/Phase-3.D/EP01/shot-list.json",{"scenes":[{"shots":[q]} for q in shots]})
+        wav=root/l["audio_path"];wav.parent.mkdir(parents=True)
+        with wave.open(str(wav),"wb") as w:
+            w.setnchannels(1);w.setsampwidth(2);w.setframerate(24000)
+            w.writeframes(struct.pack("<hh",3000,-3000)*12000)
+        key=hashlib.sha256(json.dumps(["aq-v1","L",1.0,"fixture",approved["voices"]["VOICE-01"],"fixture",{},"neutral",5],sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+        meta={"sha256":t.sha(wav),"line_id":"L","voice_id":"VOICE-01","quality_policy":"aq-v1","requested_emotion":"neutral","slot_seconds":5,"seconds":1.0,"key":key,"speed":1.0}
+        t.save(wav.with_suffix(".json"),meta)
+        return l,wav,meta
+    def test_missing_wav_rejected(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);l,wav,meta=self.measured_fixture(root);wav.unlink()
+            with self.assertRaises(FileNotFoundError) as cm:t.build(root,root/"reports")
+            self.assertEqual(Path(cm.exception.filename),wav)
+    def test_bad_hash_rejected(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);l,wav,meta=self.measured_fixture(root)
+            t.save(wav.with_suffix(".json"),{**meta,"sha256":"wrong"})
+            with self.assertRaisesRegex(ValueError,"metadata identity/hash"):t.build(root,root/"reports")
+    def test_bad_format_rejected(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);l,wav,meta=self.measured_fixture(root)
+            with wave.open(str(wav),"wb") as w:
+                w.setnchannels(2);w.setsampwidth(2);w.setframerate(24000);w.writeframes(b"\\0"*96000)
+            with self.assertRaisesRegex(ValueError,"PCM format"):t.analyze(wav)
+    def test_unknown_voice_rejected(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);l,wav,meta=self.measured_fixture(root)
+            l["voice_id"]="UNKNOWN"
+            t.save(root/"production/Phase-3.F/EP01/dialogue-registry.json",{"lines":[l]})
+            t.save(wav.with_suffix(".json"),{**meta,"voice_id":"UNKNOWN"})
+            with self.assertRaises(KeyError) as cm:t.build(root,root/"reports")
+            self.assertEqual(cm.exception.args,("UNKNOWN",))
+    def test_bad_cache_identity_rejected(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);l,wav,meta=self.measured_fixture(root)
+            t.save(wav.with_suffix(".json"),{**meta,"key":"wrong"})
+            with self.assertRaisesRegex(ValueError,"locked cache identity"):t.build(root,root/"reports")
+    def test_overlap_rejected(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);l,wav,meta=self.measured_fixture(root)
+            second={**l,"line_id":"L2","audio_path":"voices/output/EP01/L2.wav"}
+            t.save(root/"production/Phase-3.F/EP01/dialogue-registry.json",{"lines":[l,second]})
+            with self.assertRaisesRegex(ValueError,"overlapping dialogue"):t.build(root,root/"reports",fixture=True)
+    def test_valid_measured_fixture_reaches_next_episode(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);self.measured_fixture(root)
+            with self.assertRaises(FileNotFoundError) as cm:t.build(root,root/"reports")
+            self.assertEqual(Path(cm.exception.filename),root/"production/Phase-3.F/EP02/dialogue-registry.json")
+            self.assertEqual(t.load(root/"reports/EP01/dialogue-timing.json")["mode"],"measured_local")
