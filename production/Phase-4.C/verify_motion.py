@@ -45,6 +45,8 @@ def visual_check(effect,a,b):
         check(blue1 is not None and blue2 is not None,"missing midground")
         check(abs(cx(red2)-cx(red1)-12)<=2 and abs(cx(blue2)-cx(blue1)-6)<=2,"different layer shifts")
     else:raise ValueError("effect")
+def sample_args(ff,p,n):
+    return [ff,"-nostdin","-v","error","-i",str(p),"-map","0:v:0","-vf",f"select=eq(n\\,0)+eq(n\\,{n//2})+eq(n\\,{n-1}),scale=270:480","-fps_mode","passthrough","-c:v","rawvideo","-threads:v","1","-pix_fmt","rgb24","-f","rawvideo","pipe:1"]
 def verify(path,runner=subprocess.run):
     path=path.resolve();folder=path.parent
     d=json.loads(path.read_text(encoding="utf-8"))
@@ -59,7 +61,7 @@ def verify(path,runner=subprocess.run):
         check(shutil.disk_usage(system).free>=3*1024**3 and shutil.disk_usage(folder).free>=30*1024**3,"disk floor")
         env=dict(os.environ,TEMP=str(folder/"temp"),TMP=str(folder/"temp"),TMPDIR=str(folder/"temp"))
         result=runner(a,capture_output=True,timeout=300,env=env)
-        check(result.returncode==0,"media verification failed")
+        check(result.returncode==0,f"media verification failed (exit {result.returncode}): "+result.stderr.decode("utf-8","replace")[-4000:])
         return result.stdout
     for row,e,n in zip(rows,EFFECTS,FRAMES):
         c=row["config"];check(c["effect"]==e and c["frames"]==n and c["seconds"]==n/25 and row["status"]=="pass","row coverage")
@@ -69,7 +71,7 @@ def verify(path,runner=subprocess.run):
         probe_ok(row["probe"],n)
         probe_ok(json.loads(call([fp,"-v","error","-count_frames","-show_streams","-show_format","-of","json",str(p)])),n)
         call([ff,"-nostdin","-v","error","-xerror","-i",str(p),"-f","null","-"])
-        raw=call([ff,"-nostdin","-v","error","-i",str(p),"-vf",f"select=eq(n\\,0)+eq(n\\,{n//2})+eq(n\\,{n-1}),scale=270:480","-vsync","0","-threads","1","-pix_fmt","rgb24","-f","rawvideo","-"])
+        raw=call(sample_args(ff,p,n))
         size=270*480*3;check(len(raw)==3*size,"sample count")
         a,mid,b=[measure(raw[i*size:(i+1)*size]) for i in range(3)]
         visual_check(e,a,b)
