@@ -1,0 +1,13 @@
+# Phase 4.B acceptance — research and candidate selection only
+
+Owner approval 2026-12-01. PR #17, base 14b688e10a06ac4bb4b3f6023e3e52427d537266, measured head e961e6e4ce94a5f70c24d8dbdbe588b464dda86e. Owner confirms Local UAT 16/16, 12 regression tests in 0.011s, registry errors 0, 10 candidates, four techniques, 460 shots blocked, zero ready, seven FFmpeg filters present. CI #96 run 46667287938, Ubuntu job 142712601232 (101 tests 0.581s), Windows job 142712601866 (101 tests 0.828s), both success; asset integrity and protected-source checks passed.
+
+## Owner terminal evidence
+FFmpeg 9.0.2-full_build-www.gyan.dev, GCC 16.2.0, --enable-gpl --enable-version3 --enable-static, libx264, libvpl, AMF, FreeType, FriBidi, HarfBuzz enabled; no --enable-nonfree seen in supplied flags. ffmpeg -L declares GPL-3.0-or-later. Filter list includes zoompan, overlay, scale, crop, drawtext, perspective, xfade. This is owner-provided read-only inventory, not binary hash, transitive license audit or actual filter runtime test.
+
+## Approved decisions
+295 motion: FFmpeg primary candidate, OpenCV fallback. One text overlay: FFmpeg drawtext primary candidate, Pillow fallback; Noto font candidate pending exact font rights/hash/shaping. 94 I2V and 70 lip-sync remain blocked with null primary/fallback, no silent technique change. Wav2Lip public and reviewed LTX 2B v0.9 rejected for commercial production; other versions require separate review. Wan and MuseTalk hardware gates; SadTalker and other alternatives remain unqualified. Supplemental screening is research only.
+Keep Phase 4.A encoder baseline libx264, QSV acceleration candidate, AMF alternative. C minimum 3 GiB, recommend 5 GiB, D minimum 30 GiB, sequential D-local temp/cache/output. No model download, paid service, film output or renderer installation authorized.
+
+## Evidence and reservations
+qa-checklist.json maps 98 research-scope accepted criteria; QA-098/099 pending final-head CI. Final closure may be recorded in PR description for exact tested head. Validator accepts initial pending checklist or this exact owner acceptance snapshot with evidence, not arbitrary final CI bypass. License screening is not full commercial clearance: exact binary and dependency BOM, exact checkpoint/weight terms, font pinning, asset/voice rights, codec patents, actual hardware compatibility and visual/runtime qualification remain release gates. No independent new rights-holder audit or actual WAV audit; retain prior locked 204 assets, 169 WAVs, 460 shots, 198 scenes. Main push CI not visible through PR-only connector. All 460 tasks blocked. No Phase 4.C, no automatic merge.
