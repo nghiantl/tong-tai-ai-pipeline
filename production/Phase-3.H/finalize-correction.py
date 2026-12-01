@@ -17,8 +17,10 @@ def finalize(out,approval_hash):
     work=out/"correction";b=load(work/"baseline.json")
     require(baseline(out)==b,"original baseline changed")
     selection=work/"selections.json"
-    require(sha(selection)==approval_hash,"approval hash mismatch")
+    owner=load(HERE/"owner-approval.json")
+    require(approval_hash==owner["approval_sha256"]==sha(selection),"approval hash mismatch")
     selections=load(selection);chosen=validate_selection(b,load(work/"candidates.json"),selections)
+    require({lid:s["candidate"] for lid,s in selections.items()}==owner["choices"],"owner choices mismatch")
     target=out/"final-audio"
     require(not target.exists(),"final-audio already exists; preserve existing release")
     timing=module("timing",HERE/"build-dialogue-timing.py")
@@ -63,10 +65,16 @@ def finalize(out,approval_hash):
         # Explicit approval manifest consumed by timing builder only in isolated workspace.
         save(tmp/"approved-corrections.json",{"approval_sha256":approval_hash,"selections":selections})
         reports=tmp/"reports";timing.build(tmp,reports);validator.validate(tmp,reports)
+        for ep in timing.EPISODES:
+            path=reports/ep/"voice-qa-report.json";doc=load(path)
+            for r in doc["records"]:r.update(state[r["line_id"]+":"+r["audio_sha256"]])
+            save(path,doc)
         save(reports/"review-progress.json",state);save(reports/"regeneration-queue.json",[])
         summary=load(reports/"summary.json");summary["listening_review_pending"]=0;summary["owner_review_pass"]=169;save(reports/"summary.json",summary)
         require(baseline(out)==b,"original inputs changed during release")
         save(tmp/"release-manifest.json",{"approval_sha256":approval_hash,"preserved":163,"corrected":6,"records":release})
+        audit=module("release_audit",HERE/"verify-final-audio.py")
+        audit.verify(out,tmp)
         os.replace(tmp,target)
     finally:
         if tmp.exists():shutil.rmtree(tmp)
