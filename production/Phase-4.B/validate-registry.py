@@ -23,7 +23,8 @@ def validate(d):
         need(all(urlparse(s).scheme=="https" and urlparse(s).hostname in {"ffmpeg.org","opencv.org","www.blender.org","github.com","huggingface.co"} for s in r["sources"]),"unapproved source host")
         need(r["estimated_service_cost"]=="no purchase authorized","cost")
     need(ids["wav2lip"]["commercial_status"]=="prohibited" and ids["wav2lip"]["decision"]=="rejected","noncommercial model")
-    need(ids["musetalk"]["commercial_status"]=="unresolved" and ids["sadtalker"]["commercial_status"]=="unresolved" and ids["ltx-i2v"]["commercial_status"]=="unresolved","unresolved rights")
+    need(ids["musetalk"]["commercial_status"]=="unresolved" and ids["sadtalker"]["commercial_status"]=="unresolved","unresolved rights")
+    need(ids["ltx-i2v"]["commercial_status"]=="prohibited" and ids["ltx-i2v"]["decision"]=="rejected","LTX v0.9 research-only")
     need(ids["wan-i2v"]["decision"]=="blocked_hardware" and ids["musetalk"]["decision"]=="blocked_hardware","hardware gate")
     routes=d["routes"];need(len(routes)==4 and {r["technique"]:r["shots"] for r in routes}==COUNTS,"route coverage")
     for r in routes:
