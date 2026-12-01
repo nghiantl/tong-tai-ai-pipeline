@@ -20,3 +20,12 @@ python -m unittest discover -s tests -p test_dialogue_timing.py -v
 python production/Phase-3.H/voice-review.py --out phase3h-local
 ```
 Open http://127.0.0.1:8765 locally; play each WAV, compare with locked text and emotion, rate four dimensions and save. Filter pending or regeneration review, stop with Ctrl+C and restart to verify persistence. review-progress.json keys include line ID and audio SHA256; changed audio invalidates prior rating. regeneration-queue.json lists candidates awaiting owner approval, never invokes TTS. Export both files plus reports by zipping phase3h-local after stopping server. Keep review state backed up. No external network required. Browser playback and full manual listening are local UAT, not proven by synthetic CI. QA checklist remains pending until evidence is recorded. Energy timing is not phoneme alignment. Do not merge.
+
+## 3.H.2 — Six-line correction workflow
+Stop the previous reviewer. Preserve phase3h-local and all original WAVs. Run from repository root:
+```powershell
+python production/Phase-3.H/correction.py --out phase3h-local
+python production/Phase-3.H/correction.py --out phase3h-local --config voices.local.json --generate
+python production/Phase-3.H/correction-review.py --out phase3h-local
+```
+Use the previously tested offline HF environment and disconnect internet before generation. Open http://127.0.0.1:8766. Compare original and A/B/C, select only candidates satisfying all four listening criteria. If none passes, leave that line unselected and report it. Candidate speed factors 1/.97/.94, floor .85; duplicates possible at floor. All candidates remain separate; no original WAV is overwritten. Stop server and send correction/selections.json and candidates.json for owner review. Do NOT run finalize before explicit owner approval. The finalizer requires the approved SHA256 of selections.json via --approve-sha256; creates a separate final-audio workspace with 169 pairs, 163 byte-identical WAV/metadata pairs, six corrected pairs, regenerated reports and release manifest. Use that workspace for later production, not original Phase 3.G cache; no rerunning Phase 3.G synthesis on release. Final timing still uses estimated energy activity, not phoneme alignment. Local actual inference, comparison, release validation and 100-criterion acceptance remain pending. CI tests only synthetic inputs.
