@@ -185,18 +185,17 @@
       "technique": "image_to_video",
       "version": "LTX-Video 2B v0.9",
       "code_license": "Apache-2.0 repository (verify pinned revision)",
-      "weights_license": "version-specific custom terms",
-      "commercial_status": "unresolved",
-      "decision": "deferred",
+      "weights_license": "LTX Video 0.9 custom academic/research restricted license",
+      "commercial_status": "prohibited",
+      "decision": "rejected",
       "compatibility": "CPU feasibility unverified; 1-2GiB VRAM not qualified",
       "resources": "2B parameter count is not full pipeline memory; exact footprint unknown",
       "sources": [
         "https://github.com/Lightricks/LTX-Video",
-        "https://huggingface.co/Lightricks/LTX-Video/blob/main/ltx-video-2b-v0.9.license.txt"
+        "https://huggingface.co/Lightricks/LTX-Video/blob/a71a8c466879b8132b109dee93dbd806e69a47e1/ltx-video-2b-v0.9.license.txt"
       ],
       "blockers": [
-        "review exact weight terms and eligibility",
-        "pin dependencies",
+        "separate commercial permission or separately reviewed different model version",
         "compatible runtime and disk evidence"
       ],
       "offline_candidate": true,
