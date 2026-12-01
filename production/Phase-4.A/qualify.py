@@ -1,18 +1,21 @@
 """Synthetic-only encoder qualification. No film inputs, downloads or deletion."""
-import argparse, importlib.util, json, os, subprocess, time, uuid, hashlib
+import platform, tempfile, argparse, importlib.util, json, os, subprocess, time, uuid, hashlib
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 s=importlib.util.spec_from_file_location("hw",ROOT/"production/Phase-3.I/hardware-preflight.py")
 hw=importlib.util.module_from_spec(s);s.loader.exec_module(hw)
 ENCODERS=("libx264","h264_qsv","h264_amf")
 SIZES=((720,1280),(1080,1920))
+SYSTEM_MIN=3
+PRODUCTION_MIN=30
 FPS=25
 SECONDS=3
 def require(ok,msg):
     if not ok:raise ValueError(msg)
 def safe_root(path):
     p=Path(path).resolve()
-    require(p!=ROOT and ROOT not in p.parents or p.parent==ROOT and p.name=="phase4a-local","use external dedicated directory or phase4a-local")
+    require(p!=ROOT and ROOT not in p.parents and p not in ROOT.parents or p.parent==ROOT and p.name=="phase4a-local","use external dedicated directory or phase4a-local")
+    if platform.system()=="Windows":require(p.drive.upper()=="D:","qualification output must be on D:")
     require(not p.exists() or p.is_dir(),"output must be directory")
     return p
 def args_for(exe,encoder,w,h,out):
@@ -25,39 +28,81 @@ def validate_probe(data,w,h):
     require(v[0]["avg_frame_rate"]=="25/1" and int(v[0]["nb_read_frames"])==75,"frame count/rate")
     require(a[0]["codec_name"]=="aac" and a[0]["sample_rate"]=="48000" and a[0]["channels"]==2,"audio format")
     require(abs(float(data["format"]["duration"])-SECONDS)<=0.08,"duration")
-def execute(args,env):
+def disk_ok(system,output):
+    return all(d["available"] and d["free_bytes"]>=minimum*hw.GIB for d,minimum in ((hw.disk(system),SYSTEM_MIN),(hw.disk(output),PRODUCTION_MIN)))
+def findings_for(inventory):
+    findings=[x for x in inventory["findings"] if x["code"] not in ("system_disk_low_or_unknown","production_disk_low_or_unknown")]
+    for name,minimum in (("system",SYSTEM_MIN),("production",PRODUCTION_MIN)):
+        d=inventory[name+"_disk"]
+        if not d["available"] or d["free_bytes"]<minimum*hw.GIB:findings.append({"code":name+"_disk_low_or_unknown","severity":"blocker","planning_minimum_gib":minimum})
+    return findings
+def execute(args,env,guard=lambda:True,timeout=180,metrics=None):
     start=time.monotonic()
+    if not guard():return -2,"","disk_blocked",0
     try:
-        p=subprocess.run(args,env=env,capture_output=True,text=True,encoding="utf-8",errors="replace",timeout=180)
-        return p.returncode,p.stdout,p.stderr,time.monotonic()-start
-    except (OSError,subprocess.TimeoutExpired) as e:return -1,"",str(e),time.monotonic()-start
+        with tempfile.TemporaryFile(dir=env.get("TEMP")) as stdout, tempfile.TemporaryFile(dir=env.get("TEMP")) as stderr:
+            with subprocess.Popen(args,env=env,stdout=stdout,stderr=stderr) as p:
+                reason=None
+                try:
+                    while p.poll() is None:
+                        if not guard():reason="disk_blocked";break
+                        if time.monotonic()-start>=timeout:reason="timeout";break
+                        if metrics is not None:sample_process(p.pid,metrics)
+                        try:p.wait(timeout=0.25)
+                        except subprocess.TimeoutExpired:pass
+                finally:
+                    if p.poll() is None:p.kill();p.wait()
+                stdout.seek(0);stderr.seek(0)
+                return (-2 if reason=="disk_blocked" else -1 if reason else p.returncode),stdout.read().decode("utf-8","replace"),reason or stderr.read().decode("utf-8","replace"),time.monotonic()-start
+    except OSError as e:return -1,"",str(e),time.monotonic()-start
+def sample_process(pid,metrics):
+    try:
+        import psutil
+        p=psutil.Process(pid)
+        t=p.cpu_times()
+        metrics["cpu_seconds_sampled"]=max(metrics.get("cpu_seconds_sampled",0),t.user+t.system)
+        metrics["peak_rss_sampled_bytes"]=max(metrics.get("peak_rss_sampled_bytes",0),p.memory_info().rss)
+    except Exception:
+        metrics["sampling_unavailable_or_process_exited"]=True
 def run(out,benchmark=False):
     out=safe_root(out);out.mkdir(parents=True,exist_ok=True)
     folder=out/("run-"+uuid.uuid4().hex);folder.mkdir()
     inventory=hw.inventory(folder)
-    report={"mode":"synthetic_runtime" if benchmark else "inventory_only","inventory":inventory,"results":[],"recommended_profile":None,"render_authorized":False,"resource_metrics":"wall time and output bytes measured; CPU utilization and peak RAM/VRAM not measured"}
+    inventory["legacy_findings"]=inventory["findings"]
+    inventory["findings"]=findings_for(inventory)
+    inventory["system_recommended_gib"]=5
+    guard=lambda:disk_ok(inventory["system_disk"]["path"],folder)
+    stopped=False
+    report={"mode":"synthetic_runtime" if benchmark else "inventory_only","inventory":inventory,"results":[],"recommended_profile":None,"render_authorized":False,"resource_metrics":"wall time and output bytes; optional installed psutil sampled CPU/RSS, not true peak; VRAM unavailable; no dependency downloads"}
     if benchmark and not inventory["findings"]:
-        temp=folder/"temp";temp.mkdir();env=dict(os.environ,TEMP=str(temp),TMP=str(temp),TMPDIR=str(temp))
+        temp=folder/"temp";temp.mkdir();cache=folder/"cache";cache.mkdir();env=dict(os.environ,TEMP=str(temp),TMP=str(temp),TMPDIR=str(temp),XDG_CACHE_HOME=str(cache),HF_HOME=str(cache/"hf"),HF_HUB_OFFLINE="1",TRANSFORMERS_OFFLINE="1")
         for enc in ENCODERS:
             for w,h in SIZES:
                 r={"encoder":enc,"width":w,"height":h,"status":"not_advertised"}
                 report["results"].append(r)
                 if enc not in inventory["ffmpeg"]["encoders"]:continue
-                if not hw.disk(folder)["available"] or hw.disk(folder)["free_bytes"]<30*hw.GIB or hw.disk(inventory["system_disk"]["path"])["free_bytes"] is None or hw.disk(inventory["system_disk"]["path"])["free_bytes"]<15*hw.GIB:
-                    r["status"]="disk_blocked";continue
+                if stopped or not guard():
+                    stopped=True;r["status"]="disk_blocked";continue
                 target=folder/f"{enc}-{w}.mp4"
-                rc,_,err,elapsed=execute(args_for(inventory["ffmpeg"]["path"],enc,w,h,target),env)
+                metrics={};rc,_,err,elapsed=execute(args_for(inventory["ffmpeg"]["path"],enc,w,h,target),env,guard,metrics=metrics)
+                r["resource_samples"]=metrics
+                if "cpu_seconds_sampled" in metrics:metrics["average_cpu_percent_sampled"]=100*metrics["cpu_seconds_sampled"]/max(elapsed,0.001)
+                if rc==-2:stopped=True
                 r.update(elapsed_seconds=elapsed,returncode=rc,status="encode_failed",error=err[-4000:])
-                if rc:continue
+                if rc:
+                    if stopped:r["status"]="disk_blocked"
+                    continue
                 try:
-                    rc,stdout,err,_=execute([inventory["ffprobe"]["path"],"-v","error","-count_frames","-show_streams","-show_format","-of","json",str(target)],env)
+                    rc,stdout,err,_=execute([inventory["ffprobe"]["path"],"-v","error","-count_frames","-show_streams","-show_format","-of","json",str(target)],env,guard)
                     require(rc==0,"ffprobe failed: "+err)
                     probe=json.loads(stdout);validate_probe(probe,w,h)
-                    rc,_,err,_=execute([inventory["ffmpeg"]["path"],"-nostdin","-v","error","-xerror","-i",str(target),"-f","null","-"],env)
+                    rc,_,err,_=execute([inventory["ffmpeg"]["path"],"-nostdin","-v","error","-xerror","-i",str(target),"-f","null","-"],env,guard)
                     require(rc==0,"decode failed: "+err)
                     r.update(status="pass",bytes=target.stat().st_size,sha256=hashlib.sha256(target.read_bytes()).hexdigest(),probe=probe,filename=target.name,encoding_fps=75/max(elapsed,0.001))
-                except (ValueError,KeyError,OSError) as e:r.update(status="validation_failed",error=str(e))
-        if sum(r["status"]=="pass" and r["encoder"]=="libx264" for r in report["results"])==2:
+                except (ValueError,KeyError,OSError) as e:
+                    if rc==-2 or not guard():stopped=True
+                    r.update(status="disk_blocked" if stopped else "validation_failed",error=str(e))
+        if not stopped and guard() and sum(r["status"]=="pass" and r["encoder"]=="libx264" for r in report["results"])==2:
             report["recommended_profile"]={"encoder":"libx264","fps":25,"audio":"aac","status":"pending_owner_approval"}
     report["status"]="qualified_pending_review" if report["recommended_profile"] else "blocked_or_not_qualified"
     (folder/"qualification.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
