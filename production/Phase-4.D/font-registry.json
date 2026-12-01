@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "mode": "synthetic_only",
+  "candidates": [
+    {"id":"noto-sans","source":"https://github.com/notofonts/latin-greek-cyrillic","license":"OFL-1.1","font_sha256":null,"license_sha256":null,"status":"local_font_required"},
+    {"id":"noto-serif","source":"https://github.com/notofonts/latin-greek-cyrillic","license":"OFL-1.1","font_sha256":null,"license_sha256":null,"status":"local_font_required"}
+  ],
+  "primary":"ffmpeg-drawtext",
+  "fallback":{"id":"pillow-text","source":"https://github.com/python-pillow/Pillow/blob/main/LICENSE","status":"deferred","requirements":["pin package and native dependencies","FreeType and shaping runtime","same font and OFL evidence","pixel and Vietnamese visual QA"],"automatic_install":false,"automatic_fallback":false},
+  "render_authorized":false
+}
