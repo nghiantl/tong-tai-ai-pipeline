@@ -1,0 +1,13 @@
+{
+  "approval_date": "2026-12-01",
+  "approval_sha256": "ed6d3f7f06f90d13d43a6b917a29fde4acd07892a8a4e41e86101259d82ffb6e",
+  "choices": {
+    "EP01-SC10-DL01": "B",
+    "EP02-SC02-DL01": "B",
+    "EP07-SC17-DL01": "B",
+    "EP08-SC05-DL01": "B",
+    "EP10-SC03-DL01": "B",
+    "EP11-SC11-DL01": "A"
+  },
+  "scope": "isolated final audio release only; no merge"
+}
