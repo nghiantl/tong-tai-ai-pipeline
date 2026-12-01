@@ -3,600 +3,800 @@
     "id": "QA-001",
     "criterion": "Architecture separates planning from rendering",
     "evidence_required": "motion.py and Phase 3.I manifest CI",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "motion.py plan versus render_motion.py run",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-002",
     "criterion": "Manifest input read-only",
     "evidence_required": "motion.py and Phase 3.I manifest CI",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "motion.py CLI reads manifest without writing",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-003",
     "criterion": "460 source rows unique",
     "evidence_required": "motion.py and Phase 3.I manifest CI",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "CI #102 manifest uniqueness gate 460",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-004",
     "criterion": "295 motion plans",
     "evidence_required": "motion.py and Phase 3.I manifest CI",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "CI #102 plans 295",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-005",
     "criterion": "94 I2V unchanged",
     "evidence_required": "motion.py and Phase 3.I manifest CI",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "motion.py counts I2V 94",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-006",
     "criterion": "70 lip unchanged",
     "evidence_required": "motion.py and Phase 3.I manifest CI",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "motion.py counts lip-sync 70",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-007",
     "criterion": "One text overlay unchanged",
     "evidence_required": "motion.py and Phase 3.I manifest CI",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "motion.py counts text overlay 1",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-008",
     "criterion": "Source input_key recomputed",
     "evidence_required": "motion.py and Phase 3.I manifest CI",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "motion.py digest of source row; test_plan tampering rejection",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-009",
     "criterion": "No production authorization",
     "evidence_required": "motion.py and Phase 3.I manifest CI",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "CI #102 render_authorized false; local reports false",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-010",
     "criterion": "No automatic camera choice for real shots",
     "evidence_required": "motion.py and Phase 3.I manifest CI",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "motion.py plan effect null and review blockers",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-011",
     "criterion": "Six effect identifiers",
     "evidence_required": "motion.py and test_motion_pipeline.py",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "motion.EFFECTS and test_suite",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-012",
     "criterion": "25 FPS fixed",
     "evidence_required": "motion.py and test_motion_pipeline.py",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "motion.FPS=25 and local probe checks",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-013",
     "criterion": "1080x1920 fixed",
     "evidence_required": "motion.py and test_motion_pipeline.py",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "motion.W/H and local probe checks",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-014",
     "criterion": "Frame aligned durations",
     "evidence_required": "motion.py and test_motion_pipeline.py",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_fractional_frame",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-015",
     "criterion": "One second fixture",
     "evidence_required": "motion.py and test_motion_pipeline.py",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "pan fixture 25 frames",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-016",
     "criterion": "Nine second fixture",
     "evidence_required": "motion.py and test_motion_pipeline.py",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "hold fixture 225 frames",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-017",
     "criterion": "Two endpoint keyframes",
     "evidence_required": "motion.py and test_motion_pipeline.py",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_bad_keyframes and config endpoints",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-018",
     "criterion": "Linear easing supported",
     "evidence_required": "motion.py and test_motion_pipeline.py",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "motion.pose and render graph linear branch; code inspection only",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-019",
     "criterion": "Smoothstep easing supported",
     "evidence_required": "motion.py and test_motion_pipeline.py",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_ease and synthetic smoothstep suite",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-020",
     "criterion": "Reject invalid effect",
     "evidence_required": "motion.py and test_motion_pipeline.py",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_bad_effect",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-021",
     "criterion": "Zoom in measured",
     "evidence_required": "verify_motion.py and local synthetic clips",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "local verify_motion zoom_in endpoint width increase",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-022",
     "criterion": "Zoom out measured",
     "evidence_required": "verify_motion.py and local synthetic clips",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "local verify_motion zoom_out endpoint width decrease",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-023",
     "criterion": "Pan direction measured",
     "evidence_required": "verify_motion.py and local synthetic clips",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "local verify_motion pan horizontal direction",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-024",
     "criterion": "Tilt direction measured",
     "evidence_required": "verify_motion.py and local synthetic clips",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "local verify_motion tilt vertical direction",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-025",
     "criterion": "Static hold measured",
     "evidence_required": "verify_motion.py and local synthetic clips",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "local verify_motion hold endpoint bounds",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-026",
     "criterion": "Midpoint motion bounded",
     "evidence_required": "verify_motion.py and local synthetic clips",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "local validator midpoint rectangle bounds on six clips",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-027",
     "criterion": "Endpoint subject visible",
     "evidence_required": "verify_motion.py and local synthetic clips",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "local endpoint subject visibility checks",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-028",
     "criterion": "Geometry crop check every planned frame",
     "evidence_required": "verify_motion.py and local synthetic clips",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "motion.validate iterates every planned pose; geometric not image detector",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-029",
     "criterion": "Reject unsafe subject box",
     "evidence_required": "verify_motion.py and local synthetic clips",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_crop",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-030",
     "criterion": "Reject invalid keyframe bounds",
     "evidence_required": "verify_motion.py and local synthetic clips",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_bad_keyframes",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-031",
     "criterion": "Three synthetic planes",
     "evidence_required": "synthetic parallax graph and pixel samples",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "render_motion three lavfi inputs and two overlays",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-032",
     "criterion": "Depth ordering",
     "evidence_required": "synthetic parallax graph and pixel samples",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "motion.config depth 0/.5/1 with fixed ordered layer schema",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-033",
     "criterion": "Background fixed",
     "evidence_required": "synthetic parallax graph and pixel samples",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "static grid background graph; owner VQ-05",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-034",
     "criterion": "Midground shift 24 pixels",
     "evidence_required": "synthetic parallax graph and pixel samples",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "24px target; local blue centroid displacement at quarter resolution within 2px",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-035",
     "criterion": "Foreground shift 48 pixels",
     "evidence_required": "synthetic parallax graph and pixel samples",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "48px target; local red centroid displacement at quarter resolution within 2px",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-036",
     "criterion": "Distinct layer movement measured",
     "evidence_required": "synthetic parallax graph and pixel samples",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "local parallax endpoint measurement and owner VQ-05",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-037",
     "criterion": "Reject missing layer",
     "evidence_required": "synthetic parallax graph and pixel samples",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_layers",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-038",
     "criterion": "Chroma-key generated masks only",
     "evidence_required": "synthetic parallax graph and pixel samples",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "synthetic colorkey 0.12 for both moving planes",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-039",
     "criterion": "No external image input",
     "evidence_required": "synthetic parallax graph and pixel samples",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "render_motion args generated lavfi only",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-040",
     "criterion": "Real mask and disocclusion deferred",
     "evidence_required": "synthetic parallax graph and pixel samples",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "README and owner reservation: no real mask/disocclusion qualification",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-041",
     "criterion": "FFmpeg executable identified",
     "evidence_required": "runtime report and gate regression",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "both ZIP reports runtime.ffmpeg and version",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-042",
     "criterion": "FFprobe executable identified",
     "evidence_required": "runtime report and gate regression",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "both ZIP reports runtime.ffprobe",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-043",
     "criterion": "License text recognized",
     "evidence_required": "runtime report and gate regression",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "runtime_gate and local successful reports; GPL declaration not full rights audit",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-044",
     "criterion": "Nonfree build rejected",
     "evidence_required": "runtime report and gate regression",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_runtime_gate rejects --enable-nonfree",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-045",
     "criterion": "Build configuration recorded",
     "evidence_required": "runtime report and gate regression",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "both ZIP reports runtime.buildconf",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-046",
     "criterion": "Required filters advertised",
     "evidence_required": "runtime report and gate regression",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "runtime_gate required filter set; both local runs passed",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-047",
     "criterion": "Selected encoder advertised",
     "evidence_required": "runtime report and gate regression",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "runtime_gate verifies selected libx264 advertisement",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-048",
     "criterion": "Binary hashes recorded",
     "evidence_required": "runtime report and gate regression",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "FFmpeg SHA589e50b766d251afdf181dd664d40bd94407e200b019989fd7468c7d118a28d0; FFprobe SHA02264dfa4f56baaa31e443ece8aa16d397f6b008200e7fd184d22b9009e75fd3",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-049",
     "criterion": "Pipeline fingerprint includes source hashes",
     "evidence_required": "runtime report and gate regression",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "both reports fingerprint 6bb9159eaa6250e58e6ebbcfe8d6c13ff39cc4e091e6524374ebf8a49f4c0498; validator checks source hashes",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-050",
     "criterion": "No universal commercial clearance",
     "evidence_required": "runtime report and gate regression",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "README and owner acceptance explicitly preserve rights gates",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-051",
     "criterion": "libx264 default",
     "evidence_required": "fresh ffprobe and encoder report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "render_motion default libx264; both reports",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-052",
     "criterion": "QSV optional explicit selection",
     "evidence_required": "fresh ffprobe and encoder report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "CLI explicit h264_qsv choice; not exercised in Phase 4.C",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-053",
     "criterion": "AMF optional explicit selection",
     "evidence_required": "fresh ffprobe and encoder report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "CLI explicit h264_amf choice; not exercised in Phase 4.C",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-054",
     "criterion": "No automatic GPU fallback",
     "evidence_required": "fresh ffprobe and encoder report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "render_motion uses requested encoder without fallback",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-055",
     "criterion": "H264 video",
     "evidence_required": "fresh ffprobe and encoder report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "both local validators probe H264",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-056",
     "criterion": "yuv420p decoded format",
     "evidence_required": "fresh ffprobe and encoder report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "both local validators probe yuv420p",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-057",
     "criterion": "25fps verified",
     "evidence_required": "fresh ffprobe and encoder report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "both local validators 25/1",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-058",
     "criterion": "Exact frame counts",
     "evidence_required": "fresh ffprobe and encoder report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "75/75/25/75/75/225 frames",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-059",
     "criterion": "Exact duration verified",
     "evidence_required": "fresh ffprobe and encoder report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "local validators duration check 22s total",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-060",
     "criterion": "Silent video only",
     "evidence_required": "fresh ffprobe and encoder report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "one video stream and -an",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-061",
     "criterion": "C floor 3GiB",
     "evidence_required": "Phase 4.A guard and local report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "Phase 4.A disk_ok; owner C18.62 GiB",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-062",
     "criterion": "C recommended 5GiB documented",
     "evidence_required": "Phase 4.A guard and local report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "README recommended 5 GiB",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-063",
     "criterion": "D floor 30GiB",
     "evidence_required": "Phase 4.A guard and local report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "Phase 4.A disk_ok; owner D84.36 GiB",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-064",
     "criterion": "Windows output D only",
     "evidence_required": "Phase 4.A guard and local report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "render_motion.safe_root and D paths",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-065",
     "criterion": "D-local TEMP TMP cache",
     "evidence_required": "Phase 4.A guard and local report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "render_motion env TEMP/TMP/TMPDIR/cache; ZIP run directories",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-066",
     "criterion": "Sequential render",
     "evidence_required": "Phase 4.A guard and local report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "render_motion sequential suite; no global concurrency lock",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-067",
     "criterion": "Process disk polling",
     "evidence_required": "Phase 4.A guard and local report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "Phase 4.A execute polls guard; no actual low disk interruption in 4.C",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-068",
     "criterion": "Process timeout",
     "evidence_required": "Phase 4.A guard and local report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "Phase 4.A execute timeout 300s; code inspection, not triggered",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-069",
     "criterion": "CPU/RAM sampled with limitations",
     "evidence_required": "Phase 4.A guard and local report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "ZIP baseline resource_samples observed CPU and working set; sampling limitations; no VRAM",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-070",
     "criterion": "No automatic deletion",
     "evidence_required": "Phase 4.A guard and local report",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "exclusive outputs; no deletion path in pipeline",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-071",
     "criterion": "Unique run directory",
     "evidence_required": "cache/recovery tests and local rerun",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "ZIP separate baseline and cache run IDs",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-072",
     "criterion": "Exclusive output creation",
     "evidence_required": "cache/recovery tests and local rerun",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "render args -n and cache target xb",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-073",
     "criterion": "Pre-task checkpoint",
     "evidence_required": "cache/recovery tests and local rerun",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "ZIP checkpoint-001..006-start.json",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-074",
     "criterion": "Post-task checkpoint",
     "evidence_required": "cache/recovery tests and local rerun",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "ZIP checkpoint-001..006-end.json",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-075",
     "criterion": "Recovery skips corrupt checkpoint",
     "evidence_required": "cache/recovery tests and local rerun",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_recovery invalid JSON ignored",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-076",
     "criterion": "Reject completed restart",
     "evidence_required": "cache/recovery tests and local rerun",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_recovery completed report rejected",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-077",
     "criterion": "Restart all no reuse",
     "evidence_required": "cache/recovery tests and local rerun",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "recover policy restart_all_no_reuse; simulated only",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-078",
     "criterion": "Cache key binds config encoder fingerprint",
     "evidence_required": "cache/recovery tests and local rerun",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "cache key config encoder runtime fingerprint; local verifier",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-079",
     "criterion": "Cache verifies size and hash",
     "evidence_required": "cache/recovery tests and local rerun",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_cache corrupt bytes rejected; 12 ZIP hashes and sizes match",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-080",
     "criterion": "Cache copies and revalidates output",
     "evidence_required": "cache/recovery tests and local rerun",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "six cache hits, byte-identical copies and second validator errors 0",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-081",
     "criterion": "Independent fresh probe",
     "evidence_required": "independent validator and owner review",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "owner terminal independent fresh probe success twice",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-082",
     "criterion": "Independent full decode",
     "evidence_required": "independent validator and owner review",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "owner terminal independent full decode success twice",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-083",
     "criterion": "SHA256 output verification",
     "evidence_required": "independent validator and owner review",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "ZIP 12 hashes match both reports",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-084",
     "criterion": "Reject wrong frame count",
     "evidence_required": "independent validator and owner review",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_probe incorrect frame count rejected",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-085",
     "criterion": "Reject static fake zoom",
     "evidence_required": "independent validator and owner review",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_visual static fake zoom rejected",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-086",
     "criterion": "Verify six clips coverage",
     "evidence_required": "independent validator and owner review",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "both local validators six clips",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-087",
     "criterion": "550 total frames",
     "evidence_required": "independent validator and owner review",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "both local validators 550 frames",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-088",
     "criterion": "Three sampled frames each",
     "evidence_required": "independent validator and owner review",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "test_sample_args_ffmpeg9 and successful local three-frame sampling",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-089",
     "criterion": "Visual review remains required",
     "evidence_required": "independent validator and owner review",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "owner explicit Visual QA 10/10; visual_review_required remains true in report",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-090",
     "criterion": "No real film files rendered",
     "evidence_required": "independent validator and owner review",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "synthetic lavfi only; owner-approved scope; 460 production blocked",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-091",
     "criterion": "Regression suite",
     "evidence_required": "CI logs and owner acceptance",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "CI #102 117/117 each OS; local 16/16 0.048s",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-092",
     "criterion": "100 unique checklist criteria",
     "evidence_required": "CI logs and owner acceptance",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "100 ordered distinct criteria in this file",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-093",
     "criterion": "CI manifest integration",
     "evidence_required": "CI logs and owner acceptance",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "CI #102 step 27 both OS, 295 plans",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-094",
     "criterion": "CI Ubuntu",
     "evidence_required": "CI logs and owner acceptance",
-    "status": "pending_evidence"
+    "status": "pending_final_ci",
+    "evidence": "CI #102 Ubuntu 117 tests 0.726s; final acceptance head pending",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-095",
     "criterion": "CI Windows",
     "evidence_required": "CI logs and owner acceptance",
-    "status": "pending_evidence"
+    "status": "pending_final_ci",
+    "evidence": "CI #102 Windows 117 tests 0.956s; final acceptance head pending",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-096",
     "criterion": "Protected previous phase paths",
     "evidence_required": "CI logs and owner acceptance",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "CI #102 protected paths step 28 both PASS",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-097",
     "criterion": "204 asset CI validation",
     "evidence_required": "CI logs and owner acceptance",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "CI #102 204 assets step 4 both PASS",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-098",
     "criterion": "169 WAV prior acceptance preserved",
     "evidence_required": "CI logs and owner acceptance",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "prior 169 WAV acceptance retained; no actual WAV re-audit",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-099",
     "criterion": "Local synthetic UAT",
     "evidence_required": "CI logs and owner acceptance",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "owner Local UAT 20/20 and ZIP verified",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   },
   {
     "id": "QA-100",
     "criterion": "Owner approval before merge",
     "evidence_required": "CI logs and owner acceptance",
-    "status": "pending_evidence"
+    "status": "accepted",
+    "evidence": "owner approval 2026-12-01; PR remains unmerged",
+    "scope_note": "Synthetic scope only; code inspection and simulated evidence are not actual fault injection or production qualification."
   }
 ]
