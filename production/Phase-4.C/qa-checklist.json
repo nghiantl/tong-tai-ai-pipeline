@@ -1,0 +1,602 @@
+[
+  {
+    "id": "QA-001",
+    "criterion": "Architecture separates planning from rendering",
+    "evidence_required": "motion.py and Phase 3.I manifest CI",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-002",
+    "criterion": "Manifest input read-only",
+    "evidence_required": "motion.py and Phase 3.I manifest CI",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-003",
+    "criterion": "460 source rows unique",
+    "evidence_required": "motion.py and Phase 3.I manifest CI",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-004",
+    "criterion": "295 motion plans",
+    "evidence_required": "motion.py and Phase 3.I manifest CI",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-005",
+    "criterion": "94 I2V unchanged",
+    "evidence_required": "motion.py and Phase 3.I manifest CI",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-006",
+    "criterion": "70 lip unchanged",
+    "evidence_required": "motion.py and Phase 3.I manifest CI",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-007",
+    "criterion": "One text overlay unchanged",
+    "evidence_required": "motion.py and Phase 3.I manifest CI",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-008",
+    "criterion": "Source input_key recomputed",
+    "evidence_required": "motion.py and Phase 3.I manifest CI",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-009",
+    "criterion": "No production authorization",
+    "evidence_required": "motion.py and Phase 3.I manifest CI",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-010",
+    "criterion": "No automatic camera choice for real shots",
+    "evidence_required": "motion.py and Phase 3.I manifest CI",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-011",
+    "criterion": "Six effect identifiers",
+    "evidence_required": "motion.py and test_motion_pipeline.py",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-012",
+    "criterion": "25 FPS fixed",
+    "evidence_required": "motion.py and test_motion_pipeline.py",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-013",
+    "criterion": "1080x1920 fixed",
+    "evidence_required": "motion.py and test_motion_pipeline.py",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-014",
+    "criterion": "Frame aligned durations",
+    "evidence_required": "motion.py and test_motion_pipeline.py",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-015",
+    "criterion": "One second fixture",
+    "evidence_required": "motion.py and test_motion_pipeline.py",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-016",
+    "criterion": "Nine second fixture",
+    "evidence_required": "motion.py and test_motion_pipeline.py",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-017",
+    "criterion": "Two endpoint keyframes",
+    "evidence_required": "motion.py and test_motion_pipeline.py",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-018",
+    "criterion": "Linear easing supported",
+    "evidence_required": "motion.py and test_motion_pipeline.py",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-019",
+    "criterion": "Smoothstep easing supported",
+    "evidence_required": "motion.py and test_motion_pipeline.py",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-020",
+    "criterion": "Reject invalid effect",
+    "evidence_required": "motion.py and test_motion_pipeline.py",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-021",
+    "criterion": "Zoom in measured",
+    "evidence_required": "verify_motion.py and local synthetic clips",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-022",
+    "criterion": "Zoom out measured",
+    "evidence_required": "verify_motion.py and local synthetic clips",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-023",
+    "criterion": "Pan direction measured",
+    "evidence_required": "verify_motion.py and local synthetic clips",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-024",
+    "criterion": "Tilt direction measured",
+    "evidence_required": "verify_motion.py and local synthetic clips",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-025",
+    "criterion": "Static hold measured",
+    "evidence_required": "verify_motion.py and local synthetic clips",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-026",
+    "criterion": "Midpoint motion bounded",
+    "evidence_required": "verify_motion.py and local synthetic clips",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-027",
+    "criterion": "Endpoint subject visible",
+    "evidence_required": "verify_motion.py and local synthetic clips",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-028",
+    "criterion": "Geometry crop check every planned frame",
+    "evidence_required": "verify_motion.py and local synthetic clips",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-029",
+    "criterion": "Reject unsafe subject box",
+    "evidence_required": "verify_motion.py and local synthetic clips",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-030",
+    "criterion": "Reject invalid keyframe bounds",
+    "evidence_required": "verify_motion.py and local synthetic clips",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-031",
+    "criterion": "Three synthetic planes",
+    "evidence_required": "synthetic parallax graph and pixel samples",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-032",
+    "criterion": "Depth ordering",
+    "evidence_required": "synthetic parallax graph and pixel samples",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-033",
+    "criterion": "Background fixed",
+    "evidence_required": "synthetic parallax graph and pixel samples",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-034",
+    "criterion": "Midground shift 24 pixels",
+    "evidence_required": "synthetic parallax graph and pixel samples",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-035",
+    "criterion": "Foreground shift 48 pixels",
+    "evidence_required": "synthetic parallax graph and pixel samples",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-036",
+    "criterion": "Distinct layer movement measured",
+    "evidence_required": "synthetic parallax graph and pixel samples",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-037",
+    "criterion": "Reject missing layer",
+    "evidence_required": "synthetic parallax graph and pixel samples",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-038",
+    "criterion": "Chroma-key generated masks only",
+    "evidence_required": "synthetic parallax graph and pixel samples",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-039",
+    "criterion": "No external image input",
+    "evidence_required": "synthetic parallax graph and pixel samples",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-040",
+    "criterion": "Real mask and disocclusion deferred",
+    "evidence_required": "synthetic parallax graph and pixel samples",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-041",
+    "criterion": "FFmpeg executable identified",
+    "evidence_required": "runtime report and gate regression",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-042",
+    "criterion": "FFprobe executable identified",
+    "evidence_required": "runtime report and gate regression",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-043",
+    "criterion": "License text recognized",
+    "evidence_required": "runtime report and gate regression",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-044",
+    "criterion": "Nonfree build rejected",
+    "evidence_required": "runtime report and gate regression",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-045",
+    "criterion": "Build configuration recorded",
+    "evidence_required": "runtime report and gate regression",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-046",
+    "criterion": "Required filters advertised",
+    "evidence_required": "runtime report and gate regression",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-047",
+    "criterion": "Selected encoder advertised",
+    "evidence_required": "runtime report and gate regression",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-048",
+    "criterion": "Binary hashes recorded",
+    "evidence_required": "runtime report and gate regression",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-049",
+    "criterion": "Pipeline fingerprint includes source hashes",
+    "evidence_required": "runtime report and gate regression",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-050",
+    "criterion": "No universal commercial clearance",
+    "evidence_required": "runtime report and gate regression",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-051",
+    "criterion": "libx264 default",
+    "evidence_required": "fresh ffprobe and encoder report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-052",
+    "criterion": "QSV optional explicit selection",
+    "evidence_required": "fresh ffprobe and encoder report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-053",
+    "criterion": "AMF optional explicit selection",
+    "evidence_required": "fresh ffprobe and encoder report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-054",
+    "criterion": "No automatic GPU fallback",
+    "evidence_required": "fresh ffprobe and encoder report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-055",
+    "criterion": "H264 video",
+    "evidence_required": "fresh ffprobe and encoder report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-056",
+    "criterion": "yuv420p decoded format",
+    "evidence_required": "fresh ffprobe and encoder report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-057",
+    "criterion": "25fps verified",
+    "evidence_required": "fresh ffprobe and encoder report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-058",
+    "criterion": "Exact frame counts",
+    "evidence_required": "fresh ffprobe and encoder report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-059",
+    "criterion": "Exact duration verified",
+    "evidence_required": "fresh ffprobe and encoder report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-060",
+    "criterion": "Silent video only",
+    "evidence_required": "fresh ffprobe and encoder report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-061",
+    "criterion": "C floor 3GiB",
+    "evidence_required": "Phase 4.A guard and local report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-062",
+    "criterion": "C recommended 5GiB documented",
+    "evidence_required": "Phase 4.A guard and local report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-063",
+    "criterion": "D floor 30GiB",
+    "evidence_required": "Phase 4.A guard and local report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-064",
+    "criterion": "Windows output D only",
+    "evidence_required": "Phase 4.A guard and local report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-065",
+    "criterion": "D-local TEMP TMP cache",
+    "evidence_required": "Phase 4.A guard and local report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-066",
+    "criterion": "Sequential render",
+    "evidence_required": "Phase 4.A guard and local report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-067",
+    "criterion": "Process disk polling",
+    "evidence_required": "Phase 4.A guard and local report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-068",
+    "criterion": "Process timeout",
+    "evidence_required": "Phase 4.A guard and local report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-069",
+    "criterion": "CPU/RAM sampled with limitations",
+    "evidence_required": "Phase 4.A guard and local report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-070",
+    "criterion": "No automatic deletion",
+    "evidence_required": "Phase 4.A guard and local report",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-071",
+    "criterion": "Unique run directory",
+    "evidence_required": "cache/recovery tests and local rerun",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-072",
+    "criterion": "Exclusive output creation",
+    "evidence_required": "cache/recovery tests and local rerun",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-073",
+    "criterion": "Pre-task checkpoint",
+    "evidence_required": "cache/recovery tests and local rerun",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-074",
+    "criterion": "Post-task checkpoint",
+    "evidence_required": "cache/recovery tests and local rerun",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-075",
+    "criterion": "Recovery skips corrupt checkpoint",
+    "evidence_required": "cache/recovery tests and local rerun",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-076",
+    "criterion": "Reject completed restart",
+    "evidence_required": "cache/recovery tests and local rerun",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-077",
+    "criterion": "Restart all no reuse",
+    "evidence_required": "cache/recovery tests and local rerun",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-078",
+    "criterion": "Cache key binds config encoder fingerprint",
+    "evidence_required": "cache/recovery tests and local rerun",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-079",
+    "criterion": "Cache verifies size and hash",
+    "evidence_required": "cache/recovery tests and local rerun",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-080",
+    "criterion": "Cache copies and revalidates output",
+    "evidence_required": "cache/recovery tests and local rerun",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-081",
+    "criterion": "Independent fresh probe",
+    "evidence_required": "independent validator and owner review",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-082",
+    "criterion": "Independent full decode",
+    "evidence_required": "independent validator and owner review",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-083",
+    "criterion": "SHA256 output verification",
+    "evidence_required": "independent validator and owner review",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-084",
+    "criterion": "Reject wrong frame count",
+    "evidence_required": "independent validator and owner review",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-085",
+    "criterion": "Reject static fake zoom",
+    "evidence_required": "independent validator and owner review",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-086",
+    "criterion": "Verify six clips coverage",
+    "evidence_required": "independent validator and owner review",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-087",
+    "criterion": "550 total frames",
+    "evidence_required": "independent validator and owner review",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-088",
+    "criterion": "Three sampled frames each",
+    "evidence_required": "independent validator and owner review",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-089",
+    "criterion": "Visual review remains required",
+    "evidence_required": "independent validator and owner review",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-090",
+    "criterion": "No real film files rendered",
+    "evidence_required": "independent validator and owner review",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-091",
+    "criterion": "Regression suite",
+    "evidence_required": "CI logs and owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-092",
+    "criterion": "100 unique checklist criteria",
+    "evidence_required": "CI logs and owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-093",
+    "criterion": "CI manifest integration",
+    "evidence_required": "CI logs and owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-094",
+    "criterion": "CI Ubuntu",
+    "evidence_required": "CI logs and owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-095",
+    "criterion": "CI Windows",
+    "evidence_required": "CI logs and owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-096",
+    "criterion": "Protected previous phase paths",
+    "evidence_required": "CI logs and owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-097",
+    "criterion": "204 asset CI validation",
+    "evidence_required": "CI logs and owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-098",
+    "criterion": "169 WAV prior acceptance preserved",
+    "evidence_required": "CI logs and owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-099",
+    "criterion": "Local synthetic UAT",
+    "evidence_required": "CI logs and owner acceptance",
+    "status": "pending_evidence"
+  },
+  {
+    "id": "QA-100",
+    "criterion": "Owner approval before merge",
+    "evidence_required": "CI logs and owner acceptance",
+    "status": "pending_evidence"
+  }
+]
