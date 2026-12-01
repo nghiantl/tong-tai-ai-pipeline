@@ -31,16 +31,30 @@ def analyze(path):
     active=[i for i in range(0,n,step) if math.sqrt(sum(v*v for v in a[i:i+step])/len(a[i:i+step]))>=.01]
     require(active,"no detected activity")
     return {"frames":n,"duration":n/RATE,"activity_start":active[0]/RATE,"activity_end":min(n,active[-1]+step)/RATE,"peak":peak,"rms_dbfs":20*math.log10(rms),"longest_quiet_seconds":quiet/RATE}
+def cinematic(line,shot,a):
+    free=max(0,line["slot_seconds"]-a["duration"])
+    emotion=line.get("delivery_emotion","neutral")
+    target={"neutral":.5,"warm":.8,"happy":.7,"sad":1.2,"tense":1.,"firm":.4,"cold":.8,"angry":.3,"surprised":.6,"moved":1.2}[emotion]
+    pre=min(target,free*.35)
+    start=line["start"]+pre
+    end=start+a["duration"]
+    post=max(0,line["end"]-end)
+    reaction=min(2.5,post)
+    hold=min(1.,max(0,post-reaction))
+    boundaries=[line["start"],start,end,end+reaction,line["end"]-hold,line["end"]]
+    labels=["anticipation","dialogue","reaction","source_action_or_expression","final_hold"]
+    beats=[{"kind":k,"start":x,"end":y} for k,x,y in zip(labels,boundaries,boundaries[1:]) if y-x>1e-9]
+    return pre,beats,{"long_post_roll":post>=3,"priority_review":post>=5,"source_description":shot.get("description",""),"constraint":"Same locked shot, visible cast, framing and action; no new plot, cuts or visible speaking outside speech; provisional visual beats."}
 def timing(line,shot,a):
     require(line["shot_id"]==shot["id"] and line["lip_sync"]==shot["lip_sync"],"shot identity")
     require(shot["start"]<=line["start"]<line["end"]<=shot["end"],"slot outside shot")
     require(abs(line["end"]-line["start"]-line["slot_seconds"])<1e-9,"slot duration mismatch")
     free=line["slot_seconds"]-a["duration"]
     require(free>=-1e-9,"WAV exceeds slot")
-    pre=min(.25,max(0,free)/2)
+    pre,beats,pacing=cinematic(line,shot,a)
     start=line["start"]+pre
     end=start+a["duration"]
-    return {**line,"audio_status":"verified","voice_binding_status":"locked","audio_start":start,"audio_end":end,"pre_roll":pre,"post_roll":line["end"]-end,"activity_start_timeline":start+a["activity_start"],"activity_end_timeline":start+a["activity_end"],"measurement":a,"alignment_method":"energy_10ms_estimate","review_required":True}
+    return {**line,"audio_status":"verified","voice_binding_status":"locked","audio_start":start,"audio_end":end,"pre_roll":pre,"post_roll":line["end"]-end,"activity_start_timeline":start+a["activity_start"],"activity_end_timeline":start+a["activity_end"],"measurement":a,"cinematic_beats":beats,"pacing":pacing,"leading_quiet_estimate":a["activity_start"],"trailing_quiet_estimate":a["duration"]-a["activity_end"],"alignment_method":"energy_10ms_estimate","review_required":True}
 def build(root,out,fixture=False):
     approved=load(root/"production/Phase-3.G/voices.approved.json")
     counts=Counter();total=lip=shots_n=scenes_n=0
@@ -78,6 +92,10 @@ def build(root,out,fixture=False):
             folder=root/"voices/output"/ep
             require({p.name for p in folder.glob("*.wav")}==expected,ep+": WAV coverage")
             require({p.stem for p in folder.glob("*.json")}=={Path(n).stem for n in expected},ep+": metadata coverage")
+        require(len({r["line_id"] for r in records})==len(records),ep+": duplicate line ID")
+        for i,r in enumerate(records):
+            r["previous_line_id"]=records[i-1]["line_id"] if i else None
+            r["next_line_id"]=records[i+1]["line_id"] if i+1<len(records) else None
         require(all(a["audio_end"]<=b["audio_start"]+1e-9 for a,b in zip(records,records[1:])),ep+": overlapping dialogue")
         ls=[{k:r[k] for k in ("line_id","shot_id","voice_id","audio_path","audio_sha256","audio_start","audio_end","activity_start_timeline","activity_end_timeline","alignment_method","review_required")} for r in records if r["lip_sync"]]
         total+=len(records);lip+=len(ls)
@@ -90,6 +108,7 @@ def build(root,out,fixture=False):
     save(out/"summary.json",summary);print(json.dumps(summary))
 def main():
     p=argparse.ArgumentParser();p.add_argument("--fixture",action="store_true");p.add_argument("--out",type=Path,required=True);a=p.parse_args()
-    require(not a.out.resolve().is_relative_to(ROOT/"voices"),"output must not overwrite voices")
+    target=a.out.resolve()
+    require(target!=ROOT and not any(target.is_relative_to(ROOT/d) for d in ("voices","production","episodes","characters","locations","story","bible",".git")),"use a separate output directory")
     build(ROOT,a.out,a.fixture)
 if __name__=="__main__":main()
