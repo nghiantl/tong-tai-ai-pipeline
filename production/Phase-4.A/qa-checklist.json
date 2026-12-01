@@ -2,601 +2,701 @@
   {
     "id": "QA-001",
     "group": 1,
-    "criterion": "Inventory",
-    "status": "pending"
+    "criterion": "Record OS version",
+    "evidence_required": "Local inventory qualification.json",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-002",
     "group": 1,
-    "criterion": "OS CPU",
-    "status": "pending"
+    "criterion": "Record CPU model and physical/logical cores",
+    "evidence_required": "Local inventory qualification.json",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-003",
     "group": 1,
-    "criterion": "RAM",
-    "status": "pending"
+    "criterion": "Record installed RAM bytes",
+    "evidence_required": "Local inventory qualification.json",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-004",
     "group": 1,
-    "criterion": "GPU drivers",
-    "status": "pending"
+    "criterion": "Record GPU models and driver versions",
+    "evidence_required": "Local inventory qualification.json",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-005",
     "group": 1,
-    "criterion": "probe errors",
-    "status": "pending"
+    "criterion": "Record hardware probe failures explicitly",
+    "evidence_required": "Local inventory qualification.json",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-006",
     "group": 1,
-    "criterion": "system",
-    "status": "pending"
+    "criterion": "Record system disk free bytes",
+    "evidence_required": "Local inventory qualification.json",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-007",
     "group": 1,
-    "criterion": "disk production",
-    "status": "pending"
+    "criterion": "Record production disk free bytes",
+    "evidence_required": "Local inventory qualification.json",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-008",
     "group": 1,
-    "criterion": "disk",
-    "status": "pending"
+    "criterion": "Detect FFmpeg executable and version",
+    "evidence_required": "Local inventory qualification.json",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-009",
     "group": 1,
-    "criterion": "FFmpeg FFprobe",
-    "status": "pending"
+    "criterion": "Detect FFprobe executable and version",
+    "evidence_required": "Local inventory qualification.json",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-010",
     "group": 1,
-    "criterion": "encoder listing",
-    "status": "pending"
+    "criterion": "Record advertised encoder list",
+    "evidence_required": "Local inventory qualification.json",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-011",
     "group": 2,
-    "criterion": "Storage threshold",
-    "status": "pending"
+    "criterion": "Enforce 3 GiB system floor",
+    "evidence_required": "Source review + boundary/path unit tests + local inventory",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-012",
     "group": 2,
-    "criterion": "system threshold",
-    "status": "pending"
+    "criterion": "Warn below recommended 5 GiB",
+    "evidence_required": "Source review + boundary/path unit tests + local inventory",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-013",
     "group": 2,
-    "criterion": "production unknown",
-    "status": "pending"
+    "criterion": "Enforce 30 GiB production floor",
+    "evidence_required": "Source review + boundary/path unit tests + local inventory",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-014",
     "group": 2,
-    "criterion": "disk blocked",
-    "status": "pending"
+    "criterion": "Block unknown disk capacity",
+    "evidence_required": "Source review + boundary/path unit tests + local inventory",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-015",
     "group": 2,
-    "criterion": "no automatic",
-    "status": "pending"
+    "criterion": "Ignore legacy 15 GiB gate only in Phase 4.A",
+    "evidence_required": "Source review + boundary/path unit tests + local inventory",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-016",
     "group": 2,
-    "criterion": "deletion dedicated",
-    "status": "pending"
+    "criterion": "Restrict Windows output to D drive",
+    "evidence_required": "Source review + boundary/path unit tests + local inventory",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-017",
     "group": 2,
-    "criterion": "output protected",
-    "status": "pending"
+    "criterion": "Reject protected repository output paths",
+    "evidence_required": "Source review + boundary/path unit tests + local inventory",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-018",
     "group": 2,
-    "criterion": "root unique",
-    "status": "pending"
+    "criterion": "Create unique run directories",
+    "evidence_required": "Source review + boundary/path unit tests + local inventory",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-019",
     "group": 2,
-    "criterion": "run no",
-    "status": "pending"
+    "criterion": "Prevent overwriting benchmark media",
+    "evidence_required": "Source review + boundary/path unit tests + local inventory",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-020",
     "group": 2,
-    "criterion": "overwrite temporary directory",
-    "status": "pending"
+    "criterion": "Keep previous outputs and logs without automatic deletion",
+    "evidence_required": "Source review + boundary/path unit tests + local inventory",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-021",
     "group": 3,
-    "criterion": "Synthetic source",
-    "status": "pending"
+    "criterion": "Generate testsrc2 synthetic video only",
+    "evidence_required": "Source review + synthetic-input regression + local benchmark directories",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-022",
     "group": 3,
-    "criterion": "video synthetic",
-    "status": "pending"
+    "criterion": "Generate synthetic sine audio only",
+    "evidence_required": "Source review + synthetic-input regression + local benchmark directories",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-023",
     "group": 3,
-    "criterion": "sine no film",
-    "status": "pending"
+    "criterion": "Never consume film images or WAVs",
+    "evidence_required": "Source review + synthetic-input regression + local benchmark directories",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-024",
     "group": 3,
-    "criterion": "input no",
-    "status": "pending"
+    "criterion": "Use explicit benchmark opt-in",
+    "evidence_required": "Source review + synthetic-input regression + local benchmark directories",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-025",
     "group": 3,
-    "criterion": "network no TTS",
-    "status": "pending"
+    "criterion": "Default to inventory without encoding",
+    "evidence_required": "Source review + synthetic-input regression + local benchmark directories",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-026",
     "group": 3,
-    "criterion": "no image",
-    "status": "pending"
+    "criterion": "Keep subprocess TEMP on D",
+    "evidence_required": "Source review + synthetic-input regression + local benchmark directories",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-027",
     "group": 3,
-    "criterion": "generation no",
-    "status": "pending"
+    "criterion": "Keep subprocess TMP and TMPDIR on D",
+    "evidence_required": "Source review + synthetic-input regression + local benchmark directories",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-028",
     "group": 3,
-    "criterion": "model downloads explicit",
-    "status": "pending"
+    "criterion": "Keep benchmark XDG/HF cache on D",
+    "evidence_required": "Source review + synthetic-input regression + local benchmark directories",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-029",
     "group": 3,
-    "criterion": "benchmark inventory",
-    "status": "pending"
+    "criterion": "Set offline model environment flags",
+    "evidence_required": "Source review + synthetic-input regression + local benchmark directories",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-030",
     "group": 3,
-    "criterion": "default no authorization",
-    "status": "pending"
+    "criterion": "Keep production rendering unauthorized",
+    "evidence_required": "Source review + synthetic-input regression + local benchmark directories",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-031",
     "group": 4,
-    "criterion": "libx264 advertised",
-    "status": "pending"
+    "criterion": "Check libx264 advertisement",
+    "evidence_required": "Local benchmark results; optional GPU may fail if documented",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-032",
     "group": 4,
-    "criterion": "libx264 720 runtime",
-    "status": "pending"
+    "criterion": "Qualify libx264 720 runtime",
+    "evidence_required": "Local benchmark results; optional GPU may fail if documented",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-033",
     "group": 4,
-    "criterion": "libx264 1080 runtime",
-    "status": "pending"
+    "criterion": "Qualify libx264 1080 runtime",
+    "evidence_required": "Local benchmark results; optional GPU may fail if documented",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-034",
     "group": 4,
-    "criterion": "QSV advertised QSV",
-    "status": "pending"
+    "criterion": "Record QSV advertisement",
+    "evidence_required": "Local benchmark results; optional GPU may fail if documented",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-035",
     "group": 4,
-    "criterion": "720 runtime QSV",
-    "status": "pending"
+    "criterion": "Record QSV 720 runtime outcome",
+    "evidence_required": "Local benchmark results; optional GPU may fail if documented",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-036",
     "group": 4,
-    "criterion": "1080 runtime",
-    "status": "pending"
+    "criterion": "Record QSV 1080 runtime outcome",
+    "evidence_required": "Local benchmark results; optional GPU may fail if documented",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-037",
     "group": 4,
-    "criterion": "AMF advertised AMF",
-    "status": "pending"
+    "criterion": "Record AMF advertisement",
+    "evidence_required": "Local benchmark results; optional GPU may fail if documented",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-038",
     "group": 4,
-    "criterion": "720 runtime AMF",
-    "status": "pending"
+    "criterion": "Record AMF 720 runtime outcome",
+    "evidence_required": "Local benchmark results; optional GPU may fail if documented",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-039",
     "group": 4,
-    "criterion": "1080 runtime optional",
-    "status": "pending"
+    "criterion": "Record AMF 1080 runtime outcome",
+    "evidence_required": "Local benchmark results; optional GPU may fail if documented",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-040",
     "group": 4,
-    "criterion": "GPU failure recorded",
-    "status": "pending"
+    "criterion": "Record GPU failures without silent substitution",
+    "evidence_required": "Local benchmark results; optional GPU may fail if documented",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-041",
     "group": 5,
-    "criterion": "720",
-    "status": "pending"
+    "criterion": "Validate 720 width",
+    "evidence_required": "Fresh validator --media and actual MP4 probe",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-042",
     "group": 5,
-    "criterion": "width 720",
-    "status": "pending"
+    "criterion": "Validate 1280 height",
+    "evidence_required": "Fresh validator --media and actual MP4 probe",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-043",
     "group": 5,
-    "criterion": "height 1080",
-    "status": "pending"
+    "criterion": "Validate 1080 width",
+    "evidence_required": "Fresh validator --media and actual MP4 probe",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-044",
     "group": 5,
-    "criterion": "width",
-    "status": "pending"
+    "criterion": "Validate 1920 height",
+    "evidence_required": "Fresh validator --media and actual MP4 probe",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-045",
     "group": 5,
-    "criterion": "1080 height",
-    "status": "pending"
+    "criterion": "Validate vertical 9:16 dimensions",
+    "evidence_required": "Fresh validator --media and actual MP4 probe",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-046",
     "group": 5,
-    "criterion": "aspect ratio",
-    "status": "pending"
+    "criterion": "Validate 25 FPS",
+    "evidence_required": "Fresh validator --media and actual MP4 probe",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-047",
     "group": 5,
-    "criterion": "frame",
-    "status": "pending"
+    "criterion": "Validate 75 decoded video frames",
+    "evidence_required": "Fresh validator --media and actual MP4 probe",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-048",
     "group": 5,
-    "criterion": "rate frame",
-    "status": "pending"
+    "criterion": "Validate three-second duration tolerance",
+    "evidence_required": "Fresh validator --media and actual MP4 probe",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-049",
     "group": 5,
-    "criterion": "count duration",
-    "status": "pending"
+    "criterion": "Validate H264 video codec",
+    "evidence_required": "Fresh validator --media and actual MP4 probe",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-050",
     "group": 5,
-    "criterion": "H264 AAC",
-    "status": "pending"
+    "criterion": "Validate AAC audio codec",
+    "evidence_required": "Fresh validator --media and actual MP4 probe",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-051",
     "group": 6,
-    "criterion": "Audio",
-    "status": "pending"
+    "criterion": "Validate 48000 Hz audio",
+    "evidence_required": "Subprocess regression + local media verification",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-052",
     "group": 6,
-    "criterion": "sample rate",
-    "status": "pending"
+    "criterion": "Validate stereo audio",
+    "evidence_required": "Subprocess regression + local media verification",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-053",
     "group": 6,
-    "criterion": "stereo stream",
-    "status": "pending"
+    "criterion": "Validate exactly two streams",
+    "evidence_required": "Subprocess regression + local media verification",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-054",
     "group": 6,
-    "criterion": "count decode",
-    "status": "pending"
+    "criterion": "Run full decode with error detection",
+    "evidence_required": "Subprocess regression + local media verification",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-055",
     "group": 6,
-    "criterion": "validation ffprobe",
-    "status": "pending"
+    "criterion": "Report FFprobe or decode failures",
+    "evidence_required": "Subprocess regression + local media verification",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-056",
     "group": 6,
-    "criterion": "failure encode",
-    "status": "pending"
+    "criterion": "Report nonzero encoder exit",
+    "evidence_required": "Subprocess regression + local media verification",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-057",
     "group": 6,
-    "criterion": "failure timeout",
-    "status": "pending"
+    "criterion": "Terminate timed-out subprocess",
+    "evidence_required": "Subprocess regression + local media verification",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-058",
     "group": 6,
-    "criterion": "output bytes",
-    "status": "pending"
+    "criterion": "Record output byte count",
+    "evidence_required": "Subprocess regression + local media verification",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-059",
     "group": 6,
-    "criterion": "output SHA256",
-    "status": "pending"
+    "criterion": "Verify actual MP4 SHA256",
+    "evidence_required": "Subprocess regression + local media verification",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-060",
     "group": 6,
-    "criterion": "elapsed time",
-    "status": "pending"
+    "criterion": "Record encoding elapsed seconds",
+    "evidence_required": "Subprocess regression + local media verification",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-061",
     "group": 7,
-    "criterion": "Encoding FPS",
-    "status": "pending"
+    "criterion": "Record encoding throughput FPS",
+    "evidence_required": "Local runtime measurements; disk guard tests; owner reservation if unavailable",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-062",
     "group": 7,
-    "criterion": "CPU utilization",
-    "status": "pending"
+    "criterion": "Record sampled CPU time/utilization or explicit unavailability",
+    "evidence_required": "Local runtime measurements; disk guard tests; owner reservation if unavailable",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-063",
     "group": 7,
-    "criterion": "peak RAM",
-    "status": "pending"
+    "criterion": "Record observed peak working set or explicit unavailability",
+    "evidence_required": "Local runtime measurements; disk guard tests; owner reservation if unavailable",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-064",
     "group": 7,
-    "criterion": "peak VRAM profile",
-    "status": "pending"
+    "criterion": "Document VRAM measurement unavailable; owner reservation",
+    "evidence_required": "Local runtime measurements; disk guard tests; owner reservation if unavailable",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-065",
     "group": 7,
-    "criterion": "selection owner",
-    "status": "pending"
+    "criterion": "Propose CPU profile only when both sizes pass",
+    "evidence_required": "Local runtime measurements; disk guard tests; owner reservation if unavailable",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-066",
     "group": 7,
-    "criterion": "approval disk",
-    "status": "pending"
+    "criterion": "Require owner approval of proposed profile",
+    "evidence_required": "Local runtime measurements; disk guard tests; owner reservation if unavailable",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-067",
     "group": 7,
-    "criterion": "recheck error reporting",
-    "status": "pending"
+    "criterion": "Monitor both disks during subprocess runtime",
+    "evidence_required": "Local runtime measurements; disk guard tests; owner reservation if unavailable",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-068",
     "group": 7,
-    "criterion": "no paid",
-    "status": "pending"
+    "criterion": "Stop and latch low disk event for remaining tasks",
+    "evidence_required": "Local runtime measurements; disk guard tests; owner reservation if unavailable",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-069",
     "group": 7,
-    "criterion": "service no",
-    "status": "pending"
+    "criterion": "Run benchmark tasks sequentially",
+    "evidence_required": "Local runtime measurements; disk guard tests; owner reservation if unavailable",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-070",
     "group": 7,
-    "criterion": "production queue changes",
-    "status": "pending"
+    "criterion": "Preserve blocked production queue",
+    "evidence_required": "Local runtime measurements; disk guard tests; owner reservation if unavailable",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-071",
     "group": 8,
-    "criterion": "Regression synthetic",
-    "status": "pending"
+    "criterion": "Test synthetic command arguments",
+    "evidence_required": "CI logs and regression tests",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-072",
     "group": 8,
-    "criterion": "inputs invalid",
-    "status": "pending"
+    "criterion": "Reject unsupported encoder",
+    "evidence_required": "CI logs and regression tests",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-073",
     "group": 8,
-    "criterion": "encoder invalid",
-    "status": "pending"
+    "criterion": "Reject unsupported resolution",
+    "evidence_required": "CI logs and regression tests",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-074",
     "group": 8,
-    "criterion": "size protected",
-    "status": "pending"
+    "criterion": "Test protected path rejection",
+    "evidence_required": "CI logs and regression tests",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-075",
     "group": 8,
-    "criterion": "root probe",
-    "status": "pending"
+    "criterion": "Test initial disk blocker without launching process",
+    "evidence_required": "CI logs and regression tests",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-076",
     "group": 8,
-    "criterion": "valid wrong",
-    "status": "pending"
+    "criterion": "Test midrun disk stop and retained logs",
+    "evidence_required": "CI logs and regression tests",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-077",
     "group": 8,
-    "criterion": "frame count",
-    "status": "pending"
+    "criterion": "Test timeout and nonzero exit",
+    "evidence_required": "CI logs and regression tests",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-078",
     "group": 8,
-    "criterion": "wrong duration",
-    "status": "pending"
+    "criterion": "Test validator rejection of corrupted media/report",
+    "evidence_required": "CI logs and regression tests",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-079",
     "group": 8,
-    "criterion": "CI Ubuntu",
-    "status": "pending"
+    "criterion": "Ubuntu CI on final head",
+    "evidence_required": "CI logs and regression tests",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-080",
     "group": 8,
-    "criterion": "CI Windows",
-    "status": "pending"
+    "criterion": "Windows CI on final head",
+    "evidence_required": "CI logs and regression tests",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-081",
     "group": 9,
-    "criterion": "Production",
-    "status": "pending"
+    "criterion": "Protect Production Lock and registered references",
+    "evidence_required": "CI production integrity and local Phase 3.H release audit",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-082",
     "group": 9,
-    "criterion": "lock assets",
-    "status": "pending"
+    "criterion": "Validate 204 asset integrity",
+    "evidence_required": "CI production integrity and local Phase 3.H release audit",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-083",
     "group": 9,
-    "criterion": "voice",
-    "status": "pending"
+    "criterion": "Preserve eight voice identities",
+    "evidence_required": "CI production integrity and local Phase 3.H release audit",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-084",
     "group": 9,
-    "criterion": "identity final",
-    "status": "pending"
+    "criterion": "Preserve 169 final WAVs via local release audit",
+    "evidence_required": "CI production integrity and local Phase 3.H release audit",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-085",
     "group": 9,
-    "criterion": "WAV scenes",
-    "status": "pending"
+    "criterion": "Preserve 198 scene records",
+    "evidence_required": "CI production integrity and local Phase 3.H release audit",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-086",
     "group": 9,
-    "criterion": "shots",
-    "status": "pending"
+    "criterion": "Preserve 460 shot records",
+    "evidence_required": "CI production integrity and local Phase 3.H release audit",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-087",
     "group": 9,
-    "criterion": "manifest queue",
-    "status": "pending"
+    "criterion": "Validate 460 production tasks",
+    "evidence_required": "CI production integrity and local Phase 3.H release audit",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-088",
     "group": 9,
-    "criterion": "prior",
-    "status": "pending"
+    "criterion": "Protect prior phase source files",
+    "evidence_required": "CI production integrity and local Phase 3.H release audit",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-089",
     "group": 9,
-    "criterion": "phase protection",
-    "status": "pending"
+    "criterion": "Retain locked screenplay and duration",
+    "evidence_required": "CI production integrity and local Phase 3.H release audit",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-090",
     "group": 9,
-    "criterion": "main baseline",
-    "status": "pending"
+    "criterion": "Record main baseline and CI visibility limitation",
+    "evidence_required": "CI production integrity and local Phase 3.H release audit",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-091",
     "group": 10,
-    "criterion": "Local inventory",
-    "status": "pending"
+    "criterion": "Verify local inventory report",
+    "evidence_required": "Local UAT, recovery tests, owner acceptance and PR metadata",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-092",
     "group": 10,
-    "criterion": "local benchmark",
-    "status": "pending"
+    "criterion": "Verify local benchmark report",
+    "evidence_required": "Local UAT, recovery tests, owner acceptance and PR metadata",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-093",
     "group": 10,
-    "criterion": "six results",
-    "status": "pending"
+    "criterion": "Verify six distinct ordered encoder outcomes",
+    "evidence_required": "Local UAT, recovery tests, owner acceptance and PR metadata",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-094",
     "group": 10,
-    "criterion": "report integrity",
-    "status": "pending"
+    "criterion": "Fresh FFprobe and decode of successful clips",
+    "evidence_required": "Local UAT, recovery tests, owner acceptance and PR metadata",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-095",
     "group": 10,
-    "criterion": "hardware limitations",
-    "status": "pending"
+    "criterion": "Recover last readable incomplete checkpoint without modifying old files",
+    "evidence_required": "Local UAT, recovery tests, owner acceptance and PR metadata",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-096",
     "group": 10,
-    "criterion": "safe cleanup",
-    "status": "pending"
+    "criterion": "Reject completed run as restart source",
+    "evidence_required": "Local UAT, recovery tests, owner acceptance and PR metadata",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-097",
     "group": 10,
-    "criterion": "guidance QA",
-    "status": "pending"
+    "criterion": "Require same output root for safe restart",
+    "evidence_required": "Local UAT, recovery tests, owner acceptance and PR metadata",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-098",
     "group": 10,
-    "criterion": "evidence acceptance",
-    "status": "pending"
+    "criterion": "Document safe cleanup and full local UAT instructions",
+    "evidence_required": "Local UAT, recovery tests, owner acceptance and PR metadata",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-099",
     "group": 10,
-    "criterion": "PR review",
-    "status": "pending"
+    "criterion": "Owner accepts hardware limitations and all QA evidence",
+    "evidence_required": "Local UAT, recovery tests, owner acceptance and PR metadata",
+    "status": "pending_evidence"
   },
   {
     "id": "QA-100",
     "group": 10,
-    "criterion": "no merge",
-    "status": "pending"
+    "criterion": "Keep PR unmerged pending owner approval",
+    "evidence_required": "Local UAT, recovery tests, owner acceptance and PR metadata",
+    "status": "pending_evidence"
   }
 ]
