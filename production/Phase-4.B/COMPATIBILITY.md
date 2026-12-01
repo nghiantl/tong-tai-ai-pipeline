@@ -7,7 +7,7 @@ Baseline: main 14b688e10a06ac4bb4b3f6023e3e52427d537266; Phase 4.A accepted six 
 | OpenCV / Pillow | CPU | Unmeasured | Package/native libraries; size unmeasured | Optional fallback |
 | Blender | CPU rendering possible | Unmeasured | Installation/add-ons unmeasured | Deferred |
 | Wan2.1 I2V 14B | CUDA-oriented upstream | FP16 parameters alone ~28 GB decimal; full pipeline greater | Exact selected artifact size unknown | Blocked hardware |
-| LTX 2B v0.9 | CPU feasibility unverified | Full pipeline unmeasured; 2B FP16 parameters ~4GB decimal alone | Exact artifacts unknown | Deferred |
+| LTX 2B v0.9 | CPU feasibility unverified | Full pipeline unmeasured; 2B FP16 parameters ~4GB decimal alone | Exact artifacts unknown | Rejected on rights |
 | Wav2Lip | Not evaluated | Not evaluated | No download | Rejected on rights |
 | SadTalker | CPU feasibility unverified | Unknown | Unknown | Deferred rights/runtime |
 | MuseTalk 1.5 | Upstream V100 benchmark not transferable | Unknown full pipeline | Unknown | Blocked hardware and unresolved rights |
