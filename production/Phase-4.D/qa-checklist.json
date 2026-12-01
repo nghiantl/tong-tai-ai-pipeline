@@ -1,0 +1,802 @@
+[
+  {
+    "id": "QA-001",
+    "criterion": "Planner and renderer separated",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "text_plan.plan and render_text.run separate read-only planning and fixed synthetic runtime",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-002",
+    "criterion": "Read-only manifest",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "text_plan CLI reads source JSON without modifying it",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-003",
+    "criterion": "460 unique shot identities",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "CI #106 text_plan coverage check 460 unique shot IDs",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-004",
+    "criterion": "295 motion unchanged",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "CI #106 Phase4C 295 blocked motion plans, two EP08 overlays retain motion_2_5d",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-005",
+    "criterion": "94 I2V unchanged",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "text_plan counts image_to_video 94; CI #106 passes",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-006",
+    "criterion": "70 lip unchanged",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "text_plan counts lip_sync 70; CI #106 passes",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-007",
+    "criterion": "One text technique",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "text_plan counts text_overlay 1; CI #106 passes",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-008",
+    "criterion": "Three overlay metadata entries",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "CI #106 EP08-SC18-SH01 150 frames, SH02 100 frames, EP11-SC18-SH02 125 frames, all blocked",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-009",
+    "criterion": "Locked title including heart",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "text_plan exact title comparison including heart; title SHA256 04b9379d91325bc5c714b2d68f3fd6e2d12ff53639eac056605ecd380a218aee",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-010",
+    "criterion": "Locked EP08 quote",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "text_plan exact EP08 quote; SHA256 31d36980577fbaf98df89903569b1d4f94bc49b556333deac508e4e7c2a0dec8",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-011",
+    "criterion": "Six fixed fixtures",
+    "status": "accepted",
+    "evidence_required": "fixture schema and local probe",
+    "evidence": "test_suite; both reports six fixed fixtures",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-012",
+    "criterion": "Reject production text in renderer",
+    "status": "accepted",
+    "evidence_required": "fixture schema and local probe",
+    "evidence": "test_production_text_rejected",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-013",
+    "criterion": "NFC text",
+    "status": "accepted",
+    "evidence_required": "fixture schema and local probe",
+    "evidence": "text_plan NFC normalization and validation; test_suite",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-014",
+    "criterion": "UTF8 file bytes",
+    "status": "accepted",
+    "evidence_required": "fixture schema and local probe",
+    "evidence": "ZIP 12 UTF8 fixture files byte-identical to report config text",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-015",
+    "criterion": "No control characters",
+    "status": "accepted",
+    "evidence_required": "fixture schema and local probe",
+    "evidence": "text_plan rejects Unicode C categories other than newline",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-016",
+    "criterion": "Line length bounded",
+    "status": "accepted",
+    "evidence_required": "fixture schema and local probe",
+    "evidence": "text_plan.validate limits each fixture line to 24 codepoints",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-017",
+    "criterion": "125 frames each",
+    "status": "accepted",
+    "evidence_required": "fixture schema and local probe",
+    "evidence": "ZIP stored probe 125 frames per clip; owner fresh probe passes both runs",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-018",
+    "criterion": "25fps",
+    "status": "accepted",
+    "evidence_required": "fixture schema and local probe",
+    "evidence": "ZIP stored probe 25/1; owner local validators",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-019",
+    "criterion": "1080x1920",
+    "status": "accepted",
+    "evidence_required": "fixture schema and local probe",
+    "evidence": "ZIP stored probes 1080x1920; owner local validators",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-020",
+    "criterion": "750 total frames",
+    "status": "accepted",
+    "evidence_required": "fixture schema and local probe",
+    "evidence": "owner terminal 750 frames per run; ZIP 6x125",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-021",
+    "criterion": "Font registry candidates",
+    "status": "accepted",
+    "evidence_required": "font gate and local font report",
+    "evidence": "font-registry.json Noto Sans and Serif candidates, no production approval",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-022",
+    "criterion": "Local TTF or OTF",
+    "status": "accepted",
+    "evidence_required": "font gate and local font report",
+    "evidence": "owner local NotoSerif-Regular.ttf v2.015; font_gate SFNT check; test_font_invalid",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-023",
+    "criterion": "OFL declaration",
+    "status": "accepted",
+    "evidence_required": "font gate and local font report",
+    "evidence": "owner font gate OFL-1.1 declared; no independent license authenticity claim",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-024",
+    "criterion": "Noto source recorded",
+    "status": "accepted",
+    "evidence_required": "font gate and local font report",
+    "evidence": "both reports source https://github.com/notofonts/latin-greek-cyrillic/releases; owner-supplied",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-025",
+    "criterion": "Font SHA256",
+    "status": "accepted",
+    "evidence_required": "font gate and local font report",
+    "evidence": "both reports font SHA256 19e72cd8d595fae5bd74a5206f5d938512e1183d4fed7abb1ec1be1d7efa5f88",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-026",
+    "criterion": "License SHA256",
+    "status": "accepted",
+    "evidence_required": "font gate and local font report",
+    "evidence": "both reports license SHA256 cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-027",
+    "criterion": "Cmap format4",
+    "status": "accepted",
+    "evidence_required": "font gate and local font report",
+    "evidence": "font_gate cmap format4 implementation; local glyph gate succeeds; individual subtable path not recorded",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-028",
+    "criterion": "Cmap format12",
+    "status": "accepted",
+    "evidence_required": "font gate and local font report",
+    "evidence": "font_gate cmap format12 implementation reviewed; no distinct format12 runtime coverage established",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-029",
+    "criterion": "Synthetic glyph coverage",
+    "status": "accepted",
+    "evidence_required": "font gate and local font report",
+    "evidence": "owner local cmap gate 80/80 fixture codepoints, no missing_synthetic",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-030",
+    "criterion": "Missing production glyphs reported",
+    "status": "accepted",
+    "evidence_required": "font gate and local font report",
+    "evidence": "both reports missing_production U+2764/U+FE0F; owner accepts reservation; preserve sequence",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-031",
+    "criterion": "Drawtext advertised",
+    "status": "accepted",
+    "evidence_required": "renderer and local runtime",
+    "evidence": "render_text.gate drawtext required and baseline render succeeds",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-032",
+    "criterion": "Text shaping option",
+    "status": "accepted",
+    "evidence_required": "renderer and local runtime",
+    "evidence": "runtime drawtext_help and graph text_shaping=1; local render; not full shaping audit",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-033",
+    "criterion": "Textfile input",
+    "status": "accepted",
+    "evidence_required": "renderer and local runtime",
+    "evidence": "render_text graph uses relative textfile; ZIP 12 fixture files",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-034",
+    "criterion": "Expansion disabled",
+    "status": "accepted",
+    "evidence_required": "renderer and local runtime",
+    "evidence": "test_graph checks expansion=none",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-035",
+    "criterion": "No user filter literal",
+    "status": "accepted",
+    "evidence_required": "renderer and local runtime",
+    "evidence": "render_text.graph only fixed validated fixtures and relative ASCII filenames",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-036",
+    "criterion": "Static text",
+    "status": "accepted",
+    "evidence_required": "renderer and local runtime",
+    "evidence": "static fixture local pixel counts 561/566/566 and owner VQ01",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-037",
+    "criterion": "Fade alpha",
+    "status": "accepted",
+    "evidence_required": "renderer and local runtime",
+    "evidence": "fade fixture local counts 0/786/0 at frames 0/62/124; owner VQ02",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-038",
+    "criterion": "Multiline",
+    "status": "accepted",
+    "evidence_required": "renderer and local runtime",
+    "evidence": "multiline fixture three source lines; local samples and owner VQ03",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-039",
+    "criterion": "Line spacing",
+    "status": "accepted",
+    "evidence_required": "renderer and local runtime",
+    "evidence": "render_text graph line_spacing=24; owner VQ03",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-040",
+    "criterion": "Center alignment",
+    "status": "accepted",
+    "evidence_required": "renderer and local runtime",
+    "evidence": "static middle bbox [65,220,203,259]; center gate",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-041",
+    "criterion": "Left alignment",
+    "status": "accepted",
+    "evidence_required": "sample validator and visual UAT",
+    "evidence": "left middle bbox [33,203,110,276]; left gate and owner VQ04",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-042",
+    "criterion": "Right alignment",
+    "status": "accepted",
+    "evidence_required": "sample validator and visual UAT",
+    "evidence": "right middle bbox [160,203,237,276]; right gate and owner VQ05",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-043",
+    "criterion": "Shadow",
+    "status": "accepted",
+    "evidence_required": "sample validator and visual UAT",
+    "evidence": "outline graph shadowx/y=4 and black; owner VQ06, not separately pixel-measured",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-044",
+    "criterion": "Outline",
+    "status": "accepted",
+    "evidence_required": "sample validator and visual UAT",
+    "evidence": "test_graph borderw=3; owner VQ06",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-045",
+    "criterion": "Dark background",
+    "status": "accepted",
+    "evidence_required": "sample validator and visual UAT",
+    "evidence": "render_text generated dark lavfi color 0x182433; baseline render",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-046",
+    "criterion": "Contrasting outline fixture background",
+    "status": "accepted",
+    "evidence_required": "sample validator and visual UAT",
+    "evidence": "outline background 0x526070; owner VQ06; no numeric contrast ratio validation",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-047",
+    "criterion": "Safe zone sampled",
+    "status": "accepted",
+    "evidence_required": "sample validator and visual UAT",
+    "evidence": "owner validator all bright-text boxes in 10% safe zone for sampled frames",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-048",
+    "criterion": "Vertical center sampled",
+    "status": "accepted",
+    "evidence_required": "sample validator and visual UAT",
+    "evidence": "owner validator middle vertical centers; e.g. multiline [53,204,217,275]",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-049",
+    "criterion": "Fade endpoint darkness",
+    "status": "accepted",
+    "evidence_required": "sample validator and visual UAT",
+    "evidence": "fade endpoint samples have zero bright pixels; owner local validator",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-050",
+    "criterion": "Static visibility sampled",
+    "status": "accepted",
+    "evidence_required": "sample validator and visual UAT",
+    "evidence": "nonfade sampled bright-pixel counts remain within tolerance",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-051",
+    "criterion": "libx264 baseline",
+    "status": "accepted",
+    "evidence_required": "probe and encoder report",
+    "evidence": "both ZIP reports encoder libx264",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-052",
+    "criterion": "QSV explicit option",
+    "status": "accepted",
+    "evidence_required": "probe and encoder report",
+    "evidence": "CLI h264_qsv explicit option; no Phase4D QSV runtime test",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-053",
+    "criterion": "AMF explicit option",
+    "status": "accepted",
+    "evidence_required": "probe and encoder report",
+    "evidence": "CLI h264_amf explicit option; no Phase4D AMF runtime test",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-054",
+    "criterion": "No automatic encoder fallback",
+    "status": "accepted",
+    "evidence_required": "probe and encoder report",
+    "evidence": "render_text args uses chosen encoder; no automatic fallback",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-055",
+    "criterion": "H264",
+    "status": "accepted",
+    "evidence_required": "probe and encoder report",
+    "evidence": "ZIP stored H264 probes and owner fresh validation",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-056",
+    "criterion": "yuv420p",
+    "status": "accepted",
+    "evidence_required": "probe and encoder report",
+    "evidence": "ZIP stored yuv420p probes and owner fresh validation",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-057",
+    "criterion": "Silent video",
+    "status": "accepted",
+    "evidence_required": "probe and encoder report",
+    "evidence": "one video stream and -an; owner fresh validation",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-058",
+    "criterion": "Exact five seconds",
+    "status": "accepted",
+    "evidence_required": "probe and encoder report",
+    "evidence": "ZIP all 12 durations 5.000000; owner validator",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-059",
+    "criterion": "Fresh ffprobe",
+    "status": "accepted",
+    "evidence_required": "probe and encoder report",
+    "evidence": "owner two successful verify_text invocations fresh ffprobe; reviewer did not rerun decode",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-060",
+    "criterion": "Full decode",
+    "status": "accepted",
+    "evidence_required": "probe and encoder report",
+    "evidence": "owner two successful verify_text full decode; reviewer did not rerun decode",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-061",
+    "criterion": "C min3GiB",
+    "status": "accepted",
+    "evidence_required": "guard and local resources",
+    "evidence": "Phase4A disk_ok floor 3 GiB; owner C18.60",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-062",
+    "criterion": "C recommended5GiB",
+    "status": "accepted",
+    "evidence_required": "guard and local resources",
+    "evidence": "README recommends 5 GiB C",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-063",
+    "criterion": "D min30GiB",
+    "status": "accepted",
+    "evidence_required": "guard and local resources",
+    "evidence": "Phase4A disk_ok floor 30 GiB; owner D84.22",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-064",
+    "criterion": "Windows D output",
+    "status": "accepted",
+    "evidence_required": "guard and local resources",
+    "evidence": "render_text.safe_root requires D on Windows; observed output D:\\\\Phase4D-UAT",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-065",
+    "criterion": "External dedicated folder",
+    "status": "accepted",
+    "evidence_required": "guard and local resources",
+    "evidence": "safe_root rejects checkout and ancestors; local dedicated directory",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-066",
+    "criterion": "D-local temp",
+    "status": "accepted",
+    "evidence_required": "guard and local resources",
+    "evidence": "render_text env TEMP TMP TMPDIR XDG_CACHE_HOME inside run folder",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-067",
+    "criterion": "Sequential processing",
+    "status": "accepted",
+    "evidence_required": "guard and local resources",
+    "evidence": "sequential fixture loop; no global concurrency lock",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-068",
+    "criterion": "Disk polling",
+    "status": "accepted",
+    "evidence_required": "guard and local resources",
+    "evidence": "Phase4A execute guard polling; not actual fault injection; independent validator checks before processes",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-069",
+    "criterion": "Timeout",
+    "status": "accepted",
+    "evidence_required": "guard and local resources",
+    "evidence": "render_text timeout=300 and independent validator timeout=300; no actual timeout event",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-070",
+    "criterion": "Resource samples",
+    "status": "accepted",
+    "evidence_required": "guard and local resources",
+    "evidence": "ZIP observed peak working set 465059840 bytes; CPU samples; sampling limitations and no VRAM",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-071",
+    "criterion": "Unique run dirs",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "baseline and cached separate run UUIDs",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-072",
+    "criterion": "Exclusive outputs",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "renderer -n and exclusive xb outputs / x checkpoints",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-073",
+    "criterion": "Checkpoint before task",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "ZIP 12 start checkpoints across two runs",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-074",
+    "criterion": "Checkpoint after task",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "ZIP 12 end checkpoints across two runs",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-075",
+    "criterion": "Skip corrupt recovery snapshot",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "test_recovery skips corrupt JSON checkpoint",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-076",
+    "criterion": "Reject completed restart",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "test_recovery rejects completed report",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-077",
+    "criterion": "Restart all no reuse",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "previous restart and run without cache; simulated only; restart all, no frame resume",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-078",
+    "criterion": "Cache binds font and license",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "runtime fingerprint includes font/license evidence; keys include config and encoder",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-079",
+    "criterion": "Cache verifies hash and size",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "test_cache rejects corrupt bytes; ZIP 12 SHA256 and sizes match",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-080",
+    "criterion": "Cache revalidates media",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "owner six cache hits and second validator errors 0; ZIP six identical pairs",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-081",
+    "criterion": "Binary fingerprint",
+    "status": "accepted",
+    "evidence_required": "independent validation and owner review",
+    "evidence": "both runtime reports FFmpeg SHA589e50b766d251afdf181dd664d40bd94407e200b019989fd7468c7d118a28d0 and FFprobe SHA02264dfa4f56baaa31e443ece8aa16d397f6b008200e7fd184d22b9009e75fd3",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-082",
+    "criterion": "Pipeline fingerprint",
+    "status": "accepted",
+    "evidence_required": "independent validation and owner review",
+    "evidence": "both reports fingerprint 215949335dc61108a5aa42aac65a7acdd779783454edcf7b51c4f9d102e1fe2d; owner verify source identity",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-083",
+    "criterion": "Font copy integrity",
+    "status": "accepted",
+    "evidence_required": "independent validation and owner review",
+    "evidence": "render_text copy then f.inspect comparison; local validator repeats; font binary/OFL excluded from archive",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-084",
+    "criterion": "Text bytes verified",
+    "status": "accepted",
+    "evidence_required": "independent validation and owner review",
+    "evidence": "ZIP 12 fixture files match UTF8 config bytes; owner validator",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-085",
+    "criterion": "Three sample frames each",
+    "status": "accepted",
+    "evidence_required": "independent validation and owner review",
+    "evidence": "test_sample_args and owner samples frames 0/62/124",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-086",
+    "criterion": "18 sampled frames",
+    "status": "accepted",
+    "evidence_required": "independent validation and owner review",
+    "evidence": "owner two runs 18 sample checks each, errors 0",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-087",
+    "criterion": "Reject bad frames",
+    "status": "accepted",
+    "evidence_required": "independent validation and owner review",
+    "evidence": "test_probe rejects 124 frames",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-088",
+    "criterion": "Reject invalid fade",
+    "status": "accepted",
+    "evidence_required": "independent validation and owner review",
+    "evidence": "test_visual rejects unchanged bright text in fade",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-089",
+    "criterion": "Reject unsafe zone",
+    "status": "accepted",
+    "evidence_required": "independent validation and owner review",
+    "evidence": "test_safe_zone rejects out-of-bounds text",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-090",
+    "criterion": "Owner Vietnamese visual review",
+    "status": "accepted",
+    "evidence_required": "independent validation and owner review",
+    "evidence": "owner explicit Visual QA 10/10 approved; not independent OCR",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-091",
+    "criterion": "Pillow fallback evaluated",
+    "status": "accepted",
+    "evidence_required": "registry, CI and acceptance",
+    "evidence": "font-registry fallback requirements and README; Pillow deferred, not runtime qualified",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-092",
+    "criterion": "No automatic install",
+    "status": "accepted",
+    "evidence_required": "registry, CI and acceptance",
+    "evidence": "registry automatic_install false; code contains no package download/install",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-093",
+    "criterion": "No production authorization",
+    "status": "accepted",
+    "evidence_required": "registry, CI and acceptance",
+    "evidence": "both reports render_authorized false; CI all three overlays blocked; all460 production tasks blocked",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-094",
+    "criterion": "100 unique QA criteria",
+    "status": "accepted",
+    "evidence_required": "registry, CI and acceptance",
+    "evidence": "100 distinct ordered criteria in this file",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-095",
+    "criterion": "Regression tests",
+    "status": "accepted",
+    "evidence_required": "registry, CI and acceptance",
+    "evidence": "CI #106 131 tests per OS, local 14/14 in 0.043s",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-096",
+    "criterion": "CI manifest integration",
+    "status": "accepted",
+    "evidence_required": "registry, CI and acceptance",
+    "evidence": "CI #106 step28 text plan passes both OS, manifest SHA b3427f0476eb48c28b054130f52e1458aab0147f0c06186c270f87f1539b6f85",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-097",
+    "criterion": "CI Ubuntu",
+    "status": "pending_final_ci",
+    "evidence_required": "registry, CI and acceptance",
+    "evidence": "CI #106 Ubuntu job142752409290 131 tests 0.702s; final head CI pending",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-098",
+    "criterion": "CI Windows",
+    "status": "pending_final_ci",
+    "evidence_required": "registry, CI and acceptance",
+    "evidence": "CI #106 Windows job142752408693 131 tests 0.715s; final head CI pending",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-099",
+    "criterion": "Protected Phase4C and earlier",
+    "status": "accepted",
+    "evidence_required": "registry, CI and acceptance",
+    "evidence": "CI #106 step29 protected paths incl Phase4C, step4 204 assets PASS; prior 169 WAV acceptance preserved, not reaudited",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  },
+  {
+    "id": "QA-100",
+    "criterion": "Owner acceptance before merge",
+    "status": "accepted",
+    "evidence_required": "registry, CI and acceptance",
+    "evidence": "owner explicit approval 2026-12-01; PR remains draft/unmerged",
+    "scope_note": "Synthetic scope only. Acceptance includes documented limitations and code-inspection or simulated evidence; not production qualification."
+  }
+]
