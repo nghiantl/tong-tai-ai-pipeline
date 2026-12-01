@@ -38,3 +38,34 @@ class ReadinessTests(unittest.TestCase):
         self.assertFalse(q.retry_allowed({**t,"attempts":3}))
         self.assertFalse(q.retry_allowed({**t,"blockers":["renderer"]}))
         self.assertEqual(q.resume_state({**t,"state":"blocked"}, {},Path("."),None),"blocked")
+
+class PreflightTests(unittest.TestCase):
+    def test_disk_and_encoder_gates(self):
+        h=module("hardware","hardware-preflight.py")
+        good={"available":True,"free_bytes":100*h.GIB}
+        low={"available":True,"free_bytes":2*h.GIB}
+        f={"available":True,"encoders":["libx264"]}
+        self.assertEqual(h.gates(good,good,f,f),[])
+        self.assertEqual(h.gates(low,good,f,f)[0]["code"],"system_disk_low_or_unknown")
+        self.assertEqual(h.gates(good,low,f,f)[0]["code"],"production_disk_low_or_unknown")
+        self.assertEqual(h.gates(good,good,{"available":False,"encoders":[]},f)[0]["code"],"ffmpeg_or_ffprobe_unavailable")
+        self.assertEqual(h.gates(good,good,{"available":True,"encoders":[]},f)[0]["code"],"cpu_h264_encoder_unconfirmed")
+    def test_risk_classification(self):
+        p=module("preflight","build-preflight.py")
+        r={"prompt":{"prop_ids":["P"],"characters":[{"expression":None}],"review_flags":["WARN-08"],"continuity":{"constraints":[]},"overlay":None},"shot":{"lip_sync":True},"duration":1,"audio":[{"pacing":{"priority_review":True}}],"review_flags":["Verify action remains legible"]}
+        self.assertEqual({x["code"] for x in p.classify(r)},{"prop_reference_unverified","expression_text_only","short_shot","long_post_roll","movement_mouth_hidden","locked_warning","lip_sync_qualification"})
+        r["duration"]=2
+        self.assertNotIn("short_shot",{x["code"] for x in p.classify(r)})
+    def test_report_rejects_duplicate_shot(self):
+        p=module("preflight","build-preflight.py")
+        with self.assertRaisesRegex(ValueError,"shot coverage"):p.reports({"shots":[{"shot_id":"S"}]*460},[])
+    def test_report_rejects_missing_asset_registry(self):
+        p=module("preflight","build-preflight.py")
+        with self.assertRaisesRegex(ValueError,"asset coverage"):p.reports({"shots":[{"shot_id":str(i)} for i in range(460)]},[])
+    def test_cache_path_escape(self):
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d);p=root/"outside.mp4";p.write_bytes(b"fixture")
+            folder=root/"inside";folder.mkdir()
+            t={"state":"pending","blockers":[],"input_key":"a","output":"../outside.mp4"}
+            r={"key":q.key("a","engine"),"visual_qa":"pass","sha256":hashlib.sha256(p.read_bytes()).hexdigest()}
+            self.assertFalse(q.cache_hit(t,r,folder,"engine"))
