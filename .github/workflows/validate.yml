@@ -71,6 +71,10 @@ jobs:
         run: python production/Phase-3.I/build-production-manifest.py --fixture --audio phase3h-ci --out phase3i-ci
       - name: Independently validate Phase 3.I readiness
         run: python production/Phase-3.I/validate-production-readiness.py --fixture --audio phase3h-ci --out phase3i-ci
+      - name: Build Phase 3.I preflight reports (synthetic hardware)
+        run: python production/Phase-3.I/build-preflight.py --fixture --out phase3i-ci
+      - name: Verify Phase 3.I preflight reports
+        run: python production/Phase-3.I/build-preflight.py --fixture --verify --out phase3i-ci
       - name: Protect approved assets and screenplays on pull requests
         if: github.event_name == 'pull_request'
         env:
