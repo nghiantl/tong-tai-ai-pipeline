@@ -57,6 +57,7 @@ def timing(line,shot,a):
     return {**line,"audio_status":"verified","voice_binding_status":"locked","audio_start":start,"audio_end":end,"pre_roll":pre,"post_roll":line["end"]-end,"activity_start_timeline":start+a["activity_start"],"activity_end_timeline":start+a["activity_end"],"measurement":a,"cinematic_beats":beats,"pacing":pacing,"leading_quiet_estimate":a["activity_start"],"trailing_quiet_estimate":a["duration"]-a["activity_end"],"alignment_method":"energy_10ms_estimate","review_required":True}
 def build(root,out,fixture=False):
     approved=load(root/"production/Phase-3.G/voices.approved.json")
+    corrections=load(root/"approved-corrections.json") if not fixture and (root/"approved-corrections.json").exists() else None
     counts=Counter();total=lip=shots_n=scenes_n=0
     for ep in EPISODES:
         reg=load(root/"production/Phase-3.F"/ep/"dialogue-registry.json")
@@ -82,6 +83,11 @@ def build(root,out,fixture=False):
                 # Reproduce approved Phase 3.G cache identity.
                 factors={"neutral":1.,"warm":.98,"happy":1.03,"sad":.95,"tense":1.02,"firm":1.,"cold":.98,"angry":1.03,"surprised":1.02,"moved":.95}
                 b=approved["voices"][l["voice_id"]];speed=round(max(.85,min(1.15,b["speed"]*factors[l["delivery_emotion"]])),3)
+                if corrections and l["line_id"] in corrections["selections"]:
+                    s=corrections["selections"][l["line_id"]]
+                    require(meta["sha256"]==s["sha256"] and meta["correction"]["approval_sha256"]==corrections["approval_sha256"] and meta["correction"]["original_sha256"]==s["original_sha256"] and meta["correction"]["candidate"]==s["candidate"],"approved correction provenance")
+                    require(all(s["review"][k]=="pass" for k in ("pronunciation","acting","emotion","continuity")),"correction review")
+                    speed=round(max(.85,speed*{"A":1,"B":.97,"C":.94}[s["candidate"]]),3)
                 key=hashlib.sha256(json.dumps(["aq-v1",l["line_id"],speed,l["text"],b,approved["engine_revision"],approved["model_manifest"],l["delivery_emotion"],l["slot_seconds"]],sort_keys=True,ensure_ascii=False).encode()).hexdigest()
                 require(meta["key"]==key and meta["speed"]==speed,"locked cache identity")
             r=timing(l,lookup[l["shot_id"]],a);r["audio_sha256"]=digest
