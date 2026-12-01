@@ -24,9 +24,9 @@ def graph(c):
     def expr(k):return f"({a[k]}+({b[k]-a[k]})*{s})"
     if c["effect"]=="parallax":
         # Three distinct opaque/transparent geometric planes, no external image or mask.
-        t=f"((n-1)/{n-1})";s=f"({t}*{t}*(3-2*{t}))" if c["easing"]=="smoothstep" else t
+        t=f"(clip(n-1,0,{n-1})/{n-1})";s=f"({t}*{t}*(3-2*{t}))" if c["easing"]=="smoothstep" else t
         return ("[0:v]format=yuv420p[bg];[1:v]format=rgba,colorkey=0x00ff00:0.12:0[mid];"
-                "[2:v]format=rgba,colorkey=0x00ff00:0.01:0[fg];"
+                "[2:v]format=rgba,colorkey=0x00ff00:0.12:0[fg];"
                 f"[bg][mid]overlay=x='24*{s}':y=0:eval=frame[tmp];"
                 f"[tmp][fg]overlay=x='48*{s}':y=0:eval=frame,format=yuv420p[v]")
     # One input frame is expanded into exactly n output frames.
