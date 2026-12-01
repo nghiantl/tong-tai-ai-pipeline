@@ -1,0 +1,602 @@
+[
+  {
+    "id": "QA-001",
+    "group": 1,
+    "criterion": "Inventory",
+    "status": "pending"
+  },
+  {
+    "id": "QA-002",
+    "group": 1,
+    "criterion": "OS CPU",
+    "status": "pending"
+  },
+  {
+    "id": "QA-003",
+    "group": 1,
+    "criterion": "RAM",
+    "status": "pending"
+  },
+  {
+    "id": "QA-004",
+    "group": 1,
+    "criterion": "GPU drivers",
+    "status": "pending"
+  },
+  {
+    "id": "QA-005",
+    "group": 1,
+    "criterion": "probe errors",
+    "status": "pending"
+  },
+  {
+    "id": "QA-006",
+    "group": 1,
+    "criterion": "system",
+    "status": "pending"
+  },
+  {
+    "id": "QA-007",
+    "group": 1,
+    "criterion": "disk production",
+    "status": "pending"
+  },
+  {
+    "id": "QA-008",
+    "group": 1,
+    "criterion": "disk",
+    "status": "pending"
+  },
+  {
+    "id": "QA-009",
+    "group": 1,
+    "criterion": "FFmpeg FFprobe",
+    "status": "pending"
+  },
+  {
+    "id": "QA-010",
+    "group": 1,
+    "criterion": "encoder listing",
+    "status": "pending"
+  },
+  {
+    "id": "QA-011",
+    "group": 2,
+    "criterion": "Storage threshold",
+    "status": "pending"
+  },
+  {
+    "id": "QA-012",
+    "group": 2,
+    "criterion": "system threshold",
+    "status": "pending"
+  },
+  {
+    "id": "QA-013",
+    "group": 2,
+    "criterion": "production unknown",
+    "status": "pending"
+  },
+  {
+    "id": "QA-014",
+    "group": 2,
+    "criterion": "disk blocked",
+    "status": "pending"
+  },
+  {
+    "id": "QA-015",
+    "group": 2,
+    "criterion": "no automatic",
+    "status": "pending"
+  },
+  {
+    "id": "QA-016",
+    "group": 2,
+    "criterion": "deletion dedicated",
+    "status": "pending"
+  },
+  {
+    "id": "QA-017",
+    "group": 2,
+    "criterion": "output protected",
+    "status": "pending"
+  },
+  {
+    "id": "QA-018",
+    "group": 2,
+    "criterion": "root unique",
+    "status": "pending"
+  },
+  {
+    "id": "QA-019",
+    "group": 2,
+    "criterion": "run no",
+    "status": "pending"
+  },
+  {
+    "id": "QA-020",
+    "group": 2,
+    "criterion": "overwrite temporary directory",
+    "status": "pending"
+  },
+  {
+    "id": "QA-021",
+    "group": 3,
+    "criterion": "Synthetic source",
+    "status": "pending"
+  },
+  {
+    "id": "QA-022",
+    "group": 3,
+    "criterion": "video synthetic",
+    "status": "pending"
+  },
+  {
+    "id": "QA-023",
+    "group": 3,
+    "criterion": "sine no film",
+    "status": "pending"
+  },
+  {
+    "id": "QA-024",
+    "group": 3,
+    "criterion": "input no",
+    "status": "pending"
+  },
+  {
+    "id": "QA-025",
+    "group": 3,
+    "criterion": "network no TTS",
+    "status": "pending"
+  },
+  {
+    "id": "QA-026",
+    "group": 3,
+    "criterion": "no image",
+    "status": "pending"
+  },
+  {
+    "id": "QA-027",
+    "group": 3,
+    "criterion": "generation no",
+    "status": "pending"
+  },
+  {
+    "id": "QA-028",
+    "group": 3,
+    "criterion": "model downloads explicit",
+    "status": "pending"
+  },
+  {
+    "id": "QA-029",
+    "group": 3,
+    "criterion": "benchmark inventory",
+    "status": "pending"
+  },
+  {
+    "id": "QA-030",
+    "group": 3,
+    "criterion": "default no authorization",
+    "status": "pending"
+  },
+  {
+    "id": "QA-031",
+    "group": 4,
+    "criterion": "libx264 advertised",
+    "status": "pending"
+  },
+  {
+    "id": "QA-032",
+    "group": 4,
+    "criterion": "libx264 720 runtime",
+    "status": "pending"
+  },
+  {
+    "id": "QA-033",
+    "group": 4,
+    "criterion": "libx264 1080 runtime",
+    "status": "pending"
+  },
+  {
+    "id": "QA-034",
+    "group": 4,
+    "criterion": "QSV advertised QSV",
+    "status": "pending"
+  },
+  {
+    "id": "QA-035",
+    "group": 4,
+    "criterion": "720 runtime QSV",
+    "status": "pending"
+  },
+  {
+    "id": "QA-036",
+    "group": 4,
+    "criterion": "1080 runtime",
+    "status": "pending"
+  },
+  {
+    "id": "QA-037",
+    "group": 4,
+    "criterion": "AMF advertised AMF",
+    "status": "pending"
+  },
+  {
+    "id": "QA-038",
+    "group": 4,
+    "criterion": "720 runtime AMF",
+    "status": "pending"
+  },
+  {
+    "id": "QA-039",
+    "group": 4,
+    "criterion": "1080 runtime optional",
+    "status": "pending"
+  },
+  {
+    "id": "QA-040",
+    "group": 4,
+    "criterion": "GPU failure recorded",
+    "status": "pending"
+  },
+  {
+    "id": "QA-041",
+    "group": 5,
+    "criterion": "720",
+    "status": "pending"
+  },
+  {
+    "id": "QA-042",
+    "group": 5,
+    "criterion": "width 720",
+    "status": "pending"
+  },
+  {
+    "id": "QA-043",
+    "group": 5,
+    "criterion": "height 1080",
+    "status": "pending"
+  },
+  {
+    "id": "QA-044",
+    "group": 5,
+    "criterion": "width",
+    "status": "pending"
+  },
+  {
+    "id": "QA-045",
+    "group": 5,
+    "criterion": "1080 height",
+    "status": "pending"
+  },
+  {
+    "id": "QA-046",
+    "group": 5,
+    "criterion": "aspect ratio",
+    "status": "pending"
+  },
+  {
+    "id": "QA-047",
+    "group": 5,
+    "criterion": "frame",
+    "status": "pending"
+  },
+  {
+    "id": "QA-048",
+    "group": 5,
+    "criterion": "rate frame",
+    "status": "pending"
+  },
+  {
+    "id": "QA-049",
+    "group": 5,
+    "criterion": "count duration",
+    "status": "pending"
+  },
+  {
+    "id": "QA-050",
+    "group": 5,
+    "criterion": "H264 AAC",
+    "status": "pending"
+  },
+  {
+    "id": "QA-051",
+    "group": 6,
+    "criterion": "Audio",
+    "status": "pending"
+  },
+  {
+    "id": "QA-052",
+    "group": 6,
+    "criterion": "sample rate",
+    "status": "pending"
+  },
+  {
+    "id": "QA-053",
+    "group": 6,
+    "criterion": "stereo stream",
+    "status": "pending"
+  },
+  {
+    "id": "QA-054",
+    "group": 6,
+    "criterion": "count decode",
+    "status": "pending"
+  },
+  {
+    "id": "QA-055",
+    "group": 6,
+    "criterion": "validation ffprobe",
+    "status": "pending"
+  },
+  {
+    "id": "QA-056",
+    "group": 6,
+    "criterion": "failure encode",
+    "status": "pending"
+  },
+  {
+    "id": "QA-057",
+    "group": 6,
+    "criterion": "failure timeout",
+    "status": "pending"
+  },
+  {
+    "id": "QA-058",
+    "group": 6,
+    "criterion": "output bytes",
+    "status": "pending"
+  },
+  {
+    "id": "QA-059",
+    "group": 6,
+    "criterion": "output SHA256",
+    "status": "pending"
+  },
+  {
+    "id": "QA-060",
+    "group": 6,
+    "criterion": "elapsed time",
+    "status": "pending"
+  },
+  {
+    "id": "QA-061",
+    "group": 7,
+    "criterion": "Encoding FPS",
+    "status": "pending"
+  },
+  {
+    "id": "QA-062",
+    "group": 7,
+    "criterion": "CPU utilization",
+    "status": "pending"
+  },
+  {
+    "id": "QA-063",
+    "group": 7,
+    "criterion": "peak RAM",
+    "status": "pending"
+  },
+  {
+    "id": "QA-064",
+    "group": 7,
+    "criterion": "peak VRAM profile",
+    "status": "pending"
+  },
+  {
+    "id": "QA-065",
+    "group": 7,
+    "criterion": "selection owner",
+    "status": "pending"
+  },
+  {
+    "id": "QA-066",
+    "group": 7,
+    "criterion": "approval disk",
+    "status": "pending"
+  },
+  {
+    "id": "QA-067",
+    "group": 7,
+    "criterion": "recheck error reporting",
+    "status": "pending"
+  },
+  {
+    "id": "QA-068",
+    "group": 7,
+    "criterion": "no paid",
+    "status": "pending"
+  },
+  {
+    "id": "QA-069",
+    "group": 7,
+    "criterion": "service no",
+    "status": "pending"
+  },
+  {
+    "id": "QA-070",
+    "group": 7,
+    "criterion": "production queue changes",
+    "status": "pending"
+  },
+  {
+    "id": "QA-071",
+    "group": 8,
+    "criterion": "Regression synthetic",
+    "status": "pending"
+  },
+  {
+    "id": "QA-072",
+    "group": 8,
+    "criterion": "inputs invalid",
+    "status": "pending"
+  },
+  {
+    "id": "QA-073",
+    "group": 8,
+    "criterion": "encoder invalid",
+    "status": "pending"
+  },
+  {
+    "id": "QA-074",
+    "group": 8,
+    "criterion": "size protected",
+    "status": "pending"
+  },
+  {
+    "id": "QA-075",
+    "group": 8,
+    "criterion": "root probe",
+    "status": "pending"
+  },
+  {
+    "id": "QA-076",
+    "group": 8,
+    "criterion": "valid wrong",
+    "status": "pending"
+  },
+  {
+    "id": "QA-077",
+    "group": 8,
+    "criterion": "frame count",
+    "status": "pending"
+  },
+  {
+    "id": "QA-078",
+    "group": 8,
+    "criterion": "wrong duration",
+    "status": "pending"
+  },
+  {
+    "id": "QA-079",
+    "group": 8,
+    "criterion": "CI Ubuntu",
+    "status": "pending"
+  },
+  {
+    "id": "QA-080",
+    "group": 8,
+    "criterion": "CI Windows",
+    "status": "pending"
+  },
+  {
+    "id": "QA-081",
+    "group": 9,
+    "criterion": "Production",
+    "status": "pending"
+  },
+  {
+    "id": "QA-082",
+    "group": 9,
+    "criterion": "lock assets",
+    "status": "pending"
+  },
+  {
+    "id": "QA-083",
+    "group": 9,
+    "criterion": "voice",
+    "status": "pending"
+  },
+  {
+    "id": "QA-084",
+    "group": 9,
+    "criterion": "identity final",
+    "status": "pending"
+  },
+  {
+    "id": "QA-085",
+    "group": 9,
+    "criterion": "WAV scenes",
+    "status": "pending"
+  },
+  {
+    "id": "QA-086",
+    "group": 9,
+    "criterion": "shots",
+    "status": "pending"
+  },
+  {
+    "id": "QA-087",
+    "group": 9,
+    "criterion": "manifest queue",
+    "status": "pending"
+  },
+  {
+    "id": "QA-088",
+    "group": 9,
+    "criterion": "prior",
+    "status": "pending"
+  },
+  {
+    "id": "QA-089",
+    "group": 9,
+    "criterion": "phase protection",
+    "status": "pending"
+  },
+  {
+    "id": "QA-090",
+    "group": 9,
+    "criterion": "main baseline",
+    "status": "pending"
+  },
+  {
+    "id": "QA-091",
+    "group": 10,
+    "criterion": "Local inventory",
+    "status": "pending"
+  },
+  {
+    "id": "QA-092",
+    "group": 10,
+    "criterion": "local benchmark",
+    "status": "pending"
+  },
+  {
+    "id": "QA-093",
+    "group": 10,
+    "criterion": "six results",
+    "status": "pending"
+  },
+  {
+    "id": "QA-094",
+    "group": 10,
+    "criterion": "report integrity",
+    "status": "pending"
+  },
+  {
+    "id": "QA-095",
+    "group": 10,
+    "criterion": "hardware limitations",
+    "status": "pending"
+  },
+  {
+    "id": "QA-096",
+    "group": 10,
+    "criterion": "safe cleanup",
+    "status": "pending"
+  },
+  {
+    "id": "QA-097",
+    "group": 10,
+    "criterion": "guidance QA",
+    "status": "pending"
+  },
+  {
+    "id": "QA-098",
+    "group": 10,
+    "criterion": "evidence acceptance",
+    "status": "pending"
+  },
+  {
+    "id": "QA-099",
+    "group": 10,
+    "criterion": "PR review",
+    "status": "pending"
+  },
+  {
+    "id": "QA-100",
+    "group": 10,
+    "criterion": "no merge",
+    "status": "pending"
+  }
+]
