@@ -337,7 +337,7 @@
   },
   {
     "id": "QA-057",
-    "criterion": "Keep LTX rights unresolved",
+    "criterion": "Reject LTX 2B v0.9 commercial use; other versions require separate review",
     "evidence_required": "official model sources + compatibility + decision",
     "status": "pending_evidence"
   },
