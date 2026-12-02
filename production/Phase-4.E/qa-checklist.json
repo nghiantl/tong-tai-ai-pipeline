@@ -1,0 +1,802 @@
+[
+  {
+    "id": "QA-001",
+    "criterion": "Planner/runtime separation",
+    "status": "accepted",
+    "evidence_required": "manifest CI",
+    "evidence": "i2v_plan.plan separate from adapter.MockAdapter and render_mock.run; runner has no manifest argument.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-002",
+    "criterion": "Read-only source",
+    "status": "accepted",
+    "evidence_required": "manifest CI",
+    "evidence": "i2v_plan reads manifest and registry via load; returns planning records; CI protected path check.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-003",
+    "criterion": "460 unique shots",
+    "status": "accepted",
+    "evidence_required": "manifest CI",
+    "evidence": "CI #110 planner enforces 460 distinct shot IDs.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-004",
+    "criterion": "94 I2V plans",
+    "status": "accepted",
+    "evidence_required": "manifest CI",
+    "evidence": "CI #110 both jobs report plans=94.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-005",
+    "criterion": "295 motion preserved",
+    "status": "accepted",
+    "evidence_required": "manifest CI",
+    "evidence": "CI #110 full manifest count check 295 motion; prior motion planner PASS.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-006",
+    "criterion": "70 lip preserved",
+    "status": "accepted",
+    "evidence_required": "manifest CI",
+    "evidence": "CI #110 full manifest count check 70 lip.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-007",
+    "criterion": "1 overlay preserved",
+    "status": "accepted",
+    "evidence_required": "manifest CI",
+    "evidence": "CI #110 full manifest count check 1 overlay.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-008",
+    "criterion": "All source tasks blocked",
+    "status": "accepted",
+    "evidence_required": "manifest CI",
+    "evidence": "i2v_plan requires planned_blocked and nonempty blockers for every source row; CI passes.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-009",
+    "criterion": "Canonical input key",
+    "status": "accepted",
+    "evidence_required": "manifest CI",
+    "evidence": "i2v_plan verifies canonical digest excluding input_key for each source row; test_manifest rejects changed row.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-010",
+    "criterion": "No automatic technique conversion",
+    "status": "accepted",
+    "evidence_required": "manifest CI",
+    "evidence": "planner retains image_to_video technique; adapter accepts only exact mock fixtures, no automatic production conversion.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-011",
+    "criterion": "204 registry identities",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "CI #110 validates all 204 registered assets and unique registry identities.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-012",
+    "criterion": "Reference owner match",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "i2v_plan compares reference owner against registry; CI 94 plans.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-013",
+    "criterion": "Reference role match",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "i2v_plan compares reference role against registry; CI 94 plans.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-014",
+    "criterion": "Reference path match",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "i2v_plan compares reference path against registry; CI 94 plans.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-015",
+    "criterion": "Reference SHA256 metadata",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "i2v_plan compares reference sha256 against registry; CI 94 plans.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-016",
+    "criterion": "Contained reference path",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "i2v_plan resolved reference path must remain within repository.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-017",
+    "criterion": "Actual reference bytes",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "CI #110 reports 75 distinct references verified against actual bytes.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-018",
+    "criterion": "Nonempty reference list",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "i2v_plan requires nonempty references per I2V row.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-019",
+    "criterion": "Prompt identity",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "i2v_plan prompt shot_id and technique identity checks; upstream manifest validation.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-020",
+    "criterion": "Prompt digest",
+    "status": "accepted",
+    "evidence_required": "planner and manifest CI",
+    "evidence": "i2v_plan computes prompt_sha256 from complete prompt object; metadata only.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-021",
+    "criterion": "Image prompt present",
+    "status": "accepted",
+    "evidence_required": "planner source and manifest CI",
+    "evidence": "i2v_plan requires nonempty image_prompt string; CI planner passes.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-022",
+    "criterion": "Negative prompt present",
+    "status": "accepted",
+    "evidence_required": "planner source and manifest CI",
+    "evidence": "i2v_plan requires nonempty negative_prompt string; CI planner passes.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-023",
+    "criterion": "Motion instruction present",
+    "status": "accepted",
+    "evidence_required": "planner source and manifest CI",
+    "evidence": "i2v_plan requires nonempty motion_instruction string; CI planner passes.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-024",
+    "criterion": "Camera metadata",
+    "status": "accepted",
+    "evidence_required": "planner source and manifest CI",
+    "evidence": "i2v_plan copies source shot camera_movement; no physical camera semantics tested.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-025",
+    "criterion": "Previous shot metadata",
+    "status": "accepted",
+    "evidence_required": "planner source and manifest CI",
+    "evidence": "i2v_plan copies previous_shot; upstream Phase3I validator preserves continuity.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-026",
+    "criterion": "Review flags retained",
+    "status": "accepted",
+    "evidence_required": "planner source and manifest CI",
+    "evidence": "i2v_plan retains review_flags; not visual verification of film.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-027",
+    "criterion": "Short shot flag",
+    "status": "accepted",
+    "evidence_required": "planner source and manifest CI",
+    "evidence": "CI #110 short_shots=32, threshold fewer than 50 frames.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-028",
+    "criterion": "Long shot flag",
+    "status": "accepted",
+    "evidence_required": "planner source and manifest CI",
+    "evidence": "CI #110 long_shots=46, threshold at least 125 frames.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-029",
+    "criterion": "Approved shot image blocker",
+    "status": "accepted",
+    "evidence_required": "planner source and manifest CI",
+    "evidence": "i2v_plan adds approved_shot_image_missing blocker to each plan.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-030",
+    "criterion": "Identity/temporal QA blocker",
+    "status": "accepted",
+    "evidence_required": "planner source and manifest CI",
+    "evidence": "i2v_plan adds identity_and_temporal_qa_pending blocker; actual neural identity not tested.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-031",
+    "criterion": "Five candidates recorded",
+    "status": "accepted",
+    "evidence_required": "registry and research reservations",
+    "evidence": "model-registry.json five candidate rows; test_registry.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-032",
+    "criterion": "Wan21 hardware blocked",
+    "status": "accepted",
+    "evidence_required": "registry and research reservations",
+    "evidence": "Wan2.1 candidate blocked against owner no-CUDA hardware; screening only.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-033",
+    "criterion": "Wan22 hardware blocked",
+    "status": "accepted",
+    "evidence_required": "registry and research reservations",
+    "evidence": "Wan2.2 candidate blocked; registry cites upstream 24GB example; no local inference.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-034",
+    "criterion": "FramePack hardware blocked",
+    "status": "accepted",
+    "evidence_required": "registry and research reservations",
+    "evidence": "FramePack candidate blocked; registry cites upstream 6GB minimum; no local inference.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-035",
+    "criterion": "LTX09 rejected",
+    "status": "accepted",
+    "evidence_required": "registry and research reservations",
+    "evidence": "Exact LTX v0.9 research-only rejection preserved from Phase4B.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-036",
+    "criterion": "LTX098 deferred",
+    "status": "accepted",
+    "evidence_required": "registry and research reservations",
+    "evidence": "LTX v0.9.8-distilled deferred pending separate revision-specific license review.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-037",
+    "criterion": "FP16 estimates labeled",
+    "status": "accepted",
+    "evidence_required": "registry and research reservations",
+    "evidence": "Registry parameters times two bytes, test_registry; README distinguishes full footprint.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-038",
+    "criterion": "Unknown full footprint recorded",
+    "status": "accepted",
+    "evidence_required": "registry and research reservations",
+    "evidence": "Registry download_bytes, peak_ram_bytes, peak_vram_bytes null; no inferred total footprint.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-039",
+    "criterion": "Unpinned revisions blocked",
+    "status": "accepted",
+    "evidence_required": "registry and research reservations",
+    "evidence": "All candidate pinned_revision null, runtime_qualified false, render_authorized false.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-040",
+    "criterion": "No paid service approval",
+    "status": "accepted",
+    "evidence_required": "registry and research reservations",
+    "evidence": "Registry paid_services_authorized false, quotes null; no service calls or purchase.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-041",
+    "criterion": "Mock adapter interface",
+    "status": "accepted",
+    "evidence_required": "fixture and regression",
+    "evidence": "adapter.Adapter abstract command interface and MockAdapter implementation.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-042",
+    "criterion": "Real adapter rejected",
+    "status": "accepted",
+    "evidence_required": "fixture and regression",
+    "evidence": "test_real_adapter_rejected rejects wan21 selection.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-043",
+    "criterion": "No film inputs",
+    "status": "accepted",
+    "evidence_required": "fixture and regression",
+    "evidence": "test_film_config_rejected rejects extra image key; fixed lavfi only.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-044",
+    "criterion": "No neural weights",
+    "status": "accepted",
+    "evidence_required": "fixture and regression",
+    "evidence": "MockAdapter.neural false; registry model_weights false; no model download or inference.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-045",
+    "criterion": "Six fixed fixtures",
+    "status": "accepted",
+    "evidence_required": "fixture and regression",
+    "evidence": "test_suite six exact fixture configurations; two local reports six results.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-046",
+    "criterion": "Seed fixed per fixture",
+    "status": "accepted",
+    "evidence_required": "fixture and regression",
+    "evidence": "Suite seeds 11,22,33,44,55,66 select geometry position, not neural RNG.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-047",
+    "criterion": "Short 25 frames",
+    "status": "accepted",
+    "evidence_required": "fixture and regression",
+    "evidence": "short.mp4 25 frames, owner validator and archive stored probe.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-048",
+    "criterion": "Baseline 75 frames",
+    "status": "accepted",
+    "evidence_required": "fixture and regression",
+    "evidence": "baseline.mp4 75 frames, owner validator and archive stored probe.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-049",
+    "criterion": "Long 175 frames",
+    "status": "accepted",
+    "evidence_required": "fixture and regression",
+    "evidence": "long.mp4 175 frames, owner validator and archive stored probe.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-050",
+    "criterion": "Total 500 frames",
+    "status": "accepted",
+    "evidence_required": "fixture and regression",
+    "evidence": "test_suite 500 frames; owner fresh validators report 500 each.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-051",
+    "criterion": "Right trajectory",
+    "status": "accepted",
+    "evidence_required": "pixel validator and owner UAT",
+    "evidence": "Owner sample baseline center x105.5/135.5/165.5; +240px original coordinates.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-052",
+    "criterion": "Reverse trajectory",
+    "status": "accepted",
+    "evidence_required": "pixel validator and owner UAT",
+    "evidence": "Owner reverse center x107.5/87.5/67.5; -160px original coordinates.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-053",
+    "criterion": "Vertical trajectory",
+    "status": "accepted",
+    "evidence_required": "pixel validator and owner UAT",
+    "evidence": "Owner vertical center y204.5/229.5/254.5; +200px original coordinates.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-054",
+    "criterion": "Hold trajectory",
+    "status": "accepted",
+    "evidence_required": "pixel validator and owner UAT",
+    "evidence": "Owner hold center [105.5,204.5] unchanged at all three samples.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-055",
+    "criterion": "Sample square area",
+    "status": "accepted",
+    "evidence_required": "pixel validator and owner UAT",
+    "evidence": "Owner sampled counts 3600 or 3596; test_measure and validator coverage.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-056",
+    "criterion": "Sample square dimensions",
+    "status": "accepted",
+    "evidence_required": "pixel validator and owner UAT",
+    "evidence": "All owner sampled bounding boxes 60x60 at 270x480.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-057",
+    "criterion": "Sample center tolerance",
+    "status": "accepted",
+    "evidence_required": "pixel validator and owner UAT",
+    "evidence": "test_trajectory rejects displaced midpoint; owner validator passes expected tolerance.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-058",
+    "criterion": "Sample bounds",
+    "status": "accepted",
+    "evidence_required": "pixel validator and owner UAT",
+    "evidence": "Owner validator sampled bbox within canvas; not exhaustive frame-by-frame perceptual QA.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-059",
+    "criterion": "Sample area stability",
+    "status": "accepted",
+    "evidence_required": "pixel validator and owner UAT",
+    "evidence": "Owner sampled area constant within each clip, both runs same output.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-060",
+    "criterion": "Owner visual motion review",
+    "status": "accepted",
+    "evidence_required": "pixel validator and owner UAT",
+    "evidence": "Owner explicitly approved Visual QA 10/10 on 2026-12-02.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-061",
+    "criterion": "libx264 baseline",
+    "status": "accepted",
+    "evidence_required": "runtime gate and probe",
+    "evidence": "Archive both reports encoder libx264 and 6 clips pass.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-062",
+    "criterion": "Explicit QSV option",
+    "status": "accepted",
+    "evidence_required": "runtime gate and probe",
+    "evidence": "CLI and adapter accept explicit h264_qsv; not benchmarked in Phase4E.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-063",
+    "criterion": "Explicit AMF option",
+    "status": "accepted",
+    "evidence_required": "runtime gate and probe",
+    "evidence": "CLI and adapter accept explicit h264_amf; not benchmarked in Phase4E.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-064",
+    "criterion": "Unknown encoder rejected",
+    "status": "accepted",
+    "evidence_required": "runtime gate and probe",
+    "evidence": "test_bad_encoder rejects unsupported encoder; no auto fallback.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-065",
+    "criterion": "License declaration gate",
+    "status": "accepted",
+    "evidence_required": "runtime gate and probe",
+    "evidence": "render_mock.gate GPL/LGPL declaration and local FFmpeg 9.0.2 runtime; not full rights audit.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-066",
+    "criterion": "Nonfree build rejected",
+    "status": "accepted",
+    "evidence_required": "runtime gate and probe",
+    "evidence": "test_runtime_gate rejects --enable-nonfree; archive local gate passed.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-067",
+    "criterion": "Required filters gate",
+    "status": "accepted",
+    "evidence_required": "runtime gate and probe",
+    "evidence": "test_missing_filter and gate require color, overlay, format.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-068",
+    "criterion": "1080x1920",
+    "status": "accepted",
+    "evidence_required": "runtime gate and probe",
+    "evidence": "Owner fresh probe validation and archive report stored probes 1080x1920.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-069",
+    "criterion": "25fps",
+    "status": "accepted",
+    "evidence_required": "runtime gate and probe",
+    "evidence": "Owner fresh probe validation and archive report stored probes 25/1.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-070",
+    "criterion": "H264 yuv420p silent",
+    "status": "accepted",
+    "evidence_required": "runtime gate and probe",
+    "evidence": "Owner fresh probe validation single H264 yuv420p video stream, silent.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-071",
+    "criterion": "Exact duration",
+    "status": "accepted",
+    "evidence_required": "local probe and resource policy",
+    "evidence": "Owner validator and stored probes exact 1/3/3/3/7/3 seconds.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-072",
+    "criterion": "Exact frame count",
+    "status": "accepted",
+    "evidence_required": "local probe and resource policy",
+    "evidence": "Owner validators 500 frames each; test_probe rejects 24 instead of 25.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-073",
+    "criterion": "Fresh probe",
+    "status": "accepted",
+    "evidence_required": "local probe and resource policy",
+    "evidence": "Owner executed verify_mock.py twice, both errors 0; fresh ffprobe in validator.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-074",
+    "criterion": "Full decode",
+    "status": "accepted",
+    "evidence_required": "local probe and resource policy",
+    "evidence": "Owner validator performs full FFmpeg decode twice; no separate reviewer decode in archive recheck.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-075",
+    "criterion": "18 samples",
+    "status": "accepted",
+    "evidence_required": "local probe and resource policy",
+    "evidence": "Owner validator 18 samples per run, identical output between baseline and cache.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-076",
+    "criterion": "C minimum 3GiB",
+    "status": "accepted",
+    "evidence_required": "local probe and resource policy",
+    "evidence": "Phase4A disk_ok floor 3GiB, owner C18.41GiB.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-077",
+    "criterion": "D minimum 30GiB",
+    "status": "accepted",
+    "evidence_required": "local probe and resource policy",
+    "evidence": "Phase4A disk_ok floor 30GiB, owner D84.19GiB.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-078",
+    "criterion": "D-local temp/cache",
+    "status": "accepted",
+    "evidence_required": "local probe and resource policy",
+    "evidence": "Runner TEMP/TMP/TMPDIR/XDG_CACHE_HOME/HF_HOME under dedicated D run path; verifier temp/cache containment.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-079",
+    "criterion": "Sequential execution",
+    "status": "accepted",
+    "evidence_required": "local probe and resource policy",
+    "evidence": "Sequential fixture loop, policy parallel_tasks=1; no global cross-process lock.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-080",
+    "criterion": "Guard polling and timeout",
+    "status": "accepted",
+    "evidence_required": "local probe and resource policy",
+    "evidence": "Phase4A execute polls disk and timeout 300s; verifier checks before each subprocess; no actual disk exhaustion/interruption test.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-081",
+    "criterion": "External output root",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "safe_root excludes repository and ancestors, Windows D drive; test_output_safety.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-082",
+    "criterion": "Exclusive outputs",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "FFmpeg -n, exclusive report/checkpoint x and cache destination xb.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-083",
+    "criterion": "Unique run folders",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "Baseline run-980ae42e8a9a409a9c7523651159244a and cached run-7190c6812cdc4242bfef14721989cb86.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-084",
+    "criterion": "Start/end checkpoints",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "Archive contains 26 checkpoints across two runs (13 each).",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-085",
+    "criterion": "Corrupt checkpoint skipped",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "test_recovery skips corrupt latest checkpoint.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-086",
+    "criterion": "Completed recovery rejected",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "test_recovery rejects prior final report.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-087",
+    "criterion": "Restart all no reuse",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "prior recovery policy restart_all_no_reuse; simulated only; conflicting cache/restart rejected.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-088",
+    "criterion": "Cache key binds runtime",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "Cache key binds fixture, encoder and fingerprint covering binaries, five Phase4E files and two inherited helpers.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-089",
+    "criterion": "Cache hash/size integrity",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "test_cache rejects corrupted bytes; archive rechecked 12 MP4 hashes and sizes and six identical pairs.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-090",
+    "criterion": "Cache fresh validation",
+    "status": "accepted",
+    "evidence_required": "cache and recovery tests",
+    "evidence": "Owner 6/6 cache hits and fresh cached validator errors 0, 500 frames, 18 samples.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-091",
+    "criterion": "Independent validator no renderer import",
+    "status": "accepted",
+    "evidence_required": "CI and owner acceptance",
+    "evidence": "verify_mock imports planner utilities, not render_mock/adapter; independent probe/pixel checks.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-092",
+    "criterion": "Binary hash verification",
+    "status": "accepted",
+    "evidence_required": "CI and owner acceptance",
+    "evidence": "Local verifier recomputes binary hashes; archive runtime evidence matches both runs; reviewer has not authenticated Windows binaries.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-093",
+    "criterion": "Source fingerprint verification",
+    "status": "accepted",
+    "evidence_required": "CI and owner acceptance",
+    "evidence": "Local verifier recomputes source fingerprint; both archive reports match 55988bb00b350a00683a854060ef596b7a7f6586f0f3436c97e17ff9df69334c.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-094",
+    "criterion": "Reject altered reference",
+    "status": "accepted",
+    "evidence_required": "CI and owner acceptance",
+    "evidence": "test_manifest tampers fixture reference bytes and requires rejection; CI verifies 75 actual references.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-095",
+    "criterion": "Regression tests",
+    "status": "accepted",
+    "evidence_required": "CI and owner acceptance",
+    "evidence": "Local 18/18 in 0.304s; CI #110 149/149 each OS.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-096",
+    "criterion": "100 unique criteria",
+    "status": "accepted",
+    "evidence_required": "CI and owner acceptance",
+    "evidence": "100 distinct ordered IDs and criteria verified in checklist.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-097",
+    "criterion": "CI Ubuntu",
+    "status": "pending_final_ci",
+    "evidence_required": "CI and owner acceptance",
+    "evidence": "CI #110 Ubuntu job143194417172 149 tests 0.774s 33 steps PASS; final acceptance head pending.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-098",
+    "criterion": "CI Windows",
+    "status": "pending_final_ci",
+    "evidence_required": "CI and owner acceptance",
+    "evidence": "CI #110 Windows job143194416739 149 tests 1.159s 33 steps PASS; final acceptance head pending.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-099",
+    "criterion": "Phase4C/4D protection",
+    "status": "accepted",
+    "evidence_required": "CI and owner acceptance",
+    "evidence": "CI #110 protected Phase4C and Phase4D and earlier paths; manifest digest unchanged; prior 169 WAV acceptance retained not rerun.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  },
+  {
+    "id": "QA-100",
+    "criterion": "Owner acceptance and no production authorization",
+    "status": "accepted",
+    "evidence_required": "CI and owner acceptance",
+    "evidence": "Explicit owner acceptance 2026-12-02; no production authorization; PR remains draft pending exact final CI.",
+    "scope_note": "Phase 4.E.1–4.E.3 only; accepted screening, code inspection, simulation or measured mock evidence as stated, not real neural I2V qualification."
+  }
+]

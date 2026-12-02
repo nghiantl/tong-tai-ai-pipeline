@@ -81,9 +81,11 @@ jobs:
         run: python production/Phase-4.C/motion.py --manifest phase3i-ci/shot-production-manifest.json
       - name: Validate Phase 4.D blocked text overlays
         run: python production/Phase-4.D/text_plan.py --manifest phase3i-ci/shot-production-manifest.json
+      - name: Validate Phase 4.E blocked I2V plans
+        run: python production/Phase-4.E/i2v_plan.py --manifest phase3i-ci/shot-production-manifest.json
       - name: Protect approved assets and screenplays on pull requests
         if: github.event_name == 'pull_request'
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         shell: bash
-        run: git diff --exit-code "$BASE_SHA" HEAD -- characters/ locations/ story/ bible/ production/Phase-3.A/ episodes/EP01/ episodes/EP02/ episodes/EP03/ episodes/EP04/ episodes/EP05/ episodes/EP06/ episodes/EP07/ episodes/EP08/ episodes/EP09/ episodes/EP10/ episodes/EP11/ production/Phase-3.B/ production/Phase-3.C/ production/Phase-3.D/ production/Phase-3.E/ production/Phase-3.F/ production/Phase-3.G/ production/Phase-3.H/ production/Phase-3.I/ production/Phase-4.A/ production/Phase-4.B/ production/Phase-4.C/
+        run: git diff --exit-code "$BASE_SHA" HEAD -- characters/ locations/ story/ bible/ production/Phase-3.A/ episodes/EP01/ episodes/EP02/ episodes/EP03/ episodes/EP04/ episodes/EP05/ episodes/EP06/ episodes/EP07/ episodes/EP08/ episodes/EP09/ episodes/EP10/ episodes/EP11/ production/Phase-3.B/ production/Phase-3.C/ production/Phase-3.D/ production/Phase-3.E/ production/Phase-3.F/ production/Phase-3.G/ production/Phase-3.H/ production/Phase-3.I/ production/Phase-4.A/ production/Phase-4.B/ production/Phase-4.C/ production/Phase-4.D/
