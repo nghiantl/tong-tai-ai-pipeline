@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "QA-001",
+    "criterion": "Manifest source read only",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "engine.plan_report loads sources read-only; inventory constructs new rows; CI119 protected earlier phases.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-002",
+    "criterion": "460 unique shots",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "inventory enforces 460 distinct shot IDs; CI119 and measured local plan passed.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-003",
+    "criterion": "Queue coverage and order",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "inventory compares each ordered queue row exactly to corresponding manifest shot; CI119 and local.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-004",
+    "criterion": "295 motion tasks",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "Measured local and CI counts motion_2_5d=295.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-005",
+    "criterion": "94 I2V tasks",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "Measured local and CI counts image_to_video=94.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-006",
+    "criterion": "70 lip tasks",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "Measured local and CI counts lip_sync=70.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-007",
+    "criterion": "One text overlay task",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "Measured local and CI counts text_overlay=1.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-008",
+    "criterion": "Canonical input keys",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "inventory recomputes digest of each row excluding input_key; measured and CI pass.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-009",
+    "criterion": "Source mode consistency",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "inventory enforces manifest/queue/row mode; CI synthetic_fixture and local measured_local.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-010",
+    "criterion": "No technique substitution",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "inventory preserves source technique and route; no production dispatch.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-011",
+    "criterion": "11 episodes",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "Measured and CI episode coverage=11.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-012",
+    "criterion": "198 scenes",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "Measured and CI scene coverage=198.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-013",
+    "criterion": "169 unique audio links",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "Measured and CI unique audio links=169; no new WAV byte audit.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-014",
+    "criterion": "180 seconds each episode",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "Measured episode reports all 180 seconds.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-015",
+    "criterion": "1980 seconds global",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "Measured and CI global duration=1980 seconds.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-016",
+    "criterion": "Shot continuity",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "inventory checks previous_shot and contiguous per-episode timeline.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-017",
+    "criterion": "Shot IDs",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "inventory checks shot ID pattern, uniqueness and prefix.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-018",
+    "criterion": "Scene IDs",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "inventory checks scene prefix and 198 distinct scenes.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-019",
+    "criterion": "Output path identity",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "inventory checks exact renders/episode/shot.mp4 path; planning only.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-020",
+    "criterion": "1080x1920 source geometry",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI",
+    "evidence": "inventory checks 1080x1920 and 9:16 source metadata.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-021",
+    "criterion": "Registry routes coverage",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests",
+    "evidence": "inventory matches four registry route counts; CI119 planner passed.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-022",
+    "criterion": "Registry candidate authorization false",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests",
+    "evidence": "inventory enforces candidate runtime_qualified=false and render_authorized=false.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-023",
+    "criterion": "I2V primary null",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests",
+    "evidence": "inventory requires I2V primary null.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-024",
+    "criterion": "Lip primary null",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests",
+    "evidence": "inventory requires lip primary null.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-025",
+    "criterion": "Production blocked 460",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests",
+    "evidence": "Measured and CI blocked=460.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-026",
+    "criterion": "Render ready zero",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests",
+    "evidence": "Measured and CI render_ready=0.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-027",
+    "criterion": "All source attempts zero",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests",
+    "evidence": "Exact source queue equality requires attempts=0.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-028",
+    "criterion": "Required dependency names",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests",
+    "evidence": "Exact queue equality enforces approved_inputs, qualified_renderer, shot_visual_qa dependencies.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-029",
+    "criterion": "Production fixture rejection",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests",
+    "evidence": "test_production_denied passes; only exact fixed synthetic fixtures accepted.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-030",
+    "criterion": "Modified fixture rejection",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests",
+    "evidence": "test_mutated_fixture_denied passes.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-031",
+    "criterion": "Episode filter",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan",
+    "evidence": "Local EP01 selection and test_selection pass.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-032",
+    "criterion": "Scene filter",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan",
+    "evidence": "select applies scene_id equality and regex; code inspection; invalid scene tested.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-033",
+    "criterion": "Shot filter",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan",
+    "evidence": "select applies task_id equality and regex; code inspection; invalid shot tested.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-034",
+    "criterion": "Technique filter",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan",
+    "evidence": "Local lip_sync selection 13/13.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-035",
+    "criterion": "Combined filter",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan",
+    "evidence": "Local combined EP01/lip_sync returns 13 blocked tasks.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-036",
+    "criterion": "Invalid episode rejection",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan",
+    "evidence": "test_invalid_filter rejects EP12.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-037",
+    "criterion": "Invalid scene rejection",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan",
+    "evidence": "test_invalid_filter rejects scene traversal.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-038",
+    "criterion": "Invalid shot rejection",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan",
+    "evidence": "test_invalid_filter rejects malformed shot.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-039",
+    "criterion": "Invalid technique rejection",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan",
+    "evidence": "test_invalid_filter rejects unknown technique.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-040",
+    "criterion": "Empty selection safe",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan",
+    "evidence": "test_selection returns empty for unmatched EP02.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-041",
+    "criterion": "Eight synthetic fixtures",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime",
+    "evidence": "test_fixtures and both runtime reports eight distinct synthetic tasks.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-042",
+    "criterion": "Four fixed routes",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime",
+    "evidence": "test_routes and owner runtime completed four route types.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-043",
+    "criterion": "Dependency topological order",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime",
+    "evidence": "test_dependencies_order verifies dependency IDs already encountered.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-044",
+    "criterion": "Synthetic-only mode",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime",
+    "evidence": "Reports synthetic_engine_only; fixture mode synthetic_only.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-045",
+    "criterion": "No external film media",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime",
+    "evidence": "mock_routes fixed lavfi inputs only; no film images/audio consumed.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-046",
+    "criterion": "No models",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime",
+    "evidence": "Source inspection fixed local FFmpeg only; no weights acquired.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-047",
+    "criterion": "No paid services",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime",
+    "evidence": "Source inspection no paid service or purchase; owner scope prohibits.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-048",
+    "criterion": "No neural inference",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime",
+    "evidence": "Both reports neural=false; no real model inference.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-049",
+    "criterion": "FFmpeg license declaration gate",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime",
+    "evidence": "Owner FFmpeg 9.0.2 declaration GPL, no enable-nonfree; runtime gate passed, not full rights audit.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-050",
+    "criterion": "libx264/AAC availability",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime",
+    "evidence": "Successful owner encode and fresh probe with libx264/AAC; gate checks advertised encoders.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-051",
+    "criterion": "Planned state",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests",
+    "evidence": "All eight report histories start planned.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-052",
+    "criterion": "Queued state",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests",
+    "evidence": "Independent validator verifies queued transitions.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-053",
+    "criterion": "Running state",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests",
+    "evidence": "Independent validator counts running transitions against attempts.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-054",
+    "criterion": "Validating state",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests",
+    "evidence": "Independent validator checks validating transitions and fresh QA.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-055",
+    "criterion": "Completed state",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests",
+    "evidence": "Six completed tasks per run; terminal history verified.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-056",
+    "criterion": "Failed state",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests",
+    "evidence": "SYN-FAIL terminal failed per run.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-057",
+    "criterion": "Blocked state",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests",
+    "evidence": "SYN-DEPENDENT terminal blocked per run.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-058",
+    "criterion": "Illegal transition rejection",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests",
+    "evidence": "test_illegal_transition passes.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-059",
+    "criterion": "Completed terminal",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests",
+    "evidence": "test_terminal_rejects covers completed.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-060",
+    "criterion": "Blocked terminal",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests",
+    "evidence": "test_terminal_rejects covers blocked.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-061",
+    "criterion": "Sequential scheduler",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime",
+    "evidence": "Scheduler sequential for-loop and subprocess waits; no global concurrency lock.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-062",
+    "criterion": "Maximum attempts three",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime",
+    "evidence": "Policy max_attempts=3; independent verifier checks attempts.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-063",
+    "criterion": "Injected fail once",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime",
+    "evidence": "SYN-RETRY first attempt injected_fixture_failure.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-064",
+    "criterion": "Retry success second attempt",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime",
+    "evidence": "SYN-RETRY completes attempt 2 both runs.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-065",
+    "criterion": "Injected permanent failure",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime",
+    "evidence": "SYN-FAIL injected_fixture_failure recorded all attempts.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-066",
+    "criterion": "Permanent failure three attempts",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime",
+    "evidence": "SYN-FAIL exactly 3 attempts both runs.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-067",
+    "criterion": "Dependent blocked",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime",
+    "evidence": "SYN-DEPENDENT blocked with zero attempts both runs.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-068",
+    "criterion": "Independent tail completes",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime",
+    "evidence": "SYN-TAIL completed both runs after failure.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-069",
+    "criterion": "Fault cache exclusion",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime",
+    "evidence": "test_fault_cache_disabled; retry task re-executed.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-070",
+    "criterion": "No production execution",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime",
+    "evidence": "Both verified reports production_tasks_executed=0 and render_authorized=false.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-071",
+    "criterion": "External output root",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence",
+    "evidence": "test_safe_root rejects repository; owner external D:/Phase4G-UAT.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-072",
+    "criterion": "D drive Windows",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence",
+    "evidence": "safe_root checks D drive on Windows; local output D.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-073",
+    "criterion": "C minimum 3GiB",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence",
+    "evidence": "Prior local C10.67GiB; inherited disk guard 3GiB; test_disk_guard simulates low space.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-074",
+    "criterion": "D minimum 30GiB",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence",
+    "evidence": "Prior local D81.67GiB; guard 30GiB; no real exhaustion.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-075",
+    "criterion": "Dedicated TEMP",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence",
+    "evidence": "engine creates per-run temp directory and child TEMP/TMP/TMPDIR.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-076",
+    "criterion": "Dedicated cache",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence",
+    "evidence": "engine creates per-run cache and child XDG/HF cache; fresh verifier checks containment.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-077",
+    "criterion": "Offline environment flags",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence",
+    "evidence": "HF_HUB_OFFLINE and TRANSFORMERS_OFFLINE set; not OS sandbox.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-078",
+    "criterion": "Process timeout 120 seconds",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence",
+    "evidence": "120s per subprocess configured and implemented; no actual timeout induced.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-079",
+    "criterion": "Disk polling",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence",
+    "evidence": "Inherited q.execute polls guard and validator checks during communicate; simulated low disk only.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-080",
+    "criterion": "Sampled CPU/RAM metrics",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence",
+    "evidence": "Attempt metrics present in runtime reports; sampling may miss short processes; no VRAM.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-081",
+    "criterion": "Cache fixture identity",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime",
+    "evidence": "test_cache_identity compares exact task fixture.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-082",
+    "criterion": "Cache runtime fingerprint",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime",
+    "evidence": "p.fingerprint includes FFmpeg/FFprobe and source hashes; verifier recomputes; both report 6e8dba3c51417bb2159d1a5c9bf924b12ce4424f2c82ef378193e0a2618778db.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-083",
+    "criterion": "Cache key",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime",
+    "evidence": "Cache key binds task and fingerprint; validator verifies each nonblocked task key.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-084",
+    "criterion": "Cache size",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime",
+    "evidence": "Archive recomputed all 12 MP4 lengths and matched report.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-085",
+    "criterion": "Cache SHA256",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime",
+    "evidence": "Archive recomputed all 12 SHA256 and matched report.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-086",
+    "criterion": "Tampered cache rejected",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime",
+    "evidence": "test_cache_identity rejects same-size altered file and wrong key.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-087",
+    "criterion": "Fresh cache decode",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime",
+    "evidence": "Owner independent cached verifier errors=0; fresh decode of six clips.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-088",
+    "criterion": "Five eligible hits",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime",
+    "evidence": "Five eligible hits; SYN-RETRY intentionally not cached.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-089",
+    "criterion": "Exclusive output names",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime",
+    "evidence": "Runner exclusive creation/copy and unique attempt names; final target existence checked; no concurrent attacker guarantee.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-090",
+    "criterion": "Cache report authorization gate",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime",
+    "evidence": "test_cache_report_gate rejects authorized report.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-091",
+    "criterion": "Checkpoint snapshots",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection",
+    "evidence": "Archive 45 baseline and 35 cache checkpoint JSON files.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-092",
+    "criterion": "Checkpoint sequence",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection",
+    "evidence": "checkpoint sequence increments per snapshot; archive filenames sequential.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-093",
+    "criterion": "Checkpoint fsync",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection",
+    "evidence": "save uses exclusive open, flush and fsync; not atomic, not crash-tested.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-094",
+    "criterion": "Incomplete recovery gate",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection",
+    "evidence": "test_recovery accepts readable incomplete checkpoint only.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-095",
+    "criterion": "Corrupt checkpoint fallback",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection",
+    "evidence": "test_recovery skips corrupt newest checkpoint.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-096",
+    "criterion": "Same root recovery",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection",
+    "evidence": "prior requires previous run within same root; code inspection.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-097",
+    "criterion": "Completed run restart rejection",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection",
+    "evidence": "test_recovery rejects existing final report.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-098",
+    "criterion": "Restart all no reuse",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection",
+    "evidence": "Recovery policy restart_all_no_reuse, implemented by fresh run; simulated only.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-099",
+    "criterion": "Mutually exclusive recovery/cache",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection",
+    "evidence": "test_conflicting_modes rejects cache plus restart.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-100",
+    "criterion": "No destructive cleanup",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection",
+    "evidence": "No destructive cleanup in runner; prior evidence retained.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-101",
+    "criterion": "H264 320x568",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA",
+    "evidence": "Owner probe and fresh QA H264 320x568 yuv420p.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-102",
+    "criterion": "25fps exact frames",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA",
+    "evidence": "Owner independent verifier 200 frames/run at 25fps.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-103",
+    "criterion": "Stream duration/start",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA",
+    "evidence": "probe_ok enforces stream start/duration and container duration; both local validators pass.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-104",
+    "criterion": "AAC mono 24kHz",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA",
+    "evidence": "Owner SYN-LIP AAC mono 24000Hz verified.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-105",
+    "criterion": "Full decode",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA",
+    "evidence": "Owner fresh validators full decode each clip; archive hash recheck only.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-106",
+    "criterion": "Horizontal trajectory",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA",
+    "evidence": "Owner synthetic horizontal trajectory verified each frame.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-107",
+    "criterion": "Vertical trajectory",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA",
+    "evidence": "Owner synthetic vertical trajectory verified each frame.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-108",
+    "criterion": "Mouth activity/RMS",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA",
+    "evidence": "Owner SYN-LIP 50 frames/run, 30 active/20 silent, zero mismatch; RMS central 20ms only.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-109",
+    "criterion": "Layout bars",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA",
+    "evidence": "Owner layout bar geometry verified; not actual font/text.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-110",
+    "criterion": "Independent report verification",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA",
+    "evidence": "Owner independent validator PASS 2/2 after filename-only normalization; tests retain other metadata comparisons.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-111",
+    "criterion": "Per-episode reports",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT",
+    "evidence": "Owner measured 11 episode reports 180s each.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-112",
+    "criterion": "Technique totals",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT",
+    "evidence": "Measured local counts 295/94/70/1.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-113",
+    "criterion": "Global blocked count",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT",
+    "evidence": "Measured and CI blocked=460.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-114",
+    "criterion": "Production ETA unknown",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT",
+    "evidence": "Production ETA null, no qualified real renderer.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-115",
+    "criterion": "Synthetic progress terminal count",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT",
+    "evidence": "Both runtime reports terminal=8, total=8, progress 100% (not all success).",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-116",
+    "criterion": "Synthetic ETA zero at completion",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT",
+    "evidence": "Both runtime reports eta_seconds=0.0.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-117",
+    "criterion": "30 regression tests (28 original + 2 hotfix)",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT",
+    "evidence": "Original 28 tests expanded to 30; owner 30/30 in .094s, CI119 200 total.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-118",
+    "criterion": "Ubuntu CI",
+    "status": "pending_final_ci",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT",
+    "evidence": "CI119 Ubuntu 200/200, 35 steps PASS; exact acceptance head CI pending.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-119",
+    "criterion": "Windows CI",
+    "status": "pending_final_ci",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT",
+    "evidence": "CI119 Windows 200/200, 35 steps PASS; exact acceptance head CI pending.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  },
+  {
+    "id": "QA-120",
+    "criterion": "Owner runtime and visual acceptance",
+    "status": "accepted",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT",
+    "evidence": "Owner explicitly approved Local UAT 22/22 and Visual QA 10/10, 2026-12-02; synthetic scope only.",
+    "scope_note": "Acceptance limited to recorded code inspection, simulated tests or owner-local synthetic evidence; not production authorization."
+  }
+]
