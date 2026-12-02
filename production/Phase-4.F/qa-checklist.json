@@ -1,0 +1,902 @@
+[
+  {
+    "id": "QA-001",
+    "criterion": "Read-only planner",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "lip_plan.plan reads manifest, registry and optional WAV; no source mutation.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-002",
+    "criterion": "460 unique shots",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "CI #114 planner validates 460 unique shot IDs.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-003",
+    "criterion": "295 motion preserved",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "CI #114 planner count 295 motion_2_5d.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-004",
+    "criterion": "94 I2V preserved",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "CI #114 planner count 94 image_to_video.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-005",
+    "criterion": "70 lip plans",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "CI #114 and owner measured planner return 70 plans.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-006",
+    "criterion": "1 overlay preserved",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "CI #114 planner count one text_overlay.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-007",
+    "criterion": "All source rows blocked",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "Planner requires all source rows planned_blocked and nonempty blockers; render_ready=0.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-008",
+    "criterion": "Canonical input key",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "Planner checks canonical input_key excluding itself for every source row.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-009",
+    "criterion": "Synthetic/measured mode separation",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "Planner requires synthetic_fixture with no audio root or measured_local with audio root; both executed.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-010",
+    "criterion": "No technique substitution",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "Planner keeps locked technique; mock renderer only accepts fixed fixtures.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-011",
+    "criterion": "169 unique line IDs",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest and measured-local audit",
+    "evidence": "Planner checks unique line_id and total 169; CI and local PASS.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-012",
+    "criterion": "169 unique WAV paths",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest and measured-local audit",
+    "evidence": "Planner checks unique paths and total 169; CI and local PASS.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-013",
+    "criterion": "Eight approved voice bindings",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest and measured-local audit",
+    "evidence": "Planner checks all eight approved and rights-confirmed voice IDs; prior voice lock retained.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-014",
+    "criterion": "WAV path identity",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest and measured-local audit",
+    "evidence": "Planner requires voices/output/{episode}/{line_id}.wav for each line.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-015",
+    "criterion": "WAV containment",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest and measured-local audit",
+    "evidence": "Measured planner resolves WAV and requires containment under final-audio.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-016",
+    "criterion": "Actual WAV SHA256",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest and measured-local audit",
+    "evidence": "Owner measured audit actual_wav_hashes_checked=169; original 169 unchanged, 163 preserved pairs, six approved corrections.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-017",
+    "criterion": "PCM mono 24kHz",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest and measured-local audit",
+    "evidence": "Owner measured planner checks PCM mono 16-bit 24000Hz uncompressed; Phase3H final audit PASS.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-018",
+    "criterion": "WAV duration",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest and measured-local audit",
+    "evidence": "Measured planner checks WAV frame duration against audio interval within one sample.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-019",
+    "criterion": "Final audio audit invocation",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest and measured-local audit",
+    "evidence": "CLI invokes Phase3H verify-final-audio.py before measured planning; owner terminal verified=169 errors=0.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-020",
+    "criterion": "Synthetic hashes null",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest and measured-local audit",
+    "evidence": "CI #114 synthetic_fixture mode, actual_wav_hashes_checked=0, planner requires null SHA256.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-021",
+    "criterion": "One audio line per lip shot",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "Planner requires one audio line for each of 70 lip shots.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-022",
+    "criterion": "Lip flag",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "Planner requires source shot lip_sync flag.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-023",
+    "criterion": "Prompt identity",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "Planner requires prompt shot_id identity and lip_sync flag.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-024",
+    "criterion": "Visible speaker",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "Planner maps VOICE suffix to CHAR and requires visible cast and prompt character membership.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-025",
+    "criterion": "Voice ID linkage",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "Planner checks lip_timing.voice_id equals audio voice_id.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-026",
+    "criterion": "Line ID linkage",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "Planner checks lip_timing.line_id equals audio line_id.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-027",
+    "criterion": "Audio path linkage",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "Planner checks lip_timing.audio_path equals source audio path.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-028",
+    "criterion": "Audio digest linkage",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "Planner checks lip_timing.audio_sha256 equals audio sha256.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-029",
+    "criterion": "Audio start linkage",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "Planner checks lip_timing.audio_start equals audio start.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-030",
+    "criterion": "Audio end linkage",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "manifest CI",
+    "evidence": "Planner checks lip_timing.audio_end equals audio end.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-031",
+    "criterion": "Activity inside audio",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "timing CI",
+    "evidence": "Planner bounds activity start/end within audio interval.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-032",
+    "criterion": "Energy estimate method",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "timing CI",
+    "evidence": "Planner requires energy_10ms_estimate, not phoneme/viseme.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-033",
+    "criterion": "Review required flag",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "timing CI",
+    "evidence": "Planner requires review_required true.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-034",
+    "criterion": "Nonempty cinematic beats",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "timing CI",
+    "evidence": "Planner requires nonempty cinematic_beats.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-035",
+    "criterion": "Beat continuity",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "timing CI",
+    "evidence": "Planner verifies contiguous positive-duration beats.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-036",
+    "criterion": "Dialogue beat timing",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "timing CI",
+    "evidence": "Planner requires one dialogue beat matching audio start/end.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-037",
+    "criterion": "Beat bounds",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "timing CI",
+    "evidence": "Planner checks beat bounds within shot.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-038",
+    "criterion": "Pre-roll retained",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "timing CI",
+    "evidence": "Planner derives pre_roll from audio start minus first beat start.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-039",
+    "criterion": "Post-roll retained",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "timing CI",
+    "evidence": "Planner derives post_roll from last beat end minus audio end.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-040",
+    "criterion": "Relative timing preserved",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "timing CI",
+    "evidence": "Planner retains shot-relative audio and activity timing; no rounding to phonemes.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-041",
+    "criterion": "204 registry IDs",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "registry/reference CI and prior screening",
+    "evidence": "CI validates 204 assets and planner requires 204 distinct registry IDs.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-042",
+    "criterion": "Reference presence",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "registry/reference CI and prior screening",
+    "evidence": "Planner requires nonempty reference list per lip shot.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-043",
+    "criterion": "Reference ID/owner/role",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "registry/reference CI and prior screening",
+    "evidence": "Planner compares reference ID, owner and role to registry.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-044",
+    "criterion": "Reference path containment",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "registry/reference CI and prior screening",
+    "evidence": "Planner resolves reference path within repository.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-045",
+    "criterion": "Reference SHA metadata",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "registry/reference CI and prior screening",
+    "evidence": "Planner compares reference path and sha256 metadata against registry.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-046",
+    "criterion": "Actual reference hash",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "registry/reference CI and prior screening",
+    "evidence": "CI and owner measured planner verify 49 distinct reference files by SHA256; test_manifest rejects tamper.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-047",
+    "criterion": "Prompt digest",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "registry/reference CI and prior screening",
+    "evidence": "Planner computes prompt_sha256 over full prompt object; not visual adherence.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-048",
+    "criterion": "Wav2Lip rejected",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "registry/reference CI and prior screening",
+    "evidence": "Model registry preserves Phase4B rejection of public Wav2Lip commercial restriction.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-049",
+    "criterion": "SadTalker deferred",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "registry/reference CI and prior screening",
+    "evidence": "Model registry defers SadTalker pending exact checkpoint/dependency rights and hardware.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-050",
+    "criterion": "MuseTalk blocked",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "registry/reference CI and prior screening",
+    "evidence": "Model registry blocks MuseTalk on hardware and rights; HDTF caveat unresolved.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-051",
+    "criterion": "No selected model",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "unit tests and registry",
+    "evidence": "Registry selected=null; test_registry.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-052",
+    "criterion": "No downloads",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "unit tests and registry",
+    "evidence": "Registry download_authorized=false; no model acquired.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-053",
+    "criterion": "No paid service",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "unit tests and registry",
+    "evidence": "Registry paid_services_authorized=false; no paid services used.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-054",
+    "criterion": "No runtime-qualified weights",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "unit tests and registry",
+    "evidence": "All candidate revisions null and runtime_qualified/render_authorized false.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-055",
+    "criterion": "Adapter interface",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "unit tests and registry",
+    "evidence": "lip_adapter.Adapter abstract interface; MockAdapter implementation.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-056",
+    "criterion": "Real adapter rejected",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "unit tests and registry",
+    "evidence": "test_real_adapter_rejected rejects wav2lip.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-057",
+    "criterion": "Exact fixture allowlist",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "unit tests and registry",
+    "evidence": "test_invalid_fixture rejects film image key; exact allowlist.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-058",
+    "criterion": "Deterministic tone",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "unit tests and registry",
+    "evidence": "test_pcm deterministic 400Hz tone; verifier compares exact source PCM.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-059",
+    "criterion": "Exclusive WAV creation",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "unit tests and registry",
+    "evidence": "test_wav checks exclusive creation and exact WAV structure.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-060",
+    "criterion": "WAV tamper rejection",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "unit tests and registry",
+    "evidence": "test_wav_tamper rejects altered PCM.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-061",
+    "criterion": "Six fixtures",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "fixture tests",
+    "evidence": "test_suite six fixtures; both owner runtime reports pass six.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-062",
+    "criterion": "400 frames",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "fixture tests",
+    "evidence": "Both owner validators 400 frames each; archive probe frame counts retained.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-063",
+    "criterion": "180 active frames",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "fixture tests",
+    "evidence": "Both owner validators 180 active frames each.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-064",
+    "criterion": "220 silent frames",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "fixture tests",
+    "evidence": "Both owner validators 220 silent frames each.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-065",
+    "criterion": "Short activity",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "fixture tests",
+    "evidence": "Short 25 frames, 15 active and 10 silent, mismatch 0.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-066",
+    "criterion": "Pre-roll",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "fixture tests",
+    "evidence": "Preroll 75 frames, 35 active and 40 silent, mismatch 0.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-067",
+    "criterion": "Post-roll",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "fixture tests",
+    "evidence": "Postroll 100 frames, 30 active and 70 silent, mismatch 0.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-068",
+    "criterion": "Pause",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "fixture tests",
+    "evidence": "Pause 100 frames, 50 active and 50 silent, mismatch 0.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-069",
+    "criterion": "Edge activity",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "fixture tests",
+    "evidence": "Edge 50 active frames throughout, mismatch 0.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-070",
+    "criterion": "Silence",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "fixture tests",
+    "evidence": "Silence 50 silent frames throughout, mismatch 0.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-071",
+    "criterion": "H264 1080x1920",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "local media validator",
+    "evidence": "Owner fresh probes and archive stored probes H264 1080x1920 yuv420p.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-072",
+    "criterion": "25 FPS",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "local media validator",
+    "evidence": "Owner fresh probes 25/1 FPS and exact frame counts.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-073",
+    "criterion": "AAC mono 24kHz",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "local media validator",
+    "evidence": "Owner fresh probes AAC mono 24000Hz.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-074",
+    "criterion": "Stream start",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "local media validator",
+    "evidence": "verify_lip.probe_ok enforces stream start within 1ms of zero; test_probe rejects .04s.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-075",
+    "criterion": "Stream duration",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "local media validator",
+    "evidence": "verify_lip.probe_ok enforces both stream durations within 1ms.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-076",
+    "criterion": "Container duration",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "local media validator",
+    "evidence": "verify_lip.probe_ok enforces container duration within 1ms.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-077",
+    "criterion": "Full decode",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "local media validator",
+    "evidence": "Owner independent validators execute fresh full decode twice; archive recheck not a fresh decode.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-078",
+    "criterion": "All-frame mouth crop",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "local media validator",
+    "evidence": "Owner validator decodes mouth crop for all 400 frames per run; geometric only.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-079",
+    "criterion": "Decoded audio length",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "local media validator",
+    "evidence": "Validator checks decoded PCM length including bounded AAC padding; test_truncated_audio.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-080",
+    "criterion": "Frame activity comparison",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "local media validator",
+    "evidence": "Owner validators compare every frame's mouth geometry and central 20ms RMS against expected state; zero mismatches each.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-081",
+    "criterion": "Shifted audio rejected",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "regression and local runtime",
+    "evidence": "test_shifted_audio rejects one-frame shift.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-082",
+    "criterion": "Shifted video rejected",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "regression and local runtime",
+    "evidence": "test_shifted_video rejects one-frame shift.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-083",
+    "criterion": "Truncated audio rejected",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "regression and local runtime",
+    "evidence": "test_truncated_audio rejects missing PCM bytes.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-084",
+    "criterion": "Truncated video rejected",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "regression and local runtime",
+    "evidence": "test_truncated_video rejects missing video bytes.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-085",
+    "criterion": "Active RMS range",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "regression and local runtime",
+    "evidence": "Owner minimum active RMS by clip 0.1285659–0.1292856, within .07–.20.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-086",
+    "criterion": "Silent leakage bound",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "regression and local runtime",
+    "evidence": "Owner maximum silent RMS 0 for measured central windows; not all audio samples.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-087",
+    "criterion": "External D root",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "regression and local runtime",
+    "evidence": "Runner safe_root excludes repo and ancestors, requires D on Windows; test_output_safety.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-088",
+    "criterion": "C3/D30 disk guard",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "regression and local runtime",
+    "evidence": "Phase4A disk guard min C3/D30 GiB; owner C14.27/D81.72 GiB; no actual exhaustion.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-089",
+    "criterion": "Sequential execution",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "regression and local runtime",
+    "evidence": "Sequential per invocation; no global concurrency lock.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-090",
+    "criterion": "Timeout and resource samples",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "regression and local runtime",
+    "evidence": "Phase4A execute polls guard and 300s timeout, observed peak working set 461344768 bytes; sampled CPU/RAM, no VRAM.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-091",
+    "criterion": "Cache binds WAV and runtime",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "cache/recovery/CI/owner UAT",
+    "evidence": "Cache key includes config, encoder, runtime fingerprint and synthetic WAV hash.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-092",
+    "criterion": "Cache hash integrity",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "cache/recovery/CI/owner UAT",
+    "evidence": "test_cache rejects corrupted MP4; archive 12 MP4 and 12 WAV hashes matched, six identical pairs each.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-093",
+    "criterion": "Fresh cached validation",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "cache/recovery/CI/owner UAT",
+    "evidence": "Owner cached validator errors=0, 400 frames, zero mismatch; six cache hits.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-094",
+    "criterion": "Checkpoint recovery",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "cache/recovery/CI/owner UAT",
+    "evidence": "test_recovery skips corrupt checkpoint and rejects completed run; restart all no reuse, simulation only; 26 checkpoints in archive.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-095",
+    "criterion": "Independent source fingerprint",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "cache/recovery/CI/owner UAT",
+    "evidence": "verify_lip independently recomputes source and binary fingerprint; archive both reports match 39153c15ea43b8bfb8b7c8dca1c642421228ba8053b54fedd393dd55b2c4a59b.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-096",
+    "criterion": "21 regression tests",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "cache/recovery/CI/owner UAT",
+    "evidence": "Owner 21/21 tests in .725s; CI #114 170/170 each OS.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-097",
+    "criterion": "Final Ubuntu CI",
+    "status": "pending_final_ci",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "cache/recovery/CI/owner UAT",
+    "evidence": "CI #114 Ubuntu job 143221436411 170 tests .860s, 34 steps PASS; exact final head CI pending.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-098",
+    "criterion": "Final Windows CI",
+    "status": "pending_final_ci",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "cache/recovery/CI/owner UAT",
+    "evidence": "CI #114 Windows job 143221436096 170 tests .982s, 34 steps PASS; exact final head CI pending.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-099",
+    "criterion": "Prior phase protection",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "cache/recovery/CI/owner UAT",
+    "evidence": "CI #114 protected prior phase paths including 4.E; unchanged synthetic digest b3427f0476eb48c28b054130f52e1458aab0147f0c06186c270f87f1539b6f85.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  },
+  {
+    "id": "QA-100",
+    "criterion": "Owner visual and listening acceptance",
+    "status": "accepted",
+    "scope": "Phase4F.1–4F.3; no neural runtime qualification",
+    "evidence_required": "cache/recovery/CI/owner UAT",
+    "evidence": "Owner explicitly approved Visual & Listening QA 10/10 and Local UAT 20/20 on 2026-12-02; no neural or production authorization.",
+    "scope_note": "Accepted only within Phase4F.1–4F.3: code inspection, prior screening, simulation or measured owner-local evidence as specified; no neural lip-sync qualification."
+  }
+]

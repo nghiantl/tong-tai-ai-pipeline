@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "scope": "screening_only",
+  "review_date": "2026-12-02",
+  "hardware": {
+    "cpu": "i7-6700HQ",
+    "ram_gib": 31.88,
+    "gpu_vram_gib": [
+      1,
+      2
+    ],
+    "cuda": false
+  },
+  "candidates": [
+    {
+      "id": "wav2lip",
+      "source": "https://github.com/Rudrabha/Wav2Lip",
+      "decision": "rejected",
+      "license": "public release non-commercial restriction",
+      "pinned_revision": null,
+      "download_bytes": null,
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null,
+      "service_quote": null,
+      "runtime_qualified": false,
+      "render_authorized": false
+    },
+    {
+      "id": "sadtalker",
+      "source": "https://github.com/OpenTalker/SadTalker",
+      "decision": "deferred",
+      "license": "Apache-2.0 upstream with third-party exceptions; checkpoint audit required",
+      "pinned_revision": null,
+      "download_bytes": null,
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null,
+      "service_quote": null,
+      "runtime_qualified": false,
+      "render_authorized": false
+    },
+    {
+      "id": "musetalk",
+      "source": "https://github.com/TMElyralab/MuseTalk",
+      "decision": "blocked_hardware_and_rights",
+      "license": "MIT declaration; HDTF and dependency rights unresolved",
+      "pinned_revision": null,
+      "download_bytes": null,
+      "peak_ram_bytes": null,
+      "peak_vram_bytes": null,
+      "service_quote": null,
+      "runtime_qualified": false,
+      "render_authorized": false
+    }
+  ],
+  "policy": {
+    "download_authorized": false,
+    "paid_services_authorized": false,
+    "render_authorized": false
+  },
+  "selected": null
+}
