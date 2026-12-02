@@ -66,6 +66,13 @@ def media(ff,fp,path,t,env,guard):
     raw=call(base+["-map","0:v:0","-vf","scale=160:284","-fps_mode","passthrough","-c:v","rawvideo","-threads:v","1","-pix_fmt","rgb24","-f","rawvideo","pipe:1"])
     audio=call(base+["-map","0:a:0","-ac","1","-ar","24000","-f","s16le","pipe:1"]) if t["technique"]=="lip_sync" else None
     return {"probe":probe,**check_geometry(t,raw,audio)}
+def stable_qa(qa):
+    # FFprobe reports the path supplied at invocation, not a media property.
+    # Keep every other field, including stream metadata, timing and geometry.
+    import copy
+    result=copy.deepcopy(qa)
+    result["probe"]["format"].pop("filename",None)
+    return result
 def verify(report):
     path=Path(report).resolve();folder=path.parent;d=p.load(path)
     p.require(d["mode"]=="synthetic_engine_only" and d["status"]=="synthetic_pass_pending_owner_review" and d["render_authorized"] is False and d["production_tasks_executed"]==0 and d["neural"] is False and d["policy"]==POLICY,"report gate")
@@ -94,7 +101,7 @@ def verify(report):
             p.require(all(completed.get(dep)=="completed" for dep in t["dependencies"]) and r["key"]==p.digest([t,finger]),"dependency/key")
             if expected=="completed":
                 p.require(target.name==r["filename"] and target.stat().st_size==r["bytes"]>0 and p.sha(target)==r["sha256"],"media identity")
-                fresh=media(ff,fp,target,t,env,guard);p.require(fresh==r["qa"],"fresh QA differs")
+                fresh=media(ff,fp,target,t,env,guard);p.require(stable_qa(fresh)==stable_qa(r["qa"]),f"fresh QA differs: {sid}")
                 results.append({"task_id":sid,"frames":fresh["frames"],"cache_hit":r["cache_hit"]})
             else:p.require(not target.exists() and all(a["error"]=="injected_fixture_failure" for a in r["attempt_log"]),"expected injected failure")
         if sid=="SYN-RETRY":p.require(r["attempt_log"][0]["error"]=="injected_fixture_failure","expected first failure")
