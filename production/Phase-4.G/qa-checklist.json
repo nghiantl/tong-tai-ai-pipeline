@@ -1,0 +1,842 @@
+[
+  {
+    "id": "QA-001",
+    "criterion": "Manifest source read only",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-002",
+    "criterion": "460 unique shots",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-003",
+    "criterion": "Queue coverage and order",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-004",
+    "criterion": "295 motion tasks",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-005",
+    "criterion": "94 I2V tasks",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-006",
+    "criterion": "70 lip tasks",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-007",
+    "criterion": "One text overlay task",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-008",
+    "criterion": "Canonical input keys",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-009",
+    "criterion": "Source mode consistency",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-010",
+    "criterion": "No technique substitution",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-011",
+    "criterion": "11 episodes",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-012",
+    "criterion": "198 scenes",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-013",
+    "criterion": "169 unique audio links",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-014",
+    "criterion": "180 seconds each episode",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-015",
+    "criterion": "1980 seconds global",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-016",
+    "criterion": "Shot continuity",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-017",
+    "criterion": "Shot IDs",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-018",
+    "criterion": "Scene IDs",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-019",
+    "criterion": "Output path identity",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-020",
+    "criterion": "1080x1920 source geometry",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest CI"
+  },
+  {
+    "id": "QA-021",
+    "criterion": "Registry routes coverage",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests"
+  },
+  {
+    "id": "QA-022",
+    "criterion": "Registry candidate authorization false",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests"
+  },
+  {
+    "id": "QA-023",
+    "criterion": "I2V primary null",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests"
+  },
+  {
+    "id": "QA-024",
+    "criterion": "Lip primary null",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests"
+  },
+  {
+    "id": "QA-025",
+    "criterion": "Production blocked 460",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests"
+  },
+  {
+    "id": "QA-026",
+    "criterion": "Render ready zero",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests"
+  },
+  {
+    "id": "QA-027",
+    "criterion": "All source attempts zero",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests"
+  },
+  {
+    "id": "QA-028",
+    "criterion": "Required dependency names",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests"
+  },
+  {
+    "id": "QA-029",
+    "criterion": "Production fixture rejection",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests"
+  },
+  {
+    "id": "QA-030",
+    "criterion": "Modified fixture rejection",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "manifest and authorization tests"
+  },
+  {
+    "id": "QA-031",
+    "criterion": "Episode filter",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan"
+  },
+  {
+    "id": "QA-032",
+    "criterion": "Scene filter",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan"
+  },
+  {
+    "id": "QA-033",
+    "criterion": "Shot filter",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan"
+  },
+  {
+    "id": "QA-034",
+    "criterion": "Technique filter",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan"
+  },
+  {
+    "id": "QA-035",
+    "criterion": "Combined filter",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan"
+  },
+  {
+    "id": "QA-036",
+    "criterion": "Invalid episode rejection",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan"
+  },
+  {
+    "id": "QA-037",
+    "criterion": "Invalid scene rejection",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan"
+  },
+  {
+    "id": "QA-038",
+    "criterion": "Invalid shot rejection",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan"
+  },
+  {
+    "id": "QA-039",
+    "criterion": "Invalid technique rejection",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan"
+  },
+  {
+    "id": "QA-040",
+    "criterion": "Empty selection safe",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "filter tests and local plan"
+  },
+  {
+    "id": "QA-041",
+    "criterion": "Eight synthetic fixtures",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime"
+  },
+  {
+    "id": "QA-042",
+    "criterion": "Four fixed routes",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime"
+  },
+  {
+    "id": "QA-043",
+    "criterion": "Dependency topological order",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime"
+  },
+  {
+    "id": "QA-044",
+    "criterion": "Synthetic-only mode",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime"
+  },
+  {
+    "id": "QA-045",
+    "criterion": "No external film media",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime"
+  },
+  {
+    "id": "QA-046",
+    "criterion": "No models",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime"
+  },
+  {
+    "id": "QA-047",
+    "criterion": "No paid services",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime"
+  },
+  {
+    "id": "QA-048",
+    "criterion": "No neural inference",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime"
+  },
+  {
+    "id": "QA-049",
+    "criterion": "FFmpeg license declaration gate",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime"
+  },
+  {
+    "id": "QA-050",
+    "criterion": "libx264/AAC availability",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and route runtime"
+  },
+  {
+    "id": "QA-051",
+    "criterion": "Planned state",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests"
+  },
+  {
+    "id": "QA-052",
+    "criterion": "Queued state",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests"
+  },
+  {
+    "id": "QA-053",
+    "criterion": "Running state",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests"
+  },
+  {
+    "id": "QA-054",
+    "criterion": "Validating state",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests"
+  },
+  {
+    "id": "QA-055",
+    "criterion": "Completed state",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests"
+  },
+  {
+    "id": "QA-056",
+    "criterion": "Failed state",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests"
+  },
+  {
+    "id": "QA-057",
+    "criterion": "Blocked state",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests"
+  },
+  {
+    "id": "QA-058",
+    "criterion": "Illegal transition rejection",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests"
+  },
+  {
+    "id": "QA-059",
+    "criterion": "Completed terminal",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests"
+  },
+  {
+    "id": "QA-060",
+    "criterion": "Blocked terminal",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "state tests"
+  },
+  {
+    "id": "QA-061",
+    "criterion": "Sequential scheduler",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime"
+  },
+  {
+    "id": "QA-062",
+    "criterion": "Maximum attempts three",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime"
+  },
+  {
+    "id": "QA-063",
+    "criterion": "Injected fail once",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime"
+  },
+  {
+    "id": "QA-064",
+    "criterion": "Retry success second attempt",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime"
+  },
+  {
+    "id": "QA-065",
+    "criterion": "Injected permanent failure",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime"
+  },
+  {
+    "id": "QA-066",
+    "criterion": "Permanent failure three attempts",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime"
+  },
+  {
+    "id": "QA-067",
+    "criterion": "Dependent blocked",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime"
+  },
+  {
+    "id": "QA-068",
+    "criterion": "Independent tail completes",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime"
+  },
+  {
+    "id": "QA-069",
+    "criterion": "Fault cache exclusion",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime"
+  },
+  {
+    "id": "QA-070",
+    "criterion": "No production execution",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "synthetic runtime"
+  },
+  {
+    "id": "QA-071",
+    "criterion": "External output root",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence"
+  },
+  {
+    "id": "QA-072",
+    "criterion": "D drive Windows",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence"
+  },
+  {
+    "id": "QA-073",
+    "criterion": "C minimum 3GiB",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence"
+  },
+  {
+    "id": "QA-074",
+    "criterion": "D minimum 30GiB",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence"
+  },
+  {
+    "id": "QA-075",
+    "criterion": "Dedicated TEMP",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence"
+  },
+  {
+    "id": "QA-076",
+    "criterion": "Dedicated cache",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence"
+  },
+  {
+    "id": "QA-077",
+    "criterion": "Offline environment flags",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence"
+  },
+  {
+    "id": "QA-078",
+    "criterion": "Process timeout 120 seconds",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence"
+  },
+  {
+    "id": "QA-079",
+    "criterion": "Disk polling",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence"
+  },
+  {
+    "id": "QA-080",
+    "criterion": "Sampled CPU/RAM metrics",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "code inspection and local resource evidence"
+  },
+  {
+    "id": "QA-081",
+    "criterion": "Cache fixture identity",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime"
+  },
+  {
+    "id": "QA-082",
+    "criterion": "Cache runtime fingerprint",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime"
+  },
+  {
+    "id": "QA-083",
+    "criterion": "Cache key",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime"
+  },
+  {
+    "id": "QA-084",
+    "criterion": "Cache size",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime"
+  },
+  {
+    "id": "QA-085",
+    "criterion": "Cache SHA256",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime"
+  },
+  {
+    "id": "QA-086",
+    "criterion": "Tampered cache rejected",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime"
+  },
+  {
+    "id": "QA-087",
+    "criterion": "Fresh cache decode",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime"
+  },
+  {
+    "id": "QA-088",
+    "criterion": "Five eligible hits",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime"
+  },
+  {
+    "id": "QA-089",
+    "criterion": "Exclusive output names",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime"
+  },
+  {
+    "id": "QA-090",
+    "criterion": "Cache report authorization gate",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "cache regression and runtime"
+  },
+  {
+    "id": "QA-091",
+    "criterion": "Checkpoint snapshots",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection"
+  },
+  {
+    "id": "QA-092",
+    "criterion": "Checkpoint sequence",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection"
+  },
+  {
+    "id": "QA-093",
+    "criterion": "Checkpoint fsync",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection"
+  },
+  {
+    "id": "QA-094",
+    "criterion": "Incomplete recovery gate",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection"
+  },
+  {
+    "id": "QA-095",
+    "criterion": "Corrupt checkpoint fallback",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection"
+  },
+  {
+    "id": "QA-096",
+    "criterion": "Same root recovery",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection"
+  },
+  {
+    "id": "QA-097",
+    "criterion": "Completed run restart rejection",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection"
+  },
+  {
+    "id": "QA-098",
+    "criterion": "Restart all no reuse",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection"
+  },
+  {
+    "id": "QA-099",
+    "criterion": "Mutually exclusive recovery/cache",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection"
+  },
+  {
+    "id": "QA-100",
+    "criterion": "No destructive cleanup",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "simulated recovery and code inspection"
+  },
+  {
+    "id": "QA-101",
+    "criterion": "H264 320x568",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA"
+  },
+  {
+    "id": "QA-102",
+    "criterion": "25fps exact frames",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA"
+  },
+  {
+    "id": "QA-103",
+    "criterion": "Stream duration/start",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA"
+  },
+  {
+    "id": "QA-104",
+    "criterion": "AAC mono 24kHz",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA"
+  },
+  {
+    "id": "QA-105",
+    "criterion": "Full decode",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA"
+  },
+  {
+    "id": "QA-106",
+    "criterion": "Horizontal trajectory",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA"
+  },
+  {
+    "id": "QA-107",
+    "criterion": "Vertical trajectory",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA"
+  },
+  {
+    "id": "QA-108",
+    "criterion": "Mouth activity/RMS",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA"
+  },
+  {
+    "id": "QA-109",
+    "criterion": "Layout bars",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA"
+  },
+  {
+    "id": "QA-110",
+    "criterion": "Independent report verification",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "fresh media QA"
+  },
+  {
+    "id": "QA-111",
+    "criterion": "Per-episode reports",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT"
+  },
+  {
+    "id": "QA-112",
+    "criterion": "Technique totals",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT"
+  },
+  {
+    "id": "QA-113",
+    "criterion": "Global blocked count",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT"
+  },
+  {
+    "id": "QA-114",
+    "criterion": "Production ETA unknown",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT"
+  },
+  {
+    "id": "QA-115",
+    "criterion": "Synthetic progress terminal count",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT"
+  },
+  {
+    "id": "QA-116",
+    "criterion": "Synthetic ETA zero at completion",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT"
+  },
+  {
+    "id": "QA-117",
+    "criterion": "28 regression tests",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT"
+  },
+  {
+    "id": "QA-118",
+    "criterion": "Ubuntu CI",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT"
+  },
+  {
+    "id": "QA-119",
+    "criterion": "Windows CI",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT"
+  },
+  {
+    "id": "QA-120",
+    "criterion": "Owner runtime and visual acceptance",
+    "status": "pending_evidence",
+    "scope": "Phase4G synthetic orchestration only",
+    "evidence_required": "reports, CI and owner UAT"
+  }
+]
