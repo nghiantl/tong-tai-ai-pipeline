@@ -77,7 +77,7 @@ def assembly_args(ff,selected,folder):
     for row,path,wav in selected:args+=["-i",str(path)]
     args+=["-i",str(folder/"timeline.wav")]
     graph=";".join(f"[{i}:v]setpts=PTS-STARTPTS,setsar=1[v{i}]" for i in range(8))+";"+"".join(f"[v{i}]" for i in range(8))+"concat=n=8:v=1:a=0[v]"
-    return args+["-filter_complex",graph,"-map","[v]","-map","8:a:0","-c:v","libx264","-pix_fmt","yuv420p","-threads","4","-r","25","-frames:v","750","-t","30","-c:a","aac","-ar","24000","-ac","1","-b:a","96k",str(folder/"synthetic-30s.mp4")]
+    return args+["-filter_complex",graph,"-map","[v]","-map","8:a:0","-c:v","libx264","-pix_fmt","yuv420p","-threads","4","-r","25","-t","30","-c:a","aac","-ar","24000","-ac","1","-b:a","96k",str(folder/"synthetic-30s.mp4")]
 def run(out,font,license_file,source,cache_from=None,restart_from=None):
     p.require(not(cache_from and restart_from),"choose cache or recovery")
     root=g.safe_root(out);root.mkdir(parents=True,exist_ok=True)
@@ -112,7 +112,7 @@ def run(out,font,license_file,source,cache_from=None,restart_from=None):
             if old:
                 oldrow=next(z for z in old[1]["routes"] if z["route"]==name)
                 prev=Path(oldrow["report"]).resolve().parent
-                p.require(prev.parent==rr and oldrow["state"]=="completed","cache route location")
+                p.require(prev.parent==rr and oldrow["state"]=="completed" and p.sha(prev/report_name)==oldrow["report_sha256"],"cache route location/integrity")
             for n in range(1,4):
                 g.transition(row,"running");row["attempts"]=n;checkpoint()
                 try:
@@ -125,14 +125,16 @@ def run(out,font,license_file,source,cache_from=None,restart_from=None):
                     row.update(report=str(x),report_sha256=p.sha(x),verification=v,cache_hits=sum(z.get("cache_hit",False) for z in d["results"]),metrics=metric,validator_metrics=vm)
                     row["attempt_log"].append({"attempt":n,"status":"pass"});g.transition(row,"completed");route_paths[name]=(x,d);checkpoint();break
                 except (ValueError,OSError,RuntimeError,KeyError) as e:
-                    g.transition(row,"failed");row["attempt_log"].append({"attempt":n,"error":str(e)});checkpoint()
+                    if row["state"] in ("running","validating"):g.transition(row,"failed")
+                    else:raise
+                    row["attempt_log"].append({"attempt":n,"error":str(e)});checkpoint()
                     if n<3 and guard():g.transition(row,"queued");checkpoint()
                     else:raise
         selected=[]
         for row in h.timeline():
             x,d=route_paths[row["route"]]
             z=next(z for z in d["results"] if z["config"].get("id",z["config"].get("effect"))==row["fixture"])
-            p.require(z["config"]["frames"]==row["frames"],"fixture length")
+            p.require(z["config"]["frames"]==row["frames"] and z["status"]=="pass","fixture length/status")
             path=within(x.parent,z["filename"]);p.require(path.parent==x.parent and p.sha(path)==z["sha256"],"source clip identity")
             wav=within(x.parent,z["wav_filename"]) if row["route"]=="lip" else None
             if wav:p.require(p.sha(wav)==z["wav_sha256"],"source WAV identity")
@@ -140,13 +142,14 @@ def run(out,font,license_file,source,cache_from=None,restart_from=None):
         report["selected"]=[{**row,"path":str(path),"sha256":p.sha(path),"wav":str(wav) if wav else None,"wav_sha256":p.sha(wav) if wav else None} for row,path,wav in selected]
         report["audio"]=build_mix(folder,selected);checkpoint()
         text=route_paths["text"][1]["font"];report["font"]=text
+        p.require(text["font_sha256"]==report["runtime"]["font_sha256"] and text["license_sha256"]==report["runtime"]["license_sha256"],"font binding")
         report["emoji"]={"required":"❤️","missing_production":text["missing_production"],"status":"blocked_pending_glyph_and_visual_qualification","render_authorized":False}
         _,metric=call(assembly_args(ff,selected,folder),300);report["assembly_metrics"]=metric
         target=folder/"synthetic-30s.mp4";report["output"]={"filename":target.name,"sha256":p.sha(target),"bytes":target.stat().st_size}
-        report["status"]=PASS
         import verify_final as v
         report["final_qa"]=v.media(folder,report,ff,fp,env,guard)
         p.require(guard(),"disk floor")
+        report["status"]=PASS
     except (ValueError,OSError,RuntimeError,KeyError,StopIteration) as e:report.update(status="failed",error=str(e))
     report["progress"]=g.progress(rows,time.monotonic()-start);g.save(folder/"qualification-report.json",report)
     print(json.dumps({"report":str(folder/"qualification-report.json"),"status":report["status"],"render_authorized":False,"route_cache_hits":sum(r.get("cache_hits",0) for r in rows)}))
