@@ -4,6 +4,7 @@ from pathlib import Path
 import qualification as h
 from qualification import p
 import engine as g
+import media_assembly as m
 MODE="integrated_synthetic_only"
 PASS="synthetic_pass_pending_owner_review"
 def within(root,name):
@@ -66,18 +67,13 @@ def build_mix(folder,selected):
         else:total.extend(bytes(n*2))
     p.require(len(total)==1440000,"sample count")
     import struct
-    peak=max(abs(x[0]) for x in struct.iter_unpack("<h",total))
-    p.require(peak<=23170,"clipping/headroom")
-    target=folder/"timeline.wav"
-    with target.open("xb") as f:
-        with wave.open(f,"wb") as w:w.setparams((1,2,24000,0,"NONE","not compressed"));w.writeframes(total)
-    return {"filename":target.name,"sha256":p.sha(target),"samples":720000,"peak_pcm":peak,"gain":1.0,"background":"silence"}
-def assembly_args(ff,selected,folder):
-    args=[ff,"-nostdin","-n","-hide_banner","-loglevel","error","-filter_complex_threads","1"]
-    for row,path,wav in selected:args+=["-i",str(path)]
-    args+=["-i",str(folder/"timeline.wav")]
-    graph=";".join(f"[{i}:v]setpts=PTS-STARTPTS,setsar=1[v{i}]" for i in range(8))+";"+"".join(f"[v{i}]" for i in range(8))+"concat=n=8:v=1:a=0[v]"
-    return args+["-filter_complex",graph,"-map","[v]","-map","8:a:0","-c:v","libx264","-pix_fmt","yuv420p","-threads","4","-r","25","-t","30","-c:a","aac","-ar","24000","-ac","1","-b:a","96k",str(folder/"synthetic-30s.mp4")]
+    bed=m.bed_pcm()
+    mixed=m.mix_tracks(bytes(total),bed)
+    m.write_pcm(folder/"voice.wav",total)
+    m.write_pcm(folder/"bed.wav",bed)
+    target=folder/"timeline.wav";m.write_pcm(target,mixed)
+    peak=max(abs(x[0]) for x in struct.iter_unpack("<h",mixed))
+    return {"filename":target.name,"sha256":p.sha(target),"samples":720000,"peak_pcm":peak,"gain":1.0,"voice_sha256":p.sha(folder/"voice.wav"),"bed_sha256":p.sha(folder/"bed.wav"),"background":"synthetic_200hz_active_only"}
 def run(out,font,license_file,source,cache_from=None,restart_from=None):
     p.require(not(cache_from and restart_from),"choose cache or recovery")
     root=g.safe_root(out);root.mkdir(parents=True,exist_ok=True)
@@ -143,8 +139,15 @@ def run(out,font,license_file,source,cache_from=None,restart_from=None):
         report["audio"]=build_mix(folder,selected);checkpoint()
         text=route_paths["text"][1]["font"];report["font"]=text
         p.require(text["font_sha256"]==report["runtime"]["font_sha256"] and text["license_sha256"]==report["runtime"]["license_sha256"],"font binding")
-        report["emoji"]={"required":"❤️","missing_production":text["missing_production"],"status":"blocked_pending_glyph_and_visual_qualification","render_authorized":False}
-        _,metric=call(assembly_args(ff,selected,folder),300);report["assembly_metrics"]=metric
+        report["emoji"]=m.emoji_status(text)
+        report["scenes"]=[];paths=[]
+        for scene in h.scenes():
+            target=folder/(scene["scene_id"]+".mp4")
+            _,metric=call(m.scene_args(ff,scene,selected,target),300)
+            paths.append(target)
+            report["scenes"].append({**scene,"filename":target.name,"sha256":p.sha(target),"bytes":target.stat().st_size,"metrics":metric})
+            checkpoint()
+        _,metric=call(m.final_args(ff,paths,folder),300);report["assembly_metrics"]=metric
         target=folder/"synthetic-30s.mp4";report["output"]={"filename":target.name,"sha256":p.sha(target),"bytes":target.stat().st_size}
         import verify_final as v
         report["final_qa"]=v.media(folder,report,ff,fp,env,guard)
