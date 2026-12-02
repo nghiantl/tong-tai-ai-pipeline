@@ -80,10 +80,34 @@ def media(folder,d,ff,fp,env,guard):
             expected.extend(read_wav(w,n))
         else:
             p.require(selected["wav"] is None and selected["wav_sha256"] is None,"unexpected audio");expected.extend(bytes(n*2))
-    p.require(bytes(expected)==pcm,"PCM assembly differs")
+    voice=folder/"voice.wav";bed=folder/"bed.wav"
+    p.require(voice.resolve().parent==bed.resolve().parent==folder,"track containment")
+    p.require(p.sha(voice)==d["audio"]["voice_sha256"] and p.sha(bed)==d["audio"]["bed_sha256"],"track hash")
+    voice_pcm=read_wav(voice,720000);bed_pcm=read_wav(bed,720000)
+    p.require(bytes(expected)==voice_pcm,"source PCM assembly differs")
+    active=active_frames()
+    calibration=b"".join(struct.pack("<h",round(600*math.sin(2*math.pi*200*i/24000))) for i in range(960))
+    p.require(bed_pcm==b"".join(calibration if i in active else bytes(1920) for i in range(750)),"calibration PCM differs")
+    p.require(pcm==b"".join(struct.pack("<h",a+b) for (a,),(b,) in zip(struct.iter_unpack("<h",voice_pcm),struct.iter_unpack("<h",bed_pcm))),"mixed PCM differs")
+    p.require(len(d["scenes"])==4,"scene coverage")
+    for scene,r in zip(h.scenes(),d["scenes"]):
+        p.require(all(r[k]==value for k,value in scene.items()),"scene timeline")
+        path=folder/(scene["scene_id"]+".mp4")
+        p.require(path.resolve().parent==folder and r["filename"]==path.name and p.sha(path)==r["sha256"] and path.stat().st_size==r["bytes"],"scene identity")
+        info=json.loads(call([fp,"-v","error","-count_frames","-show_streams","-show_format","-of","json",str(path)],env,guard))
+        p.require(len(info["streams"])==1,"scene silent")
+        st=info["streams"][0]
+        p.require((st["codec_name"],st["width"],st["height"],st["pix_fmt"],st["avg_frame_rate"],int(st["nb_read_frames"]),st.get("sample_aspect_ratio"))==("h264",1080,1920,"yuv420p","25/1",scene["frames"],"1:1"),"scene format")
+        p.require(abs(float(st["start_time"]))<=.001 and abs(float(st["duration"])-scene["frames"]/25)<=.001,"scene timing")
+        sample=pixels(path);segment=raw[scene["start_frame"]*size:scene["end_frame"]*size]
+        p.require(len(sample)==len(segment),"scene decoded coverage")
+        for i in range(scene["frames"]):
+            a=sample[i*size:(i+1)*size];b=segment[i*size:(i+1)*size]
+            p.require(sum(abs(x-y) for x,y in zip(a,b))/size<=5.0,"scene/final frame mismatch")
+    p.require(d["emoji"]["required"]=="❤️" and d["emoji"]["render_authorized"] is False and d["emoji"]["variation_sequence_verified"] is False,"emoji remains blocked")
     decoded=call(prefix+["-map","0:a:0","-ac","1","-ar","24000","-f","s16le","pipe:1"],env,guard)
     a=audio_check(pcm);b=audio_check(decoded,True)
-    return {"errors":0,"frames":750,"duration":30,"shots":8,"route_clips":24,"samples":720000,"max_frame_mae":round(max_mae,6),"pcm":a,"aac":b,"render_authorized":False}
+    return {"errors":0,"frames":750,"duration":30,"shots":8,"scenes":4,"route_clips":24,"samples":720000,"max_frame_mae":round(max_mae,6),"pcm":a,"aac":b,"render_authorized":False}
 def verify(path):
     path=Path(path).resolve();folder=path.parent;d=p.load(path)
     p.require(d["status"]=="synthetic_pass_pending_owner_review","report status")
