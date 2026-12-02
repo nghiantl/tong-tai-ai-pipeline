@@ -1,0 +1,902 @@
+[
+  {
+    "id": "QA-001",
+    "criterion": "Read-only manifest",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and inherited validators"
+  },
+  {
+    "id": "QA-002",
+    "criterion": "Exact queue coverage",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and inherited validators"
+  },
+  {
+    "id": "QA-003",
+    "criterion": "Canonical row keys",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and inherited validators"
+  },
+  {
+    "id": "QA-004",
+    "criterion": "460 distinct shots",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and inherited validators"
+  },
+  {
+    "id": "QA-005",
+    "criterion": "204 asset validation inherited",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and inherited validators"
+  },
+  {
+    "id": "QA-006",
+    "criterion": "169 audio links",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and inherited validators"
+  },
+  {
+    "id": "QA-007",
+    "criterion": "Prior phase protection",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and inherited validators"
+  },
+  {
+    "id": "QA-008",
+    "criterion": "11 episodes",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and inherited validators"
+  },
+  {
+    "id": "QA-009",
+    "criterion": "198 scenes",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and inherited validators"
+  },
+  {
+    "id": "QA-010",
+    "criterion": "1980 seconds",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and inherited validators"
+  },
+  {
+    "id": "QA-011",
+    "criterion": "295 motion tasks",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and blockers"
+  },
+  {
+    "id": "QA-012",
+    "criterion": "94 I2V tasks",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and blockers"
+  },
+  {
+    "id": "QA-013",
+    "criterion": "70 lip tasks",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and blockers"
+  },
+  {
+    "id": "QA-014",
+    "criterion": "One overlay task",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and blockers"
+  },
+  {
+    "id": "QA-015",
+    "criterion": "Source blockers retained",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and blockers"
+  },
+  {
+    "id": "QA-016",
+    "criterion": "New motion blockers",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and blockers"
+  },
+  {
+    "id": "QA-017",
+    "criterion": "New I2V blockers",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and blockers"
+  },
+  {
+    "id": "QA-018",
+    "criterion": "New lip blockers",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and blockers"
+  },
+  {
+    "id": "QA-019",
+    "criterion": "Heart blocker",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and blockers"
+  },
+  {
+    "id": "QA-020",
+    "criterion": "Zero render authorization",
+    "status": "pending_evidence",
+    "evidence_required": "CI inventory and blockers"
+  },
+  {
+    "id": "QA-021",
+    "criterion": "Four exact source routes",
+    "status": "pending_evidence",
+    "evidence_required": "source inspection and local source suite reports"
+  },
+  {
+    "id": "QA-022",
+    "criterion": "Motion CLI reused",
+    "status": "pending_evidence",
+    "evidence_required": "source inspection and local source suite reports"
+  },
+  {
+    "id": "QA-023",
+    "criterion": "Text CLI reused",
+    "status": "pending_evidence",
+    "evidence_required": "source inspection and local source suite reports"
+  },
+  {
+    "id": "QA-024",
+    "criterion": "I2V CLI reused",
+    "status": "pending_evidence",
+    "evidence_required": "source inspection and local source suite reports"
+  },
+  {
+    "id": "QA-025",
+    "criterion": "Lip CLI reused",
+    "status": "pending_evidence",
+    "evidence_required": "source inspection and local source suite reports"
+  },
+  {
+    "id": "QA-026",
+    "criterion": "Motion validator reused",
+    "status": "pending_evidence",
+    "evidence_required": "source inspection and local source suite reports"
+  },
+  {
+    "id": "QA-027",
+    "criterion": "Text validator reused",
+    "status": "pending_evidence",
+    "evidence_required": "source inspection and local source suite reports"
+  },
+  {
+    "id": "QA-028",
+    "criterion": "I2V validator reused",
+    "status": "pending_evidence",
+    "evidence_required": "source inspection and local source suite reports"
+  },
+  {
+    "id": "QA-029",
+    "criterion": "Lip validator reused",
+    "status": "pending_evidence",
+    "evidence_required": "source inspection and local source suite reports"
+  },
+  {
+    "id": "QA-030",
+    "criterion": "24 fixture results",
+    "status": "pending_evidence",
+    "evidence_required": "source inspection and local source suite reports"
+  },
+  {
+    "id": "QA-031",
+    "criterion": "Sequential suite dispatch",
+    "status": "pending_evidence",
+    "evidence_required": "state history and local runtime"
+  },
+  {
+    "id": "QA-032",
+    "criterion": "Planned state",
+    "status": "pending_evidence",
+    "evidence_required": "state history and local runtime"
+  },
+  {
+    "id": "QA-033",
+    "criterion": "Queued state",
+    "status": "pending_evidence",
+    "evidence_required": "state history and local runtime"
+  },
+  {
+    "id": "QA-034",
+    "criterion": "Running state",
+    "status": "pending_evidence",
+    "evidence_required": "state history and local runtime"
+  },
+  {
+    "id": "QA-035",
+    "criterion": "Validating state",
+    "status": "pending_evidence",
+    "evidence_required": "state history and local runtime"
+  },
+  {
+    "id": "QA-036",
+    "criterion": "Completed state",
+    "status": "pending_evidence",
+    "evidence_required": "state history and local runtime"
+  },
+  {
+    "id": "QA-037",
+    "criterion": "Failed state",
+    "status": "pending_evidence",
+    "evidence_required": "state history and local runtime"
+  },
+  {
+    "id": "QA-038",
+    "criterion": "Three attempt limit",
+    "status": "pending_evidence",
+    "evidence_required": "state history and local runtime"
+  },
+  {
+    "id": "QA-039",
+    "criterion": "No production execution",
+    "status": "pending_evidence",
+    "evidence_required": "state history and local runtime"
+  },
+  {
+    "id": "QA-040",
+    "criterion": "No neural inference",
+    "status": "pending_evidence",
+    "evidence_required": "state history and local runtime"
+  },
+  {
+    "id": "QA-041",
+    "criterion": "Eight selected shots",
+    "status": "pending_evidence",
+    "evidence_required": "timeline regression and source hashes"
+  },
+  {
+    "id": "QA-042",
+    "criterion": "Motion hold 225 frames",
+    "status": "pending_evidence",
+    "evidence_required": "timeline regression and source hashes"
+  },
+  {
+    "id": "QA-043",
+    "criterion": "Motion pan 25 frames",
+    "status": "pending_evidence",
+    "evidence_required": "timeline regression and source hashes"
+  },
+  {
+    "id": "QA-044",
+    "criterion": "I2V baseline 75 frames",
+    "status": "pending_evidence",
+    "evidence_required": "timeline regression and source hashes"
+  },
+  {
+    "id": "QA-045",
+    "criterion": "I2V reverse 75 frames",
+    "status": "pending_evidence",
+    "evidence_required": "timeline regression and source hashes"
+  },
+  {
+    "id": "QA-046",
+    "criterion": "Lip preroll 75 frames",
+    "status": "pending_evidence",
+    "evidence_required": "timeline regression and source hashes"
+  },
+  {
+    "id": "QA-047",
+    "criterion": "Lip postroll 100 frames",
+    "status": "pending_evidence",
+    "evidence_required": "timeline regression and source hashes"
+  },
+  {
+    "id": "QA-048",
+    "criterion": "Lip edge 50 frames",
+    "status": "pending_evidence",
+    "evidence_required": "timeline regression and source hashes"
+  },
+  {
+    "id": "QA-049",
+    "criterion": "Text static 125 frames",
+    "status": "pending_evidence",
+    "evidence_required": "timeline regression and source hashes"
+  },
+  {
+    "id": "QA-050",
+    "criterion": "Continuous shot timeline",
+    "status": "pending_evidence",
+    "evidence_required": "timeline regression and source hashes"
+  },
+  {
+    "id": "QA-051",
+    "criterion": "Four scene groups",
+    "status": "pending_evidence",
+    "evidence_required": "scene probes and local validator"
+  },
+  {
+    "id": "QA-052",
+    "criterion": "Scene 01 250 frames",
+    "status": "pending_evidence",
+    "evidence_required": "scene probes and local validator"
+  },
+  {
+    "id": "QA-053",
+    "criterion": "Scene 02 150 frames",
+    "status": "pending_evidence",
+    "evidence_required": "scene probes and local validator"
+  },
+  {
+    "id": "QA-054",
+    "criterion": "Scene 03 225 frames",
+    "status": "pending_evidence",
+    "evidence_required": "scene probes and local validator"
+  },
+  {
+    "id": "QA-055",
+    "criterion": "Scene 04 125 frames",
+    "status": "pending_evidence",
+    "evidence_required": "scene probes and local validator"
+  },
+  {
+    "id": "QA-056",
+    "criterion": "Lossless intermediate encoding",
+    "status": "pending_evidence",
+    "evidence_required": "scene probes and local validator"
+  },
+  {
+    "id": "QA-057",
+    "criterion": "Silent scene streams",
+    "status": "pending_evidence",
+    "evidence_required": "scene probes and local validator"
+  },
+  {
+    "id": "QA-058",
+    "criterion": "Scene hashes",
+    "status": "pending_evidence",
+    "evidence_required": "scene probes and local validator"
+  },
+  {
+    "id": "QA-059",
+    "criterion": "Scene frame comparisons",
+    "status": "pending_evidence",
+    "evidence_required": "scene probes and local validator"
+  },
+  {
+    "id": "QA-060",
+    "criterion": "Hard cut boundaries",
+    "status": "pending_evidence",
+    "evidence_required": "scene probes and local validator"
+  },
+  {
+    "id": "QA-061",
+    "criterion": "Final H264",
+    "status": "pending_evidence",
+    "evidence_required": "final probe and decode"
+  },
+  {
+    "id": "QA-062",
+    "criterion": "1080 width",
+    "status": "pending_evidence",
+    "evidence_required": "final probe and decode"
+  },
+  {
+    "id": "QA-063",
+    "criterion": "1920 height",
+    "status": "pending_evidence",
+    "evidence_required": "final probe and decode"
+  },
+  {
+    "id": "QA-064",
+    "criterion": "YUV420p",
+    "status": "pending_evidence",
+    "evidence_required": "final probe and decode"
+  },
+  {
+    "id": "QA-065",
+    "criterion": "SAR 1:1",
+    "status": "pending_evidence",
+    "evidence_required": "final probe and decode"
+  },
+  {
+    "id": "QA-066",
+    "criterion": "25 fps",
+    "status": "pending_evidence",
+    "evidence_required": "final probe and decode"
+  },
+  {
+    "id": "QA-067",
+    "criterion": "750 frames",
+    "status": "pending_evidence",
+    "evidence_required": "final probe and decode"
+  },
+  {
+    "id": "QA-068",
+    "criterion": "30 second duration",
+    "status": "pending_evidence",
+    "evidence_required": "final probe and decode"
+  },
+  {
+    "id": "QA-069",
+    "criterion": "Zero stream starts",
+    "status": "pending_evidence",
+    "evidence_required": "final probe and decode"
+  },
+  {
+    "id": "QA-070",
+    "criterion": "Full decode",
+    "status": "pending_evidence",
+    "evidence_required": "final probe and decode"
+  },
+  {
+    "id": "QA-071",
+    "criterion": "AAC mono",
+    "status": "pending_evidence",
+    "evidence_required": "PCM regression and local validator"
+  },
+  {
+    "id": "QA-072",
+    "criterion": "24000 Hz",
+    "status": "pending_evidence",
+    "evidence_required": "PCM regression and local validator"
+  },
+  {
+    "id": "QA-073",
+    "criterion": "720000 PCM samples",
+    "status": "pending_evidence",
+    "evidence_required": "PCM regression and local validator"
+  },
+  {
+    "id": "QA-074",
+    "criterion": "Exact source tone track",
+    "status": "pending_evidence",
+    "evidence_required": "PCM regression and local validator"
+  },
+  {
+    "id": "QA-075",
+    "criterion": "Exact calibration track",
+    "status": "pending_evidence",
+    "evidence_required": "PCM regression and local validator"
+  },
+  {
+    "id": "QA-076",
+    "criterion": "200Hz calibration amplitude",
+    "status": "pending_evidence",
+    "evidence_required": "PCM regression and local validator"
+  },
+  {
+    "id": "QA-077",
+    "criterion": "Samplewise summation",
+    "status": "pending_evidence",
+    "evidence_required": "PCM regression and local validator"
+  },
+  {
+    "id": "QA-078",
+    "criterion": "Headroom guard",
+    "status": "pending_evidence",
+    "evidence_required": "PCM regression and local validator"
+  },
+  {
+    "id": "QA-079",
+    "criterion": "Track hash integrity",
+    "status": "pending_evidence",
+    "evidence_required": "PCM regression and local validator"
+  },
+  {
+    "id": "QA-080",
+    "criterion": "No film dialogue",
+    "status": "pending_evidence",
+    "evidence_required": "PCM regression and local validator"
+  },
+  {
+    "id": "QA-081",
+    "criterion": "115 active frames",
+    "status": "pending_evidence",
+    "evidence_required": "audio windows and decoded QA"
+  },
+  {
+    "id": "QA-082",
+    "criterion": "635 silent frames",
+    "status": "pending_evidence",
+    "evidence_required": "audio windows and decoded QA"
+  },
+  {
+    "id": "QA-083",
+    "criterion": "Preroll preserved",
+    "status": "pending_evidence",
+    "evidence_required": "audio windows and decoded QA"
+  },
+  {
+    "id": "QA-084",
+    "criterion": "Postroll preserved",
+    "status": "pending_evidence",
+    "evidence_required": "audio windows and decoded QA"
+  },
+  {
+    "id": "QA-085",
+    "criterion": "Edge active window",
+    "status": "pending_evidence",
+    "evidence_required": "audio windows and decoded QA"
+  },
+  {
+    "id": "QA-086",
+    "criterion": "AAC decoded duration",
+    "status": "pending_evidence",
+    "evidence_required": "audio windows and decoded QA"
+  },
+  {
+    "id": "QA-087",
+    "criterion": "Active RMS range",
+    "status": "pending_evidence",
+    "evidence_required": "audio windows and decoded QA"
+  },
+  {
+    "id": "QA-088",
+    "criterion": "Silent leakage limit",
+    "status": "pending_evidence",
+    "evidence_required": "audio windows and decoded QA"
+  },
+  {
+    "id": "QA-089",
+    "criterion": "No clipping",
+    "status": "pending_evidence",
+    "evidence_required": "audio windows and decoded QA"
+  },
+  {
+    "id": "QA-090",
+    "criterion": "No frame mismatch above tolerance",
+    "status": "pending_evidence",
+    "evidence_required": "audio windows and decoded QA"
+  },
+  {
+    "id": "QA-091",
+    "criterion": "Existing Noto provenance declaration",
+    "status": "pending_evidence",
+    "evidence_required": "font gate, owner review; heart remains blocked"
+  },
+  {
+    "id": "QA-092",
+    "criterion": "OFL declaration",
+    "status": "pending_evidence",
+    "evidence_required": "font gate, owner review; heart remains blocked"
+  },
+  {
+    "id": "QA-093",
+    "criterion": "Font hash binding",
+    "status": "pending_evidence",
+    "evidence_required": "font gate, owner review; heart remains blocked"
+  },
+  {
+    "id": "QA-094",
+    "criterion": "License hash binding",
+    "status": "pending_evidence",
+    "evidence_required": "font gate, owner review; heart remains blocked"
+  },
+  {
+    "id": "QA-095",
+    "criterion": "Vietnamese synthetic glyphs",
+    "status": "pending_evidence",
+    "evidence_required": "font gate, owner review; heart remains blocked"
+  },
+  {
+    "id": "QA-096",
+    "criterion": "Vietnamese rendered fixtures",
+    "status": "pending_evidence",
+    "evidence_required": "font gate, owner review; heart remains blocked"
+  },
+  {
+    "id": "QA-097",
+    "criterion": "Heart codepoints preserved",
+    "status": "pending_evidence",
+    "evidence_required": "font gate, owner review; heart remains blocked"
+  },
+  {
+    "id": "QA-098",
+    "criterion": "Base glyph coverage report",
+    "status": "pending_evidence",
+    "evidence_required": "font gate, owner review; heart remains blocked"
+  },
+  {
+    "id": "QA-099",
+    "criterion": "Variation selector qualification blocked if unverified",
+    "status": "pending_evidence",
+    "evidence_required": "font gate, owner review; heart remains blocked"
+  },
+  {
+    "id": "QA-100",
+    "criterion": "No production font authorization",
+    "status": "pending_evidence",
+    "evidence_required": "font gate, owner review; heart remains blocked"
+  },
+  {
+    "id": "QA-101",
+    "criterion": "External dedicated root",
+    "status": "pending_evidence",
+    "evidence_required": "code inspection, disk and timeout simulation"
+  },
+  {
+    "id": "QA-102",
+    "criterion": "Windows D drive",
+    "status": "pending_evidence",
+    "evidence_required": "code inspection, disk and timeout simulation"
+  },
+  {
+    "id": "QA-103",
+    "criterion": "System disk floor 3GiB",
+    "status": "pending_evidence",
+    "evidence_required": "code inspection, disk and timeout simulation"
+  },
+  {
+    "id": "QA-104",
+    "criterion": "Output disk floor 30GiB",
+    "status": "pending_evidence",
+    "evidence_required": "code inspection, disk and timeout simulation"
+  },
+  {
+    "id": "QA-105",
+    "criterion": "Isolated TEMP",
+    "status": "pending_evidence",
+    "evidence_required": "code inspection, disk and timeout simulation"
+  },
+  {
+    "id": "QA-106",
+    "criterion": "Isolated cache",
+    "status": "pending_evidence",
+    "evidence_required": "code inspection, disk and timeout simulation"
+  },
+  {
+    "id": "QA-107",
+    "criterion": "Offline flags",
+    "status": "pending_evidence",
+    "evidence_required": "code inspection, disk and timeout simulation"
+  },
+  {
+    "id": "QA-108",
+    "criterion": "Suite timeout 1800s",
+    "status": "pending_evidence",
+    "evidence_required": "code inspection, disk and timeout simulation"
+  },
+  {
+    "id": "QA-109",
+    "criterion": "Assembly timeout 300s",
+    "status": "pending_evidence",
+    "evidence_required": "code inspection, disk and timeout simulation"
+  },
+  {
+    "id": "QA-110",
+    "criterion": "Process tree termination implementation",
+    "status": "pending_evidence",
+    "evidence_required": "code inspection, disk and timeout simulation"
+  },
+  {
+    "id": "QA-111",
+    "criterion": "Source runtime fingerprint",
+    "status": "pending_evidence",
+    "evidence_required": "local cache and source hashes"
+  },
+  {
+    "id": "QA-112",
+    "criterion": "FFmpeg hash",
+    "status": "pending_evidence",
+    "evidence_required": "local cache and source hashes"
+  },
+  {
+    "id": "QA-113",
+    "criterion": "FFprobe hash",
+    "status": "pending_evidence",
+    "evidence_required": "local cache and source hashes"
+  },
+  {
+    "id": "QA-114",
+    "criterion": "Cache report hash",
+    "status": "pending_evidence",
+    "evidence_required": "local cache and source hashes"
+  },
+  {
+    "id": "QA-115",
+    "criterion": "Cache root containment",
+    "status": "pending_evidence",
+    "evidence_required": "local cache and source hashes"
+  },
+  {
+    "id": "QA-116",
+    "criterion": "24 eligible source cache hits",
+    "status": "pending_evidence",
+    "evidence_required": "local cache and source hashes"
+  },
+  {
+    "id": "QA-117",
+    "criterion": "Fresh source validators",
+    "status": "pending_evidence",
+    "evidence_required": "local cache and source hashes"
+  },
+  {
+    "id": "QA-118",
+    "criterion": "Cache mismatch rejection",
+    "status": "pending_evidence",
+    "evidence_required": "local cache and source hashes"
+  },
+  {
+    "id": "QA-119",
+    "criterion": "No final output overwrite",
+    "status": "pending_evidence",
+    "evidence_required": "local cache and source hashes"
+  },
+  {
+    "id": "QA-120",
+    "criterion": "Fresh final assembly",
+    "status": "pending_evidence",
+    "evidence_required": "local cache and source hashes"
+  },
+  {
+    "id": "QA-121",
+    "criterion": "Exclusive checkpoints",
+    "status": "pending_evidence",
+    "evidence_required": "checkpoint tests and reports; sampled metrics"
+  },
+  {
+    "id": "QA-122",
+    "criterion": "Checkpoint fsync",
+    "status": "pending_evidence",
+    "evidence_required": "checkpoint tests and reports; sampled metrics"
+  },
+  {
+    "id": "QA-123",
+    "criterion": "Incomplete recovery gate",
+    "status": "pending_evidence",
+    "evidence_required": "checkpoint tests and reports; sampled metrics"
+  },
+  {
+    "id": "QA-124",
+    "criterion": "Corrupt checkpoint fallback",
+    "status": "pending_evidence",
+    "evidence_required": "checkpoint tests and reports; sampled metrics"
+  },
+  {
+    "id": "QA-125",
+    "criterion": "Same root recovery",
+    "status": "pending_evidence",
+    "evidence_required": "checkpoint tests and reports; sampled metrics"
+  },
+  {
+    "id": "QA-126",
+    "criterion": "Completed report restart rejection",
+    "status": "pending_evidence",
+    "evidence_required": "checkpoint tests and reports; sampled metrics"
+  },
+  {
+    "id": "QA-127",
+    "criterion": "Restart all policy",
+    "status": "pending_evidence",
+    "evidence_required": "checkpoint tests and reports; sampled metrics"
+  },
+  {
+    "id": "QA-128",
+    "criterion": "Cache/restart exclusivity",
+    "status": "pending_evidence",
+    "evidence_required": "checkpoint tests and reports; sampled metrics"
+  },
+  {
+    "id": "QA-129",
+    "criterion": "Resource sampling",
+    "status": "pending_evidence",
+    "evidence_required": "checkpoint tests and reports; sampled metrics"
+  },
+  {
+    "id": "QA-130",
+    "criterion": "Elapsed benchmark",
+    "status": "pending_evidence",
+    "evidence_required": "checkpoint tests and reports; sampled metrics"
+  },
+  {
+    "id": "QA-131",
+    "criterion": "Final output hash",
+    "status": "pending_evidence",
+    "evidence_required": "fresh independent validator"
+  },
+  {
+    "id": "QA-132",
+    "criterion": "Final output bytes",
+    "status": "pending_evidence",
+    "evidence_required": "fresh independent validator"
+  },
+  {
+    "id": "QA-133",
+    "criterion": "Independent source report binding",
+    "status": "pending_evidence",
+    "evidence_required": "fresh independent validator"
+  },
+  {
+    "id": "QA-134",
+    "criterion": "Selected source hashes",
+    "status": "pending_evidence",
+    "evidence_required": "fresh independent validator"
+  },
+  {
+    "id": "QA-135",
+    "criterion": "Selected WAV hashes",
+    "status": "pending_evidence",
+    "evidence_required": "fresh independent validator"
+  },
+  {
+    "id": "QA-136",
+    "criterion": "PCM identity reconstruction",
+    "status": "pending_evidence",
+    "evidence_required": "fresh independent validator"
+  },
+  {
+    "id": "QA-137",
+    "criterion": "All-frame reduced RGB comparisons",
+    "status": "pending_evidence",
+    "evidence_required": "fresh independent validator"
+  },
+  {
+    "id": "QA-138",
+    "criterion": "Independent final report equality",
+    "status": "pending_evidence",
+    "evidence_required": "fresh independent validator"
+  },
+  {
+    "id": "QA-139",
+    "criterion": "Readiness report",
+    "status": "pending_evidence",
+    "evidence_required": "fresh independent validator"
+  },
+  {
+    "id": "QA-140",
+    "criterion": "Production ETA null",
+    "status": "pending_evidence",
+    "evidence_required": "fresh independent validator"
+  },
+  {
+    "id": "QA-141",
+    "criterion": "34 new regression tests",
+    "status": "pending_evidence",
+    "evidence_required": "CI and owner UAT"
+  },
+  {
+    "id": "QA-142",
+    "criterion": "All prior regression tests",
+    "status": "pending_evidence",
+    "evidence_required": "CI and owner UAT"
+  },
+  {
+    "id": "QA-143",
+    "criterion": "CI readiness plan",
+    "status": "pending_evidence",
+    "evidence_required": "CI and owner UAT"
+  },
+  {
+    "id": "QA-144",
+    "criterion": "Ubuntu CI",
+    "status": "pending_evidence",
+    "evidence_required": "CI and owner UAT"
+  },
+  {
+    "id": "QA-145",
+    "criterion": "Windows CI",
+    "status": "pending_evidence",
+    "evidence_required": "CI and owner UAT"
+  },
+  {
+    "id": "QA-146",
+    "criterion": "Local baseline runtime",
+    "status": "pending_evidence",
+    "evidence_required": "CI and owner UAT"
+  },
+  {
+    "id": "QA-147",
+    "criterion": "Local cache runtime",
+    "status": "pending_evidence",
+    "evidence_required": "CI and owner UAT"
+  },
+  {
+    "id": "QA-148",
+    "criterion": "Independent final validation both runs",
+    "status": "pending_evidence",
+    "evidence_required": "CI and owner UAT"
+  },
+  {
+    "id": "QA-149",
+    "criterion": "Owner visual/listening QA",
+    "status": "pending_evidence",
+    "evidence_required": "CI and owner UAT"
+  },
+  {
+    "id": "QA-150",
+    "criterion": "Owner final acceptance and archive",
+    "status": "pending_evidence",
+    "evidence_required": "CI and owner UAT"
+  }
+]
