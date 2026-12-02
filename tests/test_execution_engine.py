@@ -112,4 +112,19 @@ class EngineTests(unittest.TestCase):
         self.assertTrue(all(t["state"]=="blocked" and not t["render_authorized"] for t in d["tasks"]))
         queue["tasks"][0]["state"]="queued"
         with self.assertRaises(ValueError):p.inventory(manifest,queue,registry)
+    def test_qa_rename_only(self):
+        original={"probe":{"streams":[{"codec_name":"h264","duration":"1.000"}],"format":{"filename":"attempt-1.mp4","duration":"1.000","size":"3063"}},"frames":25,"geometry_errors":0}
+        fresh=copy.deepcopy(original);fresh["probe"]["format"]["filename"]="final.mp4"
+        self.assertNotEqual(original,fresh)
+        self.assertEqual(v.stable_qa(original),v.stable_qa(fresh))
+        self.assertEqual(original["probe"]["format"]["filename"],"attempt-1.mp4")
+    def test_qa_other_metadata_not_ignored(self):
+        original={"probe":{"streams":[{"codec_name":"h264","duration":"1.000"}],"format":{"filename":"attempt.mp4","duration":"1.000","size":"3063"}},"frames":25,"geometry_errors":0}
+        for keys,value in [(("probe","format","duration"),"2.000"),(("probe","format","size"),"1"),(("frames",),24),(("geometry_errors",),1)]:
+            fresh=copy.deepcopy(original);x=fresh
+            for k in keys[:-1]:x=x[k]
+            x[keys[-1]]=value
+            self.assertNotEqual(v.stable_qa(original),v.stable_qa(fresh))
+        fresh=copy.deepcopy(original);fresh["probe"]["streams"][0]["codec_name"]="hevc"
+        self.assertNotEqual(v.stable_qa(original),v.stable_qa(fresh))
 if __name__=="__main__":unittest.main()
