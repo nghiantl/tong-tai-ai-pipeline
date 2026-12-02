@@ -23,14 +23,20 @@ def timeline():
         cursor+=n
     p.require(cursor==750,"timeline length")
     return rows
+def scenes():
+    rows=timeline();out=[]
+    for name,start,end in (("SYN-SC01",0,2),("SYN-SC02",2,4),("SYN-SC03",4,7),("SYN-SC04",7,8)):
+        shots=rows[start:end]
+        out.append({"scene_id":name,"route":shots[0]["route"],"first_shot":start,"end_shot":end,"start_frame":shots[0]["start_frame"],"end_frame":shots[-1]["end_frame"],"frames":sum(x["frames"] for x in shots)})
+    return out
 def readiness(manifest,queue):
     d=p.inventory(p.load(manifest),p.load(queue),p.load(ROOT/"production/Phase-4.B/renderer-registry.json"))
     extra={"motion_2_5d":["approved_shot_image_missing","real_visual_qa_pending"],"text_overlay":["locked_heart_glyph_and_typography_pending"],"image_to_video":["real_i2v_not_qualified"],"lip_sync":["real_lipsync_not_qualified"]}
     for r in d["tasks"]:r["blockers"]+=extra[r["technique"]]
-    d.update(qualification_scope="synthetic_only",production_eta_seconds=None,real_model_download_authorized=False,paid_services_authorized=False,synthetic_sequence_frames=750)
+    d.update(synthetic_scenes=scenes(),qualification_scope="synthetic_only",production_eta_seconds=None,real_model_download_authorized=False,paid_services_authorized=False,synthetic_sequence_frames=750)
     return d
 def fingerprint(ff,fp,font,license_file,source):
-    files=[Path(__file__).with_name(n) for n in ("qualification.py","run_qualification.py","verify_final.py")]
+    files=[Path(__file__).with_name(n) for n in ("qualification.py","run_qualification.py","verify_final.py","media_assembly.py")]
     for phase in ("4.A","4.C","4.D","4.E","4.F","4.G"):
         files.extend(sorted((ROOT/("production/Phase-"+phase)).glob("*.py")))
     files.append(ROOT/"production/Phase-3.I/hardware-preflight.py")
