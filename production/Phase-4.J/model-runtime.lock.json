@@ -11,9 +11,9 @@
   },
   "runtime": {
     "tag": "master-1173-95bb623",
-    "commit": null,
-    "archive_sha256": null,
-    "archive_bytes": null,
+    "commit": "95bb623c301d6d7ececcc70c474bec8958afe36f",
+    "archive_sha256": "e0cabf6defd59998c0a630158b194e84baf2609eb87e087e54e1f3bebc5a0ba5",
+    "archive_bytes": 19133970,
     "executable_sha256": null,
     "dependency_manifest": null,
     "license_sha256": null,
