@@ -19,6 +19,7 @@ def validate_registry(d):
     require(d["baseline"]=="52cff7db77d80f56e6a0a0b10dcec631224603bd","baseline")
     m=d["model"];r=d["runtime"]
     require(m["repository"]=="stable-diffusion-v1-5/stable-diffusion-v1-5" and m["revision"]=="f03de327dd89b501a01da37fc5240cf4fdba85a1" and m["filename"]=="v1-5-pruned-emaonly.safetensors" and m["sha256"]==MODEL_SHA,"model identity")
+    require(m["size_bytes"]==4265146304,"model size")
     require(m["candidate_url"]=="https://huggingface.co/"+m["repository"]+"/resolve/"+m["revision"]+"/"+m["filename"],"pinned URL")
     require(m["license"]=="CreativeML OpenRAIL-M" and m["rights_confirmed"] is False and m["license_sha256"] is None,"model rights unresolved")
     require(r["repository"]=="leejet/stable-diffusion.cpp" and r["backend"]=="CPU" and r["required_cpu"]=="AVX2" and r["license"]=="MIT" and r["rights_confirmed"] is False,"runtime gate")
@@ -84,6 +85,7 @@ def inspect_safetensors(path):
 def verify_existing_model(path):
     # Only verifies an already present file. Never acquires or launches it.
     require(path.name=="v1-5-pruned-emaonly.safetensors" and path.is_file() and not path.is_symlink(),"model filename or path")
+    require(path.stat().st_size==4265146304,"published model size mismatch")
     digest=sha(path);require(digest==MODEL_SHA,"published model SHA256 mismatch")
     tensors=inspect_safetensors(path)
     return {"filename":path.name,"bytes":path.stat().st_size,"sha256":digest,"tensor_count":tensors,"integrity_verified":True,"rights_confirmed":False,"download_authorized":False,"inference_authorized":False,"render_authorized":False}
