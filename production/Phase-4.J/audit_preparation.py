@@ -14,10 +14,10 @@ def audit(reg,policy,rights,lock):
     p.require(len(rights["components"])==3 and all(x["cleared"] is False and x["license_sha256"] is None for x in rights["components"]),"component rights")
     m=reg["model"];a,b=policy["allowlist_candidates"]
     p.require((a["filename"],a["url"],a["bytes"],a["sha256"])==(m["filename"],m["candidate_url"],m["size_bytes"],m["sha256"]),"model allowlist")
-    p.require(b["filename"]=="sd-master-95bb623-bin-win-cpu-x64.zip" and b["url"]=="https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1173-95bb623/"+b["filename"] and b["bytes"] is None and b["sha256"] is None,"runtime candidate")
+    p.require(b["filename"]=="sd-master-95bb623-bin-win-cpu-x64.zip" and b["url"]=="https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1173-95bb623/"+b["filename"] and b["bytes"]==reg["runtime"]["archive_bytes"] and b["sha256"]==reg["runtime"]["archive_sha256"],"runtime candidate")
     p.require(lock["state"]=="incomplete" and lock["rights_confirmed"] is False,"lock state")
     p.require(all(lock["model"][k]==m[k] for k in ("revision","filename","sha256")) and lock["model"]["bytes"]==m["size_bytes"] and lock["model"]["actual_verified"] is False and lock["model"]["license_sha256"] is None,"model lock")
-    r=lock["runtime"];p.require(r["tag"]==reg["runtime"]["candidate_tag"] and r["actual_verified"] is False and all(r[k] is None for k in ("commit","archive_sha256","archive_bytes","executable_sha256","dependency_manifest","license_sha256")),"runtime lock")
+    r=lock["runtime"];p.require(r["tag"]==reg["runtime"]["candidate_tag"] and r["actual_verified"] is False and all(r[k]==reg["runtime"][k] for k in ("commit","archive_sha256","archive_bytes")) and all(r[k] is None for k in ("executable_sha256","dependency_manifest","license_sha256")),"runtime lock")
     return {"errors":0,"stage":"A_preparation","candidate_files":2,"download_authorized":False,"inference_authorized":False,"render_authorized":False,"blocked":460,"runtime_lock_complete":False}
 def sample_audit(folder):
     s=p.load(folder/"image-qualification-plan.json");i=p.load(folder/"shot-image-inventory.json");b=p.load(folder/"blocker-registry.json");pilot=p.load(folder/"pilot-manifest.json")
