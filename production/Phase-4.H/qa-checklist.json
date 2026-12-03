@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "QA-001",
+    "criterion": "Read-only manifest",
+    "status": "accepted",
+    "evidence_required": "CI inventory and inherited validators",
+    "evidence": "Inherited Phase4.G inventory reads manifest/queue and creates new task rows; CI123 protection.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-002",
+    "criterion": "Exact queue coverage",
+    "status": "accepted",
+    "evidence_required": "CI inventory and inherited validators",
+    "evidence": "Exact ordered queue comparison in engine_plan.inventory; measured and CI123 planning pass.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-003",
+    "criterion": "Canonical row keys",
+    "status": "accepted",
+    "evidence_required": "CI inventory and inherited validators",
+    "evidence": "Inherited canonical digest check for every shot; measured and CI123 pass.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-004",
+    "criterion": "460 distinct shots",
+    "status": "accepted",
+    "evidence_required": "CI inventory and inherited validators",
+    "evidence": "Measured and CI123 blocked count 460 with uniqueness gate.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-005",
+    "criterion": "204 asset validation inherited",
+    "status": "accepted",
+    "evidence_required": "CI inventory and inherited validators",
+    "evidence": "CI123 inherited validate-assets step completed both OS; no new owner image audit.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-006",
+    "criterion": "169 audio links",
+    "status": "accepted",
+    "evidence_required": "CI inventory and inherited validators",
+    "evidence": "Measured local and CI123 distinct audio links 169; no new Final WAV byte audit.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-007",
+    "criterion": "Prior phase protection",
+    "status": "accepted",
+    "evidence_required": "CI inventory and inherited validators",
+    "evidence": "CI123 protected earlier phases through 4.G, 36 steps each.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-008",
+    "criterion": "11 episodes",
+    "status": "accepted",
+    "evidence_required": "CI inventory and inherited validators",
+    "evidence": "Measured and CI123 11 episodes.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-009",
+    "criterion": "198 scenes",
+    "status": "accepted",
+    "evidence_required": "CI inventory and inherited validators",
+    "evidence": "Measured and CI123 198 scenes.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-010",
+    "criterion": "1980 seconds",
+    "status": "accepted",
+    "evidence_required": "CI inventory and inherited validators",
+    "evidence": "Measured and CI123 duration 1980 seconds.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-011",
+    "criterion": "295 motion tasks",
+    "status": "accepted",
+    "evidence_required": "CI inventory and blockers",
+    "evidence": "Inherited inventory exact motion count 295.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-012",
+    "criterion": "94 I2V tasks",
+    "status": "accepted",
+    "evidence_required": "CI inventory and blockers",
+    "evidence": "Inherited inventory exact I2V count 94.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-013",
+    "criterion": "70 lip tasks",
+    "status": "accepted",
+    "evidence_required": "CI inventory and blockers",
+    "evidence": "Inherited inventory exact lip count 70.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-014",
+    "criterion": "One overlay task",
+    "status": "accepted",
+    "evidence_required": "CI inventory and blockers",
+    "evidence": "Inherited inventory exact overlay count 1.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-015",
+    "criterion": "Source blockers retained",
+    "status": "accepted",
+    "evidence_required": "CI inventory and blockers",
+    "evidence": "test_readiness_preserves_block verifies original blockers retained.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-016",
+    "criterion": "New motion blockers",
+    "status": "accepted",
+    "evidence_required": "CI inventory and blockers",
+    "evidence": "qualification.readiness appends approved_shot_image_missing and real_visual_qa_pending; code inspection.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-017",
+    "criterion": "New I2V blockers",
+    "status": "accepted",
+    "evidence_required": "CI inventory and blockers",
+    "evidence": "qualification.readiness appends real_i2v_not_qualified; code inspection.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-018",
+    "criterion": "New lip blockers",
+    "status": "accepted",
+    "evidence_required": "CI inventory and blockers",
+    "evidence": "qualification.readiness appends real_lipsync_not_qualified; code inspection.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-019",
+    "criterion": "Heart blocker",
+    "status": "accepted",
+    "evidence_required": "CI inventory and blockers",
+    "evidence": "Both reports heart base absent, variation sequence unverified, authorization false.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-020",
+    "criterion": "Zero render authorization",
+    "status": "accepted",
+    "evidence_required": "CI inventory and blockers",
+    "evidence": "Measured plan and both runtime reports authorize false; zero production execution.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-021",
+    "criterion": "Four exact source routes",
+    "status": "accepted",
+    "evidence_required": "source inspection and local source suite reports",
+    "evidence": "test_routes confirms four exact existing runner paths; both reports four routes completed.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-022",
+    "criterion": "Motion CLI reused",
+    "status": "accepted",
+    "evidence_required": "source inspection and local source suite reports",
+    "evidence": "Motion report and hash verified in both archives, six fixtures/550 frames each.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-023",
+    "criterion": "Text CLI reused",
+    "status": "accepted",
+    "evidence_required": "source inspection and local source suite reports",
+    "evidence": "Text report and hash verified, six fixtures/750 frames each.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-024",
+    "criterion": "I2V CLI reused",
+    "status": "accepted",
+    "evidence_required": "source inspection and local source suite reports",
+    "evidence": "I2V report and hash verified, six fixtures/500 frames each.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-025",
+    "criterion": "Lip CLI reused",
+    "status": "accepted",
+    "evidence_required": "source inspection and local source suite reports",
+    "evidence": "Lip report and hash verified, six fixtures/400 frames each.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-026",
+    "criterion": "Motion validator reused",
+    "status": "accepted",
+    "evidence_required": "source inspection and local source suite reports",
+    "evidence": "Owner source motion verification errors=0, six clips, 550 frames per run.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-027",
+    "criterion": "Text validator reused",
+    "status": "accepted",
+    "evidence_required": "source inspection and local source suite reports",
+    "evidence": "Owner source text verification errors=0, six clips, 750 frames per run.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-028",
+    "criterion": "I2V validator reused",
+    "status": "accepted",
+    "evidence_required": "source inspection and local source suite reports",
+    "evidence": "Owner source I2V verification errors=0, six clips, 500 frames per run.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-029",
+    "criterion": "Lip validator reused",
+    "status": "accepted",
+    "evidence_required": "source inspection and local source suite reports",
+    "evidence": "Owner source lip verification errors=0, six clips, 400 frames per run.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-030",
+    "criterion": "24 fixture results",
+    "status": "accepted",
+    "evidence_required": "source inspection and local source suite reports",
+    "evidence": "24 source MP4 per run, all 48 hashes and sizes rechecked.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-031",
+    "criterion": "Sequential suite dispatch",
+    "status": "accepted",
+    "evidence_required": "state history and local runtime",
+    "evidence": "Sequential loop in run_qualification; both four-route reports all attempts=1.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-032",
+    "criterion": "Planned state",
+    "status": "accepted",
+    "evidence_required": "state history and local runtime",
+    "evidence": "All eight recorded route histories start planned.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-033",
+    "criterion": "Queued state",
+    "status": "accepted",
+    "evidence_required": "state history and local runtime",
+    "evidence": "All eight recorded route histories include queued.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-034",
+    "criterion": "Running state",
+    "status": "accepted",
+    "evidence_required": "state history and local runtime",
+    "evidence": "All eight recorded route histories include running.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-035",
+    "criterion": "Validating state",
+    "status": "accepted",
+    "evidence_required": "state history and local runtime",
+    "evidence": "All eight recorded route histories include validating.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-036",
+    "criterion": "Completed state",
+    "status": "accepted",
+    "evidence_required": "state history and local runtime",
+    "evidence": "All eight recorded route histories end completed.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-037",
+    "criterion": "Failed state",
+    "status": "accepted",
+    "evidence_required": "state history and local runtime",
+    "evidence": "Inherited transition and retry regression; runner handles failure; no failure injected in integrated measured runs.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-038",
+    "criterion": "Three attempt limit",
+    "status": "accepted",
+    "evidence_required": "state history and local runtime",
+    "evidence": "Runner loop limits three attempts; inherited state tests; all measured routes needed one attempt, no induced retry.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-039",
+    "criterion": "No production execution",
+    "status": "accepted",
+    "evidence_required": "state history and local runtime",
+    "evidence": "Both reports production_tasks_executed=0.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-040",
+    "criterion": "No neural inference",
+    "status": "accepted",
+    "evidence_required": "state history and local runtime",
+    "evidence": "Both reports neural=false; synthetic mock routes only.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-041",
+    "criterion": "Eight selected shots",
+    "status": "accepted",
+    "evidence_required": "timeline regression and source hashes",
+    "evidence": "Both final validators report eight shots.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-042",
+    "criterion": "Motion hold 225 frames",
+    "status": "accepted",
+    "evidence_required": "timeline regression and source hashes",
+    "evidence": "Timeline fixture hold 225 frames; owner final validator matches selected source.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-043",
+    "criterion": "Motion pan 25 frames",
+    "status": "accepted",
+    "evidence_required": "timeline regression and source hashes",
+    "evidence": "Timeline fixture pan 25 frames; owner final validator matches selected source.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-044",
+    "criterion": "I2V baseline 75 frames",
+    "status": "accepted",
+    "evidence_required": "timeline regression and source hashes",
+    "evidence": "Timeline fixture baseline 75 frames; owner final validator matches selected source.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-045",
+    "criterion": "I2V reverse 75 frames",
+    "status": "accepted",
+    "evidence_required": "timeline regression and source hashes",
+    "evidence": "Timeline fixture reverse 75 frames; owner final validator matches selected source.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-046",
+    "criterion": "Lip preroll 75 frames",
+    "status": "accepted",
+    "evidence_required": "timeline regression and source hashes",
+    "evidence": "Timeline fixture preroll 75 frames; owner final validator matches selected source.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-047",
+    "criterion": "Lip postroll 100 frames",
+    "status": "accepted",
+    "evidence_required": "timeline regression and source hashes",
+    "evidence": "Timeline fixture postroll 100 frames; owner final validator matches selected source.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-048",
+    "criterion": "Lip edge 50 frames",
+    "status": "accepted",
+    "evidence_required": "timeline regression and source hashes",
+    "evidence": "Timeline fixture edge 50 frames; owner final validator matches selected source.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-049",
+    "criterion": "Text static 125 frames",
+    "status": "accepted",
+    "evidence_required": "timeline regression and source hashes",
+    "evidence": "Timeline fixture static 125 frames; owner final validator matches selected source.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-050",
+    "criterion": "Continuous shot timeline",
+    "status": "accepted",
+    "evidence_required": "timeline regression and source hashes",
+    "evidence": "test_frame_continuity; both final validators compare every reduced RGB frame in sequence.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-051",
+    "criterion": "Four scene groups",
+    "status": "accepted",
+    "evidence_required": "scene probes and local validator",
+    "evidence": "Four scene groups, regression and both final validators.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-052",
+    "criterion": "Scene 01 250 frames",
+    "status": "accepted",
+    "evidence_required": "scene probes and local validator",
+    "evidence": "Scene1 250 frames; owner scene validation and hash recheck.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-053",
+    "criterion": "Scene 02 150 frames",
+    "status": "accepted",
+    "evidence_required": "scene probes and local validator",
+    "evidence": "Scene2 150 frames; owner scene validation and hash recheck.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-054",
+    "criterion": "Scene 03 225 frames",
+    "status": "accepted",
+    "evidence_required": "scene probes and local validator",
+    "evidence": "Scene3 225 frames; owner scene validation and hash recheck.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-055",
+    "criterion": "Scene 04 125 frames",
+    "status": "accepted",
+    "evidence_required": "scene probes and local validator",
+    "evidence": "Scene4 125 frames; owner scene validation and hash recheck.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-056",
+    "criterion": "Lossless intermediate encoding",
+    "status": "accepted",
+    "evidence_required": "scene probes and local validator",
+    "evidence": "scene_args libx264 -qp 0; regression verifies argument; not a separate lossless pixel audit.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-057",
+    "criterion": "Silent scene streams",
+    "status": "accepted",
+    "evidence_required": "scene probes and local validator",
+    "evidence": "Owner scene probe requires single video stream.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-058",
+    "criterion": "Scene hashes",
+    "status": "accepted",
+    "evidence_required": "scene probes and local validator",
+    "evidence": "All eight scene MP4 SHA256 and sizes rechecked against reports.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-059",
+    "criterion": "Scene frame comparisons",
+    "status": "accepted",
+    "evidence_required": "scene probes and local validator",
+    "evidence": "Owner scene/final reduced RGB frame comparison within MAE 5.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-060",
+    "criterion": "Hard cut boundaries",
+    "status": "accepted",
+    "evidence_required": "scene probes and local validator",
+    "evidence": "Owner approved visual/listening QA including all seven hard-cut boundaries.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-061",
+    "criterion": "Final H264",
+    "status": "accepted",
+    "evidence_required": "final probe and decode",
+    "evidence": "Owner final probe H264 both runs.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-062",
+    "criterion": "1080 width",
+    "status": "accepted",
+    "evidence_required": "final probe and decode",
+    "evidence": "Owner final probe width 1080.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-063",
+    "criterion": "1920 height",
+    "status": "accepted",
+    "evidence_required": "final probe and decode",
+    "evidence": "Owner final probe height 1920.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-064",
+    "criterion": "YUV420p",
+    "status": "accepted",
+    "evidence_required": "final probe and decode",
+    "evidence": "Owner final probe yuv420p.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-065",
+    "criterion": "SAR 1:1",
+    "status": "accepted",
+    "evidence_required": "final probe and decode",
+    "evidence": "Owner final probe SAR 1:1.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-066",
+    "criterion": "25 fps",
+    "status": "accepted",
+    "evidence_required": "final probe and decode",
+    "evidence": "Owner final probe 25/1 fps.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-067",
+    "criterion": "750 frames",
+    "status": "accepted",
+    "evidence_required": "final probe and decode",
+    "evidence": "Both final validators 750 frames.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-068",
+    "criterion": "30 second duration",
+    "status": "accepted",
+    "evidence_required": "final probe and decode",
+    "evidence": "Both final validators 30 seconds.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-069",
+    "criterion": "Zero stream starts",
+    "status": "accepted",
+    "evidence_required": "final probe and decode",
+    "evidence": "Owner final probe enforces starts within 0.001s.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-070",
+    "criterion": "Full decode",
+    "status": "accepted",
+    "evidence_required": "final probe and decode",
+    "evidence": "Owner final validator full decode; archive recheck not fresh alternate runtime decode.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-071",
+    "criterion": "AAC mono",
+    "status": "accepted",
+    "evidence_required": "PCM regression and local validator",
+    "evidence": "Owner final probe AAC mono.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-072",
+    "criterion": "24000 Hz",
+    "status": "accepted",
+    "evidence_required": "PCM regression and local validator",
+    "evidence": "Owner final probe audio 24000 Hz.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-073",
+    "criterion": "720000 PCM samples",
+    "status": "accepted",
+    "evidence_required": "PCM regression and local validator",
+    "evidence": "Both final validators 720000 samples; archive WAV headers rechecked.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-074",
+    "criterion": "Exact source tone track",
+    "status": "accepted",
+    "evidence_required": "PCM regression and local validator",
+    "evidence": "Owner verifier reconstructs source tone from selected lip WAVs and silence.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-075",
+    "criterion": "Exact calibration track",
+    "status": "accepted",
+    "evidence_required": "PCM regression and local validator",
+    "evidence": "Owner verifier independently reconstructs calibration PCM.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-076",
+    "criterion": "200Hz calibration amplitude",
+    "status": "accepted",
+    "evidence_required": "PCM regression and local validator",
+    "evidence": "test_bed_amplitude <=600, calibration 200Hz generated in source.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-077",
+    "criterion": "Samplewise summation",
+    "status": "accepted",
+    "evidence_required": "PCM regression and local validator",
+    "evidence": "Archive independently verifies all 720000 sample sums per run.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-078",
+    "criterion": "Headroom guard",
+    "status": "accepted",
+    "evidence_required": "PCM regression and local validator",
+    "evidence": "test_mix_overflow and owner peak below 23170.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-079",
+    "criterion": "Track hash integrity",
+    "status": "accepted",
+    "evidence_required": "PCM regression and local validator",
+    "evidence": "All 18 WAV hashes rechecked, including three tracks per run.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-080",
+    "criterion": "No film dialogue",
+    "status": "accepted",
+    "evidence_required": "PCM regression and local validator",
+    "evidence": "Fixed tone fixtures only; no film speech.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-081",
+    "criterion": "115 active frames",
+    "status": "accepted",
+    "evidence_required": "audio windows and decoded QA",
+    "evidence": "Both PCM and AAC reports 115 active frames.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-082",
+    "criterion": "635 silent frames",
+    "status": "accepted",
+    "evidence_required": "audio windows and decoded QA",
+    "evidence": "Both PCM and AAC reports 635 silent frames.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-083",
+    "criterion": "Preroll preserved",
+    "status": "accepted",
+    "evidence_required": "audio windows and decoded QA",
+    "evidence": "Preroll activity 420–454 inclusive; test_active_windows and owner validator.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-084",
+    "criterion": "Postroll preserved",
+    "status": "accepted",
+    "evidence_required": "audio windows and decoded QA",
+    "evidence": "Postroll activity 480–509 inclusive; test_active_windows and owner validator.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-085",
+    "criterion": "Edge active window",
+    "status": "accepted",
+    "evidence_required": "audio windows and decoded QA",
+    "evidence": "Edge activity 575–624 inclusive; test_active_windows and owner validator.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-086",
+    "criterion": "AAC decoded duration",
+    "status": "accepted",
+    "evidence_required": "audio windows and decoded QA",
+    "evidence": "Owner probe 30s and decoded PCM length check with bounded AAC tail.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-087",
+    "criterion": "Active RMS range",
+    "status": "accepted",
+    "evidence_required": "audio windows and decoded QA",
+    "evidence": "Owner validator checks central 20ms RMS .07–.20 in active frames.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-088",
+    "criterion": "Silent leakage limit",
+    "status": "accepted",
+    "evidence_required": "audio windows and decoded QA",
+    "evidence": "Owner validator checks central 20ms silent RMS <=.02 AAC.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-089",
+    "criterion": "No clipping",
+    "status": "accepted",
+    "evidence_required": "audio windows and decoded QA",
+    "evidence": "Owner PCM peak 6424, AAC peak 6456; no clipping; archive exact mix reconstruction.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-090",
+    "criterion": "No frame mismatch above tolerance",
+    "status": "accepted",
+    "evidence_required": "audio windows and decoded QA",
+    "evidence": "Both owner validators max reduced RGB frame MAE .293901 <=5.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-091",
+    "criterion": "Existing Noto provenance declaration",
+    "status": "accepted",
+    "evidence_required": "font gate, owner review; heart remains blocked",
+    "evidence": "Owner Noto upstream URL declaration; no independent publisher authentication.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-092",
+    "criterion": "OFL declaration",
+    "status": "accepted",
+    "evidence_required": "font gate, owner review; heart remains blocked",
+    "evidence": "Owner font gate OFL1.1 declared; no independent complete rights audit.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-093",
+    "criterion": "Font hash binding",
+    "status": "accepted",
+    "evidence_required": "font gate, owner review; heart remains blocked",
+    "evidence": "Both report font hash 19e72cd8d595fae5bd74a5206f5d938512e1183d4fed7abb1ec1be1d7efa5f88; source gate binds hash; font not included in ZIP.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-094",
+    "criterion": "License hash binding",
+    "status": "accepted",
+    "evidence_required": "font gate, owner review; heart remains blocked",
+    "evidence": "Both report license hash cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a; license file excluded from ZIP.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-095",
+    "criterion": "Vietnamese synthetic glyphs",
+    "status": "accepted",
+    "evidence_required": "font gate, owner review; heart remains blocked",
+    "evidence": "Owner font gate 80 glyphs, zero missing synthetic.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-096",
+    "criterion": "Vietnamese rendered fixtures",
+    "status": "accepted",
+    "evidence_required": "font gate, owner review; heart remains blocked",
+    "evidence": "Six source text fixtures independently validated each run; owner visual QA approved.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-097",
+    "criterion": "Heart codepoints preserved",
+    "status": "accepted",
+    "evidence_required": "font gate, owner review; heart remains blocked",
+    "evidence": "Both ZIP report JSON values contain exact ❤️ and U+2764/U+FE0F.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-098",
+    "criterion": "Base glyph coverage report",
+    "status": "accepted",
+    "evidence_required": "font gate, owner review; heart remains blocked",
+    "evidence": "Both reports base_heart_covered=false, missing U+2764/U+FE0F.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-099",
+    "criterion": "Variation selector qualification blocked if unverified",
+    "status": "accepted",
+    "evidence_required": "font gate, owner review; heart remains blocked",
+    "evidence": "Both reports variation_sequence_verified=false and blocked; no visual heart qualification.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-100",
+    "criterion": "No production font authorization",
+    "status": "accepted",
+    "evidence_required": "font gate, owner review; heart remains blocked",
+    "evidence": "Both font and emoji gates production authorization false.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-101",
+    "criterion": "External dedicated root",
+    "status": "accepted",
+    "evidence_required": "code inspection, disk and timeout simulation",
+    "evidence": "Owner external D:/Phase4H-UAT, inherited safe_root.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-102",
+    "criterion": "Windows D drive",
+    "status": "accepted",
+    "evidence_required": "code inspection, disk and timeout simulation",
+    "evidence": "Owner D drive path; safe_root Windows check.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-103",
+    "criterion": "System disk floor 3GiB",
+    "status": "accepted",
+    "evidence_required": "code inspection, disk and timeout simulation",
+    "evidence": "Owner C10.28GiB; test_disk_gate and inherited guard 3GiB; no exhaustion.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-104",
+    "criterion": "Output disk floor 30GiB",
+    "status": "accepted",
+    "evidence_required": "code inspection, disk and timeout simulation",
+    "evidence": "Owner D81.56GiB; inherited guard 30GiB; no exhaustion.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-105",
+    "criterion": "Isolated TEMP",
+    "status": "accepted",
+    "evidence_required": "code inspection, disk and timeout simulation",
+    "evidence": "Runner creates temp and sets child TEMP/TMP/TMPDIR; source suites retain isolation.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-106",
+    "criterion": "Isolated cache",
+    "status": "accepted",
+    "evidence_required": "code inspection, disk and timeout simulation",
+    "evidence": "Runner creates cache and sets HF_HOME/XDG_CACHE_HOME; owner validator requires local dirs.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-107",
+    "criterion": "Offline flags",
+    "status": "accepted",
+    "evidence_required": "code inspection, disk and timeout simulation",
+    "evidence": "Offline flags set in code, not OS network sandbox.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-108",
+    "criterion": "Suite timeout 1800s",
+    "status": "accepted",
+    "evidence_required": "code inspection, disk and timeout simulation",
+    "evidence": "Suite default timeout 1800s in execute; code inspection, no real timeout induced.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-109",
+    "criterion": "Assembly timeout 300s",
+    "status": "accepted",
+    "evidence_required": "code inspection, disk and timeout simulation",
+    "evidence": "Scene and final calls 300s; code inspection, no real timeout induced.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-110",
+    "criterion": "Process tree termination implementation",
+    "status": "accepted",
+    "evidence_required": "code inspection, disk and timeout simulation",
+    "evidence": "Windows taskkill /T /F and POSIX killpg best-effort code inspection only; not verified under induced timeout.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-111",
+    "criterion": "Source runtime fingerprint",
+    "status": "accepted",
+    "evidence_required": "local cache and source hashes",
+    "evidence": "Both reports same fingerprint d68071e18b0dffe188de46f35ed0a792f26dc0cb16b6dadae858d991e06e2ce6; owner verifier recomputes source/runtime.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-112",
+    "criterion": "FFmpeg hash",
+    "status": "accepted",
+    "evidence_required": "local cache and source hashes",
+    "evidence": "Reported FFmpeg SHA589e50b766d251afdf181dd664d40bd94407e200b019989fd7468c7d118a28d0; no binary in ZIP.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-113",
+    "criterion": "FFprobe hash",
+    "status": "accepted",
+    "evidence_required": "local cache and source hashes",
+    "evidence": "Reported FFprobe SHA02264dfa4f56baaa31e443ece8aa16d397f6b008200e7fd184d22b9009e75fd3; no binary in ZIP.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-114",
+    "criterion": "Cache report hash",
+    "status": "accepted",
+    "evidence_required": "local cache and source hashes",
+    "evidence": "Eight source reports independently rehashed; cache runner binds old report SHA.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-115",
+    "criterion": "Cache root containment",
+    "status": "accepted",
+    "evidence_required": "local cache and source hashes",
+    "evidence": "Inherited same-root check and route cache path check; test_cache_gate.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-116",
+    "criterion": "24 eligible source cache hits",
+    "status": "accepted",
+    "evidence_required": "local cache and source hashes",
+    "evidence": "Owner cache 6/6 each route, 24/24 total.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-117",
+    "criterion": "Fresh source validators",
+    "status": "accepted",
+    "evidence_required": "local cache and source hashes",
+    "evidence": "Both source suite validators report errors=0; final verifier binds report hashes; no new alternate decode.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-118",
+    "criterion": "Cache mismatch rejection",
+    "status": "accepted",
+    "evidence_required": "local cache and source hashes",
+    "evidence": "Source code rejects mismatched runtime and old report hashes; test_cache_gate rejects authorized prior report; inherited cache mutation tests.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-119",
+    "criterion": "No final output overwrite",
+    "status": "accepted",
+    "evidence_required": "local cache and source hashes",
+    "evidence": "Unique run directory, -n FFmpeg output and exclusive WAV writes; no global concurrency lock.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-120",
+    "criterion": "Fresh final assembly",
+    "status": "accepted",
+    "evidence_required": "local cache and source hashes",
+    "evidence": "Both runs freshly encode four scenes and final MP4; identical final bytes rechecked.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-121",
+    "criterion": "Exclusive checkpoints",
+    "status": "accepted",
+    "evidence_required": "checkpoint tests and reports; sampled metrics",
+    "evidence": "22 integration checkpoints each run; inherited exclusive save.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-122",
+    "criterion": "Checkpoint fsync",
+    "status": "accepted",
+    "evidence_required": "checkpoint tests and reports; sampled metrics",
+    "evidence": "Inherited g.save flush/fsync; code inspection; not atomic.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-123",
+    "criterion": "Incomplete recovery gate",
+    "status": "accepted",
+    "evidence_required": "checkpoint tests and reports; sampled metrics",
+    "evidence": "test_recovery accepts incomplete checkpoint only.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-124",
+    "criterion": "Corrupt checkpoint fallback",
+    "status": "accepted",
+    "evidence_required": "checkpoint tests and reports; sampled metrics",
+    "evidence": "test_recovery skips malformed latest checkpoint.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-125",
+    "criterion": "Same root recovery",
+    "status": "accepted",
+    "evidence_required": "checkpoint tests and reports; sampled metrics",
+    "evidence": "previous enforces same root; code inspection.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-126",
+    "criterion": "Completed report restart rejection",
+    "status": "accepted",
+    "evidence_required": "checkpoint tests and reports; sampled metrics",
+    "evidence": "test_recovery rejects existing final report.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-127",
+    "criterion": "Restart all policy",
+    "status": "accepted",
+    "evidence_required": "checkpoint tests and reports; sampled metrics",
+    "evidence": "Restart all in new directory; code inspection/simulation, no actual interrupted renderer recovery.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-128",
+    "criterion": "Cache/restart exclusivity",
+    "status": "accepted",
+    "evidence_required": "checkpoint tests and reports; sampled metrics",
+    "evidence": "test_conflicting_modes passes.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-129",
+    "criterion": "Resource sampling",
+    "status": "accepted",
+    "evidence_required": "checkpoint tests and reports; sampled metrics",
+    "evidence": "Archive final assembly peak sampled 585224192 bytes baseline, 585109504 cache; process sampling incomplete, no VRAM.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-130",
+    "criterion": "Elapsed benchmark",
+    "status": "accepted",
+    "evidence_required": "checkpoint tests and reports; sampled metrics",
+    "evidence": "Archive progress elapsed 128.531s baseline and 98.375s cache, 23.46% reduction; not film benchmark.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-131",
+    "criterion": "Final output hash",
+    "status": "accepted",
+    "evidence_required": "fresh independent validator",
+    "evidence": "Both final MP4 SHA256 6f16e6760eb42da22e7dc025ddbf683d0829aa70a37a3b0d7343d393f15ed4ce, independently rechecked.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-132",
+    "criterion": "Final output bytes",
+    "status": "accepted",
+    "evidence_required": "fresh independent validator",
+    "evidence": "Both final MP4 215473 bytes independently rechecked.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-133",
+    "criterion": "Independent source report binding",
+    "status": "accepted",
+    "evidence_required": "fresh independent validator",
+    "evidence": "All eight source report SHA256 rechecked.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-134",
+    "criterion": "Selected source hashes",
+    "status": "accepted",
+    "evidence_required": "fresh independent validator",
+    "evidence": "All 48 source MP4 hash and size checks, selected clips covered.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-135",
+    "criterion": "Selected WAV hashes",
+    "status": "accepted",
+    "evidence_required": "fresh independent validator",
+    "evidence": "All 12 source lip WAV hash checks including selected clips.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-136",
+    "criterion": "PCM identity reconstruction",
+    "status": "accepted",
+    "evidence_required": "fresh independent validator",
+    "evidence": "Both 720000-sample exact addition checks independently re-executed from ZIP.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-137",
+    "criterion": "All-frame reduced RGB comparisons",
+    "status": "accepted",
+    "evidence_required": "fresh independent validator",
+    "evidence": "Owner final reduced RGB comparison all 750 frames per run, max MAE .293901.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-138",
+    "criterion": "Independent final report equality",
+    "status": "accepted",
+    "evidence_required": "fresh independent validator",
+    "evidence": "Owner verify_final compares fresh final QA with recorded QA; both terminal outputs errors=0.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-139",
+    "criterion": "Readiness report",
+    "status": "accepted",
+    "evidence_required": "fresh independent validator",
+    "evidence": "Measured and CI readiness all 460 blocked, no ready task.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-140",
+    "criterion": "Production ETA null",
+    "status": "accepted",
+    "evidence_required": "fresh independent validator",
+    "evidence": "Measured and CI production ETA null.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-141",
+    "criterion": "34 new regression tests",
+    "status": "accepted",
+    "evidence_required": "CI and owner UAT",
+    "evidence": "Owner 34/34 PASS in 1.069s.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-142",
+    "criterion": "All prior regression tests",
+    "status": "accepted",
+    "evidence_required": "CI and owner UAT",
+    "evidence": "CI123 234 total tests PASS both OS, includes 200 prior tests.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-143",
+    "criterion": "CI readiness plan",
+    "status": "accepted",
+    "evidence_required": "CI and owner UAT",
+    "evidence": "CI123 synthetic readiness manifest/queue/registry digests and zero authorization confirmed.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-144",
+    "criterion": "Ubuntu CI",
+    "status": "pending_final_ci",
+    "evidence_required": "CI and owner UAT",
+    "evidence": "CI123 Ubuntu 234/234 in 1.346s, 36/36 steps; final acceptance-head CI pending.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-145",
+    "criterion": "Windows CI",
+    "status": "pending_final_ci",
+    "evidence_required": "CI and owner UAT",
+    "evidence": "CI123 Windows 234/234 in 2.228s, 36/36 steps; final acceptance-head CI pending.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-146",
+    "criterion": "Local baseline runtime",
+    "status": "accepted",
+    "evidence_required": "CI and owner UAT",
+    "evidence": "Owner baseline run-3f7158d68c9540729c23bed943640606 completed; report rechecked.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-147",
+    "criterion": "Local cache runtime",
+    "status": "accepted",
+    "evidence_required": "CI and owner UAT",
+    "evidence": "Owner cache run-ab7f1922d887474ead093b2b66bc80ca completed; report rechecked.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-148",
+    "criterion": "Independent final validation both runs",
+    "status": "accepted",
+    "evidence_required": "CI and owner UAT",
+    "evidence": "Owner independent final validators both errors=0, 1500 total frames verified.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-149",
+    "criterion": "Owner visual/listening QA",
+    "status": "accepted",
+    "evidence_required": "CI and owner UAT",
+    "evidence": "Owner explicit Visual & Listening QA 10/10 approval 2026-12-03.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  },
+  {
+    "id": "QA-150",
+    "criterion": "Owner final acceptance and archive",
+    "status": "accepted",
+    "evidence_required": "CI and owner UAT",
+    "evidence": "Owner explicit UAT24/24 and scoped acceptance; ZIP CRC valid, 299 files, 10600361 bytes, SHA256 9dd5c57c26c33d046a75cb20831e39f500c55aadcd5bc9f431473730c9342558; 84 hash checks and 38 identical media pairs re-executed.",
+    "scope_note": "Accepted only within documented synthetic, source inspection, simulated regression or measured owner evidence; no production authorization."
+  }
+]
