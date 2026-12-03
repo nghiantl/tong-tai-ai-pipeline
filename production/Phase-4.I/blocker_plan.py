@@ -1,5 +1,5 @@
 """Phase 4.I: deterministic planning only. Never executes a renderer or downloads."""
-import argparse,json,sys,re
+import argparse,json,sys,re,subprocess
 from collections import Counter
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
@@ -24,6 +24,8 @@ def audio_check(rows,mode,audio_root):
     if mode=="measured_local":
         p.require(audio_root is not None and audio_root.name=="final-audio","approved audio root required")
         root=audio_root.resolve()
+        # Read-only verification of the owner-approved Phase 3.H audio, not merely a self-consistent manifest.
+        subprocess.run([sys.executable,str(ROOT/"production/Phase-3.H/verify-final-audio.py"),"--out",str(root.parent)],check=True)
         for a in lines:
             path=(root/a["path"]).resolve()
             p.require(path.is_relative_to(root) and path.name==a["line_id"]+".wav" and re.fullmatch(r"[0-9a-f]{64}",a["sha256"] or "") and p.sha(path)==a["sha256"],"audio hash "+a["line_id"])
@@ -58,11 +60,28 @@ def build(manifest,queue,reg,audio_root=None):
     p.require([a["line_id"] for r in pilot for a in r["audio"]]==["EP01-SC01-DL01","EP01-SC02-DL01","EP01-SC03-DL01"],"pilot dialogue")
     title=next(r for r in rows if r["technique"]=="text_overlay")
     p.require(title["shot_id"]=="EP11-SC18-SH02" and (title["start"],title["end"])==(175,180),"title lock")
+    expected_title="CÔ VỢ HỢP ĐỒNG CỦA TỔNG TÀI\nHẾT\nHợp đồng có thể hết hạn, nhưng tình yêu chân thành thì không.\nCảm ơn bạn đã đồng hành cùng Minh Phong và An Nhiên suốt 11 tập phim. ❤️"
+    p.require(title["prompt"]["overlay"]=={"start":175,"end":180,"text":expected_title,"method":"editor_text","readability_review":True},"exact ending text")
+    research=p.load(HERE/"research-registry.json")
+    p.require(research["authorization"]==POLICY,"research policy")
+    sample=[]
+    for tech in ("motion_2_5d","image_to_video","lip_sync"):
+        group=[x for x in images if x["technique"]==tech]
+        # Prefer pilot inputs; supplement with distinct later shots, including Minh Phong.
+        chosen=[x for x in group if x["shot_id"] in {r["shot_id"] for r in pilot}]
+        mp=next((x for x in group if x["shot_id"] not in {r["shot_id"] for r in chosen} and any(c["character"]=="CHAR-01" for c in x["characters"])),None)
+        if mp and len(chosen)<4:chosen.append(mp)
+        for x in group:
+            if len(chosen)==4:break
+            if x not in chosen:chosen.append(x)
+        p.require(len(chosen)==4,"sample coverage")
+        sample.extend({"shot_id":x["shot_id"],"technique":tech,"input_key":x["input_key"],"prompt_sha256":x["prompt_sha256"],"image_generation_authorized":False} for x in chosen)
     summary={k:v for k,v in inventory.items() if k!="tasks"}
     summary.update(policy=POLICY,baseline=BASE,assets=204,visual_shots=459,actual_wav_hashes_checked=checked,pilot_frames=750,pilot_shots=8,pilot_authorized=False,production_eta_seconds=None)
-    return {"blocker-registry.json":{"tasks":blockers,"blocked":460,"render_ready":0,"render_authorized":False},"shot-image-inventory.json":{"images":images,"approved":0,"required":459,"render_authorized":False},"pilot-manifest.json":{"episode":"EP01","start":0,"end":30,"fps":25,"frames":750,"source_mode":mode,"shots":pilot,"render_authorized":False},"readiness-report.json":summary,"dependency-matrix.json":{"tasks":[{"shot_id":r["task_id"],"technique":r["technique"],"required":r["blockers"],"authorized":False} for r in blockers]},"title-binding.json":{"shot_id":title["shot_id"],"prompt":title["prompt"],"prompt_sha256":p.digest(title["prompt"]),"start":175,"end":180,"render_authorized":False}}
+    return {"blocker-registry.json":{"tasks":blockers,"blocked":460,"render_ready":0,"render_authorized":False},"shot-image-inventory.json":{"images":images,"approved":0,"required":459,"render_authorized":False},"pilot-manifest.json":{"episode":"EP01","start":0,"end":30,"fps":25,"frames":750,"source_mode":mode,"shots":pilot,"render_authorized":False},"readiness-report.json":summary,"dependency-matrix.json":{"tasks":[{"shot_id":r["task_id"],"technique":r["technique"],"required":r["blockers"],"authorized":False} for r in blockers]},"image-qualification-plan.json":{"samples":sample,"total":12,"render_authorized":False},"hardware-budget.json":research["hardware"],"authorization-policy.json":POLICY,"typography-resolution.json":research["typography"],"title-binding.json":{"shot_id":title["shot_id"],"prompt":title["prompt"],"prompt_sha256":p.digest(title["prompt"]),"start":175,"end":180,"render_authorized":False}}
 def safe_out(path):
     out=path.resolve()
+    p.require(not path.is_symlink(),"output symlink forbidden")
     p.require(out==ROOT/"phase4i-local" or out==ROOT/"phase4i-ci","use dedicated phase4i-local or phase4i-ci directory")
     return out
 def run(manifest,queue,out,audio_root=None):
