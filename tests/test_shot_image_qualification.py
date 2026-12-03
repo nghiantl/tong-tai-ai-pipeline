@@ -34,6 +34,14 @@ class PreparationTests(unittest.TestCase):
     def test_runtime_unverified(self):
         d=copy.deepcopy(self.docs);d[3]["runtime"]["archive_sha256"]="0"*64
         with self.assertRaises(ValueError):a.audit(*d)
+    def test_runtime_metadata_registry_tamper(self):
+        for key,value in (("commit","a"*40),("archive_bytes",1),("asset_name","cuda.zip"),("archive_sha256","0"*64)):
+            d=copy.deepcopy(self.docs);d[0]["runtime"][key]=value
+            with self.assertRaises(ValueError):a.audit(*d)
+    def test_runtime_metadata_policy_tamper(self):
+        for key,value in (("bytes",1),("sha256","0"*64)):
+            d=copy.deepcopy(self.docs);d[1]["allowlist_candidates"][1][key]=value
+            with self.assertRaises(ValueError):a.audit(*d)
     def test_rights(self):
         d=copy.deepcopy(self.docs);d[2]["components"][0]["cleared"]=True
         with self.assertRaises(ValueError):a.audit(*d)
