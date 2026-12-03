@@ -89,9 +89,20 @@ jobs:
         run: python production/Phase-4.G/engine.py plan --manifest phase3i-ci/shot-production-manifest.json --queue phase3i-ci/production-task-queue.json --episode EP01
       - name: Validate Phase 4.H locked production readiness
         run: python production/Phase-4.H/qualification.py --manifest phase3i-ci/shot-production-manifest.json --queue phase3i-ci/production-task-queue.json
+      - name: Build Phase 4.I blocked planning reports
+        run: python production/Phase-4.I/blocker_plan.py --manifest phase3i-ci/shot-production-manifest.json --queue phase3i-ci/production-task-queue.json --out phase4i-ci
+      - name: Independently validate Phase 4.I planning reports
+        run: python production/Phase-4.I/validate_blocker_plan.py --manifest phase3i-ci/shot-production-manifest.json --queue phase3i-ci/production-task-queue.json --out phase4i-ci
+      - name: Phase 4.I regression against source-derived fixture
+        run: python -m unittest discover -s tests -p test_blocker_resolution.py -v
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phase4i-planning-${{ matrix.os }}
+          path: phase4i-ci/*.json
+          if-no-files-found: error
       - name: Protect approved assets and screenplays on pull requests
         if: github.event_name == 'pull_request'
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         shell: bash
-        run: git diff --exit-code "$BASE_SHA" HEAD -- characters/ locations/ story/ bible/ production/Phase-3.A/ episodes/EP01/ episodes/EP02/ episodes/EP03/ episodes/EP04/ episodes/EP05/ episodes/EP06/ episodes/EP07/ episodes/EP08/ episodes/EP09/ episodes/EP10/ episodes/EP11/ production/Phase-3.B/ production/Phase-3.C/ production/Phase-3.D/ production/Phase-3.E/ production/Phase-3.F/ production/Phase-3.G/ production/Phase-3.H/ production/Phase-3.I/ production/Phase-4.A/ production/Phase-4.B/ production/Phase-4.C/ production/Phase-4.D/ production/Phase-4.E/ production/Phase-4.F/ production/Phase-4.G/
+        run: git diff --exit-code "$BASE_SHA" HEAD -- characters/ locations/ story/ bible/ production/Phase-3.A/ episodes/EP01/ episodes/EP02/ episodes/EP03/ episodes/EP04/ episodes/EP05/ episodes/EP06/ episodes/EP07/ episodes/EP08/ episodes/EP09/ episodes/EP10/ episodes/EP11/ production/Phase-3.B/ production/Phase-3.C/ production/Phase-3.D/ production/Phase-3.E/ production/Phase-3.F/ production/Phase-3.G/ production/Phase-3.H/ production/Phase-3.I/ production/Phase-4.A/ production/Phase-4.B/ production/Phase-4.C/ production/Phase-4.D/ production/Phase-4.E/ production/Phase-4.F/ production/Phase-4.G/ production/Phase-4.H/
