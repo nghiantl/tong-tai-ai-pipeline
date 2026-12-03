@@ -8,8 +8,9 @@
       "source": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5",
       "exact_license_source": null,
       "license_sha256": null,
-      "review": "Conditional commercial use; restricted uses and redistribution obligations require review. Mirror provenance and exact license text remain unresolved.",
-      "cleared": false
+      "review": "Reviewed CompVis CreativeML Open RAIL-M text: conditional commercial use, output accountability, prohibited uses and redistribution obligations. Exact license revision/raw hash and mirror provenance still pending.",
+      "cleared": false,
+      "review_source": "https://huggingface.co/spaces/CompVis/stable-diffusion-license/blob/main/license.txt"
     },
     {
       "id": "cpu-runtime",
