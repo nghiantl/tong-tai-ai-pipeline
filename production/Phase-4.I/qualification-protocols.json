@@ -1,0 +1,221 @@
+{
+  "scope": "planning_only",
+  "execution_authorized": false,
+  "source_basis": "Owner-approved Phase 4.I plan; Phase 4.B/E/F registries; upstream sources in research-registry.json. No new model or asset downloaded.",
+  "image": {
+    "candidate": "sd15-cpp",
+    "stages": [
+      "rights_and_revision_review",
+      "cpu_capability_check",
+      "nonfilm_minimum_test",
+      "12_shot_identity_review",
+      "owner_approval"
+    ],
+    "draft_resolutions": [
+      [
+        432,
+        768
+      ],
+      [
+        576,
+        1024
+      ]
+    ],
+    "target": [
+      1080,
+      1920
+    ],
+    "batch": 1,
+    "variants_per_shot": 2,
+    "precision_candidates": [
+      "fp16",
+      "q8",
+      "q4"
+    ],
+    "qualification_shots": 12,
+    "strategies": [
+      "reference_reuse",
+      "cpu_sd15",
+      "manual_composite",
+      "owner_approved_external"
+    ],
+    "required_evidence": [
+      "source revision and SHA256",
+      "all dependency licenses",
+      "model bytes and temporary disk footprint",
+      "CPU flags and runtime build",
+      "peak process-tree RAM and wall time",
+      "seed and settings",
+      "image and reference hashes",
+      "owner identity and continuity review"
+    ],
+    "identity_checks": [
+      "face shape and distinguishing features",
+      "age and hair",
+      "body proportions",
+      "wardrobe",
+      "emotion",
+      "pose and hands",
+      "location and props",
+      "lighting and eye line",
+      "mouth visibility per shot",
+      "safe framing"
+    ],
+    "stop_conditions": [
+      "rights unresolved",
+      "RAM ceiling exceeded",
+      "disk floor breached",
+      "identity drift",
+      "unapproved technique change"
+    ],
+    "selected_checkpoint": null,
+    "actual_runtime": null
+  },
+  "i2v": {
+    "candidate": "ltx098",
+    "stages": [
+      "exact_weights_and_dependency_rights",
+      "cpu_operator_and_backend_audit",
+      "minimum_nonfilm_inference",
+      "motion_quality",
+      "separate_4E4_approval"
+    ],
+    "draft_resolution_candidates": [
+      [
+        256,
+        448
+      ],
+      [
+        320,
+        576
+      ]
+    ],
+    "duration_seconds": 3,
+    "proposed_time_ceiling_seconds": 3600,
+    "frame_count": "Determine legal native frame count from pinned model before any test; do not force 25fps natively.",
+    "test_cases": [
+      "subtle expression",
+      "head turn",
+      "walking",
+      "hand motion",
+      "prop interaction",
+      "two-person interaction"
+    ],
+    "acceptance": [
+      "no identity drift",
+      "no missing or extra limbs",
+      "correct action direction",
+      "no unplanned camera motion",
+      "no flicker or abrupt pose reset",
+      "exact shot duration after approved conform",
+      "independent frame and continuity review"
+    ],
+    "fallback": "Stop and request separate approval for external GPU or a revised technique; no automatic substitution or upload.",
+    "measured": null
+  },
+  "lip": {
+    "candidate": "sadtalker",
+    "stages": [
+      "checkpoint_and_dependency_rights",
+      "cpu_operator_audit",
+      "12_nonfilm_speech_samples",
+      "face_crop_recomposition",
+      "separate_4F4_approval"
+    ],
+    "face_crop": [
+      256,
+      256
+    ],
+    "samples": 12,
+    "character_coverage_target": 8,
+    "max_proposed_av_offset_frames": 2,
+    "fps": 25,
+    "offset_method": "Review annotated visible closure/opening landmarks against audio timing, not RMS alone. Record annotator uncertainty and fail if reliable measurement cannot be made.",
+    "phonemes": [
+      "m",
+      "b",
+      "p",
+      "a",
+      "o",
+      "u",
+      "i"
+    ],
+    "checks": [
+      "identity and facial proportions",
+      "front and three-quarter views",
+      "teeth and lip artifacts",
+      "silence and pauses",
+      "emotion and head stability",
+      "seam and lighting after recomposition",
+      "original Final WAV unchanged",
+      "pre-roll and post-roll"
+    ],
+    "enhancer": "disabled until separately cleared",
+    "measured": null
+  },
+  "typography": {
+    "candidate": "noto-emoji",
+    "method": "Keep exact source Unicode text; render a separately licensed heart asset at its intended glyph position, never delete or substitute source text.",
+    "checks": [
+      "pin exact SVG/PNG revision",
+      "verify applicable asset license and attribution",
+      "hash graphic",
+      "preserve U+2764 U+FE0F",
+      "80 Vietnamese glyph checks",
+      "full ending text layout",
+      "contrast and safe margins",
+      "five-second readability owner review",
+      "125 frames at 25fps",
+      "no authorization until separate qualification"
+    ],
+    "asset_downloaded": false
+  },
+  "pilot": {
+    "episode": "EP01",
+    "start": 0,
+    "end": 30,
+    "frames": 750,
+    "required_shots": 8,
+    "required_images": 8,
+    "required_audio": 3,
+    "techniques": {
+      "motion_2_5d": 3,
+      "image_to_video": 3,
+      "lip_sync": 2
+    },
+    "entry_conditions": [
+      "owner-approved eight images with hashes",
+      "qualified real renderers for all three techniques",
+      "commercial clearance for every dependency",
+      "approved unchanged Final WAV hashes",
+      "shot continuity and visual QA",
+      "measured disk/RAM/time budget",
+      "explicit owner Pilot authorization"
+    ],
+    "exit_conditions": [
+      "750 frames at 25fps 1080x1920",
+      "all three scenes and eight shots match source",
+      "three Final WAV bindings exact",
+      "Vietnamese lip-sync and identity approved",
+      "no clipping or broken continuity",
+      "owner acceptance"
+    ],
+    "authorized": false
+  },
+  "resource_policy": {
+    "system_min_gib": 3,
+    "output_min_gib": 30,
+    "proposed_ram_ceiling_gib": 24,
+    "parallel_tasks": 1,
+    "measurements_required": [
+      "actual model and dependency bytes",
+      "temporary disk high water mark",
+      "process tree CPU and peak RAM",
+      "backend GPU/VRAM when available",
+      "wall time including load",
+      "failure and recovery logs"
+    ],
+    "stop_on_unknown_rights": true,
+    "new_service_cost_vnd": 0
+  }
+}

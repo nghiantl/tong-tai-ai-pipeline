@@ -1,0 +1,2389 @@
+{
+  "scope": "planning_only",
+  "requirements": [
+    {
+      "id": "BR-01",
+      "criterion": "Baseline verification",
+      "qa_range": [
+        1,
+        10
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 1–10; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-02",
+      "criterion": "Asset integrity",
+      "qa_range": [
+        11,
+        20
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 11–20; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-03",
+      "criterion": "Blocker classification",
+      "qa_range": [
+        11,
+        20
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 11–20; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-04",
+      "criterion": "Dependencies",
+      "qa_range": [
+        11,
+        20
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 11–20; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-05",
+      "criterion": "Hardware budget",
+      "qa_range": [
+        21,
+        30
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 21–30; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-06",
+      "criterion": "Blocker report",
+      "qa_range": [
+        1,
+        20
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 1–20; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-07",
+      "criterion": "Image inventory",
+      "qa_range": [
+        31,
+        40
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 31–40; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-08",
+      "criterion": "Reference reuse",
+      "qa_range": [
+        51,
+        60
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 51–60; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-09",
+      "criterion": "Local image research",
+      "qa_range": [
+        41,
+        50
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 41–50; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-10",
+      "criterion": "Image licenses",
+      "qa_range": [
+        41,
+        50
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 41–50; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-11",
+      "criterion": "CPU/Vulkan",
+      "qa_range": [
+        21,
+        30
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 21–30; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-12",
+      "criterion": "Identity conditioning",
+      "qa_range": [
+        51,
+        60
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 51–60; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-13",
+      "criterion": "Pose control",
+      "qa_range": [
+        51,
+        60
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 51–60; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-14",
+      "criterion": "Upscale",
+      "qa_range": [
+        61,
+        70
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 61–70; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-15",
+      "criterion": "Image approval",
+      "qa_range": [
+        61,
+        70
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 61–70; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-16",
+      "criterion": "Image benchmark",
+      "qa_range": [
+        61,
+        70
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 61–70; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-17",
+      "criterion": "Image manifest/cache design",
+      "qa_range": [
+        31,
+        70
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 31–70; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-18",
+      "criterion": "12-shot plan",
+      "qa_range": [
+        61,
+        70
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 61–70; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-19",
+      "criterion": "I2V candidates",
+      "qa_range": [
+        71,
+        80
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 71–80; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-20",
+      "criterion": "I2V license",
+      "qa_range": [
+        71,
+        90
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 71–90; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-21",
+      "criterion": "CPU backend",
+      "qa_range": [
+        81,
+        90
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 81–90; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-22",
+      "criterion": "Quantization",
+      "qa_range": [
+        81,
+        90
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 81–90; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-23",
+      "criterion": "I2V RAM/disk",
+      "qa_range": [
+        81,
+        90
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 81–90; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-24",
+      "criterion": "Minimum inference protocol",
+      "qa_range": [
+        91,
+        100
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 91–100; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-25",
+      "criterion": "Motion QA",
+      "qa_range": [
+        91,
+        100
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 91–100; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-26",
+      "criterion": "I2V benchmark",
+      "qa_range": [
+        91,
+        100
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 91–100; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-27",
+      "criterion": "Offline/cloud gate",
+      "qa_range": [
+        81,
+        100
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 81–100; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-28",
+      "criterion": "4E4 readiness",
+      "qa_range": [
+        91,
+        100
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 91–100; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-29",
+      "criterion": "Lip candidates",
+      "qa_range": [
+        101,
+        110
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 101–110; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-30",
+      "criterion": "Lip licenses",
+      "qa_range": [
+        101,
+        110
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 101–110; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-31",
+      "criterion": "SadTalker CPU",
+      "qa_range": [
+        111,
+        120
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 111–120; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-32",
+      "criterion": "Crop/recomposition",
+      "qa_range": [
+        111,
+        120
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 111–120; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-33",
+      "criterion": "Vietnamese visemes",
+      "qa_range": [
+        121,
+        130
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 121–130; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-34",
+      "criterion": "WAV timing",
+      "qa_range": [
+        151,
+        160
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 151–160; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-35",
+      "criterion": "Identity QA",
+      "qa_range": [
+        121,
+        130
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 121–130; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-36",
+      "criterion": "Lip benchmark",
+      "qa_range": [
+        111,
+        130
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 111–130; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-37",
+      "criterion": "4F4 readiness",
+      "qa_range": [
+        111,
+        130
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 111–130; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-38",
+      "criterion": "Typography",
+      "qa_range": [
+        131,
+        140
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 131–140; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-39",
+      "criterion": "Emoji license",
+      "qa_range": [
+        131,
+        140
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 131–140; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-40",
+      "criterion": "Unicode",
+      "qa_range": [
+        131,
+        140
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 131–140; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-41",
+      "criterion": "Overlay strategy",
+      "qa_range": [
+        131,
+        140
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 131–140; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-42",
+      "criterion": "Ending readability",
+      "qa_range": [
+        131,
+        140
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 131–140; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-43",
+      "criterion": "Text qualification",
+      "qa_range": [
+        131,
+        140
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 131–140; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-44",
+      "criterion": "Pilot selection",
+      "qa_range": [
+        141,
+        150
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 141–150; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-45",
+      "criterion": "Exact shot list",
+      "qa_range": [
+        141,
+        150
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 141–150; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-46",
+      "criterion": "Pilot images",
+      "qa_range": [
+        141,
+        150
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 141–150; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-47",
+      "criterion": "Pilot WAV",
+      "qa_range": [
+        151,
+        160
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 151–160; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-48",
+      "criterion": "Pilot continuity",
+      "qa_range": [
+        151,
+        160
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 151–160; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-49",
+      "criterion": "Pilot acceptance",
+      "qa_range": [
+        141,
+        170
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 141–170; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-50",
+      "criterion": "Authorization matrix",
+      "qa_range": [
+        161,
+        170
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 161–170; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-51",
+      "criterion": "Renderer dependencies",
+      "qa_range": [
+        161,
+        170
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 161–170; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-52",
+      "criterion": "Resource approval",
+      "qa_range": [
+        21,
+        30
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 21–30; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-53",
+      "criterion": "Readiness report",
+      "qa_range": [
+        161,
+        170
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 161–170; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-54",
+      "criterion": "Phase5 gate",
+      "qa_range": [
+        161,
+        170
+      ],
+      "status": "accepted",
+      "evidence": "See linked QA criteria 161–170; owner accepted planning scope. No execution permission implied."
+    },
+    {
+      "id": "BR-55",
+      "criterion": "Final QA",
+      "qa_range": [
+        171,
+        180
+      ],
+      "status": "pending_final_ci",
+      "evidence": "See linked QA criteria 171–180; owner accepted planning scope. Final CI closure pending."
+    }
+  ],
+  "qa": [
+    {
+      "id": "QA-001",
+      "criterion": "Baseline main recorded",
+      "evidence_required": "git baseline and CI protected-path diff",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "PR24 base_sha and measured readiness baseline 3a002b76a21f7efda67f00b39c18826fa6b4bb8d.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-002",
+      "criterion": "PR23 merge baseline",
+      "evidence_required": "git baseline and CI protected-path diff",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "PR23 merged at baseline; branch created from identical main.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-003",
+      "criterion": "Read-only source manifest",
+      "evidence_required": "git baseline and CI protected-path diff",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Planner reads supplied manifest; owner measured digest unchanged from Phase3I; CI protected paths.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-004",
+      "criterion": "Exact queue binding",
+      "evidence_required": "git baseline and CI protected-path diff",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Inherited engine_plan.inventory exact queue gate; CI127 and owner validator pass.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-005",
+      "criterion": "Canonical input keys",
+      "evidence_required": "git baseline and CI protected-path diff",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Inherited canonical row digest gate; archive 459 image keys match blocker task keys.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-006",
+      "criterion": "Previous shot chain",
+      "evidence_required": "git baseline and CI protected-path diff",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Inherited previous_shot chain gate; both CI and owner measured pass.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-007",
+      "criterion": "Prior phase directory protection",
+      "evidence_required": "git baseline and CI protected-path diff",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "CI127 both OS protected paths through Phase4H; no prior production edits.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-008",
+      "criterion": "Locked technique counts",
+      "evidence_required": "git baseline and CI protected-path diff",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive counts motion295/I2V94/lip70/text1.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-009",
+      "criterion": "All tasks remain blocked",
+      "evidence_required": "git baseline and CI protected-path diff",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive 460 unique tasks, all state blocked.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-010",
+      "criterion": "No render authorization",
+      "evidence_required": "git baseline and CI protected-path diff",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive all 460 render_authorized=false.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-011",
+      "criterion": "204 unique assets",
+      "evidence_required": "asset hash checks and inherited inventory",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Owner measured asset registry gate 204 unique; CI127 asset validation both OS.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-012",
+      "criterion": "Actual asset SHA256",
+      "evidence_required": "asset hash checks and inherited inventory",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Owner planner and independent validator rehash all 204 assets; archive lacks asset bytes.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-013",
+      "criterion": "Reference ID binding",
+      "evidence_required": "asset hash checks and inherited inventory",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Both validators compare reference IDs to locked registry; 109 distinct IDs referenced in archive.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-014",
+      "criterion": "Reference path binding",
+      "evidence_required": "asset hash checks and inherited inventory",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Both validators compare reference paths to registry.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-015",
+      "criterion": "Reference hash binding",
+      "evidence_required": "asset hash checks and inherited inventory",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Both validators compare reference SHA256 to registry.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-016",
+      "criterion": "Reference owner binding",
+      "evidence_required": "asset hash checks and inherited inventory",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Both validators compare reference owner to registry.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-017",
+      "criterion": "Reference role binding",
+      "evidence_required": "asset hash checks and inherited inventory",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Both validators compare reference role to registry.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-018",
+      "criterion": "460 distinct shots",
+      "evidence_required": "asset hash checks and inherited inventory",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive 460 distinct task IDs.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-019",
+      "criterion": "198 scenes and 11 episodes",
+      "evidence_required": "asset hash checks and inherited inventory",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Owner/CI readiness 198 scenes,11 episodes,1980s.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-020",
+      "criterion": "169 unique audio links",
+      "evidence_required": "asset hash checks and inherited inventory",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Owner Final Audio verifier 169 lines; inherited inventory uniqueness; CI fixture also169.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-021",
+      "criterion": "CPU i7-6700HQ profile",
+      "evidence_required": "research-registry.hardware and owner review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "research-registry hardware i7-6700HQ 4C/8T; historical owner hardware qualification.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-022",
+      "criterion": "31.88 GiB historical RAM",
+      "evidence_required": "research-registry.hardware and owner review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry RAM31.88GiB historical, not newly measured.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-023",
+      "criterion": "1/2 GiB VRAM profile",
+      "evidence_required": "research-registry.hardware and owner review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry VRAM [1,2] GiB historical.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-024",
+      "criterion": "No CUDA",
+      "evidence_required": "research-registry.hardware and owner review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry cuda=false; test_hardware rejection.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-025",
+      "criterion": "Vulkan unverified",
+      "evidence_required": "research-registry.hardware and owner review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry Vulkan unverified; no device test.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-026",
+      "criterion": "C disk floor 3 GiB",
+      "evidence_required": "research-registry.hardware and owner review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry system_min_gib=3; owner C7.86GiB at UAT.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-027",
+      "criterion": "D disk floor 30 GiB",
+      "evidence_required": "research-registry.hardware and owner review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry output_min_gib=30; owner D81.40GiB at UAT.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-028",
+      "criterion": "Historical free space dated",
+      "evidence_required": "research-registry.hardware and owner review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry historical observation 2026-12-03 C10.28/D81.56; latest UAT recorded separately.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-029",
+      "criterion": "Disk allocations sum",
+      "evidence_required": "research-registry.hardware and owner review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "test_disk_budget; historical allocation sums81.56GiB, re-budget before any download.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-030",
+      "criterion": "Proposed RAM cap and sequential policy",
+      "evidence_required": "research-registry.hardware and owner review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Proposed 24GiB cap; batch and parallel1; test_ram_ceiling/test_hardware; not a runtime limit measurement.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-031",
+      "criterion": "459 visual inputs",
+      "evidence_required": "shot-image-inventory and independent audit",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive 459 distinct image requirements.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-032",
+      "criterion": "295 motion image rows",
+      "evidence_required": "shot-image-inventory and independent audit",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive 295 motion image rows.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-033",
+      "criterion": "94 I2V image rows",
+      "evidence_required": "shot-image-inventory and independent audit",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive 94 I2V image rows.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-034",
+      "criterion": "70 lip image rows",
+      "evidence_required": "shot-image-inventory and independent audit",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive 70 lip image rows.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-035",
+      "criterion": "Title excluded from images",
+      "evidence_required": "shot-image-inventory and independent audit",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive excludes text route; title-binding separate.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-036",
+      "criterion": "Prompt hash binding",
+      "evidence_required": "shot-image-inventory and independent audit",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Owner independent validator computes source prompt hash; archive pilot/sample hashes match inventory.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-037",
+      "criterion": "Character and wardrobe data",
+      "evidence_required": "shot-image-inventory and independent audit",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Inventory characters carries source wardrobe and identity data; owner validator exact match.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-038",
+      "criterion": "Prop IDs preserved",
+      "evidence_required": "shot-image-inventory and independent audit",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Inventory prop_ids preserved by exact source comparison.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-039",
+      "criterion": "Previous shot preserved",
+      "evidence_required": "shot-image-inventory and independent audit",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Inventory previous_shot preserved by exact source comparison.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-040",
+      "criterion": "Unique planned image paths",
+      "evidence_required": "shot-image-inventory and independent audit",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive 459 distinct planned PNG paths.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-041",
+      "criterion": "SD1.5 candidate",
+      "evidence_required": "research-registry candidates and protocol review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry sd15-cpp priority_research, exact checkpoint unresolved.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-042",
+      "criterion": "stable-diffusion.cpp source",
+      "evidence_required": "research-registry candidates and protocol review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry upstream https://github.com/leejet/stable-diffusion.cpp; unpinned research source.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-043",
+      "criterion": "CPU backend candidate",
+      "evidence_required": "research-registry candidates and protocol review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry CPU AVX2 candidate, actual backend unmeasured.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-044",
+      "criterion": "Vulkan conditional",
+      "evidence_required": "research-registry candidates and protocol review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry Vulkan optional and not established.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-045",
+      "criterion": "FP16/Q8/Q4 options",
+      "evidence_required": "research-registry candidates and protocol review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocols image precision_candidates fp16/q8/q4, conditional on runtime support.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-046",
+      "criterion": "Adapter license unresolved",
+      "evidence_required": "research-registry candidates and protocol review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "IP-Adapter and vision encoder rights pending.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-047",
+      "criterion": "ControlNet rights unresolved",
+      "evidence_required": "research-registry candidates and protocol review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "ControlNet weights, pose detector and dependencies pending.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-048",
+      "criterion": "No model revision invented",
+      "evidence_required": "research-registry candidates and protocol review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "All13 pinned_revision=null; test_unmeasured_evidence.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-049",
+      "criterion": "No model bytes invented",
+      "evidence_required": "research-registry candidates and protocol review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "All13 download_bytes=null; test_unmeasured_evidence.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-050",
+      "criterion": "No download authorized",
+      "evidence_required": "research-registry candidates and protocol review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "All13 download_authorized=false; test_candidate_authorization.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-051",
+      "criterion": "Reference reuse conditional",
+      "evidence_required": "qualification-protocols.image identity review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "README reference reuse requires composition/identity/costume/location review.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-052",
+      "criterion": "Reference-aware generation strategy",
+      "evidence_required": "qualification-protocols.image identity review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "README img2img/inpaint and optional qualified reference conditioning; protocol strategies.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-053",
+      "criterion": "Face identity review",
+      "evidence_required": "qualification-protocols.image identity review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocol image face shape and distinguishing features check, future review.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-054",
+      "criterion": "Age/hair consistency",
+      "evidence_required": "qualification-protocols.image identity review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocol image age and hair check, future review.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-055",
+      "criterion": "Body proportions",
+      "evidence_required": "qualification-protocols.image identity review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocol image body proportions check, future review.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-056",
+      "criterion": "Wardrobe consistency",
+      "evidence_required": "qualification-protocols.image identity review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocol image wardrobe check, future review.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-057",
+      "criterion": "Pose and hands",
+      "evidence_required": "qualification-protocols.image identity review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocol image pose and hands check, future review.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-058",
+      "criterion": "Emotion review",
+      "evidence_required": "qualification-protocols.image identity review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocol image emotion check, future review.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-059",
+      "criterion": "Lip mouth visibility",
+      "evidence_required": "qualification-protocols.image identity review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocol image mouth visibility per shot, future review.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-060",
+      "criterion": "Identity not guaranteed by seed",
+      "evidence_required": "qualification-protocols.image identity review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "README explicitly rejects seed as identity guarantee.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-061",
+      "criterion": "Location and props review",
+      "evidence_required": "image-qualification-plan and image protocols",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocol image location and props check, future review.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-062",
+      "criterion": "Lighting and eyeline review",
+      "evidence_required": "image-qualification-plan and image protocols",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocol image lighting and eyeline check, future review.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-063",
+      "criterion": "Safe framing",
+      "evidence_required": "image-qualification-plan and image protocols",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocol image safe framing check, future review.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-064",
+      "criterion": "Draft size plan",
+      "evidence_required": "image-qualification-plan and image protocols",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocol draft432x768 or576x1024; unbenchmarked.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-065",
+      "criterion": "1080x1920 target",
+      "evidence_required": "image-qualification-plan and image protocols",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocol target1080x1920; all locked shot resolution inherited.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-066",
+      "criterion": "12 qualification samples",
+      "evidence_required": "image-qualification-plan and image protocols",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive12 distinct samples.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-067",
+      "criterion": "Four samples per technique",
+      "evidence_required": "image-qualification-plan and image protocols",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive4 samples per motion/I2V/lip.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-068",
+      "criterion": "All eight pilot shots included",
+      "evidence_required": "image-qualification-plan and image protocols",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive all8 pilot IDs subset of12 samples.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-069",
+      "criterion": "Image approval false",
+      "evidence_required": "image-qualification-plan and image protocols",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive all459 owner_approved=false; approved count0.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-070",
+      "criterion": "Image hash null",
+      "evidence_required": "image-qualification-plan and image protocols",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive all459 image_sha256=null.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-071",
+      "criterion": "LTX098 research candidate",
+      "evidence_required": "research-registry i2v candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry ltx098 priority_research.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-072",
+      "criterion": "Exact version license unresolved",
+      "evidence_required": "research-registry i2v candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry exact version-specific weights license pending.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-073",
+      "criterion": "LTX09 rejected",
+      "evidence_required": "research-registry i2v candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry ltx09 rejected; test_restricted_models.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-074",
+      "criterion": "Wan21 hardware blocked",
+      "evidence_required": "research-registry i2v candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry wan21 blocked_hardware; FP16 estimate excludes pipeline overhead.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-075",
+      "criterion": "Wan22 deferred",
+      "evidence_required": "research-registry i2v candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry wan22 deferred; no local proof.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-076",
+      "criterion": "FramePack hardware blocked",
+      "evidence_required": "research-registry i2v candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry framepack blocked_hardware; no local proof.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-077",
+      "criterion": "CPU operators unverified",
+      "evidence_required": "research-registry i2v candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocol CPU operator/backend audit required.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-078",
+      "criterion": "No real runtime qualified",
+      "evidence_required": "research-registry i2v candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "All13 runtime_qualified=false; no model selected for execution.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-079",
+      "criterion": "No benchmark invented",
+      "evidence_required": "research-registry i2v candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "All13 benchmark_seconds=null.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-080",
+      "criterion": "No silent technique substitution",
+      "evidence_required": "research-registry i2v candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "README and protocols prohibit silent motion/mock substitution.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-081",
+      "criterion": "I2V dependency audit plan",
+      "evidence_required": "qualification-protocols.i2v and resource review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocol exact weights and dependency rights stage.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-082",
+      "criterion": "Exact revision pin required",
+      "evidence_required": "qualification-protocols.i2v and resource review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocol required pin and rights before future tests; registry revision null.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-083",
+      "criterion": "Actual model bytes required",
+      "evidence_required": "qualification-protocols.i2v and resource review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Resource protocol requires actual model and dependency bytes.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-084",
+      "criterion": "Temporary disk budget required",
+      "evidence_required": "qualification-protocols.i2v and resource review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Resource protocol requires temporary disk high-water mark.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-085",
+      "criterion": "Process tree RAM measurement",
+      "evidence_required": "qualification-protocols.i2v and resource review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Resource protocol requires process-tree CPU and peak RAM.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-086",
+      "criterion": "No CUDA assumption",
+      "evidence_required": "qualification-protocols.i2v and resource review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry CPU default and cuda=false.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-087",
+      "criterion": "Quantization research only",
+      "evidence_required": "qualification-protocols.i2v and resource review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "README research-only precision/CPU feasibility; no quantized model selected.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-088",
+      "criterion": "Native frame constraints",
+      "evidence_required": "qualification-protocols.i2v and resource review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "I2V protocol native frame count must follow pinned model, not force25fps.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-089",
+      "criterion": "No external GPU auto approval",
+      "evidence_required": "qualification-protocols.i2v and resource review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "I2V fallback stop and request separate owner approval; no automatic upload.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-090",
+      "criterion": "No commercial clearance claimed",
+      "evidence_required": "qualification-protocols.i2v and resource review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "All13 commercial_clearance=false; tests reject claimed clearance.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-091",
+      "criterion": "Minimum nonfilm inference planned",
+      "evidence_required": "qualification-protocols.i2v acceptance review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "I2V minimum nonfilm inference stage planned only.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-092",
+      "criterion": "Draft resolution candidates",
+      "evidence_required": "qualification-protocols.i2v acceptance review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "I2V draft256x448 or320x576 proposed.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-093",
+      "criterion": "Three second target",
+      "evidence_required": "qualification-protocols.i2v acceptance review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "I2V proposed duration3 seconds.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-094",
+      "criterion": "Proposed 3600 second ceiling",
+      "evidence_required": "qualification-protocols.i2v acceptance review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "I2V proposed time ceiling3600s, not measured.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-095",
+      "criterion": "Expression and head motion tests",
+      "evidence_required": "qualification-protocols.i2v acceptance review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "I2V test_cases subtle expression and head turn.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-096",
+      "criterion": "Walking and hand motion tests",
+      "evidence_required": "qualification-protocols.i2v acceptance review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "I2V test_cases walking and hand motion.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-097",
+      "criterion": "Prop interaction test",
+      "evidence_required": "qualification-protocols.i2v acceptance review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "I2V test_cases prop interaction.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-098",
+      "criterion": "Two-person interaction test",
+      "evidence_required": "qualification-protocols.i2v acceptance review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "I2V test_cases two-person interaction.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-099",
+      "criterion": "Motion and flicker QA",
+      "evidence_required": "qualification-protocols.i2v acceptance review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "I2V acceptance motion direction, identity, flicker, pose and continuity QA.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-100",
+      "criterion": "Separate 4E4 approval",
+      "evidence_required": "qualification-protocols.i2v acceptance review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "I2V final stage separate_4E4_approval; no execution authorized.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-101",
+      "criterion": "SadTalker CPU research candidate",
+      "evidence_required": "research-registry lip candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry sadtalker priority_research, CPU unqualified.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-102",
+      "criterion": "Portrait versus video distinction",
+      "evidence_required": "research-registry lip candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "README SadTalker portrait animation not equivalent to all video lip-sync tasks.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-103",
+      "criterion": "Wav2Lip public rejected",
+      "evidence_required": "research-registry lip candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry wav2lip rejected; test_restricted_models.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-104",
+      "criterion": "MuseTalk deferred",
+      "evidence_required": "research-registry lip candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry musetalk deferred with HDTF/dependency caveat.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-105",
+      "criterion": "LivePortrait auxiliary",
+      "evidence_required": "research-registry lip candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry liveportrait auxiliary_only, not standalone audio-driven.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-106",
+      "criterion": "Checkpoint rights unresolved",
+      "evidence_required": "research-registry lip candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry SadTalker exact checkpoint rights unresolved.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-107",
+      "criterion": "Third-party face dependencies",
+      "evidence_required": "research-registry lip candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry SadTalker third-party checkpoints and face tools unresolved.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-108",
+      "criterion": "No face enhancer by default",
+      "evidence_required": "research-registry lip candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip protocol enhancer disabled until separately cleared.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-109",
+      "criterion": "No runtime claimed",
+      "evidence_required": "research-registry lip candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "All13 runtime_qualified=false.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-110",
+      "criterion": "No benchmark claimed",
+      "evidence_required": "research-registry lip candidates",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "All13 benchmark_seconds=null.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-111",
+      "criterion": "Lip CPU operator audit",
+      "evidence_required": "qualification-protocols.lip review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip CPU operator audit stage planned.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-112",
+      "criterion": "256 face crop candidate",
+      "evidence_required": "qualification-protocols.lip review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip proposed face_crop256x256.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-113",
+      "criterion": "Twelve nonfilm sample plan",
+      "evidence_required": "qualification-protocols.lip review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip protocol12 nonfilm speech samples planned.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-114",
+      "criterion": "Eight character coverage target",
+      "evidence_required": "qualification-protocols.lip review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip protocol eight-character coverage target.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-115",
+      "criterion": "Recomposition seam review",
+      "evidence_required": "qualification-protocols.lip review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip seam and lighting after recomposition check.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-116",
+      "criterion": "Front and three-quarter views",
+      "evidence_required": "qualification-protocols.lip review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip front and three-quarter views check.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-117",
+      "criterion": "Teeth and lip artifacts",
+      "evidence_required": "qualification-protocols.lip review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip teeth and lip artifact check.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-118",
+      "criterion": "Emotion and head stability",
+      "evidence_required": "qualification-protocols.lip review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip emotion and head stability check.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-119",
+      "criterion": "No real model downloaded",
+      "evidence_required": "qualification-protocols.lip review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Owner confirmed no downloads; registry denies; ZIP JSON only. No independent OS network audit.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-120",
+      "criterion": "Separate 4F4 approval",
+      "evidence_required": "qualification-protocols.lip review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip separate_4F4_approval required.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-121",
+      "criterion": "Vietnamese m/b/p closures",
+      "evidence_required": "qualification-protocols.lip timing review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip protocol phonemes m,b,p; closure review planned.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-122",
+      "criterion": "Vowel viseme review",
+      "evidence_required": "qualification-protocols.lip timing review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip protocol vowels a,o,u,i; viseme review planned.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-123",
+      "criterion": "Annotated AV timing",
+      "evidence_required": "qualification-protocols.lip timing review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip offset_method annotated visible landmarks vs audio.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-124",
+      "criterion": "Two-frame proposed tolerance",
+      "evidence_required": "qualification-protocols.lip timing review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Proposed two frames at25fps=80ms, not measured.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-125",
+      "criterion": "Uncertainty and failed measurement gate",
+      "evidence_required": "qualification-protocols.lip timing review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip offset_method records uncertainty and fails unreliable measurement.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-126",
+      "criterion": "Silence and pause review",
+      "evidence_required": "qualification-protocols.lip timing review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip silence and pauses check.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-127",
+      "criterion": "Final WAV unchanged",
+      "evidence_required": "qualification-protocols.lip timing review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Owner Phase3H verifier originals unchanged169,163 preserved,6 corrected; no WAV generation.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-128",
+      "criterion": "Pre-roll/post-roll review",
+      "evidence_required": "qualification-protocols.lip timing review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip pre-roll and post-roll checks planned.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-129",
+      "criterion": "Identity QA",
+      "evidence_required": "qualification-protocols.lip timing review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip identity and facial proportions checks planned.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-130",
+      "criterion": "No RMS-only phoneme claim",
+      "evidence_required": "qualification-protocols.lip timing review",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Lip offset_method explicitly not RMS alone.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-131",
+      "criterion": "Noto Serif hash recorded",
+      "evidence_required": "title-binding and typography resolution",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Typography font hash19e72cd8d595fae5bd74a5206f5d938512e1183d4fed7abb1ec1be1d7efa5f88 recorded, not rehashed this phase.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-132",
+      "criterion": "OFL hash recorded",
+      "evidence_required": "title-binding and typography resolution",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Typography license hashcee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a recorded, not reauthenticated.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-133",
+      "criterion": "Noto Emoji source",
+      "evidence_required": "title-binding and typography resolution",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Registry Noto Emoji upstream and candidate SVG source.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-134",
+      "criterion": "Exact asset license pending",
+      "evidence_required": "title-binding and typography resolution",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Exact SVG revision and applicable license pending.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-135",
+      "criterion": "Asset hash null",
+      "evidence_required": "title-binding and typography resolution",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive asset_sha256=null.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-136",
+      "criterion": "Heart codepoints preserved",
+      "evidence_required": "title-binding and typography resolution",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive required ❤️ and codepoints U+2764/U+FE0F retained.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-137",
+      "criterion": "Exact ending text preserved",
+      "evidence_required": "title-binding and typography resolution",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Owner validator exact locked ending; archive prompt digest recomputed and heart preserved.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-138",
+      "criterion": "125 frame ending",
+      "evidence_required": "title-binding and typography resolution",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive EP11-SC18-SH02 175–180s,125 frames.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-139",
+      "criterion": "Five-second readability plan",
+      "evidence_required": "title-binding and typography resolution",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Typography protocol five-second readability owner review required later.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-140",
+      "criterion": "No emoji visual qualification claimed",
+      "evidence_required": "title-binding and typography resolution",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive visual_qualified=false and render_authorized=false.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-141",
+      "criterion": "EP01 start zero",
+      "evidence_required": "pilot-manifest and independent validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive pilot episode EP01 starts0.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-142",
+      "criterion": "Pilot end 30s",
+      "evidence_required": "pilot-manifest and independent validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive pilot ends30.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-143",
+      "criterion": "Eight exact shots",
+      "evidence_required": "pilot-manifest and independent validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive eight unique shots; owner planner exact PILOT tuple gate.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-144",
+      "criterion": "Three source scenes",
+      "evidence_required": "pilot-manifest and independent validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive source scene IDs SC01–03.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-145",
+      "criterion": "Three motion shots",
+      "evidence_required": "pilot-manifest and independent validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive3 motion shots225 frames.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-146",
+      "criterion": "Three I2V shots",
+      "evidence_required": "pilot-manifest and independent validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive3 I2V shots250 frames.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-147",
+      "criterion": "Two lip shots",
+      "evidence_required": "pilot-manifest and independent validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive2 lip shots275 frames.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-148",
+      "criterion": "750 frames",
+      "evidence_required": "pilot-manifest and independent validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive750 frames and contiguous timeline.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-149",
+      "criterion": "Exact source input keys",
+      "evidence_required": "pilot-manifest and independent validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive all8 input keys match visual inventory; owner validator source binding.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-150",
+      "criterion": "Pilot authorization false",
+      "evidence_required": "pilot-manifest and independent validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive pilot render_authorized=false.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-151",
+      "criterion": "Three exact dialogue IDs",
+      "evidence_required": "pilot audio records and measured-local validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive dialogue IDs EP01-SC01-DL01,SC02-DL01,SC03-DL01.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-152",
+      "criterion": "Audio binding unchanged",
+      "evidence_required": "pilot audio records and measured-local validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Owner validator exact audio rows; archive three windows inside shots; no audio edits.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-153",
+      "criterion": "Actual WAV hash verification local",
+      "evidence_required": "pilot audio records and measured-local validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Owner measured planner and independent validator actual_wav_hashes_checked169.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-154",
+      "criterion": "Fixture hashes null",
+      "evidence_required": "pilot audio records and measured-local validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "CI fixture gate and test_fixture_audio_reject_hash; no actual WAV binding.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-155",
+      "criterion": "Fixture actual WAV checks zero",
+      "evidence_required": "pilot audio records and measured-local validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "CI127 both OS actual_wav_hashes_checked0.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-156",
+      "criterion": "Approved audio verifier local",
+      "evidence_required": "pilot audio records and measured-local validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Owner Phase3H verifier verified169,owner_review_pass169,originals_unchanged169,errors0.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-157",
+      "criterion": "Audio containment",
+      "evidence_required": "pilot audio records and measured-local validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Planner and validator resolve audio path within final-audio, filename matches dialogue ID; measured owner run passed.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-158",
+      "criterion": "Pilot reference binding",
+      "evidence_required": "pilot audio records and measured-local validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Owner validator exact pilot references source binding.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-159",
+      "criterion": "Pilot prompt hash binding",
+      "evidence_required": "pilot audio records and measured-local validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive pilot prompt hashes match image inventory; owner validator source binding.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-160",
+      "criterion": "Continuity source chain",
+      "evidence_required": "pilot audio records and measured-local validator",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Inherited previous-shot chain and exact pilot timeline gates; measured and CI pass.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-161",
+      "criterion": "Planning only scope",
+      "evidence_required": "authorization-policy and readiness-report",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive policy scope planning_only.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-162",
+      "criterion": "Render denied",
+      "evidence_required": "authorization-policy and readiness-report",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive render_authorized=false.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-163",
+      "criterion": "Downloads denied",
+      "evidence_required": "authorization-policy and readiness-report",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive download_authorized=false.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-164",
+      "criterion": "Paid services denied",
+      "evidence_required": "authorization-policy and readiness-report",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive paid_services_authorized=false.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-165",
+      "criterion": "Media generation denied",
+      "evidence_required": "authorization-policy and readiness-report",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive media_generation_authorized=false.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-166",
+      "criterion": "Technique change denied",
+      "evidence_required": "authorization-policy and readiness-report",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive technique_change_authorized=false.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-167",
+      "criterion": "Pilot denied",
+      "evidence_required": "authorization-policy and readiness-report",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive pilot_authorized=false.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-168",
+      "criterion": "Resource approval required",
+      "evidence_required": "authorization-policy and readiness-report",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocol pilot entry requires measured disk/RAM/time budget and explicit owner approval.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-169",
+      "criterion": "Production ETA null",
+      "evidence_required": "authorization-policy and readiness-report",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive production_eta_seconds=null.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-170",
+      "criterion": "Phase5 entry conditions",
+      "evidence_required": "authorization-policy and readiness-report",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Protocol pilot entry conditions include eight approved images, qualified real renderers, rights, unchanged WAV, continuity, resource budget, explicit approval.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-171",
+      "criterion": "New regression suite",
+      "evidence_required": "regression, CI and owner evidence",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Owner29/29 in0.095s; conditional fixture test returns without fixture locally; CI post-build suite exercises fixture.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-172",
+      "criterion": "All prior regression tests",
+      "evidence_required": "regression, CI and owner evidence",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "CI127 263/263 full tests both OS, includes234 prior.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-173",
+      "criterion": "Independent report validation",
+      "evidence_required": "regression, CI and owner evidence",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Owner measured independent validator errors0; CI127 both OS errors0.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-174",
+      "criterion": "Tampered report rejection",
+      "evidence_required": "regression, CI and owner evidence",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "CI127 post-build regression29/29 includes four tampered report mutations.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-175",
+      "criterion": "Ten reports complete",
+      "evidence_required": "regression, CI and owner evidence",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Archive CRC valid,10 JSON reports, independent cross-checks passed.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-176",
+      "criterion": "BR mapping 55",
+      "evidence_required": "regression, CI and owner evidence",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Checklist55 unique BR IDs and QA ranges, evidence closure mapped.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-177",
+      "criterion": "QA mapping 180",
+      "evidence_required": "regression, CI and owner evidence",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Checklist180 unique QA IDs with individually recorded evidence.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-178",
+      "criterion": "Local UAT 30",
+      "evidence_required": "regression, CI and owner evidence",
+      "scope": "planning_only",
+      "status": "accepted",
+      "evidence": "Owner explicit Local UAT30/30 and acceptance 2026-12-03.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-179",
+      "criterion": "Ubuntu CI",
+      "evidence_required": "regression, CI and owner evidence",
+      "scope": "planning_only",
+      "status": "pending_final_ci",
+      "evidence": "CI127 Ubuntu263/263,40/40 steps,post-build29/29; final acceptance-head CI pending.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    },
+    {
+      "id": "QA-180",
+      "criterion": "Windows CI",
+      "evidence_required": "regression, CI and owner evidence",
+      "scope": "planning_only",
+      "status": "pending_final_ci",
+      "evidence": "CI127 Windows263/263,40/40 steps,post-build29/29; final acceptance-head CI pending.",
+      "scope_note": "Planning acceptance only; future tests and unresolved rights/runtime gates are not production qualification."
+    }
+  ],
+  "uat": [
+    {
+      "id": "UAT-01",
+      "criterion": "Baseline main",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-02",
+      "criterion": "Production Lock",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-03",
+      "criterion": "204 asset hashes",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-04",
+      "criterion": "169 Final WAV hashes",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-05",
+      "criterion": "460 shots",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-06",
+      "criterion": "459 visual shots",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-07",
+      "criterion": "Blocker registry",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-08",
+      "criterion": "Hardware profile",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-09",
+      "criterion": "Resource budget",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-10",
+      "criterion": "Image candidates",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-11",
+      "criterion": "Image license review",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-12",
+      "criterion": "Reference conditioning",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-13",
+      "criterion": "Identity plan",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-14",
+      "criterion": "Continuity plan",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-15",
+      "criterion": "12-shot plan",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-16",
+      "criterion": "I2V candidates",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-17",
+      "criterion": "I2V CPU review",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-18",
+      "criterion": "I2V licenses",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-19",
+      "criterion": "I2V benchmark protocol",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-20",
+      "criterion": "Lip candidates",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-21",
+      "criterion": "Lip CPU review",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-22",
+      "criterion": "Lip licenses",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-23",
+      "criterion": "Vietnamese viseme plan",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-24",
+      "criterion": "Emoji resolution",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-25",
+      "criterion": "Pilot shot list",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-26",
+      "criterion": "Pilot audio",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-27",
+      "criterion": "Authorization gate",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-28",
+      "criterion": "Regression",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-29",
+      "criterion": "Ubuntu CI",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    },
+    {
+      "id": "UAT-30",
+      "criterion": "Windows CI",
+      "status": "accepted",
+      "acceptance": "Verify planning evidence and unresolved gates, not actual model qualification.",
+      "evidence": "Owner explicitly confirmed PASS on 2026-12-03, measured head bb2dd01. See ACCEPTANCE.md; research items accept documented unresolved gates."
+    }
+  ]
+}
