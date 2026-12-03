@@ -27,10 +27,10 @@
   "runtime": {
     "repository": "leejet/stable-diffusion.cpp",
     "candidate_tag": "master-1173-95bb623",
-    "commit": null,
-    "asset_name": null,
-    "archive_sha256": null,
-    "archive_bytes": null,
+    "commit": "95bb623c301d6d7ececcc70c474bec8958afe36f",
+    "asset_name": "sd-master-95bb623-bin-win-cpu-x64.zip",
+    "archive_sha256": "e0cabf6defd59998c0a630158b194e84baf2609eb87e087e54e1f3bebc5a0ba5",
+    "archive_bytes": 19133970,
     "source": "https://github.com/leejet/stable-diffusion.cpp/releases",
     "license": "MIT",
     "license_sha256": null,
@@ -54,5 +54,5 @@
     "parallel": 1
   },
   "approval": null,
-  "stage_status": "blocked_pending_exact_runtime_metadata_and_rights"
+  "stage_status": "blocked_pending_exact_license_and_dependency_rights"
 }
