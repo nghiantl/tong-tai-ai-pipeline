@@ -15,13 +15,14 @@
     "filename": "v1-5-pruned-emaonly.safetensors",
     "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
     "published_size": "4.27 GB",
-    "size_bytes": null,
-    "source": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/blob/main/v1-5-pruned-emaonly.safetensors",
+    "size_bytes": 4265146304,
+    "source": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/blob/f03de327dd89b501a01da37fc5240cf4fdba85a1/v1-5-pruned-emaonly.safetensors",
     "candidate_url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/f03de327dd89b501a01da37fc5240cf4fdba85a1/v1-5-pruned-emaonly.safetensors",
     "license": "CreativeML OpenRAIL-M",
     "license_sha256": null,
-    "provenance": "Mirror; published digest corroborated by Comfy-Org mirror, pinned endpoint metadata not independently retrieved",
-    "rights_confirmed": false
+    "provenance": "Pinned mirror LFS pointer verified: exact byte size and SHA256. Original publisher provenance and license review still pending.",
+    "rights_confirmed": false,
+    "pointer_source": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/raw/f03de327dd89b501a01da37fc5240cf4fdba85a1/v1-5-pruned-emaonly.safetensors"
   },
   "runtime": {
     "repository": "leejet/stable-diffusion.cpp",
