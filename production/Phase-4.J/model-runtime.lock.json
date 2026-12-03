@@ -1,0 +1,27 @@
+{
+  "scope": "stage_a_candidate_lock",
+  "state": "incomplete",
+  "model": {
+    "revision": "f03de327dd89b501a01da37fc5240cf4fdba85a1",
+    "filename": "v1-5-pruned-emaonly.safetensors",
+    "bytes": 4265146304,
+    "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
+    "actual_verified": false,
+    "license_sha256": null
+  },
+  "runtime": {
+    "tag": "master-1173-95bb623",
+    "commit": null,
+    "archive_sha256": null,
+    "archive_bytes": null,
+    "executable_sha256": null,
+    "dependency_manifest": null,
+    "license_sha256": null,
+    "actual_verified": false
+  },
+  "rights_confirmed": false,
+  "owner_approval": null,
+  "download_authorized": false,
+  "inference_authorized": false,
+  "render_authorized": false
+}
