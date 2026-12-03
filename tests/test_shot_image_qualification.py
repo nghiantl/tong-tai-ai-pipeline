@@ -4,6 +4,8 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"production/Phase-4.J"))
 import prepare as p
 import audit_preparation as a
+import archive_audit as z
+import zipfile
 class PreparationTests(unittest.TestCase):
     def setUp(self):
         self.docs=[p.load(p.HERE/n) for n in ("model-registry.json","download-policy.json","license-review.json","model-runtime.lock.json")]
@@ -66,4 +68,25 @@ class PreparationTests(unittest.TestCase):
         f=p.ROOT/"phase4i-ci"
         if not f.exists():self.skipTest("source-derived fixture generated later in CI")
         self.assertEqual(a.sample_audit(f)["samples"],12)
+    def test_archive_valid(self):
+        with tempfile.TemporaryDirectory() as t:
+            f=Path(t)/"fixture.zip"
+            with zipfile.ZipFile(f,"w") as w:w.writestr("bin/example.txt","fixture")
+            r=z.inspect(f);self.assertTrue(r["structural_audit_pass"]);self.assertFalse(r["publisher_digest_verified"]);self.assertFalse(r["inference_authorized"])
+    def test_archive_unsafe_path(self):
+        for name in ("../bad","/absolute","C:/bad","a/CON.txt","a/file."):
+            with tempfile.TemporaryDirectory() as t:
+                f=Path(t)/"fixture.zip"
+                with zipfile.ZipFile(f,"w") as w:w.writestr(name,"fixture")
+                with self.assertRaises(ValueError):z.inspect(f)
+    def test_archive_case_collision(self):
+        with tempfile.TemporaryDirectory() as t:
+            f=Path(t)/"fixture.zip"
+            with zipfile.ZipFile(f,"w") as w:w.writestr("A.txt","a");w.writestr("a.txt","b")
+            with self.assertRaises(ValueError):z.inspect(f)
+    def test_archive_symlink(self):
+        with tempfile.TemporaryDirectory() as t:
+            f=Path(t)/"fixture.zip";i=zipfile.ZipInfo("link");i.create_system=3;i.external_attr=0o120777<<16
+            with zipfile.ZipFile(f,"w") as w:w.writestr(i,"target")
+            with self.assertRaises(ValueError):z.inspect(f)
 if __name__=="__main__":unittest.main()
