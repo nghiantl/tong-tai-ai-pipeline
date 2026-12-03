@@ -1,0 +1,41 @@
+{
+  "scope": "preliminary_review_only",
+  "commercial_clearance": false,
+  "components": [
+    {
+      "id": "sd15-base",
+      "declared_license": "CreativeML OpenRAIL-M",
+      "source": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "exact_license_source": null,
+      "license_sha256": null,
+      "review": "Conditional commercial use; restricted uses and redistribution obligations require review. Mirror provenance and exact license text remain unresolved.",
+      "cleared": false
+    },
+    {
+      "id": "cpu-runtime",
+      "declared_license": "MIT",
+      "source": "https://github.com/leejet/stable-diffusion.cpp",
+      "exact_license_source": null,
+      "license_sha256": null,
+      "review": "Core source declaration is not clearance for every bundled DLL, submodule or runtime dependency.",
+      "cleared": false
+    },
+    {
+      "id": "bundled-dependencies",
+      "declared_license": null,
+      "source": null,
+      "exact_license_source": null,
+      "license_sha256": null,
+      "review": "Exact binary inventory, licenses and dependency versions unavailable.",
+      "cleared": false
+    }
+  ],
+  "deferred": [
+    "IP-Adapter",
+    "CLIP Vision",
+    "ControlNet",
+    "FaceID",
+    "AI upscaler"
+  ],
+  "owner_approval": null
+}
