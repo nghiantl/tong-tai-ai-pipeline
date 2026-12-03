@@ -23,7 +23,8 @@ def validate_registry(d):
     require(m["candidate_url"]=="https://huggingface.co/"+m["repository"]+"/resolve/"+m["revision"]+"/"+m["filename"],"pinned URL")
     require(m["license"]=="CreativeML OpenRAIL-M" and m["rights_confirmed"] is False and m["license_sha256"] is None,"model rights unresolved")
     require(r["repository"]=="leejet/stable-diffusion.cpp" and r["backend"]=="CPU" and r["required_cpu"]=="AVX2" and r["license"]=="MIT" and r["rights_confirmed"] is False,"runtime gate")
-    require(all(r[k] is None for k in ("commit","asset_name","archive_sha256","archive_bytes","license_sha256","dependency_manifest")),"unverified runtime metadata")
+    require((r["commit"],r["asset_name"],r["archive_sha256"],r["archive_bytes"])==("95bb623c301d6d7ececcc70c474bec8958afe36f","sd-master-95bb623-bin-win-cpu-x64.zip","e0cabf6defd59998c0a630158b194e84baf2609eb87e087e54e1f3bebc5a0ba5",19133970),"runtime metadata mismatch")
+    require(all(r[k] is None for k in ("license_sha256","dependency_manifest")),"unverified runtime rights")
     require(d["resource"]=={"system_min_gib":3,"output_min_gib":30,"ram_ceiling_gib":24,"download_reserve_gib":10,"parallel":1},"resource policy")
     return {"errors":0,"stage":"A_preparation","download_authorized":False,"inference_authorized":False,"render_authorized":False,"blocked":460,"runtime_lock_complete":False}
 def avx2():
