@@ -1,0 +1,33 @@
+{
+  "scope": "owner_supplied_public_api_metadata_reviewed",
+  "archive": {
+    "name": "Acquisition-Metadata.zip",
+    "bytes": 16161,
+    "sha256": "21ef8169231dc57fc23c1df55c3afc8500b3255cfd161ecedb7f6c5ed887e522",
+    "crc_pass": true,
+    "files": {
+      "commit.json": "189b68c553791b44b42639d56bdbde94f56fcb5e9e8b2a894b6457214aa9dcd5",
+      "release.json": "7194c7e96abccbde0ac562e8616ac5ae17021a0dbc6efab59661e2e9e70d57ac",
+      "tag.json": "cdf4a09e0c2e0c316191bd7e6534b8bef1e185b20ae925da15ed1eac8dbcd452"
+    }
+  },
+  "runtime": {
+    "tag": "master-1173-95bb623",
+    "commit": "95bb623c301d6d7ececcc70c474bec8958afe36f",
+    "asset_id": 823270989,
+    "filename": "sd-master-95bb623-bin-win-cpu-x64.zip",
+    "bytes": 19133970,
+    "sha256": "e0cabf6defd59998c0a630158b194e84baf2609eb87e087e54e1f3bebc5a0ba5",
+    "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1173-95bb623/sd-master-95bb623-bin-win-cpu-x64.zip",
+    "api_signature_verified": true,
+    "actual_verified": false
+  },
+  "known_model_and_runtime_bytes": 4284280274,
+  "total_download_bytes": null,
+  "rights_confirmed": false,
+  "download_authorized": false,
+  "inference_authorized": false,
+  "render_authorized": false,
+  "blocked": 460,
+  "limitations": "Owner API snapshots consistent; not independently authenticated live; binary content_type application/json unusual, verify actual ZIP before execution. Nine assets in snapshot. License/dependency inventory unresolved."
+}
