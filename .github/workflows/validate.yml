@@ -100,9 +100,13 @@ jobs:
           name: phase4i-planning-${{ matrix.os }}
           path: phase4i-ci/*.json
           if-no-files-found: error
+      - name: Audit Phase 4.J preparation and locked sample bindings
+        run: python production/Phase-4.J/audit_preparation.py --phase4i phase4i-ci
+      - name: Phase 4.J regression against source-derived fixture
+        run: python -m unittest discover -s tests -p test_shot_image_qualification.py -v
       - name: Protect approved assets and screenplays on pull requests
         if: github.event_name == 'pull_request'
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         shell: bash
-        run: git diff --exit-code "$BASE_SHA" HEAD -- characters/ locations/ story/ bible/ production/Phase-3.A/ episodes/EP01/ episodes/EP02/ episodes/EP03/ episodes/EP04/ episodes/EP05/ episodes/EP06/ episodes/EP07/ episodes/EP08/ episodes/EP09/ episodes/EP10/ episodes/EP11/ production/Phase-3.B/ production/Phase-3.C/ production/Phase-3.D/ production/Phase-3.E/ production/Phase-3.F/ production/Phase-3.G/ production/Phase-3.H/ production/Phase-3.I/ production/Phase-4.A/ production/Phase-4.B/ production/Phase-4.C/ production/Phase-4.D/ production/Phase-4.E/ production/Phase-4.F/ production/Phase-4.G/ production/Phase-4.H/
+        run: git diff --exit-code "$BASE_SHA" HEAD -- characters/ locations/ story/ bible/ production/Phase-3.A/ episodes/EP01/ episodes/EP02/ episodes/EP03/ episodes/EP04/ episodes/EP05/ episodes/EP06/ episodes/EP07/ episodes/EP08/ episodes/EP09/ episodes/EP10/ episodes/EP11/ production/Phase-3.B/ production/Phase-3.C/ production/Phase-3.D/ production/Phase-3.E/ production/Phase-3.F/ production/Phase-3.G/ production/Phase-3.H/ production/Phase-3.I/ production/Phase-4.A/ production/Phase-4.B/ production/Phase-4.C/ production/Phase-4.D/ production/Phase-4.E/ production/Phase-4.F/ production/Phase-4.G/ production/Phase-4.H/ production/Phase-4.I/
