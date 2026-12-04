@@ -100,8 +100,31 @@ class ExecutionGateTests(unittest.TestCase):
         self.assertEqual(cli_scope.verify_accepted_inventory(rows)["planned_bytes"],49538673)
         bad=copy.deepcopy(rows);bad[0]["sha256"]="a"*64
         with self.assertRaises(ValueError):cli_scope.verify_accepted_inventory(bad)
-    def test_benchmark_denied(self):
-        with self.assertRaises(ValueError):bench.gate()
+    def test_benchmark_approval_scope(self):
+        d=bench.gate()
+        self.assertTrue(d["benchmark_inference_authorized"])
+        self.assertEqual(d["run_count"],8)
+        self.assertEqual(d["ram_ceiling_bytes"],24*p.GIB)
+        self.assertEqual(d["timeout_seconds"],1800)
+        for k in ("commercial_clearance","reference_inference_authorized","production_image_generation_authorized","render_authorized","model_download_authorized"):
+            self.assertFalse(d[k])
+        with self.assertRaises(ValueError):bench.require_full_rights_for_film()
+    def test_benchmark_missing_approval_denied(self):
+        from unittest.mock import patch
+        with patch.object(bench,"BENCHMARK_APPROVAL_SHA256",None),self.assertRaises(ValueError):bench.gate()
+    def test_benchmark_evidence_binding(self):
+        d=bench.gate()
+        with self.assertRaises(ValueError):bench.pinned_document("A3-ACCEPTANCE.json","0"*40)
+        self.assertTrue(bench.pinned_document("A3-ACCEPTANCE.json",d["a3_acceptance_git_blob"])["a3_accepted"])
+    def test_benchmark_cpu_only_command_matrix(self):
+        rows=bench.commands(Path("model.safetensors"),Path("sd-cli.exe"),Path("out"))
+        self.assertEqual(len(rows),8)
+        for row in rows:
+            argv=row["argv"]
+            self.assertEqual(argv[argv.index("--backend")+1],"cpu")
+            self.assertEqual(argv[argv.index("--prompt")+1],q.benchmark_plan()["prompt"])
+            self.assertNotIn("--init-img",argv)
+            self.assertNotIn("--ref-image",argv)
     def test_shots_denied(self):
         with self.assertRaises(ValueError):shots.gate({})
     def test_readiness_denied(self):
