@@ -12,6 +12,7 @@ import windows_resource_guard as guard
 import final_review as review
 import reference_trial_runner as reference
 import collect_frontend_rights as collector
+import cli_scope
 
 def png(w,h,filter_byte=0):
     # Synthetic PNG framing fixture only, not production or benchmark output.
@@ -44,6 +45,35 @@ class ExecutionGateTests(unittest.TestCase):
         with self.assertRaises(ValueError):shots.gate({})
     def test_readiness_denied(self):
         r=review.readiness();self.assertFalse(r["merge_ready"]);self.assertFalse(r["render_authorized"]);self.assertEqual(r["blocked"],460)
+    def cli_fixture(self):
+        names=["sd-cli.exe",*sorted(cli_scope.EXCLUDED),*sorted(cli_scope.NOTICES),*[f"ggml-cpu-test-{i}.dll" for i in range(17)]]
+        return [{"path":n,"bytes":1,"sha256":q.CLI if n=="sd-cli.exe" else "a"*64} for n in names]
+    def test_cli_scope_approved_not_execution(self):
+        d=cli_scope.approval()
+        self.assertTrue(d["internal_film_workflow_only"])
+        for k in ("server_execution_authorized","redistribution_authorized","installation_authorized","executable_launch_authorized","model_download_authorized","inference_authorized"):
+            self.assertFalse(d[k])
+    def test_cli_subset(self):
+        keep,excluded=cli_scope.select(self.cli_fixture())
+        self.assertEqual(len(keep),22)
+        self.assertEqual({r["path"] for r in excluded},cli_scope.EXCLUDED)
+        self.assertEqual([r["path"] for r in keep if r["path"].endswith(".exe")],["sd-cli.exe"])
+    def test_cli_subset_reject_unknown_gpu(self):
+        rows=self.cli_fixture()
+        for n in ("unexpected.exe","ggml-cuda.dll","sd-server-helper.dll"):
+            bad=copy.deepcopy(rows);bad[-1]["path"]=n
+            with self.assertRaises(ValueError):cli_scope.select(bad)
+    def test_cli_subset_reject_tampered_cli(self):
+        rows=self.cli_fixture();rows[0]["sha256"]="b"*64
+        with self.assertRaises(ValueError):cli_scope.select(rows)
+    def test_stage_exclusion(self):
+        with tempfile.TemporaryDirectory() as t:
+            buf=io.BytesIO()
+            with zipfile.ZipFile(buf,"w") as z:
+                z.writestr("fixture.txt",b"abc");z.writestr("sd-server.exe",b"not an executable")
+            with zipfile.ZipFile(buf) as z:
+                self.assertEqual(acq.stage_members(z,[{"path":"fixture.txt","bytes":3,"sha256":sha(b"abc")}],Path(t),["sd-server.exe"]),1)
+            self.assertFalse((Path(t)/"sd-server.exe").exists())
     def test_stage_fixture(self):
         with tempfile.TemporaryDirectory() as t:
             buf=io.BytesIO()
