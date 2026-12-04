@@ -1,7 +1,33 @@
 """Windows job-object guard. The runtime starts only after its wrapper is assigned."""
 import ctypes, os, platform, shutil, subprocess, sys, time, json
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 import prepare as p
+
+def normalize_windows_env(source):
+    """Case-insensitive Windows variables remain consistent in a plain dict."""
+    env={}
+    for key,value in source.items():
+        k=key.upper()
+        p.require(k not in env or env[k]==value,"conflicting Windows environment variable: "+k)
+        env[k]=value
+    root=env.get("SYSTEMROOT")
+    drive=env.get("SYSTEMDRIVE")
+    p.require(isinstance(root,str) and root and PureWindowsPath(root).is_absolute(),"missing or invalid SYSTEMROOT")
+    p.require(isinstance(drive,str) and len(drive)==2 and drive[0].isascii() and drive[0].isalpha() and drive[1]==":" and PureWindowsPath(root).drive.upper()==drive.upper(),"missing or invalid SYSTEMDRIVE")
+    return env
+
+def offline_env(runtime,source=None,temp=None):
+    env=normalize_windows_env(os.environ if source is None else source)
+    system32=Path(env["SYSTEMROOT"])/"System32"
+    p.require(system32.is_dir(),"Windows System32 directory missing")
+    env["PATH"]=str(runtime)+os.pathsep+str(system32)
+    env["HF_HUB_OFFLINE"]="1";env["TRANSFORMERS_OFFLINE"]="1"
+    if temp is not None:
+        p.require(temp.is_dir(),"existing D temp required")
+        env["TEMP"]=env["TMP"]=str(temp)
+    for key in list(env):
+        if key.endswith("_PROXY"):env.pop(key)
+    return env
 
 # The wrapper cannot launch the child before it receives the release signal.
 WRAPPER="import sys,subprocess,json; a=json.loads(sys.stdin.buffer.readline()); sys.exit(subprocess.call(a,stdin=subprocess.DEVNULL,shell=False))"
