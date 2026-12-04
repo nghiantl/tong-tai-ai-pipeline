@@ -4,6 +4,7 @@ from pathlib import Path
 import prepare as p
 import audit_preparation
 import archive_audit
+import cli_scope
 
 MODEL=p.MODEL_SHA
 RUNTIME="e0cabf6defd59998c0a630158b194e84baf2609eb87e087e54e1f3bebc5a0ba5"
@@ -75,7 +76,8 @@ def existing_runtime(archive_path,directory):
     """Read-only comparison; never creates or extracts anything."""
     a=archive_audit.verify_pinned_runtime(archive_path)
     p.require(directory.is_dir() and not directory.is_symlink(),"existing runtime directory required")
-    expected={x["path"]:x for x in a["files"]}
+    keep,excluded=cli_scope.select(a["files"])
+    expected={x["path"]:x for x in keep}
     actual={}
     for f in directory.rglob("*"):
         p.require(not f.is_symlink() and f.resolve().is_relative_to(directory.resolve()),"runtime path escape")
@@ -85,7 +87,7 @@ def existing_runtime(archive_path,directory):
         row=expected[n]
         p.require(f.stat().st_size==row["bytes"] and p.sha(f)==row["sha256"],"installed hash differs "+n)
     p.require(p.sha(actual["sd-cli.exe"])==CLI,"CLI fingerprint")
-    return {"verified_files":len(actual),"cli_sha256":CLI,"runtime_archive_sha256":RUNTIME,"execution_tested":False,**DENIED}
+    return {"verified_files":len(actual),"excluded_files":sorted(x["path"] for x in excluded),"server_execution_authorized":False,"redistribution_authorized":False,"cli_sha256":CLI,"runtime_archive_sha256":RUNTIME,"execution_tested":False,**DENIED}
 def main():
     a=argparse.ArgumentParser()
     sub=a.add_subparsers(dest="mode",required=True)
