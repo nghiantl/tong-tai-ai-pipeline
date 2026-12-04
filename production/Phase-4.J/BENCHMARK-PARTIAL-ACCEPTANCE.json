@@ -1,0 +1,69 @@
+{
+  "scope": "measured_benchmark_interruption_prefix",
+  "source_head": "81b05f28979baa0c0a95ea98d1bbcc54fe6aa43d",
+  "workspace": "Benchmark-20261204-221913",
+  "archive": {
+    "filename": "Benchmark-20261204-221913-partial.zip",
+    "bytes": 1589092,
+    "sha256": "d1f3b8cbae02758b0315eb96f3b00ce3b1463be3fb358865e0bd42ef8425f461"
+  },
+  "report_sha256": "2929e517f81f0e2fc165f08fe26e177c7e9bc5b31bacdfc0f1b811b5d913c3f3",
+  "runs": [
+    {
+      "stem": "B01-1",
+      "image_sha256": "b27181dd82da6e5b1aae7a620ab3d69f95278b8f80cc8f7706752553e487c3bf",
+      "log_sha256": "379072e4f1ea7b87a3b9b4edd425238820f07eb7332047ddce540bd69985fc55",
+      "actual_dimensions": [
+        256,
+        256
+      ]
+    },
+    {
+      "stem": "B02-1",
+      "image_sha256": "0183520a9596f3cd88523524abcf1fa76b57f4014ab990b3480e3306415bba3c",
+      "log_sha256": "1c392acd93ce1889535c3f1e5a79590ed6b3ddf0040288d14428bfaf1c502c0c",
+      "actual_dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "stem": "B03-1",
+      "image_sha256": "0183520a9596f3cd88523524abcf1fa76b57f4014ab990b3480e3306415bba3c",
+      "log_sha256": "147fa43640c10efc6821fe682a1da85a81fee9d006abc03dfdb4d23d81b3bb3d",
+      "actual_dimensions": [
+        512,
+        512
+      ]
+    },
+    {
+      "stem": "B04-1",
+      "image_sha256": "df0ea3077fd8e5189daccc5e74a7433e02ee563bf87b5b21416f596b191a2824",
+      "log_sha256": "410cfceae631f6eb0de0db21a9d733fd91a60197279eced7415d365cd8e1b210",
+      "actual_dimensions": [
+        448,
+        768
+      ],
+      "requested_dimensions": [
+        432,
+        768
+      ],
+      "elapsed_seconds": 976.0939999999828,
+      "dimension_target_met": false,
+      "time_target_met": false,
+      "original_report_missing_image_binding": true
+    }
+  ],
+  "remaining": [
+    "B05-1",
+    "B06-1",
+    "B06-2",
+    "B06-3"
+  ],
+  "rerun_authorized": false,
+  "benchmark_qualified": false,
+  "inference_authorized": false,
+  "render_authorized": false,
+  "blocked": 460,
+  "limitations": "Four logs independently hash-matched, all PNGs independently decoded; B04 image hash bound from uploaded archive, not original report. Measurements owner-reported, not independently instrumented."
+}
