@@ -34,6 +34,21 @@ class FinalRightsTests(unittest.TestCase):
     def test_owner_approval_not_inferred(self):
         d=copy.deepcopy(self.docs);d[1]["owner_reference_rights"]=True
         with self.assertRaises(ValueError):rights.audit(*d)
+    def test_confirmed_reference_scope(self):
+        result=rights.audit(*self.docs)
+        self.assertTrue(result["reference_rights"]["owner_confirmed"])
+        self.assertEqual(result["reference_rights"]["asset_count"],204)
+        self.assertFalse(result["reference_rights"]["independently_verified_legal_title"])
+        self.assertFalse(result["commercial_clearance"])
+    def test_reference_scope_cannot_expand(self):
+        for key,value in (("asset_count",205),("registry_git_blob","a"*40),("independently_verified_legal_title",True)):
+            docs=copy.deepcopy(self.docs)
+            docs[1]["owner_reference_rights"][key]=value
+            with self.assertRaises(ValueError):rights.audit(*docs)
+    def test_model_acceptance_still_missing(self):
+        docs=copy.deepcopy(self.docs)
+        docs[1]["owner_commercial_use_acceptance"]=True
+        with self.assertRaises(ValueError):rights.audit(*docs)
     def test_origin_not_authenticated(self):
         d=copy.deepcopy(self.docs);d[1]["model"]["original_publisher_authenticated"]=True
         with self.assertRaises(ValueError):rights.audit(*d)
