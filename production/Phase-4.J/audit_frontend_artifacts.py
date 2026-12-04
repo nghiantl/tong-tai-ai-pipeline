@@ -11,10 +11,14 @@ MAX_TOTAL=128*1024*1024
 MAX_EXPANDED=64*1024*1024
 MAX_NOTICE=1024*1024
 
+def approval_digest(path):
+    # Git may check out this JSON with CRLF on Windows. Normalize only CRLF.
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n",b"\n")).hexdigest()
+
 def approval():
     p.require(APPROVAL_SHA256 is not None,"separate owner npm artifact audit approval required")
     f=p.HERE/"FRONTEND-ARTIFACT-APPROVAL.json"
-    p.require(f.is_file() and p.sha(f)==APPROVAL_SHA256,"artifact approval binding")
+    p.require(f.is_file() and approval_digest(f)==APPROVAL_SHA256,"artifact approval binding")
     d=p.load(f)
     p.require(d["scope"]=="frontend_npm_artifact_read_only" and d["owner_report_sha256"]==OWNER_REPORT_SHA256 and d["download_authorized"] is True,"artifact audit scope")
     p.require(d["package_count"]==36 and d["max_download_bytes"]==MAX_TOTAL,"approved count/byte cap")
