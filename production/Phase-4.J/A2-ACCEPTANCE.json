@@ -1,0 +1,89 @@
+{
+  "scope": "owner_measured_A2_cli_install_and_offline_smoke_accepted",
+  "approval_date": "2026-12-04",
+  "evidence": [
+    {
+      "filename": "a2-install.json",
+      "bytes": 1557,
+      "sha256": "a895ecae996546a45be5b77a3e04d47baeaad65a253d14339341d2ca7a4754d1",
+      "execution_tested": false,
+      "available_ram_bytes": 7593005056,
+      "system_free_bytes": 5008019456,
+      "output_free_bytes": 87199596544
+    },
+    {
+      "filename": "a2-smoke.json",
+      "bytes": 26732,
+      "sha256": "e3da857b1e9c451477ac71b68e351f1850a94951e24ea1b37628fd93f3464ee1",
+      "execution_tested": true,
+      "available_ram_bytes": 7538298880,
+      "system_free_bytes": 5010407424,
+      "output_free_bytes": 87150006272
+    }
+  ],
+  "runtime_archive_sha256": "e0cabf6defd59998c0a630158b194e84baf2609eb87e087e54e1f3bebc5a0ba5",
+  "cli_sha256": "bf0985f19043c4d21c082c27e5ed55ed6e7a31e315832236204ae467b77a1dff",
+  "runtime_commit": "95bb623",
+  "verified_files": 22,
+  "excluded_files": [
+    "sd-server.exe",
+    "start-server.bat",
+    "start-server.sh"
+  ],
+  "offline_owner_confirmed": true,
+  "runs": [
+    {
+      "arg": "--help",
+      "exit_code": 0,
+      "output_sha256": "57983619f4e4d975764736197a5b040ce5264d25bab9fd1cb18fbf44a1d0cf25",
+      "output_chars": 24365
+    },
+    {
+      "arg": "--version",
+      "exit_code": 0,
+      "output_sha256": "cf5344498449ed991a55ed9f7e7394931ffd9c0f6f61cf25e33a77f3493d9ada",
+      "output_chars": 54
+    }
+  ],
+  "preflight": {
+    "os": "Windows-10-10.0.19045-SP0",
+    "architecture": "AMD64",
+    "logical_threads": 8,
+    "avx2": true,
+    "total_ram_bytes": 34234535936,
+    "a2_pass": true,
+    "full_pipeline_pass": false,
+    "full_pipeline_findings": [
+      "available_ram_low_or_unknown"
+    ]
+  },
+  "ci": {
+    "head": "cfde85cf00a555dfa06f59d8fd56ffcfbc3a3086",
+    "run_id": 47354158741,
+    "jobs": [
+      {
+        "name": "validate (ubuntu-latest)",
+        "conclusion": "success",
+        "steps": 44
+      },
+      {
+        "name": "validate (windows-latest)",
+        "conclusion": "success",
+        "steps": 44
+      }
+    ]
+  },
+  "limitations": [
+    "Owner supplied reports verified for internal consistency and exact report SHA256; reviewer did not independently access Windows filesystem or observe offline status.",
+    "CLI help/version succeeds with version unknown and expected commit; no model loading or inference tested.",
+    "Full pipeline available RAM minimum still unmet at measured time. Native full binary SBOM and exact modified source ancestry remain unresolved."
+  ],
+  "a2_accepted": true,
+  "commercial_clearance": false,
+  "model_download_authorized": false,
+  "inference_authorized": false,
+  "render_authorized": false,
+  "server_execution_authorized": false,
+  "redistribution_authorized": false,
+  "blocked": 460
+}
