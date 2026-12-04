@@ -5,6 +5,7 @@ import prepare as p
 import archive_audit as a
 import qualification_plan as q
 import commercial_rights_gate as rights
+import cli_scope
 
 ARCHIVE=Path(r"D:\AI-Models\StableDiffusion\Downloads\Quarantine\sd-master-95bb623-bin-win-cpu-x64.zip")
 TARGET=Path(r"D:\AI-Models\StableDiffusion\Runtime\master-1173-95bb623")
@@ -12,6 +13,7 @@ MODEL_DIR=Path(r"D:\AI-Models\StableDiffusion\Models")
 # Intentionally null until a separately reviewed owner approval is committed.
 A2_APPROVAL_SHA256=None
 def gate():
+    cli_scope.approval()
     p.require(A2_APPROVAL_SHA256 is not None,"A2 owner approval has not been committed")
     approval=p.HERE/"A2-APPROVAL.json"
     p.require(approval.is_file() and p.sha(approval)==A2_APPROVAL_SHA256,"A2 approval binding")
@@ -24,12 +26,12 @@ def gate():
     return d
 def plan():
     r=p.load(p.HERE/"model-registry.json")
-    return {"scope":"A2_A3_plan_only","archive":str(ARCHIVE),"target":str(TARGET),"runtime_archive_sha256":q.RUNTIME,"expected_files":25,"uncompressed_bytes":51460669,"cli_sha256":q.CLI,"smoke_args":[["--help"],["--version"]],"model":{"destination":str(MODEL_DIR/r["model"]["filename"]),"url":r["model"]["candidate_url"],"bytes":r["model"]["size_bytes"],"sha256":r["model"]["sha256"]},"separate_owner_approval_required":True,"a2_approval_sha256":A2_APPROVAL_SHA256,**q.DENIED}
-def stage_members(z,rows,dest):
+    return {"scope":"A2_A3_plan_only","archive":str(ARCHIVE),"target":str(TARGET),"runtime_archive_sha256":q.RUNTIME,"expected_archive_files":25,"expected_files":22,"excluded_files":sorted(cli_scope.EXCLUDED),"uncompressed_bytes":51460669,"cli_sha256":q.CLI,"smoke_args":[["--help"],["--version"]],"model":{"destination":str(MODEL_DIR/r["model"]["filename"]),"url":r["model"]["candidate_url"],"bytes":r["model"]["size_bytes"],"sha256":r["model"]["sha256"]},"separate_owner_approval_required":True,"a2_approval_sha256":A2_APPROVAL_SHA256,**q.DENIED}
+def stage_members(z,rows,dest,excluded=()):
     """Copy only flat, reviewed members to a newly created destination; no launch."""
     expected={x["path"]:x for x in rows}
     p.require(len(expected)==len(rows)>0 and all(Path(n).name==n and n not in (".","..") and "/" not in n and "\\" not in n and ":" not in n for n in expected),"flat reviewed inventory required")
-    p.require(set(x.filename for x in z.infolist() if not x.is_dir())==set(expected),"ZIP membership changed")
+    p.require(set(x.filename for x in z.infolist() if not x.is_dir())==set(expected)|set(excluded) and not set(expected)&set(excluded),"ZIP membership changed")
     p.require(dest.is_dir() and not dest.is_symlink() and not any(dest.iterdir()),"new empty stage required")
     for name,row in expected.items():
         h=hashlib.sha256();count=0
@@ -46,13 +48,15 @@ def install():
     p.require(p.preflight(Path(r"D:\AI-Models"))["preflight_pass"],"fresh hardware preflight")
     report=a.verify_pinned_runtime(ARCHIVE)
     p.require(len(report["files"])==25 and report["uncompressed_bytes"]==51460669,"exact archive inventory")
+    subset=cli_scope.plan(ARCHIVE)
+    keep=subset["planned_files"];excluded=[r["path"] for r in subset["excluded_files"]]
     TARGET.parent.mkdir(parents=True,exist_ok=True)
     lock=TARGET.parent/".phase4j-a2.lock"
     handle=lock.open("x")
     try:
         p.require(not TARGET.exists(),"never overwrite existing installation")
         stage=Path(tempfile.mkdtemp(prefix=".a2-stage-",dir=TARGET.parent))
-        with zipfile.ZipFile(ARCHIVE) as z:stage_members(z,report["files"],stage)
+        with zipfile.ZipFile(ARCHIVE) as z:stage_members(z,keep,stage,excluded)
         p.require(p.sha(ARCHIVE)==q.RUNTIME,"archive changed")
         q.existing_runtime(ARCHIVE,stage)
         p.require(not TARGET.exists(),"installation collision")
