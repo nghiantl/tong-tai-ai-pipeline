@@ -39,12 +39,12 @@ def review_score(scores,critical):
     p.require(set(scores)==set(QA) and type(critical) is list,"QA schema")
     p.require(all(type(scores[k]) is int and 0<=scores[k]<=v for k,v in QA.items()),"QA score range")
     return {"score":sum(scores.values()),"identity":scores["identity"],"visual_threshold_met":sum(scores.values())>=90 and scores["identity"]>=23 and not critical,"owner_approved":False,"render_authorized":False}
-def png_dimensions(path):
-    """Validate RGB/RGBA PNG chunk framing and CRC, not decoded pixel quality."""
+def png_dimensions(path,expected=(1080,1920)):
+    """Check bounded, non-interlaced RGB/RGBA PNG framing, CRC and scanline payload."""
     p.require(path.is_file() and not path.is_symlink() and path.stat().st_size<=32*1024**2,"PNG size or path")
     with path.open("rb") as f:
         p.require(f.read(8)==b"\x89PNG\r\n\x1a\n","PNG signature")
-        first=True; idat=False; dims=None
+        first=True; idat=False; ended=False; dims=None; compressed=bytearray()
         while True:
             h=f.read(8);p.require(len(h)==8,"PNG truncated")
             n,typ=struct.unpack(">I4s",h)
@@ -54,13 +54,23 @@ def png_dimensions(path):
             if first:
                 p.require(typ==b"IHDR" and n==13,"PNG header")
                 w,h,depth,color,comp,fil,inter=struct.unpack(">IIBBBBB",b)
-                p.require((w,h)==(1080,1920) and depth==8 and color in (2,6) and comp==fil==0 and inter in (0,1),"PNG format")
-                dims=(w,h);first=False
+                p.require((w,h)==tuple(expected) and 0<w<=1920 and 0<h<=1920 and depth==8 and color in (2,6) and comp==fil==inter==0,"PNG format")
+                dims=(w,h);stride=w*(3 if color==2 else 4)+1;first=False
             else:p.require(typ!=b"IHDR","duplicate header")
-            if typ==b"IDAT":idat=True
+            if typ==b"IDAT":
+                p.require(not ended,"noncontiguous IDAT")
+                idat=True;compressed.extend(b)
+            elif idat:ended=True
             if typ==b"IEND":
                 p.require(n==0 and idat and not f.read(1),"PNG end")
-                return dims
+                break
+            p.require(typ in (b"IHDR",b"PLTE",b"IDAT") or typ[0]&32,"unknown critical chunk")
+    limit=dims[1]*stride
+    decoder=zlib.decompressobj()
+    raw=decoder.decompress(bytes(compressed),limit+1)
+    p.require(len(raw)==limit and decoder.eof and not decoder.unused_data and not decoder.unconsumed_tail,"PNG scanline payload")
+    p.require(all(raw[i]<5 for i in range(0,len(raw),stride)),"PNG filter")
+    return dims
 def existing_runtime(archive_path,directory):
     """Read-only comparison; never creates or extracts anything."""
     a=archive_audit.verify_pinned_runtime(archive_path)
