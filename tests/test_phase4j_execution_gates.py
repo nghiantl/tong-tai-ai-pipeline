@@ -10,6 +10,8 @@ import benchmark_runner as bench
 import shot_candidate_runner as shots
 import windows_resource_guard as guard
 import final_review as review
+import reference_trial_runner as reference
+import collect_frontend_rights as collector
 
 def png(w,h,filter_byte=0):
     # Synthetic PNG framing fixture only, not production or benchmark output.
@@ -23,6 +25,16 @@ def job():
     return {"source_fingerprint":"f"*64,"references":[{"id":"REF-1","sha256":"a"*64}],"prompt":{"image_prompt":"fixture","negative_prompt":"text"}}
 
 class ExecutionGateTests(unittest.TestCase):
+    def test_reference_denied(self):
+        with self.assertRaises(ValueError):reference.gate({}, {})
+    def test_frontend_metadata_plan(self):
+        rows=collector.packages()
+        self.assertEqual(len(rows),36)
+        self.assertTrue(all(x[2].startswith("sha512-") for x in rows))
+    def test_metadata_binary_forbidden(self):
+        with self.assertRaises(ValueError):collector.get_text("https://registry.npmjs.org/package.tgz")
+    def test_final_checklist_missing(self):
+        with self.assertRaises(ValueError):review.checklist_audit({"requirements":[]},Path("."))
     def test_a2_denied(self):
         with self.assertRaises(ValueError):acq.gate()
         self.assertFalse(acq.plan()["installation_authorized"])
