@@ -36,9 +36,25 @@ class ExecutionGateTests(unittest.TestCase):
         with self.assertRaises(ValueError):collector.get_text("https://registry.npmjs.org/package.tgz")
     def test_final_checklist_missing(self):
         with self.assertRaises(ValueError):review.checklist_audit({"requirements":[]},Path("."))
-    def test_a2_denied(self):
-        with self.assertRaises(ValueError):acq.gate()
-        self.assertFalse(acq.plan()["installation_authorized"])
+    def test_a2_scope_and_native_evidence(self):
+        d=acq.gate()
+        self.assertTrue(d["extraction_authorized"])
+        self.assertTrue(d["cli_help_version_authorized"])
+        self.assertFalse(d["commercial_clearance"])
+        self.assertFalse(d["model_download_authorized"])
+        self.assertFalse(d["inference_authorized"])
+        self.assertEqual(rights.audit_a2_native()["native_notice_count"],6)
+    def test_a2_missing_approval_denied(self):
+        from unittest.mock import patch
+        with patch.object(acq,"A2_APPROVAL_SHA256",None),self.assertRaises(ValueError):acq.gate()
+    def test_a2_requires_offline(self):
+        with self.assertRaises(ValueError):acq.smoke(False)
+    def test_a2_inventory_lock(self):
+        d=p.load(p.HERE/"CLI-SUBSET-ACCEPTANCE.json")
+        rows=d["planned_files"]+d["excluded_files"]
+        self.assertEqual(cli_scope.verify_accepted_inventory(rows)["planned_bytes"],49538673)
+        bad=copy.deepcopy(rows);bad[0]["sha256"]="a"*64
+        with self.assertRaises(ValueError):cli_scope.verify_accepted_inventory(bad)
     def test_benchmark_denied(self):
         with self.assertRaises(ValueError):bench.gate()
     def test_shots_denied(self):
