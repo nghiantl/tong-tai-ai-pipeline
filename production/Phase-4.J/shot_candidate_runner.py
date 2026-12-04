@@ -15,6 +15,7 @@ def gate(plan):
     d=p.load(f)
     p.require(d["scope"]=="12_qualification_shots_only" and d["plan_sha256"]==q.digest(plan) and d["qualification_generation_authorized"] is True and d["production_render_authorized"] is False,"shot scope")
     bench.gate()
+    bench.require_full_rights_for_film()
     for name,k in (("BENCHMARK-ACCEPTANCE.json","benchmark_acceptance_sha256"),("REFERENCE-ACCEPTANCE.json","reference_acceptance_sha256")):
         a=p.HERE/name;p.require(a.is_file() and p.sha(a)==d[k],"missing or changed acceptance "+name)
     return d
