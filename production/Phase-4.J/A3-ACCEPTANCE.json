@@ -1,0 +1,61 @@
+{
+  "scope": "owner_measured_A3_checkpoint_integrity_accepted",
+  "acceptance_date": "2026-12-04",
+  "owner_report": {
+    "filename": "a3-checkpoint.json",
+    "bytes": 1034,
+    "sha256": "bc8bc4806969d6ea15413e64a79e4646db35b07be599b8f415c0fd617788498a"
+  },
+  "checkpoint": {
+    "filename": "v1-5-pruned-emaonly.safetensors",
+    "repository": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "revision": "f03de327dd89b501a01da37fc5240cf4fdba85a1",
+    "bytes": 4265146304,
+    "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
+    "tensor_count": 1145,
+    "integrity_verified": true,
+    "structure_verified": true,
+    "acquisition": "downloaded_verified",
+    "download_bytes": 4265146304,
+    "elapsed_seconds": 250.016
+  },
+  "preflight": {
+    "system_free_bytes": 5004177408,
+    "output_free_bytes": 87652540416,
+    "required_output_free_bytes": 42949672960
+  },
+  "postflight": {
+    "system_free_bytes": 5002084352,
+    "output_free_bytes": 83387285504,
+    "required_output_free_bytes": 32212254720
+  },
+  "ci": {
+    "head": "c2441dc7faeaf0d4a6f673c90feeaec126e7db54",
+    "run_id": 47357755818,
+    "jobs": [
+      {
+        "name": "validate (windows-latest)",
+        "conclusion": "success",
+        "steps": 44
+      },
+      {
+        "name": "validate (ubuntu-latest)",
+        "conclusion": "success",
+        "steps": 44
+      }
+    ]
+  },
+  "a3_accepted": true,
+  "limitations": [
+    "Report bytes independently hashed; actual 4.27 GB checkpoint and local filesystem not independently accessed by reviewer.",
+    "No model load, inference, performance or visual quality tested.",
+    "Original publisher authentication limitation and native dependency lineage remain."
+  ],
+  "model_download_authorized": false,
+  "model_load_authorized": false,
+  "inference_authorized": false,
+  "render_authorized": false,
+  "redistribution_authorized": false,
+  "commercial_clearance": false,
+  "blocked": 460
+}
