@@ -19,7 +19,7 @@
     "source": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/blob/f03de327dd89b501a01da37fc5240cf4fdba85a1/v1-5-pruned-emaonly.safetensors",
     "candidate_url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/f03de327dd89b501a01da37fc5240cf4fdba85a1/v1-5-pruned-emaonly.safetensors",
     "license": "CreativeML OpenRAIL-M",
-    "license_sha256": null,
+    "license_sha256": "be351ebe7ac01bcdbb018639aadcfd38f136b7dc3f2a3d4d3a24db51d1b210ef",
     "provenance": "Pinned mirror LFS pointer verified: exact byte size and SHA256. Original publisher provenance and license review still pending.",
     "rights_confirmed": false,
     "pointer_source": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/raw/f03de327dd89b501a01da37fc5240cf4fdba85a1/v1-5-pruned-emaonly.safetensors"
@@ -33,7 +33,7 @@
     "archive_bytes": 19133970,
     "source": "https://github.com/leejet/stable-diffusion.cpp/releases",
     "license": "MIT",
-    "license_sha256": null,
+    "license_sha256": "b53fa08f515cb5a6fff7b9fd8fcd0961a4b80df29d74372d25e1f9171aa042ee",
     "dependency_manifest": null,
     "rights_confirmed": false,
     "backend": "CPU",
