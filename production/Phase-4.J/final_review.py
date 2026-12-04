@@ -8,6 +8,7 @@ import shot_candidate_runner as runner
 import runtime_acquisition as acq
 import benchmark_runner as bench
 import commercial_rights_gate as rights
+import reference_trial_runner as reference
 
 def collect(plan,workspace):
     p.require(plan["scope"]=="measured_plan_only","actual measured manifest required")
@@ -53,12 +54,37 @@ document.getElementById('export').onclick=()=>{const status=document.getElementB
     return {"review_page":str(path),"shots":len(rows),"owner_approved":False,**q.DENIED}
 def readiness():
     gate=rights.audit(*[p.load(p.HERE/n) for n in ("raw-rights-evidence.json","model-provenance-review.json","STATIC-DEPENDENCY-ACCEPTANCE.json")])
-    return {"commercial_clearance":gate["commercial_clearance"],"a2_approval_committed":acq.A2_APPROVAL_SHA256 is not None,"benchmark_approval_committed":bench.BENCHMARK_APPROVAL_SHA256 is not None,"shot_approval_committed":runner.SHOTS_APPROVAL_SHA256 is not None,"missing_acceptances":[n for n in ("A2-ACCEPTANCE.json","A3-ACCEPTANCE.json","BENCHMARK-ACCEPTANCE.json","REFERENCE-ACCEPTANCE.json","SHOT-ACCEPTANCE.json","FINAL-UAT-ACCEPTANCE.json") if not (p.HERE/n).is_file()],"required_si":64,"required_qa":200,"required_uat":40,"merge_ready":False,"note":"No merge readiness from presence or self-reported scores alone; review measured evidence and final CI before separate owner acceptance.",**q.DENIED}
+    return {"commercial_clearance":gate["commercial_clearance"],"a2_approval_committed":acq.A2_APPROVAL_SHA256 is not None,"benchmark_approval_committed":bench.BENCHMARK_APPROVAL_SHA256 is not None,"shot_approval_committed":runner.SHOTS_APPROVAL_SHA256 is not None,"reference_approval_committed":reference.REFERENCE_APPROVAL_SHA256 is not None,"missing_acceptances":[n for n in ("A2-ACCEPTANCE.json","A3-ACCEPTANCE.json","BENCHMARK-ACCEPTANCE.json","REFERENCE-ACCEPTANCE.json","SHOT-ACCEPTANCE.json","FINAL-UAT-ACCEPTANCE.json") if not (p.HERE/n).is_file()],"required_si":64,"required_qa":200,"required_uat":40,"merge_ready":False,"note":"No merge readiness from presence or self-reported scores alone; review measured evidence and final CI before separate owner acceptance.",**q.DENIED}
+def checklist_audit(report,root):
+    locked=p.load(p.HERE/"qa-checklist.json");counts={}
+    for group,n in (("requirements",64),("qa",200),("uat",40)):
+        expected={x["id"] for x in locked[group]};p.require(len(expected)==n,"locked checklist")
+        seen=set()
+        for row in report[group]:
+            i=row["id"];p.require(i in expected and i not in seen,"checklist ID")
+            seen.add(i);p.require(row["status"]=="pass" and isinstance(row["reason"],str) and bool(row["reason"].strip()),"unpassed criterion "+i)
+            p.require(isinstance(row["evidence"],list) and bool(row["evidence"]),"missing criterion evidence "+i)
+            for f in row["evidence"]:ev.file_bound(root,f)
+        p.require(seen==expected,"incomplete checklist "+group)
+        counts[group]=len(seen)
+    p.require(report["owner_final_acceptance"] is True and report["render_authorized"] is False and report["blocked"]==460,"owner acceptance scope")
+    return counts
+def verify_final(plan,benchmark_report,benchmark_root,shot_report,shot_root,checklist,checklist_root):
+    b=ev.benchmark(benchmark_report,benchmark_root)
+    s=ev.shots(plan,shot_report,shot_root)
+    p.require(b["targets_met"] and s["visual_thresholds_met"],"measured thresholds not met")
+    counts=checklist_audit(checklist,checklist_root)
+    # This validates submitted evidence, not live CI or legal rights.
+    return {"benchmark":b,"shots":s,"checklist_counts":counts,"submitted_evidence_valid":True,"merge_ready":False,"remaining_review":"Verify independent source/rights, real local measurements and live CI on final commit; explicit owner final acceptance required.",**q.DENIED}
 def main():
-    a=argparse.ArgumentParser();a.add_argument("mode",choices=["readiness","review"]);a.add_argument("--manifest",type=Path);a.add_argument("--phase4i",type=Path);a.add_argument("--workspace",type=Path);x=a.parse_args()
+    a=argparse.ArgumentParser();a.add_argument("mode",choices=["readiness","review","verify-final"]);a.add_argument("--manifest",type=Path);a.add_argument("--phase4i",type=Path);a.add_argument("--workspace",type=Path);a.add_argument("--benchmark-root",type=Path);a.add_argument("--checklist-root",type=Path);x=a.parse_args()
     if x.mode=="readiness":r=readiness()
     else:
         p.require(all(v is not None for v in (x.manifest,x.phase4i,x.workspace)),"review paths required")
-        r=review_html(q.plan(p.load(x.manifest),x.phase4i),x.workspace)
+        plan=q.plan(p.load(x.manifest),x.phase4i)
+        if x.mode=="review":r=review_html(plan,x.workspace)
+        else:
+            p.require(x.benchmark_root is not None and x.checklist_root is not None,"benchmark and checklist roots required")
+            r=verify_final(plan,p.load(x.benchmark_root/"benchmark-report.json"),x.benchmark_root,p.load(x.workspace/"shot-review.json"),x.workspace,p.load(x.checklist_root/"final-uat.json"),x.checklist_root)
     print(json.dumps(r,ensure_ascii=True,indent=2))
 if __name__=="__main__":main()
