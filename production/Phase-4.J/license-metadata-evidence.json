@@ -1,0 +1,95 @@
+{
+  "scope": "owner_supplied_license_and_source_metadata",
+  "archive_sha256": "4aca54e5ac5a85413357ad2826f7b03c4a9637219c8e0218d16e9007c48e6267",
+  "files": [
+    {
+      "name": "CMakeLists.txt",
+      "bytes": 21726,
+      "sha256": "5e5d7e17d3c762c7309ef1684429653e25f4538fb4418db841e22358ec3b199c"
+    },
+    {
+      "name": "gitmodules.txt",
+      "bytes": 523,
+      "sha256": "c5272b2308b9205b0505b66015ddf55cf00725e3f740b9851edf0325e9798e0c"
+    },
+    {
+      "name": "runtime-LICENSE.txt",
+      "bytes": 1062,
+      "sha256": "b53fa08f515cb5a6fff7b9fd8fcd0961a4b80df29d74372d25e1f9171aa042ee"
+    },
+    {
+      "name": "runtime-tree.json",
+      "bytes": 337579,
+      "sha256": "eb709730d012fc9b2d7f7e0341a72b9c442982edcf4cfd45286380fbaa44c782"
+    },
+    {
+      "name": "sd15-license-repo.json",
+      "bytes": 906,
+      "sha256": "14be2d6fa4a974ab8a709fe2d3cda0279e0109ee50a7f4c83d0302648fe60238"
+    },
+    {
+      "name": "sd15-LICENSE.txt",
+      "bytes": 14385,
+      "sha256": "be351ebe7ac01bcdbb018639aadcfd38f136b7dc3f2a3d4d3a24db51d1b210ef"
+    }
+  ],
+  "model_license_revision": "14d42d09bffd871b1666a084fc954a50cff72ac0",
+  "runtime_commit": "95bb623c301d6d7ececcc70c474bec8958afe36f",
+  "submodules": [
+    {
+      "path": "ggml",
+      "repo": "leejet/ggml",
+      "revision": "a30080c041b263044264b4dac3d043b3cdf6653b",
+      "actual_binary_inclusion": null,
+      "license_sha256": null
+    },
+    {
+      "path": "examples/server/frontend",
+      "repo": "leejet/sdcpp-webui",
+      "revision": "0c27f95a38c89bb601d6b1f0d70717a63c48a71e",
+      "actual_binary_inclusion": null,
+      "license_sha256": null
+    },
+    {
+      "path": "thirdparty/cutlass",
+      "repo": "NVIDIA/cutlass",
+      "revision": "ad7b2f5e84fcfa124cb02b91d5bd26d238c0459e",
+      "actual_binary_inclusion": null,
+      "license_sha256": null
+    },
+    {
+      "path": "thirdparty/libwebm",
+      "repo": "webmproject/libwebm",
+      "revision": "5bf12267eea773a32fcf4949de52b0add158a8d5",
+      "actual_binary_inclusion": null,
+      "license_sha256": null
+    },
+    {
+      "path": "thirdparty/libwebp",
+      "repo": "webmproject/libwebp",
+      "revision": "0c9546f7efc61eac7f79ae115c3f99c91c21c443",
+      "actual_binary_inclusion": null,
+      "license_sha256": null
+    }
+  ],
+  "vendored_candidates": [
+    "darts.h",
+    "httplib.h",
+    "json.hpp",
+    "miniz.h",
+    "oniguruma",
+    "stb_image.h",
+    "stb_image_resize.h",
+    "stb_image_write.h",
+    "utf8proc",
+    "zip.c",
+    "zip.h"
+  ],
+  "build_workflow_git_blob": "61e05ee97c32f233c8ad8968025b9704c4756dce",
+  "review": "Core MIT and OpenRAIL-M text read; conditional film use not blanket clearance; source tree is not binary SBOM. Owner API evidence not independently authenticated. No acquisition or execution permission.",
+  "rights_confirmed": false,
+  "download_authorized": false,
+  "inference_authorized": false,
+  "render_authorized": false,
+  "blocked": 460
+}
