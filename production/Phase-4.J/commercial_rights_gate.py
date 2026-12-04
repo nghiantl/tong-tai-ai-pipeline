@@ -219,6 +219,40 @@ def audit(raw, provenance, static):
     utf=data[("leejet/stable-diffusion.cpp",RUNTIME,"thirdparty/utf8proc/LICENSE.md")].replace(b"\r\n",b"\n")
     utf_up=data[("JuliaStrings/utf8proc","a1b99daa2a3393884220264c927a48ba1251a9c6","LICENSE.md")].replace(b"\r\n",b"\n")
     return {"raw_verified":len(data),"normalized_upstream_matches":{"oniguruma":onig==onig_up,"utf8proc":utf==utf_up},"frontend":{**frontend_inventory(data),**verify_frontend_closure(data,p.load(p.HERE/"frontend-dependency-inventory.json"))},"model_digest_corroborated":True,"reference_rights":reference_rights,"model_acceptance":model_acceptance,"owner_cli_scope_approved":scope["internal_film_workflow_only"],"server_execution_authorized":False,"redistribution_authorized":False,"blockers":["remaining exact ZIP/Darts source lineage and header notices","frontend root licenses accepted; supplementary notices and shared binary embedded payload not fully verified; server excluded from planned installation","static/dynamic component inclusion and license obligations","separate A2 approval"],"commercial_clearance":False,"installation_ready":False,"extraction_authorized":False,"installation_authorized":False,"executable_launch_authorized":False,"model_download_authorized":False,"inference_authorized":False,"render_authorized":False,"blocked":460}
+def audit_a2_native():
+    """Narrow internal CLI smoke assessment, not production or redistribution clearance."""
+    doc=p.load(p.HERE/"A2-NATIVE-NOTICES.json")
+    expected=[
+        ("leejet/stable-diffusion.cpp",RUNTIME,"LICENSE","b53fa08f515cb5a6fff7b9fd8fcd0961a4b80df29d74372d25e1f9171aa042ee"),
+        ("leejet/ggml","a30080c041b263044264b4dac3d043b3cdf6653b","LICENSE","94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d"),
+        ("webmproject/libwebp","0c9546f7efc61eac7f79ae115c3f99c91c21c443","COPYING","5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"),
+        ("webmproject/libwebp","0c9546f7efc61eac7f79ae115c3f99c91c21c443","PATENTS","cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"),
+        ("webmproject/libwebm","5bf12267eea773a32fcf4949de52b0add158a8d5","LICENSE.TXT","5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"),
+        ("webmproject/libwebm","5bf12267eea773a32fcf4949de52b0add158a8d5","PATENTS.TXT","cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"),
+    ]
+    p.require(doc["scope"]=="pinned_native_license_and_patent_texts" and doc["commercial_clearance"] is False and doc["blocked"]==460,"native notice scope")
+    p.require(len(doc["files"])==len(expected),"native notice count")
+    for r,e in zip(doc["files"],expected):
+        raw=base64.b64decode(r["base64"],validate=True)
+        p.require(tuple(r[k] for k in ("repo","revision","path","sha256"))==e and hashlib.sha256(raw).hexdigest()==e[3],"native notice identity")
+        p.require(hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()==r["git_blob"],"native notice blob")
+    source=p.load(p.HERE/"CLI-NATIVE-SOURCE-REVIEW.json")
+    expected_source={"CMakeLists.txt":"858ac8dfd5fe5b447e79dc12edefc9c15326b12a","examples/cli/CMakeLists.txt":"5f8abc3a8a0b8eeeb35ff8a369a4b0c6399da6d4","examples/server/CMakeLists.txt":"9345ac2fcca16c8409b24eb926223ee8d7188f86","thirdparty/CMakeLists.txt":"84f0fceb07ad682e136aa266a11413072e2b11a2","thirdparty/README.md":"51765b0a8d32061f3e477108728494ef11710df8"}
+    p.require(source["revision"]==RUNTIME and len(source["source_files"])==5 and source["commercial_clearance"] is False,"native target scope")
+    seen={}
+    for r in source["source_files"]:
+        raw=base64.b64decode(r["base64"],validate=True)
+        name=r["path"]
+        p.require(name not in seen and hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()==r["git_blob"]==expected_source[name],"native target blob")
+        seen[name]=raw.decode("utf-8")
+    p.require(set(seen)==set(expected_source),"native target coverage")
+    p.require("PRIVATE stable-diffusion zip" in seen["examples/cli/CMakeLists.txt"] and "PRIVATE HAVE_INDEX_HTML" in seen["examples/server/CMakeLists.txt"],"CLI/server target separation")
+    p.require("PRIVATE onig sd-utf8proc" in seen["CMakeLists.txt"] and "$<TARGET_OBJECTS:zip>" in seen["CMakeLists.txt"],"native object obligations")
+    subset=p.load(p.HERE/"CLI-SUBSET-ACCEPTANCE.json")
+    cli_scope.verify_accepted_inventory(subset["planned_files"]+subset["excluded_files"])
+    p.require(subset["verified_report"]["excluded_imports"]==0 and subset["verified_report"]["normalized_notice_matches"]==4,"accepted static scope")
+    return {"scope":"internal_cpu_cli_install_and_help_version_only","native_notice_count":6,"target_file_count":5,"known_license_notices_retained":True,"full_binary_sbom_verified":False,"exact_modified_source_ancestry_verified":False,"commercial_clearance":False,"model_download_authorized":False,"inference_authorized":False,"render_authorized":False,"blocked":460}
+
 def main():
     p.validate_registry(p.load(p.HERE/"model-registry.json"))
     print(json.dumps(audit(*[p.load(p.HERE/n) for n in ("raw-rights-evidence.json","model-provenance-review.json","STATIC-DEPENDENCY-ACCEPTANCE.json")]),indent=2))
