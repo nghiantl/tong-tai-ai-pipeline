@@ -3,7 +3,13 @@
   "source_evidence": [
     "license-metadata-evidence.json",
     "dependency-evidence.json",
-    "A1-ACCEPTANCE.json"
+    "A1-ACCEPTANCE.json",
+    "raw-rights-evidence.json",
+    "vendored-notice-excerpts.json",
+    "vendored-lineage-review.json",
+    "frontend-dependency-inventory.json",
+    "model-provenance-review.json",
+    "STATIC-DEPENDENCY-ACCEPTANCE.json"
   ],
   "components": [
     {
@@ -28,43 +34,43 @@
     },
     {
       "component": "Oniguruma 6.9.10",
-      "license": "BSD-2-Clause declared",
-      "evidence": "exact vendored notice pending"
+      "license": "BSD-2-Clause",
+      "evidence": "raw exact vendored and upstream notices verified; normalized equality passed CI163"
     },
     {
       "component": "utf8proc",
-      "license": "MIT and Unicode data terms declared",
-      "evidence": "exact vendored notice pending"
+      "license": "MIT and Unicode data terms",
+      "evidence": "raw exact vendored and upstream notices verified; normalized equality passed CI163"
     },
     {
       "component": "miniz / ZIP",
-      "license": "not locked",
-      "evidence": "exact source notice pending"
+      "license": "miniz embedded MIT-style notices; ZIP upstream MIT-style candidate",
+      "evidence": "pinned miniz source excerpts and ZIP v0.3.3 license bytes; ZIP source blobs differ, exact lineage remains unresolved"
     },
     {
       "component": "nlohmann/json",
-      "license": "not locked",
-      "evidence": "exact source notice pending"
+      "license": "MIT",
+      "evidence": "v3.11.2 exact upstream license bytes and vendored header Git blob equality"
     },
     {
       "component": "Darts",
-      "license": "not locked",
-      "evidence": "exact source notice pending"
+      "license": "BSD-3-Clause upstream candidate",
+      "evidence": "sentencepiece v0.2.0 Darts license bytes; vendored header differs, source lineage remains unresolved"
     },
     {
       "component": "cpp-httplib",
-      "license": "not locked",
-      "evidence": "exact source notice pending"
+      "license": "MIT",
+      "evidence": "v0.28.0 upstream license bytes and vendored MIT declaration; exact header blob differs"
     },
     {
       "component": "STB Image family",
-      "license": "not locked",
-      "evidence": "exact source notice pending"
+      "license": "MIT or public-domain terms for image/write; older resize public-domain and fallback copy/modify permission",
+      "evidence": "actual vendored header notice excerpts, source blob IDs pinned"
     },
     {
       "component": "sdcpp-webui",
-      "license": "not locked",
-      "evidence": "frontend build and dependency evidence pending"
+      "license": "MIT for frontend root",
+      "evidence": "exact raw license, manifest and lockfile verified; 36 dependency snapshots including optional deps; exact transitive licenses and embedded payload unresolved"
     },
     {
       "component": "CUTLASS",
@@ -73,16 +79,16 @@
     },
     {
       "component": "MSVC / OpenMP",
-      "license": "not locked",
-      "evidence": "actual import and local availability pending"
+      "license": "Microsoft redistributable terms; no redistribution planned",
+      "evidence": "owner presence 5/5, x64 v14.44.35211.00; load and compiler compatibility not tested"
     }
   ],
   "remaining": [
-    "Exact vendored notice text and hashes",
-    "Static linkage and dynamic plugin load review",
-    "Frontend bundled code review",
-    "Windows10 and MSVC/OpenMP local prerequisites",
-    "Model mirror provenance and owner reference rights"
+    "Exact lineage and notice obligations for modified ZIP/Darts/httplib",
+    "Frontend source licenses and actual embedded payload",
+    "Static/dynamic inclusion and redistribution obligations",
+    "Owner reference rights and conditional model use acceptance",
+    "Actual Windows runtime execution qualification"
   ],
   "rights_confirmed": false,
   "commercial_clearance": false,
