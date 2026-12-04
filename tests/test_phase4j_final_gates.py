@@ -150,6 +150,28 @@ class FrontendArtifactTests(unittest.TestCase):
         b,h=self.fixture({"package/ThirdPartyNotices.txt":b"notice"})
         r=a.inspect(b,"demo","1.0.0",h)
         self.assertEqual(len(r["notices"]),2)
+    def test_artifact_notice_text_variant(self):
+        import audit_frontend_artifacts as a
+        b,h=self.fixture({"package/ThirdPartyNoticeText.txt":b"third party notice"})
+        r=a.inspect(b,"demo","1.0.0",h)
+        self.assertEqual({n["path"] for n in r["notices"]},{"package/LICENSE","package/ThirdPartyNoticeText.txt"})
+    def test_recorded_owner_root_notice_coverage(self):
+        import collect_frontend_rights as c
+        import base64
+        d=p.load(p.HERE/"FRONTEND-ARTIFACT-ACCEPTANCE.json")
+        names=[k for group in d["root_notices"] for k in group["packages"]]
+        self.assertEqual(sorted(names),sorted(n+"@"+v for n,v,_ in c.packages()))
+        self.assertEqual(len(d["root_notices"]),19)
+        self.assertEqual(d["owner_report"]["notice_bytes_hash_verified"],36)
+        self.assertFalse(d["owner_report"]["archive_hash_recomputed_by_reviewer"])
+        for row in [d["supplementary_pinned_source_notice"],*d["supplementary_babel_source"]]:
+            b=base64.b64decode(row["base64"],validate=True)
+            blob=hashlib.sha1(("blob "+str(len(b))+"\0").encode()+b).hexdigest()
+            self.assertEqual(blob,row["git_blob"])
+            self.assertFalse(row["actual_npm_notice_match_verified"])
+        for k in ("commercial_clearance","installation_authorized","inference_authorized","render_authorized"):
+            self.assertFalse(d[k])
+        self.assertEqual(d["blocked"],460)
     def test_artifact_tamper(self):
         import audit_frontend_artifacts as a
         b,h=self.fixture()
