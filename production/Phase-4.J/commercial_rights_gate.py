@@ -153,11 +153,41 @@ def frontend_inventory(data):
     p.require(set(direct)=={"@codemirror/commands","@codemirror/state","@codemirror/view","vue"},"frontend direct dependencies")
     p.require(all(any(x["name"]==n for x in names) for n in direct),"unbound frontend package")
     return {"direct":direct,"locked_packages":names,"count":len(names),"license_inventory_complete":False,"server_execution_authorized":False,"note":"Lockfile inventory, not shipped frontend SBOM; build-only and platform optional entries are included."}
+def verify_frontend_closure(data, inventory):
+    r="leejet/sdcpp-webui"; rev="0c27f95a38c89bb601d6b1f0d70717a63c48a71e"
+    lock=data[(r,rev,"pnpm-lock.yaml")]
+    p.require(inventory["revision"]==rev and inventory["lockfile_sha256"]==hashlib.sha256(lock).hexdigest(),"frontend lock binding")
+    graph={}; node=None; deps=False
+    for line in lock.decode("utf-8").split("\nsnapshots:\n",1)[1].splitlines():
+        m=re.fullmatch(r"  (\S.*?):(?: \{\})?",line)
+        if m:
+            node=m[1].strip("'")
+            p.require(node not in graph,"duplicate snapshot")
+            graph[node]=[];deps=False
+        elif re.match(r"    \S",line):
+            deps=line in ("    dependencies:","    optionalDependencies:")
+        elif deps:
+            m=re.fullmatch(r"      (\S.*?): (.+)",line)
+            if m:graph[node].append(m[1].strip("'")+"@"+m[2].strip("'"))
+    roots=["@codemirror/commands@6.11.1","@codemirror/state@6.7.6","@codemirror/view@6.43.15","vue@3.5.32(typescript@5.9.3)"]
+    p.require(inventory["roots"]==roots,"frontend roots")
+    seen=set();todo=roots[:]
+    while todo:
+        n=todo.pop()
+        if n in seen:continue
+        p.require(n in graph,"missing snapshot "+n)
+        seen.add(n);todo.extend(graph[n])
+    expected=[{"snapshot":n,"package":n.split("(")[0],"dependencies":graph[n]} for n in sorted(seen)]
+    p.require(inventory["dependency_closure"]==expected and inventory["non_closure_snapshots"]==sorted(set(graph)-seen),"frontend closure mismatch")
+    p.require(len(seen)==36 and len(graph)==91,"frontend exact counts")
+    for k in ("actual_embedded_payload_verified","server_execution_authorized","redistribution_authorized","commercial_clearance"):
+        p.require(inventory[k] is False,"frontend authority escalation")
+    return {"closure_count":len(seen),"other_snapshots":len(graph)-len(seen),"license_inventory_complete":False}
 def audit(raw, provenance, static):
     data=verify_raw(raw)
     model=provenance["model"]
     p.require(model["sha256"]==MODEL==model["corroborating_sha256"] and model["bytes"]==4265146304,"model provenance binding")
-    p.require(model["revision"]=="f03de327dd89b501a01da37fc5240cf4fdba85a1" and model["original_publisher_authenticated"] is False,"model origin claim")
+    p.require(model["revision"]=="f03de327dd89b501a01da37fc5240cf4fdba85a1" and model["corroborating_revision"]=="c36740b77a55ec396ace7c8c26589cdf2b4bc3da" and model["corroborating_size_bytes"]==4265146304 and model["original_publisher_authenticated"] is False,"model origin claim")
     p.require(provenance["owner_reference_rights"] is None and provenance["owner_commercial_use_acceptance"] is None,"unreviewed owner rights change")
     p.require(static["uat"]=={"passed":15,"total":15,"scope":"static audit tooling only"} and static["windows_prerequisites"]["presence_pass"] is True,"static acceptance")
     p.require(static["windows_prerequisites"]["actual_load_test"] is False,"unverified runtime load")
@@ -167,7 +197,7 @@ def audit(raw, provenance, static):
     onig_up=data[("kkos/oniguruma","4ef89209a239c1aea328cf13c05a2807e5c146d1","COPYING")].replace(b"\r\n",b"\n")
     utf=data[("leejet/stable-diffusion.cpp",RUNTIME,"thirdparty/utf8proc/LICENSE.md")].replace(b"\r\n",b"\n")
     utf_up=data[("JuliaStrings/utf8proc","a1b99daa2a3393884220264c927a48ba1251a9c6","LICENSE.md")].replace(b"\r\n",b"\n")
-    return {"raw_verified":len(data),"normalized_upstream_matches":{"oniguruma":onig==onig_up,"utf8proc":utf==utf_up},"frontend":frontend_inventory(data),"model_digest_corroborated":True,"blockers":["remaining exact ZIP/Darts source lineage and header notices","frontend transitive notices and actual embedded payload","static/dynamic component inclusion and license obligations","owner acceptance of mirror provenance, intended use and reference rights","separate A2 approval"],"commercial_clearance":False,"installation_ready":False,"extraction_authorized":False,"installation_authorized":False,"executable_launch_authorized":False,"model_download_authorized":False,"inference_authorized":False,"render_authorized":False,"blocked":460}
+    return {"raw_verified":len(data),"normalized_upstream_matches":{"oniguruma":onig==onig_up,"utf8proc":utf==utf_up},"frontend":{**frontend_inventory(data),**verify_frontend_closure(data,p.load(p.HERE/"frontend-dependency-inventory.json"))},"model_digest_corroborated":True,"blockers":["remaining exact ZIP/Darts source lineage and header notices","frontend transitive notices and actual embedded payload","static/dynamic component inclusion and license obligations","owner acceptance of mirror provenance, intended use and reference rights","separate A2 approval"],"commercial_clearance":False,"installation_ready":False,"extraction_authorized":False,"installation_authorized":False,"executable_launch_authorized":False,"model_download_authorized":False,"inference_authorized":False,"render_authorized":False,"blocked":460}
 def main():
     p.validate_registry(p.load(p.HERE/"model-registry.json"))
     print(json.dumps(audit(*[p.load(p.HERE/n) for n in ("raw-rights-evidence.json","model-provenance-review.json","STATIC-DEPENDENCY-ACCEPTANCE.json")]),indent=2))
