@@ -76,10 +76,10 @@ def verify(path):
 
 def acquire():
     gate()
-    preflight(RESERVE+(0 if TARGET.exists() else SIZE))
+    measured=preflight(RESERVE if TARGET.exists() else max(40*p.GIB,RESERVE+SIZE))
     if TARGET.exists():
         p.require(TARGET.resolve()==TARGET,"checkpoint path resolution")
-        return {**verify(TARGET),"acquisition":"existing_verified","download_bytes":0}
+        return {**verify(TARGET),"acquisition":"existing_verified","download_bytes":0,"preflight":measured}
     TARGET.parent.mkdir(parents=True,exist_ok=True)
     p.require(TARGET.parent.resolve()==TARGET.parent,"model directory resolution")
     lock=TARGET.parent/".phase4j-a3.lock"
@@ -96,7 +96,7 @@ def acquire():
                     print(f"A3: {n}/{SIZE} bytes ({n*100/SIZE:.1f}%)",file=__import__("sys").stderr,flush=True)
                     last=n
             def check():
-                p.require(shutil.disk_usage(TARGET.parent).free>=RESERVE,"D drive reserve changed")
+                preflight(RESERVE)
             opener=urllib.request.build_opener(urllib.request.ProxyHandler({}),Redirect())
             req=urllib.request.Request(URL,headers={"User-Agent":"tong-tai-a3/1.0","Accept-Encoding":"identity"})
             start=time.monotonic()
@@ -114,7 +114,7 @@ def acquire():
             # Windows rename refuses to overwrite an existing file.
             temp.rename(TARGET)
             stage.rmdir()
-            return {**verified,"acquisition":"downloaded_verified","download_bytes":SIZE,"elapsed_seconds":round(time.monotonic()-start,3)}
+            return {**verified,"acquisition":"downloaded_verified","download_bytes":SIZE,"elapsed_seconds":round(time.monotonic()-start,3),"preflight":measured,"postflight":preflight(RESERVE)}
         finally:
             # Failed stage is retained for diagnosis; do not reuse, overwrite or execute it.
             pass
@@ -132,7 +132,7 @@ def main():
     if x.mode=="plan":
         r={**gate(),"url":URL,"output_reserve_bytes":RESERVE}
     elif x.mode=="verify":
-        gate();preflight(RESERVE);r={**verify(TARGET),"acquisition":"existing_verified","download_bytes":0}
+        gate();measured=preflight(RESERVE);p.require(TARGET.resolve()==TARGET,"checkpoint path resolution");r={**verify(TARGET),"acquisition":"existing_verified","download_bytes":0}
     else:
         r=acquire()
     if x.out is not None:
