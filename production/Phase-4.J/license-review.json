@@ -6,20 +6,22 @@
       "id": "sd15-base",
       "declared_license": "CreativeML OpenRAIL-M",
       "source": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5",
-      "exact_license_source": null,
-      "license_sha256": null,
-      "review": "Reviewed CompVis CreativeML Open RAIL-M text: conditional commercial use, output accountability, prohibited uses and redistribution obligations. Exact license revision/raw hash and mirror provenance still pending.",
+      "exact_license_source": "https://huggingface.co/spaces/CompVis/stable-diffusion-license/raw/14d42d09bffd871b1666a084fc954a50cff72ac0/license.txt",
+      "license_sha256": "be351ebe7ac01bcdbb018639aadcfd38f136b7dc3f2a3d4d3a24db51d1b210ef",
+      "review": "Sections II–IV and Attachment A reviewed. Conditional royalty-free use; output accountability, lawful use, prohibited uses, redistribution conditions, no implied endorsement, reasonable efforts to use latest version. Mirror provenance and owner rights confirmation pending.",
       "cleared": false,
-      "review_source": "https://huggingface.co/spaces/CompVis/stable-diffusion-license/blob/main/license.txt"
+      "review_source": "https://huggingface.co/spaces/CompVis/stable-diffusion-license/blob/main/license.txt",
+      "license_text_reviewed": true
     },
     {
       "id": "cpu-runtime",
       "declared_license": "MIT",
       "source": "https://github.com/leejet/stable-diffusion.cpp",
-      "exact_license_source": null,
-      "license_sha256": null,
-      "review": "Core source declaration is not clearance for every bundled DLL, submodule or runtime dependency.",
-      "cleared": false
+      "exact_license_source": "https://raw.githubusercontent.com/leejet/stable-diffusion.cpp/95bb623c301d6d7ececcc70c474bec8958afe36f/LICENSE",
+      "license_sha256": "b53fa08f515cb5a6fff7b9fd8fcd0961a4b80df29d74372d25e1f9171aa042ee",
+      "review": "MIT text reviewed, copyright 2023 leejet, retain copyright and permission notices. Bundled dependencies not cleared.",
+      "cleared": false,
+      "license_text_reviewed": true
     },
     {
       "id": "bundled-dependencies",
@@ -27,7 +29,7 @@
       "source": null,
       "exact_license_source": null,
       "license_sha256": null,
-      "review": "Exact binary inventory, licenses and dependency versions unavailable.",
+      "review": "Five exact submodule commits and vendored candidates recorded in license-metadata-evidence.json; build configuration and actual binary SBOM remain unresolved.",
       "cleared": false
     }
   ],
