@@ -1,0 +1,120 @@
+import copy,hashlib,io,os,platform,struct,sys,tempfile,unittest,zipfile,zlib
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"production/Phase-4.J"))
+import prepare as p
+import commercial_rights_gate as rights
+import qualification_plan as q
+import qualification_evidence as ev
+import runtime_acquisition as acq
+import benchmark_runner as bench
+import shot_candidate_runner as shots
+import windows_resource_guard as guard
+import final_review as review
+
+def png(w,h,filter_byte=0):
+    # Synthetic PNG framing fixture only, not production or benchmark output.
+    def chunk(t,b):return struct.pack(">I",len(b))+t+b+struct.pack(">I",zlib.crc32(t+b)&0xffffffff)
+    raw=(bytes([filter_byte])+bytes(w*3))*h
+    return b"\x89PNG\r\n\x1a\n"+chunk(b"IHDR",struct.pack(">IIBBBBB",w,h,8,2,0,0,0))+chunk(b"IDAT",zlib.compress(raw))+chunk(b"IEND",b"")
+def sha(b):return hashlib.sha256(b).hexdigest()
+def settings():
+    return {"strategy":"cpu_sd15_txt2img","seed":1,"steps":20,"width":432,"height":768,"threads":4,"sampler":"euler","rng":"cpu","cfg_scale":7,"reference_ids":[],"reference_hashes":{},"strength":None}
+def job():
+    return {"source_fingerprint":"f"*64,"references":[{"id":"REF-1","sha256":"a"*64}],"prompt":{"image_prompt":"fixture","negative_prompt":"text"}}
+
+class ExecutionGateTests(unittest.TestCase):
+    def test_a2_denied(self):
+        with self.assertRaises(ValueError):acq.gate()
+        self.assertFalse(acq.plan()["installation_authorized"])
+    def test_benchmark_denied(self):
+        with self.assertRaises(ValueError):bench.gate()
+    def test_shots_denied(self):
+        with self.assertRaises(ValueError):shots.gate({})
+    def test_readiness_denied(self):
+        r=review.readiness();self.assertFalse(r["merge_ready"]);self.assertFalse(r["render_authorized"]);self.assertEqual(r["blocked"],460)
+    def test_stage_fixture(self):
+        with tempfile.TemporaryDirectory() as t:
+            buf=io.BytesIO()
+            with zipfile.ZipFile(buf,"w") as z:z.writestr("fixture.txt",b"abc")
+            with zipfile.ZipFile(buf) as z:
+                self.assertEqual(acq.stage_members(z,[{"path":"fixture.txt","bytes":3,"sha256":sha(b"abc")}],Path(t)),1)
+            self.assertEqual((Path(t)/"fixture.txt").read_bytes(),b"abc")
+    def test_stage_rejects_escape(self):
+        with tempfile.TemporaryDirectory() as t:
+            buf=io.BytesIO()
+            with zipfile.ZipFile(buf,"w") as z:z.writestr("../escape.txt",b"x")
+            with zipfile.ZipFile(buf) as z,self.assertRaises(ValueError):
+                acq.stage_members(z,[{"path":"../escape.txt","bytes":1,"sha256":sha(b"x")}],Path(t))
+    def test_stage_rejects_overwrite(self):
+        with tempfile.TemporaryDirectory() as t:
+            (Path(t)/"fixture.txt").write_bytes(b"old")
+            buf=io.BytesIO()
+            with zipfile.ZipFile(buf,"w") as z:z.writestr("fixture.txt",b"abc")
+            with zipfile.ZipFile(buf) as z,self.assertRaises(ValueError):
+                acq.stage_members(z,[{"path":"fixture.txt","bytes":3,"sha256":sha(b"abc")}],Path(t))
+            self.assertEqual((Path(t)/"fixture.txt").read_bytes(),b"old")
+    def test_png_payload(self):
+        with tempfile.TemporaryDirectory() as t:
+            f=Path(t)/"fixture.png";f.write_bytes(png(8,8))
+            self.assertEqual(q.png_dimensions(f,(8,8)),(8,8))
+            with self.assertRaises(ValueError):q.png_dimensions(f,(9,8))
+    def test_png_bad_filter(self):
+        with tempfile.TemporaryDirectory() as t:
+            f=Path(t)/"fixture.png";f.write_bytes(png(8,8,5))
+            with self.assertRaises(ValueError):q.png_dimensions(f,(8,8))
+    def test_png_bad_crc(self):
+        with tempfile.TemporaryDirectory() as t:
+            f=Path(t)/"fixture.png";b=bytearray(png(8,8));b[-1]^=1;f.write_bytes(b)
+            with self.assertRaises(ValueError):q.png_dimensions(f,(8,8))
+    def test_commands(self):
+        rows=bench.commands(Path("model.safetensors"),Path("sd-cli.exe"),Path("out"))
+        self.assertEqual(len(rows),8)
+        self.assertEqual(len({x["stem"] for x in rows}),8)
+        for row in rows:
+            a=row["argv"];self.assertEqual(a[a.index("--rng")+1],"cpu");self.assertNotIn("--init-img",a)
+    def test_cache_seed(self):
+        a=settings();_,k=shots.settings_for(job(),a);a["seed"]=2;_,other=shots.settings_for(job(),a)
+        self.assertNotEqual(k,other)
+    def test_reference_tamper(self):
+        a=settings();a.update(strategy="cpu_sd15_img2img",reference_ids=["REF-1"],reference_hashes={"REF-1":"b"*64},strength=0.4)
+        with self.assertRaises(ValueError):shots.settings_for(job(),a)
+    def test_adapter_denied(self):
+        a=settings();a["strategy"]="ip_adapter"
+        with self.assertRaises(ValueError):shots.settings_for(job(),a)
+    def test_file_escape(self):
+        with tempfile.TemporaryDirectory() as t:
+            with self.assertRaises(ValueError):ev.file_bound(Path(t),{"path":"../x","sha256":"a"*64})
+    def test_fixture_not_measured(self):
+        with self.assertRaises(ValueError):ev.bindings({"mode":"fixture_only"})
+    def test_frontend_closure(self):
+        raw=rights.verify_raw(p.load(p.HERE/"raw-rights-evidence.json"));d=p.load(p.HERE/"frontend-dependency-inventory.json")
+        self.assertEqual(rights.verify_frontend_closure(raw,d)["closure_count"],36)
+        d["dependency_closure"].pop()
+        with self.assertRaises(ValueError):rights.verify_frontend_closure(raw,d)
+    def test_benchmark_fixture_schema(self):
+        # Exercise byte/coverage validator with synthetic fixtures, never evidence of model execution.
+        b=q.benchmark_plan()
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t);rows=[]
+            for c in b["cases"]:
+                for rep in range(1,c["repetitions"]+1):
+                    stem=c["id"]+"-"+str(rep);im=root/(stem+".png");log=root/(stem+".log")
+                    im.write_bytes(png(c["width"],c["height"]));log.write_text("synthetic fixture")
+                    rows.append({"case":c["id"],"repeat":rep,**{k:c[k] for k in ("width","height","steps","threads")},"seed":b["seed"],"exit_code":0,"timed_out":False,"resource_guard_triggered":False,"elapsed_seconds":1,"peak_job_memory_bytes":1,"min_system_free_bytes":3*p.GIB,"min_output_free_bytes":30*p.GIB,"image":{"path":im.name,"sha256":p.sha(im)},"log":{"path":log.name,"sha256":p.sha(log)}})
+            d={"mode":"measured_local","runtime_archive_sha256":q.RUNTIME,"cli_sha256":q.CLI,"model_sha256":q.MODEL,"offline_owner_confirmed":True,"backend":"CPU","render_authorized":False,"blocked":460,"plan_sha256":q.digest(b),"runs":rows}
+            r=ev.benchmark(d,root);self.assertEqual(r["runs_verified"],8);self.assertFalse(r["inference_authorized"])
+            d["runs"].pop()
+            with self.assertRaises(ValueError):ev.benchmark(d,root)
+    @unittest.skipUnless(platform.system()=="Windows","Windows job object fixture only")
+    def test_job_guard_fixture(self):
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t)
+            r=guard.guarded_run([sys.executable,"-c","print('synthetic fixture')"],root,dict(os.environ),root/"fixture.log",15,512*1024**2,root,root,0,0)
+            self.assertEqual(r["exit_code"],0);self.assertGreater(r["peak_job_memory_bytes"],0);self.assertFalse(r["timed_out"])
+    @unittest.skipUnless(platform.system()=="Windows","Windows job object fixture only")
+    def test_job_guard_timeout(self):
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t)
+            r=guard.guarded_run([sys.executable,"-c","import time;time.sleep(10)"],root,dict(os.environ),root/"timeout.log",1,512*1024**2,root,root,0,0)
+            self.assertTrue(r["timed_out"])
+if __name__=="__main__":unittest.main()
