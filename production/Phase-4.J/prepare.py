@@ -21,10 +21,10 @@ def validate_registry(d):
     require(m["repository"]=="stable-diffusion-v1-5/stable-diffusion-v1-5" and m["revision"]=="f03de327dd89b501a01da37fc5240cf4fdba85a1" and m["filename"]=="v1-5-pruned-emaonly.safetensors" and m["sha256"]==MODEL_SHA,"model identity")
     require(m["size_bytes"]==4265146304,"model size")
     require(m["candidate_url"]=="https://huggingface.co/"+m["repository"]+"/resolve/"+m["revision"]+"/"+m["filename"],"pinned URL")
-    require(m["license"]=="CreativeML OpenRAIL-M" and m["rights_confirmed"] is False and m["license_sha256"] is None,"model rights unresolved")
+    require(m["license"]=="CreativeML OpenRAIL-M" and m["rights_confirmed"] is False and m["license_sha256"]=="be351ebe7ac01bcdbb018639aadcfd38f136b7dc3f2a3d4d3a24db51d1b210ef","model rights unresolved")
     require(r["repository"]=="leejet/stable-diffusion.cpp" and r["backend"]=="CPU" and r["required_cpu"]=="AVX2" and r["license"]=="MIT" and r["rights_confirmed"] is False,"runtime gate")
     require((r["commit"],r["asset_name"],r["archive_sha256"],r["archive_bytes"])==("95bb623c301d6d7ececcc70c474bec8958afe36f","sd-master-95bb623-bin-win-cpu-x64.zip","e0cabf6defd59998c0a630158b194e84baf2609eb87e087e54e1f3bebc5a0ba5",19133970),"runtime metadata mismatch")
-    require(all(r[k] is None for k in ("license_sha256","dependency_manifest")),"unverified runtime rights")
+    require(r["license_sha256"]=="b53fa08f515cb5a6fff7b9fd8fcd0961a4b80df29d74372d25e1f9171aa042ee" and r["dependency_manifest"] is None,"runtime license evidence and unresolved dependencies")
     require(d["resource"]=={"system_min_gib":3,"output_min_gib":30,"ram_ceiling_gib":24,"download_reserve_gib":10,"parallel":1},"resource policy")
     return {"errors":0,"stage":"A_preparation","download_authorized":False,"inference_authorized":False,"render_authorized":False,"blocked":460,"runtime_lock_complete":False}
 def avx2():
