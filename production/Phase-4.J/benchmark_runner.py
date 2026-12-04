@@ -17,6 +17,8 @@ def gate():
     p.require(d["scope"]=="nonfilm_cpu_benchmark_only" and d["benchmark_plan_sha256"]==q.digest(q.benchmark_plan()) and d["model_sha256"]==q.MODEL and d["runtime_archive_sha256"]==q.RUNTIME,"benchmark scope")
     p.require(d["benchmark_inference_authorized"] is True and d["production_image_generation_authorized"] is False and d["render_authorized"] is False,"benchmark authority")
     acq.gate()
+    report=acq.rights.audit(*[p.load(p.HERE/n) for n in ("raw-rights-evidence.json","model-provenance-review.json","STATIC-DEPENDENCY-ACCEPTANCE.json")])
+    p.require(report["commercial_clearance"] is True,"A2 smoke approval does not clear inference rights")
     for name,key in (("A2-ACCEPTANCE.json","a2_acceptance_sha256"),("A3-ACCEPTANCE.json","a3_acceptance_sha256")):
         f=p.HERE/name;p.require(f.is_file() and p.sha(f)==d[key],"missing or changed acceptance "+name)
     return d
