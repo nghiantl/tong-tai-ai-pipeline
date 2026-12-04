@@ -133,4 +133,40 @@ class FrontendMetadataTests(unittest.TestCase):
         d=self.report();d["commercial_clearance"]=True
         with self.assertRaises(ValueError):c.verify_report(d)
 
+
+class FrontendArtifactTests(unittest.TestCase):
+    def fixture(self, extra=None):
+        import io, json, tarfile, base64
+        b=io.BytesIO()
+        with tarfile.open(fileobj=b,mode="w:gz") as t:
+            files={"package/package.json":json.dumps({"name":"demo","version":"1.0.0","license":"MIT"}).encode(),"package/LICENSE":b"synthetic license"}
+            files.update(extra or {})
+            for name,data in files.items():
+                m=tarfile.TarInfo(name);m.size=len(data);t.addfile(m,io.BytesIO(data))
+        raw=b.getvalue()
+        return raw,"sha512-"+base64.b64encode(hashlib.sha512(raw).digest()).decode()
+    def test_artifact_notice(self):
+        import audit_frontend_artifacts as a
+        b,h=self.fixture({"package/ThirdPartyNotices.txt":b"notice"})
+        r=a.inspect(b,"demo","1.0.0",h)
+        self.assertEqual(len(r["notices"]),2)
+    def test_artifact_tamper(self):
+        import audit_frontend_artifacts as a
+        b,h=self.fixture()
+        with self.assertRaises(ValueError):a.inspect(b+b"x","demo","1.0.0",h)
+    def test_artifact_traversal(self):
+        import audit_frontend_artifacts as a
+        b,h=self.fixture({"package/../escape":b"x"})
+        with self.assertRaises(ValueError):a.inspect(b,"demo","1.0.0",h)
+    def test_artifact_wrong_version(self):
+        import audit_frontend_artifacts as a
+        b,h=self.fixture()
+        with self.assertRaises(ValueError):a.inspect(b,"demo","2.0.0",h)
+    def test_artifact_approval_required(self):
+        import audit_frontend_artifacts as a
+        with self.assertRaises(ValueError):a.approval()
+    def test_artifact_scoped_url(self):
+        import audit_frontend_artifacts as a
+        self.assertEqual(a.official_url("@vue/shared","3.5.32"),"https://registry.npmjs.org/@vue/shared/-/shared-3.5.32.tgz")
+
 if __name__=="__main__":unittest.main()
