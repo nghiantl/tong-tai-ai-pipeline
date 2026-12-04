@@ -241,6 +241,25 @@ class ExecutionGateTests(unittest.TestCase):
         self.assertEqual(rights.verify_frontend_closure(raw,d)["closure_count"],36)
         d["dependency_closure"].pop()
         with self.assertRaises(ValueError):rights.verify_frontend_closure(raw,d)
+    def test_benchmark_rounding_not_qualification(self):
+        case=q.benchmark_plan()["cases"][3]
+        with tempfile.TemporaryDirectory() as t:
+            im=Path(t)/"rounded.png";im.write_bytes(png(448,768))
+            self.assertEqual(ev.benchmark_png(im,case),{"actual_dimensions":[448,768],"dimension_target_met":False})
+            with self.assertRaises(ValueError):q.png_dimensions(im,(432,768))
+            with self.assertRaises(ValueError):ev.benchmark_png(im,q.benchmark_plan()["cases"][0])
+            im.write_bytes(png(464,768))
+            with self.assertRaises(ValueError):ev.benchmark_png(im,case)
+    def test_recovery_exact_scope(self):
+        d=bench.pinned_document("BENCHMARK-PARTIAL-ACCEPTANCE.json",bench.PARTIAL_BLOB)
+        self.assertEqual([r["stem"] for r in d["runs"]],["B01-1","B02-1","B03-1","B04-1"])
+        self.assertEqual(d["remaining"],["B05-1","B06-1","B06-2","B06-3"])
+        self.assertFalse(d["rerun_authorized"])
+        self.assertFalse(d["benchmark_qualified"])
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t)/d["workspace"];root.mkdir()
+            (root/"benchmark-report.json").write_text("{}")
+            with self.assertRaises(ValueError):bench.recover_prefix(root)
     def test_benchmark_fixture_schema(self):
         # Exercise byte/coverage validator with synthetic fixtures, never evidence of model execution.
         b=q.benchmark_plan()
@@ -253,6 +272,12 @@ class ExecutionGateTests(unittest.TestCase):
                     rows.append({"case":c["id"],"repeat":rep,**{k:c[k] for k in ("width","height","steps","threads")},"seed":b["seed"],"exit_code":0,"timed_out":False,"resource_guard_triggered":False,"elapsed_seconds":1,"peak_job_memory_bytes":1,"min_system_free_bytes":3*p.GIB,"min_output_free_bytes":30*p.GIB,"image":{"path":im.name,"sha256":p.sha(im)},"log":{"path":log.name,"sha256":p.sha(log)}})
             d={"mode":"measured_local","runtime_archive_sha256":q.RUNTIME,"cli_sha256":q.CLI,"model_sha256":q.MODEL,"offline_owner_confirmed":True,"backend":"CPU","render_authorized":False,"blocked":460,"plan_sha256":q.digest(b),"runs":rows}
             r=ev.benchmark(d,root);self.assertEqual(r["runs_verified"],8);self.assertFalse(r["inference_authorized"])
+            row=d["runs"][3];im=root/row["image"]["path"];im.write_bytes(png(448,768));row["image"]["sha256"]=p.sha(im)
+            with self.assertRaises(ValueError):ev.benchmark(d,root)
+            row.update({"actual_dimensions":[448,768],"dimension_target_met":False,"elapsed_seconds":976.094})
+            r=ev.benchmark(d,root);self.assertEqual(r["runs_verified"],8);self.assertFalse(r["dimensions_met"]);self.assertFalse(r["time_targets_met"]);self.assertFalse(r["targets_met"])
+            prefix={**d,"runs":d["runs"][:4]};self.assertFalse(ev.benchmark(prefix,root,partial=True)["complete"])
+            with self.assertRaises(ValueError):ev.benchmark(prefix,root)
             d["runs"].pop()
             with self.assertRaises(ValueError):ev.benchmark(d,root)
     @unittest.skipUnless(platform.system()=="Windows","Windows job object fixture only")
