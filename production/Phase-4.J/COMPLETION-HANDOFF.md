@@ -89,3 +89,18 @@ Owner installation attempt at 70d81d9 stopped before extraction at fresh hardwar
 
 ## A2 measured acceptance — 2026-12-04
 A2-ACCEPTANCE.json records the two actual owner-uploaded reports, their exact SHA256 and byte sizes, verified 22 installed members, three excluded server members, successful offline help/version exits, expected runtime commit 95bb623, and CI #229 (44/44 steps each OS). The prior resource error was due to available RAM below 8 GiB; A2-specific preflight passed both runs. A2 is accepted, no reinstall or repeat smoke needed. Full pipeline resource check remains unmet until available RAM reaches 8 GiB, and later inference gates remain closed. Owner attests offline status; reviewer did not independently inspect the local machine. Next A3 requires separate explicit authorization for one pinned 4,265,146,304-byte safetensors checkpoint from the approved mirror, stored on D drive, verified by exact SHA256 and header, no loading/inference or render. Existing prepare.py verify-existing-model is read-only. No model download authorized or performed; no full commercial clearance claim. All 460 shots remain blocked; no auto merge.
+
+## A3 owner-approved acquisition — 2026-12-04
+A3-APPROVAL.json binds the explicit owner approval to the exact single checkpoint revision, size, SHA256 and D destination. model_acquisition.py checks A2 acceptance and owner rights records, preserves the original full pipeline policy, reserves 3 GiB system disk and at least 40 GiB D before a new download, 30 GiB D after acquisition. No inference RAM requirement for the streaming download. Uses HTTPS with constrained Hugging Face redirect destinations, no credentials, no external upload, no third-party package installation; streams at most the exact approved file size, validates SHA256 and the safetensors header/offsets before moving into the model directory. Existing correct file can be verified without redownload; existing incorrect file or failed staging directory is not overwritten. A failed transfer leaves .a3-staging for diagnosis; report the error before retrying. No model loading, inference, production rendering or redistribution authorized. After CI passes, while connected to the Internet:
+
+```powershell
+git pull --ff-only origin feat/phase-4j-shot-image-qualification
+git rev-parse HEAD
+$out = "D:\Phase4J-UAT\A3-" + (Get-Date -Format yyyyMMdd-HHmmss)
+New-Item -ItemType Directory -Path $out
+py -3.11 production/Phase-4.J/model_acquisition.py download --out "$out\a3-checkpoint.json"
+if ($LASTEXITCODE -ne 0) { throw "A3 acquisition failed" }
+Get-FileHash "$out\a3-checkpoint.json" -Algorithm SHA256
+
+```
+Submit only the JSON report, not the checkpoint. A3 acceptance awaits actual owner-machine evidence. Full commercial rights review and later inference/resource qualification remain separate. Production Lock 460 blocked; no automatic merge.
