@@ -1,0 +1,90 @@
+{
+  "scope": "owner_local_A1_evidence",
+  "head": "96c9c3cca28643755ba793d1ef2e07504e073c9f",
+  "ci_run": 47288805901,
+  "uat": {
+    "passed": 15,
+    "total": 15
+  },
+  "local_regression": {
+    "passed": 37,
+    "skipped": 1
+  },
+  "archive": {
+    "bytes": 19133970,
+    "sha256": "e0cabf6defd59998c0a630158b194e84baf2609eb87e087e54e1f3bebc5a0ba5",
+    "uncompressed_bytes": 51460669,
+    "files": 25,
+    "structural_audit_pass": true
+  },
+  "evidence_archive_sha256": "b52025bf283737c0cf242f8190e919a180adcab777dbb2bc2aa4c0086818ad87",
+  "license_normalization": {
+    "method": "replace CRLF with LF only",
+    "source": "owner check.py console output 2026-12-04",
+    "matches": 4,
+    "total": 4,
+    "rows": [
+      {
+        "filename": "ggml.txt",
+        "source_bytes": 1078,
+        "bundled_bytes": 1099,
+        "source_crlf": 0,
+        "bundled_crlf": 21,
+        "source_sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+        "bundled_sha256": "bcd8ec749126d45cb06737d0690295d73df4b6e7e194205bcf91190368f27285",
+        "exact_hash_match": false,
+        "normalized_hash_match": true,
+        "normalized_source_sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+        "normalized_bundled_sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d"
+      },
+      {
+        "filename": "stable-diffusion.cpp.txt",
+        "source_bytes": 1062,
+        "bundled_bytes": 1082,
+        "source_crlf": 0,
+        "bundled_crlf": 20,
+        "source_sha256": "b53fa08f515cb5a6fff7b9fd8fcd0961a4b80df29d74372d25e1f9171aa042ee",
+        "bundled_sha256": "4e76049398df734a97db46f3bd4b5cbc460cb5f6bfaf737cdc3d6fbb8ab3de27",
+        "exact_hash_match": false,
+        "normalized_hash_match": true,
+        "normalized_source_sha256": "b53fa08f515cb5a6fff7b9fd8fcd0961a4b80df29d74372d25e1f9171aa042ee",
+        "normalized_bundled_sha256": "b53fa08f515cb5a6fff7b9fd8fcd0961a4b80df29d74372d25e1f9171aa042ee"
+      },
+      {
+        "filename": "libwebm.txt",
+        "source_bytes": 1496,
+        "bundled_bytes": 1526,
+        "source_crlf": 0,
+        "bundled_crlf": 30,
+        "source_sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf",
+        "bundled_sha256": "17c029a902ad45a199dfe8e3a1c39305ab28d302b0703360c4a27351a4673dcb",
+        "exact_hash_match": false,
+        "normalized_hash_match": true,
+        "normalized_source_sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf",
+        "normalized_bundled_sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+      },
+      {
+        "filename": "libwebp.txt",
+        "source_bytes": 1496,
+        "bundled_bytes": 1526,
+        "source_crlf": 0,
+        "bundled_crlf": 30,
+        "source_sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf",
+        "bundled_sha256": "17c029a902ad45a199dfe8e3a1c39305ab28d302b0703360c4a27351a4673dcb",
+        "exact_hash_match": false,
+        "normalized_hash_match": true,
+        "normalized_source_sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf",
+        "normalized_bundled_sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+      }
+    ]
+  },
+  "limitations": "Owner supplied local outputs, runtime bytes not independently rehashed in this turn. Four notices match after newline normalization only; PE imports, static dependencies, rights and runtime compatibility pending. No installation or inference.",
+  "rights_confirmed": false,
+  "extraction_authorized": false,
+  "installation_authorized": false,
+  "executable_launch_authorized": false,
+  "model_download_authorized": false,
+  "inference_authorized": false,
+  "render_authorized": false,
+  "blocked": 460
+}
