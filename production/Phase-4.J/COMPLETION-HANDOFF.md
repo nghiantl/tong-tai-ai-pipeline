@@ -133,3 +133,16 @@ Owner preflight at 48a9251 passed (available RAM 10,439,962,624 bytes), but runn
 
 ## Benchmark interruption at B04 — 2026-12-04
 Owner console at 81b05f2: B01-1 completed 98.59 s, B02-1 695.38 s, B03-1 497.7 s. B04-1 returned from process/resource checks but failed strict PNG IHDR format validation. Exact actual dimensions/color type are not yet available. Do not assume a width rounding cause, relax image dimensions, fabricate measurements, or repeat already consumed runs. Keep the original workspace, report, PNGs/logs and persistent attempt marker. Collect the failed workspace as a ZIP for independent review. Later B05 and three B06 repetitions remain unstarted. Improve PNG format error detail while preserving strict validation. CI #250 passed on 81b05f2; no production or reference inference and no merge. A continuation must bind the existing measured prefix, preserve actual artifacts and stay within approved eight-run scope; any changed benchmark settings or additional run requires explicit review and authorization. Performance targets may be unmet even if processes and PNGs eventually validate.
+
+## B04 measured evidence and bounded continuation
+Owner archive Benchmark-20261204-221913-partial.zip, 1589092 bytes, SHA256 d1f3b8cbae02758b0315eb96f3b00ce3b1463be3fb358865e0bd42ef8425f461: four logs hash-match report; all four PNGs decode successfully; B04 is 448x768 RGB8 instead of requested 432x768, exit zero, 976.094 seconds, exceeding 600-second target. B02/B03 PNGs have identical SHA256. B04 image hash was absent in original failed report; new prefix acceptance binds actual uploaded bytes without claiming original report contained that hash. Resource checks passed all four. Full qualification remains failed; measurement completion is not qualification. Original settings and eight-run budget unchanged; no cropping or resampling to disguise mismatch. BENCHMARK-PARTIAL-ACCEPTANCE.json pins report and artifacts. Resume mode verifies exact original attempt marker, report bytes, all four artifact pairs and existing workspace; preserves original report in benchmark-interrupted.json and claims exclusive resume marker before running only B05-1 and B06-1/2/3. Explicit observed 448x768 for requested 432x768 is recorded as dimension_target_met=false, with full PNG validation at actual dimensions; other unexpected dimensions still rejected. Combined targets_met remains false if either time or dimensions fail. Strict production PNG checks remain unchanged. After latest CI passes, pull, check preflight, disconnect Internet and run:
+
+```powershell
+$out = "D:\Phase4J-UAT\Benchmark-20261204-221913"
+py -3.11 production/Phase-4.J/benchmark_runner.py resume --out "$out" --offline-confirmed
+if ($LASTEXITCODE -ne 0) { throw "Benchmark continuation failed; retain artifacts" }
+Compress-Archive -Path "$out\*" -DestinationPath "$out-complete.zip"
+Get-FileHash "$out-complete.zip" -Algorithm SHA256
+
+```
+Submit ZIP even if targets_met=false. If execution interrupts again, preserve logs and both markers; no automatic repeated resume. No film/reference generation, no merge, all 460 production shots blocked.
