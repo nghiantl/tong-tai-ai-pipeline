@@ -1,0 +1,278 @@
+{
+  "scope": "owner_metadata_acceptance_and_independent_source_corroboration_not_clearance",
+  "owner_head": "dd75a0c1f97c24e4e12805dde716ce8597f3fd22",
+  "owner_file": "frontend-rights-metadata.json",
+  "owner_file_bytes": 162794,
+  "owner_file_sha256": "a71f2ea97cd80d1cb411cd775ff42147ccf36842f3be51d576b1dedcdc8d9c63",
+  "ci": {
+    "run_id": 47312511133,
+    "ubuntu": "success",
+    "windows": "success",
+    "steps_each": 44
+  },
+  "metadata_matches": 36,
+  "independent_metadata_byte_hash_and_identity_checks": 36,
+  "declared_licenses": {
+    "MIT": 32,
+    "BSD-2-Clause": 1,
+    "ISC": 1,
+    "BSD-3-Clause": 1,
+    "Apache-2.0": 1
+  },
+  "source_licenses": [
+    {
+      "package_name": "@jridgewell/sourcemap-codec",
+      "repository": "jridgewell/sourcemaps",
+      "revision": "095a5825c482003597a30aa380b50159219f3618",
+      "path": "packages/sourcemap-codec/LICENSE",
+      "git_blob": "1f6ce94c11912496b96298630d84753dbf593a7d",
+      "sha256": "769d154fbde32a915af110b1123650bc79f4cbe675acc66e005265bf069c6c6c",
+      "independent_git_blob_match": true
+    },
+    {
+      "package_name": "csstype",
+      "repository": "frenic/csstype",
+      "revision": "f2162b534ea539bb32cb26365aa2511ac391762d",
+      "path": "LICENSE",
+      "git_blob": "ac06f6224a2dc6037597897162af62d927f24f49",
+      "sha256": "11d55bd4541c75ee7879547ac49089c489163dae49551389713c3d026cab383e",
+      "independent_git_blob_match": true
+    },
+    {
+      "package_name": "entities",
+      "repository": "fb55/entities",
+      "revision": "994259f32eba1c822c16da075656f745c493c560",
+      "path": "LICENSE",
+      "git_blob": "c464f863ea2b18a15ca3883bc5d98065ed5d039a",
+      "sha256": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+      "independent_git_blob_match": true
+    },
+    {
+      "package_name": "estree-walker",
+      "repository": "Rich-Harris/estree-walker",
+      "revision": "3ac96d685ddedb1701009945d9911fa41d60b0ce",
+      "path": "LICENSE",
+      "git_blob": "63b62098eea9e1031659a145b1c6d752486ec0fe",
+      "sha256": "8a6dcbabe7179f9c8489c08a7d874d0f1e093ae7449e03756ccf87cb9d0e296e",
+      "independent_git_blob_match": true
+    },
+    {
+      "package_name": "nanoid",
+      "repository": "ai/nanoid",
+      "revision": "609646c6441c8fcabf01b65cd5d0dba806ccc22e",
+      "path": "LICENSE",
+      "git_blob": "37f56aa49f8e009ed7e582cb3e905a1e0d1666fd",
+      "sha256": "da4db1480d9beea3483a2eda5c53b22238d0827d57da162b48f122e04d2d9987",
+      "independent_git_blob_match": true
+    },
+    {
+      "package_name": "picocolors",
+      "repository": "alexeyraspopov/picocolors",
+      "revision": "6f0a4638348ed20633d623ee973f9c9a96f65104",
+      "path": "LICENSE",
+      "git_blob": "46c9b95d4b83c8eba2d9ed406f49930a9fdaf3e3",
+      "sha256": "6582629e2979466878f6014313dcc2f3756c9616148682227ce3063dde310750",
+      "independent_git_blob_match": true
+    },
+    {
+      "package_name": "postcss",
+      "repository": "postcss/postcss",
+      "revision": "65de53745f7b8006a335199995f2dfc6d1b77d92",
+      "path": "LICENSE",
+      "git_blob": "da057b4562a8b8fcd8ef3898f795cd08aa412ab4",
+      "sha256": "c4630ac8b89cb317ac5bdd60ac5e4e185eab9bd5151a0c7b3afa41aa83d7ec9b",
+      "independent_git_blob_match": true
+    },
+    {
+      "package_name": "source-map-js",
+      "repository": "7rulnik/source-map-js",
+      "revision": "428d49f6b1e1614f082b7706fa879a3d9c64f728",
+      "path": "LICENSE",
+      "git_blob": "ed1b7cf27e97e136918e87ad7bb33baf169f0171",
+      "sha256": "6cb0631f71c7749763fd3dd1d5bee52dd1070ec17f2edc1710079ad070bd2fbd",
+      "independent_git_blob_match": true
+    },
+    {
+      "package_name": "typescript",
+      "repository": "microsoft/TypeScript",
+      "revision": "c63de15a992d37f0d6cec03ac7631872838602cb",
+      "path": "LICENSE.txt",
+      "git_blob": "8746124b277914d0f0fd9cf4aef2ed3b587143d9",
+      "sha256": "a7d00bfd54525bc694b6e32f64c7ebcf5e6b7ae3657be5cc12767bce74654a47",
+      "independent_git_blob_match": true
+    },
+    {
+      "package_name": "w3c-keyname",
+      "repository": "marijnh/w3c-keyname",
+      "revision": "5ea93b04bb62230c7de4165e3a9b5c840f05cd44",
+      "path": "LICENSE",
+      "git_blob": "17da88ae48508e163d0b31cf4780abe6cb8b7fed",
+      "sha256": "869c30f368eb08735e779027b9f4bc9fea2f39624351856aebe42741f0bc0884",
+      "independent_git_blob_match": true
+    }
+  ],
+  "tag_corroboration": [
+    {
+      "package_name": "@vue/compiler-core",
+      "version": "3.5.32",
+      "repository": "vuejs/core",
+      "tag": "v3.5.32",
+      "manifest_path": "packages/compiler-core/package.json",
+      "manifest_git_blob": "84a8acdf9e9b1b49768c3747bc0a32323c6ffe04",
+      "license_git_blob": "8fd17290c81906dc34d5a12c41609fcb9f810e62"
+    },
+    {
+      "package_name": "@vue/compiler-dom",
+      "version": "3.5.32",
+      "repository": "vuejs/core",
+      "tag": "v3.5.32",
+      "manifest_path": "packages/compiler-dom/package.json",
+      "manifest_git_blob": "50f7a20c50c55f19f07a8ecc549ef04bd165b790",
+      "license_git_blob": "8fd17290c81906dc34d5a12c41609fcb9f810e62"
+    },
+    {
+      "package_name": "@vue/compiler-sfc",
+      "version": "3.5.32",
+      "repository": "vuejs/core",
+      "tag": "v3.5.32",
+      "manifest_path": "packages/compiler-sfc/package.json",
+      "manifest_git_blob": "f1236b32f8e380d88d05a222c4af4ddc2b3156c2",
+      "license_git_blob": "8fd17290c81906dc34d5a12c41609fcb9f810e62"
+    },
+    {
+      "package_name": "@vue/compiler-ssr",
+      "version": "3.5.32",
+      "repository": "vuejs/core",
+      "tag": "v3.5.32",
+      "manifest_path": "packages/compiler-ssr/package.json",
+      "manifest_git_blob": "3acb30a7cf9b0c31ef2aae0ac2fa217ae69ff571",
+      "license_git_blob": "8fd17290c81906dc34d5a12c41609fcb9f810e62"
+    },
+    {
+      "package_name": "@vue/reactivity",
+      "version": "3.5.32",
+      "repository": "vuejs/core",
+      "tag": "v3.5.32",
+      "manifest_path": "packages/reactivity/package.json",
+      "manifest_git_blob": "2c330463aebf3b86c208789b3becad7e35c0e052",
+      "license_git_blob": "8fd17290c81906dc34d5a12c41609fcb9f810e62"
+    },
+    {
+      "package_name": "@vue/runtime-core",
+      "version": "3.5.32",
+      "repository": "vuejs/core",
+      "tag": "v3.5.32",
+      "manifest_path": "packages/runtime-core/package.json",
+      "manifest_git_blob": "3bc580b83687cbe0b143ef0e1bf22f713cde27e2",
+      "license_git_blob": "8fd17290c81906dc34d5a12c41609fcb9f810e62"
+    },
+    {
+      "package_name": "@vue/runtime-dom",
+      "version": "3.5.32",
+      "repository": "vuejs/core",
+      "tag": "v3.5.32",
+      "manifest_path": "packages/runtime-dom/package.json",
+      "manifest_git_blob": "44d5060ecdf55fd4c1fb54644912e1298f9e2965",
+      "license_git_blob": "8fd17290c81906dc34d5a12c41609fcb9f810e62"
+    },
+    {
+      "package_name": "@vue/server-renderer",
+      "version": "3.5.32",
+      "repository": "vuejs/core",
+      "tag": "v3.5.32",
+      "manifest_path": "packages/server-renderer/package.json",
+      "manifest_git_blob": "9f78124abc228eee2dd3fe4e58985e4e62b65406",
+      "license_git_blob": "8fd17290c81906dc34d5a12c41609fcb9f810e62"
+    },
+    {
+      "package_name": "@vue/shared",
+      "version": "3.5.32",
+      "repository": "vuejs/core",
+      "tag": "v3.5.32",
+      "manifest_path": "packages/shared/package.json",
+      "manifest_git_blob": "22488aaf44d38d7a0725468860c6ca4b2459a817",
+      "license_git_blob": "8fd17290c81906dc34d5a12c41609fcb9f810e62"
+    },
+    {
+      "package_name": "vue",
+      "version": "3.5.32",
+      "repository": "vuejs/core",
+      "tag": "v3.5.32",
+      "manifest_path": "packages/vue/package.json",
+      "manifest_git_blob": "cd8dba2de3a4a59a0b2ed78e0e7d16722c738c14",
+      "license_git_blob": "8fd17290c81906dc34d5a12c41609fcb9f810e62"
+    },
+    {
+      "package_name": "@babel/helper-string-parser",
+      "version": "7.27.1",
+      "repository": "babel/babel",
+      "tag": "v7.27.1",
+      "manifest_path": "packages/babel-helper-string-parser/package.json",
+      "manifest_git_blob": "b542c3c82cceffc1fe6a04c0a5e1bbefb1f94635",
+      "license_git_blob": "f31575ec773bb199aeb7c0d0f1612cfe1c7038f1"
+    },
+    {
+      "package_name": "@babel/helper-validator-identifier",
+      "version": "7.28.5",
+      "repository": "babel/babel",
+      "tag": "v7.28.5",
+      "manifest_path": "packages/babel-helper-validator-identifier/package.json",
+      "manifest_git_blob": "fa0aed8c9753bb70adfc5d05907e5dc2ff03f249",
+      "license_git_blob": "f31575ec773bb199aeb7c0d0f1612cfe1c7038f1"
+    },
+    {
+      "package_name": "@babel/parser",
+      "version": "7.29.2",
+      "repository": "babel/babel",
+      "tag": "v7.29.2",
+      "manifest_path": "packages/babel-parser/package.json",
+      "manifest_git_blob": "ed4978932f49dcd0ab50b2d6e0a5d5516465b0e2",
+      "license_git_blob": "f31575ec773bb199aeb7c0d0f1612cfe1c7038f1"
+    },
+    {
+      "package_name": "@babel/types",
+      "version": "7.29.0",
+      "repository": "babel/babel",
+      "tag": "v7.29.0",
+      "manifest_path": "packages/babel-types/package.json",
+      "manifest_git_blob": "6d1f122bb94d5f18a4f730e2ed9cdc614dea349c",
+      "license_git_blob": "f31575ec773bb199aeb7c0d0f1612cfe1c7038f1"
+    },
+    {
+      "package_name": "magic-string",
+      "version": "0.30.21",
+      "repository": "Rich-Harris/magic-string",
+      "tag": "v0.30.21",
+      "manifest_path": "package.json",
+      "manifest_git_blob": "18fb541e2cd5afc5025d2c339b4d8f41df24d1b5",
+      "license_git_blob": "667e8b45e4051a6f32008aafa25ecd8aefaaa1f9"
+    }
+  ],
+  "remaining_exact_source": [
+    "@codemirror/commands@6.11.1",
+    "@codemirror/language@6.13.1",
+    "@codemirror/state@6.7.6",
+    "@codemirror/streamparser@6.0.0",
+    "@codemirror/view@6.43.15",
+    "@lezer/common@1.5.6",
+    "@lezer/highlight@1.2.5",
+    "@lezer/lr@1.4.12",
+    "@marijn/find-cluster-break@1.0.4",
+    "crelt@1.0.7",
+    "style-mod@4.1.5"
+  ],
+  "limitations": [
+    "Owner report raw SHA256 and internal bytes verified independently; lockfile comparison from owner verifier. Registry signatures not verified.",
+    "Ten source licenses independently match Git blob at published gitHead; fifteen other source manifests and root notices corroborated by version tag only, not cryptographically tied to published npm tarballs.",
+    "Eleven moved-source packages require exact pinned source or verified published artifact notices; GitHub mirror is archived. Actual 36 npm tarball integrity, all additional notices and embedded server payload remain unverified.",
+    "TypeScript Apache-2.0 NOTICE and third-party notices require separate review.",
+    "No installation or package acquisition approval inferred."
+  ],
+  "npm_tarballs_downloaded": 0,
+  "packages_installed": 0,
+  "commercial_clearance": false,
+  "installation_authorized": false,
+  "inference_authorized": false,
+  "render_authorized": false,
+  "blocked": 460
+}

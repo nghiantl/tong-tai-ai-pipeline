@@ -1,0 +1,109 @@
+{
+  "scope": "owner_source_and_license_evidence",
+  "archive": {
+    "bytes": 13034,
+    "sha256": "f88263bef6c0847d0326f24c1105da57c9594bd00b19f43d68ed632f10dd1e55",
+    "crc_pass": true
+  },
+  "files": [
+    {
+      "name": "build.yml",
+      "bytes": 36416,
+      "sha256": "e56ca55732b2237aa796bd975b84333b93b193545101251113d1d36ffabfad1c"
+    },
+    {
+      "name": "ggml-LICENSE.txt",
+      "bytes": 1078,
+      "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d"
+    },
+    {
+      "name": "libwebm-LICENSE.txt",
+      "bytes": 1496,
+      "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+    },
+    {
+      "name": "libwebm-PATENTS.txt",
+      "bytes": 1436,
+      "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"
+    },
+    {
+      "name": "libwebp-COPYING.txt",
+      "bytes": 1496,
+      "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+    },
+    {
+      "name": "libwebp-PATENTS.txt",
+      "bytes": 1436,
+      "sha256": "cc3273e0694ea5896145e0677699b53471b03ea43021ddc50e7923fbb9f5023c"
+    },
+    {
+      "name": "thirdparty-CMakeLists.txt",
+      "bytes": 4146,
+      "sha256": "1673dfc6e437c6a02e2a5d8d862e17c8faa0e40398d53cec2b7280ecc4191978"
+    },
+    {
+      "name": "thirdparty-README.md",
+      "bytes": 1102,
+      "sha256": "9b6409f4d51f1b397a7cc268a370390605a4b9117da8d2cf5c9be6093b7eb724"
+    }
+  ],
+  "runtime_commit": "95bb623c301d6d7ececcc70c474bec8958afe36f",
+  "workflow_blob_sha1": "61e05ee97c32f233c8ad8968025b9704c4756dce",
+  "cpu_build": {
+    "runner": "windows-2022",
+    "compiler": "MSVC cl.exe",
+    "generator": "Ninja",
+    "config": "Release",
+    "flags": [
+      "GGML_NATIVE=OFF",
+      "SD_BUILD_SHARED_LIBS=ON",
+      "SD_BUILD_SHARED_GGML_LIB=ON",
+      "GGML_BACKEND_DL=ON",
+      "GGML_CPU_ALL_VARIANTS=ON"
+    ],
+    "cuda_install": false,
+    "vulkan_install": false,
+    "expected_notices": [
+      "ggml.txt",
+      "stable-diffusion.cpp.txt",
+      "libwebm.txt",
+      "libwebp.txt"
+    ],
+    "server_scripts": [
+      "start-server.sh",
+      "start-server.bat"
+    ]
+  },
+  "reviewed": [
+    {
+      "component": "ggml",
+      "license": "MIT",
+      "revision": "a30080c041b263044264b4dac3d043b3cdf6653b"
+    },
+    {
+      "component": "libwebp",
+      "license": "BSD-3-Clause and supplied Google patent grant",
+      "revision": "0c9546f7efc61eac7f79ae115c3f99c91c21c443"
+    },
+    {
+      "component": "libwebm",
+      "license": "BSD-3-Clause and supplied Google patent grant",
+      "revision": "5bf12267eea773a32fcf4949de52b0add158a8d5"
+    }
+  ],
+  "remaining": [
+    "actual binary inventory and notices",
+    "Oniguruma 6.9.10 COPYING",
+    "utf8proc LICENSE.md and Unicode notices",
+    "ZIP/miniz, nlohmann/json, Darts, cpp-httplib, STB exact vendored notices",
+    "webui frontend inclusion and dependencies",
+    "MSVC runtime prerequisites",
+    "model mirror provenance and owner reference rights"
+  ],
+  "limitations": "Source workflow and license evidence only; no proof of actual binary contents or Windows10 runtime compatibility. Patent text is limited to stated implementations; no blanket patent clearance.",
+  "rights_confirmed": false,
+  "download_authorized": false,
+  "inference_authorized": false,
+  "render_authorized": false,
+  "blocked": 460
+}

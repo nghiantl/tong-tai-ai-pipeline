@@ -1,0 +1,77 @@
+{
+  "scope": "internal_nonfilm_cpu_benchmark_rights_review",
+  "review_date": "2026-12-04",
+  "conclusion": "conditional_internal_benchmark_only",
+  "model_license_review": {
+    "license": "CreativeML OpenRAIL-M",
+    "pinned_license_sha256": "be351ebe7ac01bcdbb018639aadcfd38f136b7dc3f2a3d4d3a24db51d1b210ef",
+    "corroborating_terms": "https://raw.githubusercontent.com/CompVis/stable-diffusion/main/LICENSE",
+    "review": "Section III paragraph 5 permits lawful evaluation subject to Attachment A; the fixed neutral still-life prompt does not target people or any listed restricted use. No hosted access, model distribution or downstream output rights guarantee. The exact mirror license hash was reviewed in earlier acquisition evidence; current retrieval of exact pinned mirror license was unavailable, so original terms are corroborative only."
+  },
+  "runtime_review": [
+    {
+      "component": "stable-diffusion.cpp, ggml, json, cpp-httplib, ZIP, miniz",
+      "license": "MIT or MIT-style",
+      "obligations": "Retain pinned copyright and permission notices, including modified vendored source notices; ZIP attribution relies on pinned source README and corresponding upstream grant."
+    },
+    {
+      "component": "Darts",
+      "license": "BSD-3-Clause",
+      "obligations": "Retain copyright, conditions and disclaimer; no endorsement. Source README attribution and close source comparison support applicable upstream grant, not exact ancestry."
+    },
+    {
+      "component": "Oniguruma",
+      "license": "BSD-2-Clause",
+      "obligations": "Retain complete vendored and matching normalized upstream notice."
+    },
+    {
+      "component": "utf8proc",
+      "license": "MIT and Unicode data license",
+      "obligations": "Retain complete notices and applicable modification statements, no unauthorized promotion."
+    },
+    {
+      "component": "stb image, resize, write",
+      "license": "MIT alternative for image/write; public-domain dedication and fallback permission for resize",
+      "obligations": "Keep exact source license excerpts and attribution; no redistribution."
+    },
+    {
+      "component": "libwebp and libwebm",
+      "license": "BSD-3-Clause and additional patent grant",
+      "obligations": "Retain notices and patent terms, no endorsement."
+    },
+    {
+      "component": "Windows VC runtime and OpenMP",
+      "license": "Installed Microsoft runtime, not redistributed",
+      "obligations": "Use existing installed x64 prerequisites; no separate runtime distribution or installer."
+    },
+    {
+      "component": "WebUI frontend",
+      "license": "36 package root notices reviewed",
+      "obligations": "Server executable and scripts excluded. Source target separation supports restricted CLI use; no assertion that all shared binary embedded content is known."
+    }
+  ],
+  "evidence_blobs": {
+    "A2-ACCEPTANCE.json": "1aa5ac7503d525c935b597d0b37c03c21375aa8d",
+    "A3-ACCEPTANCE.json": "8093180299536ef4c8ef278fe89685a4b831999b",
+    "vendored-notice-excerpts.json": "d9d651cbfa2caa2c1170c7bdf4a5417fef49183c",
+    "vendored-lineage-review.json": "6b717625df5d2ca96408048f46fa5b493806d0d4",
+    "CLI-NATIVE-SOURCE-REVIEW.json": "1bcbbe3d36966e983cda0fbd12eeb4d43eb2c491",
+    "FRONTEND-ARTIFACT-ACCEPTANCE.json": "7b46e583fe2b0a0c4042a70faef9f0f2a7178699",
+    "A2-NATIVE-NOTICES.json": "d5696159fcfd2528b40044e1b1441b13f347f78a",
+    "STATIC-DEPENDENCY-ACCEPTANCE.json": "9b64fa8fcf02b559df22173cf17d163849ff5a99",
+    "license-metadata-evidence.json": "441140c6ee9783fe5b1d50e8dd4b590067854acc"
+  },
+  "limitations": [
+    "No complete binary SBOM, reproducible build or exact modified header ancestry; review is source-derived and not a legal opinion.",
+    "Known notices retained in repo and quarantine; actual local runtime installation verified by owner evidence. No redistribution or external service.",
+    "No independent original model publisher authentication; no production output rights finding."
+  ],
+  "commercial_clearance": false,
+  "production_image_generation_authorized": false,
+  "reference_inference_authorized": false,
+  "render_authorized": false,
+  "redistribution_authorized": false,
+  "server_execution_authorized": false,
+  "model_download_authorized": false,
+  "blocked": 460
+}

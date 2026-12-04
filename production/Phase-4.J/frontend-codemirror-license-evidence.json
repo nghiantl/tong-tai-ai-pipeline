@@ -1,0 +1,30 @@
+{
+  "scope": "source_tags_not_actual_npm_artifacts",
+  "rows": [
+    {
+      "name": "@codemirror/commands",
+      "version": "6.11.1",
+      "repo": "codemirror/commands",
+      "status": "exact_tag_unavailable"
+    },
+    {
+      "name": "@codemirror/state",
+      "version": "6.7.6",
+      "repo": "codemirror/state",
+      "status": "exact_tag_unavailable"
+    },
+    {
+      "name": "@codemirror/view",
+      "version": "6.43.15",
+      "repo": "codemirror/view",
+      "status": "exact_tag_unavailable"
+    },
+    {
+      "name": "@codemirror/language",
+      "version": "6.13.1",
+      "repo": "codemirror/language",
+      "status": "exact_tag_unavailable"
+    }
+  ],
+  "commercial_clearance": false
+}

@@ -1,0 +1,47 @@
+{
+  "scope": "source_version_comparison",
+  "rows": [
+    {
+      "repo": "nlohmann/json",
+      "revision": "bc889afb4c5bf1c0d8ee29ef35eaaf4c8bef8a5d",
+      "path": "single_include/nlohmann/json.hpp",
+      "upstream_git_blob": "4d1a37ad7cb874769d911fc3362d567da3aca291",
+      "vendored_git_blob": "4d1a37ad7cb874769d911fc3362d567da3aca291",
+      "exact_blob_match": true
+    },
+    {
+      "repo": "yhirose/cpp-httplib",
+      "revision": "adf58bf474fac638160592d6c3f67da4ebc7df20",
+      "path": "httplib.h",
+      "upstream_git_blob": "ed30e557a2ab91fd1b2bce63222e59999f114be9",
+      "vendored_git_blob": "0ab87875e62aceffb7702f2b8490ca5efd6da14f",
+      "exact_blob_match": false
+    },
+    {
+      "repo": "google/sentencepiece",
+      "revision": "17d7580d6407802f85855d2cc9190634e2c95624",
+      "path": "third_party/darts_clone/darts.h",
+      "upstream_git_blob": "8892aaaa01d47bfd8fe1834f8aa087e4e8341390",
+      "vendored_git_blob": "bd535cd5ca77e11bceb6392241f5ae319e976395",
+      "exact_blob_match": false
+    },
+    {
+      "repo": "kuba--/zip",
+      "revision": "2ea4541ace45b30ba3f6ed029a34efa0f05c14d0",
+      "path": "src/zip.c",
+      "upstream_git_blob": "d00cece2fb6ce919f744d90869e77c9f68516ffc",
+      "vendored_git_blob": "030c9a6dc3e99575230ae6988689ac957e1a156b",
+      "exact_blob_match": false
+    },
+    {
+      "repo": "kuba--/zip",
+      "revision": "2ea4541ace45b30ba3f6ed029a34efa0f05c14d0",
+      "path": "src/zip.h",
+      "upstream_git_blob": "3c0f3c6abb2aab930c524ad1c03f93ee378fe293",
+      "vendored_git_blob": "a08c16ab1ad10d5ffc10ca38b9b72677e729109a",
+      "exact_blob_match": false
+    }
+  ],
+  "limitations": "Different blobs are not an exact source lineage proof; preserve license obligations for upstream and modified vendored source. Never infer rights from a version string.",
+  "commercial_clearance": false
+}

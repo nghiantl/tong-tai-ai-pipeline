@@ -1,0 +1,92 @@
+{
+  "scope": "owner_local_static_dependency_uat_and_prerequisite_evidence",
+  "tested_head": "a6b6512ca005cae1a9d5cf2d1e32832192f72e8d",
+  "ci": {
+    "run": 47297411831,
+    "number": 154,
+    "ubuntu": "success",
+    "windows": "success",
+    "steps_each": 42
+  },
+  "uat": {
+    "passed": 15,
+    "total": 15,
+    "scope": "static audit tooling only"
+  },
+  "local_static_regression": {
+    "passed": 11,
+    "total": 11
+  },
+  "reported_static_results": {
+    "binary_count": 19,
+    "machine": "AMD64",
+    "format": "PE32+",
+    "gpu_imports": [],
+    "unresolved_imports": [],
+    "normalized_license_matches": 4,
+    "limitations": "Owner local static report; does not prove dynamic loads, static linkage, runtime compatibility or rights."
+  },
+  "windows_prerequisites": {
+    "source": "owner PowerShell console report",
+    "dlls": [
+      {
+        "name": "msvcp140.dll",
+        "exists": true,
+        "version": "14.44.35211.0",
+        "path": "C:\\WINDOWS\\System32\\msvcp140.dll"
+      },
+      {
+        "name": "msvcp140_codecvt_ids.dll",
+        "exists": true,
+        "version": "14.44.35211.0",
+        "path": "C:\\WINDOWS\\System32\\msvcp140_codecvt_ids.dll"
+      },
+      {
+        "name": "vcruntime140.dll",
+        "exists": true,
+        "version": "14.44.35211.0",
+        "path": "C:\\WINDOWS\\System32\\vcruntime140.dll"
+      },
+      {
+        "name": "vcruntime140_1.dll",
+        "exists": true,
+        "version": "14.44.35211.0",
+        "path": "C:\\WINDOWS\\System32\\vcruntime140_1.dll"
+      },
+      {
+        "name": "vcomp140.dll",
+        "exists": true,
+        "version": "14.44.35211.0",
+        "path": "C:\\WINDOWS\\System32\\vcomp140.dll"
+      }
+    ],
+    "registry": {
+      "path": "HKLM:\\SOFTWARE\\Microsoft\\VisualStudio\\14.0\\VC\\Runtimes\\x64",
+      "Installed": 1,
+      "Version": "v14.44.35211.00",
+      "Major": 14,
+      "Minor": 44,
+      "Bld": 35211,
+      "Rbld": 0
+    },
+    "presence_pass": true,
+    "actual_load_test": false,
+    "additional_installation_required_for_missing_files": false
+  },
+  "remaining": [
+    "Exact vendored notices and hashes",
+    "Static and dynamic linkage rights review",
+    "Frontend dependency evidence",
+    "Model mirror provenance and reference rights",
+    "Separate owner approval for A2 and actual runtime qualification"
+  ],
+  "commercial_clearance": false,
+  "installation_ready": false,
+  "extraction_authorized": false,
+  "installation_authorized": false,
+  "executable_launch_authorized": false,
+  "model_download_authorized": false,
+  "inference_authorized": false,
+  "render_authorized": false,
+  "blocked": 460
+}

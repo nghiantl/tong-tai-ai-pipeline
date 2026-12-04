@@ -1,0 +1,2007 @@
+{
+  "scope": "full_phase_plan_stage_a_only",
+  "requirements": [
+    {
+      "id": "SI-01",
+      "criterion": "Baseline & Production Lock",
+      "subphase": "4.J.1",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-02",
+      "criterion": "Exact Runtime Selection",
+      "subphase": "4.J.1",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-03",
+      "criterion": "Runtime License Audit",
+      "subphase": "4.J.1",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-04",
+      "criterion": "Exact SD1.5 Checkpoint",
+      "subphase": "4.J.1",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-05",
+      "criterion": "Model Revision & SHA256",
+      "subphase": "4.J.1",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-06",
+      "criterion": "Commercial License Review",
+      "subphase": "4.J.1",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-07",
+      "criterion": "Dependency Rights Review",
+      "subphase": "4.J.1",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-08",
+      "criterion": "Model & Runtime Lock",
+      "subphase": "4.J.1",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-09",
+      "criterion": "CPU Feature Detection",
+      "subphase": "4.J.2",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-10",
+      "criterion": "Hardware & Disk Preflight",
+      "subphase": "4.J.2",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-11",
+      "criterion": "Safe Download Allowlist",
+      "subphase": "4.J.2",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-12",
+      "criterion": "Download Integrity Verification",
+      "subphase": "4.J.2",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-13",
+      "criterion": "Runtime Installation",
+      "subphase": "4.J.2",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-14",
+      "criterion": "Isolated Workspace",
+      "subphase": "4.J.2",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-15",
+      "criterion": "Offline Execution Gate",
+      "subphase": "4.J.2",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-16",
+      "criterion": "Local Runtime Fingerprint",
+      "subphase": "4.J.2",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-17",
+      "criterion": "Non-film Benchmark Fixtures",
+      "subphase": "4.J.3",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-18",
+      "criterion": "CPU Thread Comparison",
+      "subphase": "4.J.3",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-19",
+      "criterion": "Resolution Benchmark",
+      "subphase": "4.J.3",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-20",
+      "criterion": "Model Load & Inference Timing",
+      "subphase": "4.J.3",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-21",
+      "criterion": "RAM & CPU Monitoring",
+      "subphase": "4.J.3",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-22",
+      "criterion": "Resource Guard & Timeout",
+      "subphase": "4.J.3",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-23",
+      "criterion": "Repeated Execution Stability",
+      "subphase": "4.J.3",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-24",
+      "criterion": "Benchmark Acceptance Gate",
+      "subphase": "4.J.3",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-25",
+      "criterion": "Reference Input Integrity",
+      "subphase": "4.J.4",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-26",
+      "criterion": "Reference Selection",
+      "subphase": "4.J.4",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-27",
+      "criterion": "Img2img Qualification",
+      "subphase": "4.J.4",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-28",
+      "criterion": "IP-Adapter Compatibility",
+      "subphase": "4.J.4",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-29",
+      "criterion": "IP-Adapter Dependency Lock",
+      "subphase": "4.J.4",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-30",
+      "criterion": "Character Identity Review",
+      "subphase": "4.J.4",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-31",
+      "criterion": "Pose & Multi-character Composition",
+      "subphase": "4.J.4",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-32",
+      "criterion": "Inpainting & Reference Preservation",
+      "subphase": "4.J.4",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-33",
+      "criterion": "Exact 12-shot Manifest",
+      "subphase": "4.J.5",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-34",
+      "criterion": "Locked Prompt Binding",
+      "subphase": "4.J.5",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-35",
+      "criterion": "Reference Hash Binding",
+      "subphase": "4.J.5",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-36",
+      "criterion": "Candidate Generation",
+      "subphase": "4.J.5",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-37",
+      "criterion": "Motion Image Qualification",
+      "subphase": "4.J.5",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-38",
+      "criterion": "I2V Input Qualification",
+      "subphase": "4.J.5",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-39",
+      "criterion": "Lip-sync Input Qualification",
+      "subphase": "4.J.5",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-40",
+      "criterion": "Local Image Review UI",
+      "subphase": "4.J.5",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-41",
+      "criterion": "CPU Upscale Baseline",
+      "subphase": "4.J.6",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-42",
+      "criterion": "Final1080x1920 Validation",
+      "subphase": "4.J.6",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-43",
+      "criterion": "Color & Image Integrity",
+      "subphase": "4.J.6",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-44",
+      "criterion": "Identity Before/After Upscale",
+      "subphase": "4.J.6",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-45",
+      "criterion": "Visual QA Scoring",
+      "subphase": "4.J.6",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-46",
+      "criterion": "Multi-shot Continuity QA",
+      "subphase": "4.J.6",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-47",
+      "criterion": "Critical Defect Gate",
+      "subphase": "4.J.6",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-48",
+      "criterion": "Final Image Approval",
+      "subphase": "4.J.6",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-49",
+      "criterion": "Approved Image Manifest",
+      "subphase": "4.J.7",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-50",
+      "criterion": "Canonical Input Fingerprint",
+      "subphase": "4.J.7",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-51",
+      "criterion": "Candidate Metadata",
+      "subphase": "4.J.7",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-52",
+      "criterion": "Cache Key & Reuse Policy",
+      "subphase": "4.J.7",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-53",
+      "criterion": "Cache Integrity",
+      "subphase": "4.J.7",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-54",
+      "criterion": "Checkpoint & Recovery",
+      "subphase": "4.J.7",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-55",
+      "criterion": "Output Protection & Concurrency",
+      "subphase": "4.J.7",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-56",
+      "criterion": "Independent Image Validator",
+      "subphase": "4.J.7",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-57",
+      "criterion": "Independent Final Verification",
+      "subphase": "4.J.8",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-58",
+      "criterion": "Resource & Benchmark Report",
+      "subphase": "4.J.8",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-59",
+      "criterion": "Production Readiness Report",
+      "subphase": "4.J.8",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-60",
+      "criterion": "Prior Phase Regression",
+      "subphase": "4.J.8",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-61",
+      "criterion": "Ubuntu CI",
+      "subphase": "4.J.8",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-62",
+      "criterion": "Windows CI",
+      "subphase": "4.J.8",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-63",
+      "criterion": "Owner Local UAT",
+      "subphase": "4.J.8",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "SI-64",
+      "criterion": "Final Acceptance",
+      "subphase": "4.J.8",
+      "status": "pending_evidence"
+    }
+  ],
+  "qa": [
+    {
+      "id": "QA-001",
+      "criterion": "Baseline merge SHA",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-002",
+      "criterion": "Main CI130",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-003",
+      "criterion": "Prior phase protection through4I",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-004",
+      "criterion": "Reference assets unchanged",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-005",
+      "criterion": "Final WAV unchanged",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-006",
+      "criterion": "460 blocked",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-007",
+      "criterion": "459 visual requirements",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-008",
+      "criterion": "No technique changes",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-009",
+      "criterion": "No production render",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-010",
+      "criterion": "No paid services",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-011",
+      "criterion": "Runtime repository",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-012",
+      "criterion": "Candidate release tag",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-013",
+      "criterion": "Candidate archive name",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-014",
+      "criterion": "Official full commit",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-015",
+      "criterion": "Official asset byte size",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-016",
+      "criterion": "Official asset SHA256",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-017",
+      "criterion": "Archive structural audit",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-018",
+      "criterion": "Archive path safety",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-019",
+      "criterion": "Runtime executable hash",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-020",
+      "criterion": "Actual runtime installation",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-021",
+      "criterion": "Base model repository",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-022",
+      "criterion": "Pinned revision",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-023",
+      "criterion": "Checkpoint filename",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-024",
+      "criterion": "Published size",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-025",
+      "criterion": "Published SHA256",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-026",
+      "criterion": "Mirror provenance review",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-027",
+      "criterion": "OpenRAIL-M declaration",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-028",
+      "criterion": "Exact license hash",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-029",
+      "criterion": "Commercial rights clearance",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-030",
+      "criterion": "Bundled dependency rights",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-031",
+      "criterion": "Pinned model URL",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-032",
+      "criterion": "Candidate allowlist",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-033",
+      "criterion": "Owner approval absent",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-034",
+      "criterion": "No network acquisition code",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-035",
+      "criterion": "No latest URL",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-036",
+      "criterion": "No pickle checkpoint",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-037",
+      "criterion": "Actual model size verification",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-038",
+      "criterion": "Actual model SHA256",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-039",
+      "criterion": "Safetensors structural verification",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-040",
+      "criterion": "Verified runtime acquisition",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-041",
+      "criterion": "Windows x64 preflight",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-042",
+      "criterion": "AVX2 detection",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-043",
+      "criterion": "Total RAM threshold",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-044",
+      "criterion": "Available RAM threshold",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-045",
+      "criterion": "C disk floor",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-046",
+      "criterion": "D disk reserve",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-047",
+      "criterion": "D workspace containment",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-048",
+      "criterion": "CPU only policy",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-049",
+      "criterion": "Isolated actual runtime workspace",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-050",
+      "criterion": "Offline actual inference",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-051",
+      "criterion": "Nonfilm benchmark input",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-052",
+      "criterion": "256x256 minimum",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-053",
+      "criterion": "512x512 four threads",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-054",
+      "criterion": "512x512 eight threads",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-055",
+      "criterion": "432x768 benchmark",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-056",
+      "criterion": "576x1024 benchmark",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-057",
+      "criterion": "25 steps comparison",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-058",
+      "criterion": "Repeated benchmark",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-059",
+      "criterion": "Load and inference timing",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-060",
+      "criterion": "Best configuration",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-061",
+      "criterion": "RAM measurement",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-062",
+      "criterion": "Process tree CPU",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-063",
+      "criterion": "Disk high water",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-064",
+      "criterion": "Resource stop",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-065",
+      "criterion": "Timeout",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-066",
+      "criterion": "Thermal observation",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-067",
+      "criterion": "Sequential execution",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-068",
+      "criterion": "Three consecutive runs",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-069",
+      "criterion": "Actual stability",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-070",
+      "criterion": "Benchmark owner acceptance",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-071",
+      "criterion": "Reference asset SHA",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-072",
+      "criterion": "MASTER selection",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-073",
+      "criterion": "Angle selection",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-074",
+      "criterion": "Expression selection",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-075",
+      "criterion": "Wardrobe selection",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-076",
+      "criterion": "Location selection",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-077",
+      "criterion": "Previous shot continuity",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-078",
+      "criterion": "Reference reuse eligibility",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-079",
+      "criterion": "Reference composition",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-080",
+      "criterion": "Approved reference manifest",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-081",
+      "criterion": "Img2img 0.25",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-082",
+      "criterion": "Img2img 0.40",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-083",
+      "criterion": "Img2img 0.55",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-084",
+      "criterion": "Mask integrity",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-085",
+      "criterion": "Inpainting scope",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-086",
+      "criterion": "Face preservation",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-087",
+      "criterion": "Composite source binding",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-088",
+      "criterion": "Correction provenance",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-089",
+      "criterion": "Actual image review",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-090",
+      "criterion": "Approved method",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-091",
+      "criterion": "Adapter compatibility",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-092",
+      "criterion": "DGL version",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-093",
+      "criterion": "Adapter exact revision",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-094",
+      "criterion": "Adapter rights",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-095",
+      "criterion": "Vision encoder revision",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-096",
+      "criterion": "Vision encoder rights",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-097",
+      "criterion": "Adapter strength0.60",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-098",
+      "criterion": "Adapter strength0.80",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-099",
+      "criterion": "RAM budget",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-100",
+      "criterion": "Conditional approval",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-101",
+      "criterion": "Face geometry",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-102",
+      "criterion": "Eyes nose lips",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-103",
+      "criterion": "Hair and age",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-104",
+      "criterion": "Body proportions",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-105",
+      "criterion": "Wardrobe",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-106",
+      "criterion": "Emotion",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-107",
+      "criterion": "Anatomy",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-108",
+      "criterion": "Multi-person identity",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-109",
+      "criterion": "No critical identity drift",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-110",
+      "criterion": "Owner identity approval",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-111",
+      "criterion": "Twelve sample IDs",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-112",
+      "criterion": "Unique sample IDs",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-113",
+      "criterion": "Four motion",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-114",
+      "criterion": "Four I2V",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-115",
+      "criterion": "Four lip",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-116",
+      "criterion": "Eight pilot IDs",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-117",
+      "criterion": "459 source visual rows",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-118",
+      "criterion": "Source input key binding",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-119",
+      "criterion": "Prompt hash binding",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-120",
+      "criterion": "All image approvals false at Stage A",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-121",
+      "criterion": "Candidate A",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-122",
+      "criterion": "Candidate B conditional",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-123",
+      "criterion": "Seed provenance",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-124",
+      "criterion": "Generation settings",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-125",
+      "criterion": "Candidate file hash",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-126",
+      "criterion": "Candidate decode",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-127",
+      "criterion": "Review UI",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-128",
+      "criterion": "Rejection flow",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-129",
+      "criterion": "Correction limit",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-130",
+      "criterion": "Owner choice",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-131",
+      "criterion": "Motion framing",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-132",
+      "criterion": "Motion layer suitability",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-133",
+      "criterion": "Motion pan/zoom margin",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-134",
+      "criterion": "I2V initial pose",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-135",
+      "criterion": "I2V prop placement",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-136",
+      "criterion": "I2V motion room",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-137",
+      "criterion": "Lip face visibility",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-138",
+      "criterion": "Lip mouth visibility",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-139",
+      "criterion": "Correct speaker",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-140",
+      "criterion": "Technique QA",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-141",
+      "criterion": "Upscale baseline",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-142",
+      "criterion": "Pinned FFmpeg runtime",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-143",
+      "criterion": "1080 width",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-144",
+      "criterion": "1920 height",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-145",
+      "criterion": "9:16 ratio",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-146",
+      "criterion": "RGB color",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-147",
+      "criterion": "PNG decode",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-148",
+      "criterion": "No final alpha",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-149",
+      "criterion": "No watermark",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-150",
+      "criterion": "Identity after upscale",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-151",
+      "criterion": "Identity score",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-152",
+      "criterion": "Wardrobe score",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-153",
+      "criterion": "Emotion score",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-154",
+      "criterion": "Anatomy score",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-155",
+      "criterion": "Location score",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-156",
+      "criterion": "Composition score",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-157",
+      "criterion": "Lighting score",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-158",
+      "criterion": "Continuity score",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-159",
+      "criterion": "Detail and technique score",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-160",
+      "criterion": "Owner approval and critical gate",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-161",
+      "criterion": "Approved 12 images",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-162",
+      "criterion": "Unique approved IDs",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-163",
+      "criterion": "Eight pilot approvals",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-164",
+      "criterion": "Image hashes",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-165",
+      "criterion": "Source key",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-166",
+      "criterion": "Reference hash binding",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-167",
+      "criterion": "Runtime fingerprint",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-168",
+      "criterion": "Model and adapter hashes",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-169",
+      "criterion": "QA evidence",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-170",
+      "criterion": "Render remains unauthorized",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-171",
+      "criterion": "Canonical cache key",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-172",
+      "criterion": "Seed and sampler key",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-173",
+      "criterion": "Model change miss",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-174",
+      "criterion": "Reference change miss",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-175",
+      "criterion": "Prompt change miss",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-176",
+      "criterion": "Corruption reject",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-177",
+      "criterion": "Approval not inherited silently",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-178",
+      "criterion": "Atomic checkpoint",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-179",
+      "criterion": "Recovery test",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-180",
+      "criterion": "Workspace concurrency lock",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-181",
+      "criterion": "Independent image decode",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-182",
+      "criterion": "Independent image hash",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-183",
+      "criterion": "Dimensions validation",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-184",
+      "criterion": "Source binding",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-185",
+      "criterion": "Actual owner approval evidence",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-186",
+      "criterion": "Critical defect validation",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-187",
+      "criterion": "Cache integrity",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-188",
+      "criterion": "Readiness report",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    },
+    {
+      "id": "QA-189",
+      "criterion": "460 blocked",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-190",
+      "criterion": "Render authorization false",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-191",
+      "criterion": "Stage A regression",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-192",
+      "criterion": "Prior regression",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-193",
+      "criterion": "Source-derived fixture audit",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-194",
+      "criterion": "Requirements mapping64",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-195",
+      "criterion": "QA checklist200",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-196",
+      "criterion": "Local UAT checklist40",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-197",
+      "criterion": "Ubuntu CI",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-198",
+      "criterion": "Windows CI",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-199",
+      "criterion": "Stage A owner UAT",
+      "stage": "A_preparation",
+      "status": "pending_evidence",
+      "evidence_required": "Stage A source inspection, fixture CI or measured preflight; no actual model claim"
+    },
+    {
+      "id": "QA-200",
+      "criterion": "Full phase final acceptance",
+      "stage": "later_or_blocked",
+      "status": "pending_evidence",
+      "evidence_required": "Actual verified resource or later-stage qualification evidence required"
+    }
+  ],
+  "uat": [
+    {
+      "id": "UAT-01",
+      "criterion": "Baseline main",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-02",
+      "criterion": "Production Lock",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-03",
+      "criterion": "204 Reference Assets",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-04",
+      "criterion": "169 Final WAV",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-05",
+      "criterion": "Runtime exact version",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-06",
+      "criterion": "Runtime SHA256",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-07",
+      "criterion": "Model revision",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-08",
+      "criterion": "Model SHA256",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-09",
+      "criterion": "Commercial License Review",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-10",
+      "criterion": "Dependency Rights Review",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-11",
+      "criterion": "CPU AVX2",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-12",
+      "criterion": "Disk preflight",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-13",
+      "criterion": "RAM resource guard",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-14",
+      "criterion": "Offline inference",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-15",
+      "criterion": "Minimum benchmark",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-16",
+      "criterion": "Thread benchmark",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-17",
+      "criterion": "Resolution benchmark",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-18",
+      "criterion": "Repeated stability",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-19",
+      "criterion": "Reference hash binding",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-20",
+      "criterion": "Reference conditioning",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-21",
+      "criterion": "Character identity",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-22",
+      "criterion": "Img2img/inpainting or approved correction",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-23",
+      "criterion": "Exact12-shot manifest",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-24",
+      "criterion": "Motion images4/4",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-25",
+      "criterion": "I2V images4/4",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-26",
+      "criterion": "Lip images4/4",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-27",
+      "criterion": "Pilot images8/8",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-28",
+      "criterion": "1080x1920",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-29",
+      "criterion": "9:16",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-30",
+      "criterion": "Actual decode12/12",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-31",
+      "criterion": "Upscale identity",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-32",
+      "criterion": "Continuity",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-33",
+      "criterion": "Owner visual approval12/12",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-34",
+      "criterion": "Approved manifest",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-35",
+      "criterion": "Cache hit/miss",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-36",
+      "criterion": "Recovery",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-37",
+      "criterion": "Independent image validator",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-38",
+      "criterion": "Regression",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-39",
+      "criterion": "Ubuntu CI",
+      "status": "pending_evidence"
+    },
+    {
+      "id": "UAT-40",
+      "criterion": "Windows CI",
+      "status": "pending_evidence"
+    }
+  ],
+  "stage_a_uat": [
+    "Verify branch and baseline",
+    "Run registry validation",
+    "Run independent preparation audit against Phase4I measured reports",
+    "Run Stage A regression",
+    "Run Windows D-drive preflight",
+    "Review exact checkpoint metadata without downloading",
+    "Confirm runtime official metadata and rights remain blocked",
+    "Confirm no download/inference/render permission",
+    "Confirm 12 samples and8 pilot IDs",
+    "Confirm prior source hashes through CI and prior owner evidence",
+    "Confirm no new files downloaded or media generated",
+    "Verify Ubuntu and Windows CI"
+  ]
+}

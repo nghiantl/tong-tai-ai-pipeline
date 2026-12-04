@@ -1,0 +1,53 @@
+{
+  "scope": "stage_a_only",
+  "download_authorized": false,
+  "inference_authorized": false,
+  "render_authorized": false,
+  "paid_services_authorized": false,
+  "network_actions_implemented": false,
+  "workspace": "D:\\AI-Models\\StableDiffusion",
+  "staging": "Downloads",
+  "minimum_free_gib": {
+    "system": 3,
+    "output_after_acquisition": 30,
+    "output_before_acquisition": 40
+  },
+  "allowlist_candidates": [
+    {
+      "id": "sd15-base",
+      "filename": "v1-5-pruned-emaonly.safetensors",
+      "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/f03de327dd89b501a01da37fc5240cf4fdba85a1/v1-5-pruned-emaonly.safetensors",
+      "bytes": 4265146304,
+      "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
+      "status": "pending_rights_and_owner_approval"
+    },
+    {
+      "id": "cpu-runtime",
+      "filename": "sd-master-95bb623-bin-win-cpu-x64.zip",
+      "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1173-95bb623/sd-master-95bb623-bin-win-cpu-x64.zip",
+      "bytes": 19133970,
+      "sha256": "e0cabf6defd59998c0a630158b194e84baf2609eb87e087e54e1f3bebc5a0ba5",
+      "status": "owner_api_metadata_reviewed_pending_rights_and_owner_approval"
+    }
+  ],
+  "required_before_acquisition": [
+    "Official release API metadata including asset name, bytes, digest, full source commit",
+    "Pinned model license text and hash",
+    "Runtime and bundled dependency notices and hashes",
+    "Review of actual dependency inventory and source provenance",
+    "Explicit owner approval binding exact allowlist digest",
+    "Fresh preflight and transient disk budget"
+  ],
+  "forbidden": [
+    "unapproved downloads",
+    "latest URLs",
+    "CUDA",
+    "pickle checkpoints",
+    "external uploads",
+    "automatic execution",
+    "overwriting approved files"
+  ],
+  "owner_approval": null,
+  "known_model_and_runtime_bytes": 4284280274,
+  "total_download_bytes": null
+}

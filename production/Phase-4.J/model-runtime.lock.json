@@ -1,0 +1,27 @@
+{
+  "scope": "stage_a_candidate_lock",
+  "state": "incomplete",
+  "model": {
+    "revision": "f03de327dd89b501a01da37fc5240cf4fdba85a1",
+    "filename": "v1-5-pruned-emaonly.safetensors",
+    "bytes": 4265146304,
+    "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
+    "actual_verified": false,
+    "license_sha256": "be351ebe7ac01bcdbb018639aadcfd38f136b7dc3f2a3d4d3a24db51d1b210ef"
+  },
+  "runtime": {
+    "tag": "master-1173-95bb623",
+    "commit": "95bb623c301d6d7ececcc70c474bec8958afe36f",
+    "archive_sha256": "e0cabf6defd59998c0a630158b194e84baf2609eb87e087e54e1f3bebc5a0ba5",
+    "archive_bytes": 19133970,
+    "executable_sha256": null,
+    "dependency_manifest": null,
+    "license_sha256": "b53fa08f515cb5a6fff7b9fd8fcd0961a4b80df29d74372d25e1f9171aa042ee",
+    "actual_verified": false
+  },
+  "rights_confirmed": false,
+  "owner_approval": null,
+  "download_authorized": false,
+  "inference_authorized": false,
+  "render_authorized": false
+}

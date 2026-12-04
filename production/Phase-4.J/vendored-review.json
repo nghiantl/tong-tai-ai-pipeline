@@ -1,0 +1,98 @@
+{
+  "scope": "source_review_not_binary_sbom",
+  "source_evidence": [
+    "license-metadata-evidence.json",
+    "dependency-evidence.json",
+    "A1-ACCEPTANCE.json",
+    "raw-rights-evidence.json",
+    "vendored-notice-excerpts.json",
+    "vendored-lineage-review.json",
+    "frontend-dependency-inventory.json",
+    "model-provenance-review.json",
+    "STATIC-DEPENDENCY-ACCEPTANCE.json"
+  ],
+  "components": [
+    {
+      "component": "stable-diffusion.cpp",
+      "license": "MIT",
+      "evidence": "source_and_normalized_bundled_notice"
+    },
+    {
+      "component": "ggml",
+      "license": "MIT",
+      "evidence": "source_and_normalized_bundled_notice"
+    },
+    {
+      "component": "libwebp / sharpyuv",
+      "license": "BSD-3-Clause and patent grant",
+      "evidence": "source_and_normalized_bundled_notice"
+    },
+    {
+      "component": "libwebm",
+      "license": "BSD-3-Clause and patent grant",
+      "evidence": "source_and_normalized_bundled_notice"
+    },
+    {
+      "component": "Oniguruma 6.9.10",
+      "license": "BSD-2-Clause",
+      "evidence": "raw exact vendored and upstream notices verified; normalized equality passed CI163"
+    },
+    {
+      "component": "utf8proc",
+      "license": "MIT and Unicode data terms",
+      "evidence": "raw exact vendored and upstream notices verified; normalized equality passed CI163"
+    },
+    {
+      "component": "miniz / ZIP",
+      "license": "miniz embedded MIT-style notices; ZIP upstream MIT-style candidate",
+      "evidence": "pinned miniz source excerpts and ZIP v0.3.3 license bytes; ZIP source blobs differ, exact lineage remains unresolved"
+    },
+    {
+      "component": "nlohmann/json",
+      "license": "MIT",
+      "evidence": "v3.11.2 exact upstream license bytes and vendored header Git blob equality"
+    },
+    {
+      "component": "Darts",
+      "license": "BSD-3-Clause upstream candidate",
+      "evidence": "sentencepiece v0.2.0 Darts license bytes; vendored header differs, source lineage remains unresolved"
+    },
+    {
+      "component": "cpp-httplib",
+      "license": "MIT",
+      "evidence": "v0.28.0 upstream license bytes and vendored MIT declaration; exact header blob differs"
+    },
+    {
+      "component": "STB Image family",
+      "license": "MIT or public-domain terms for image/write; older resize public-domain and fallback copy/modify permission",
+      "evidence": "actual vendored header notice excerpts, source blob IDs pinned"
+    },
+    {
+      "component": "sdcpp-webui",
+      "license": "MIT for frontend root",
+      "evidence": "exact raw license, manifest and lockfile verified; 36 dependency snapshots including optional deps; exact transitive licenses and embedded payload unresolved"
+    },
+    {
+      "component": "CUTLASS",
+      "license": "not reviewed",
+      "evidence": "CUDA branch excluded from intended use; static inclusion not independently established"
+    },
+    {
+      "component": "MSVC / OpenMP",
+      "license": "Microsoft redistributable terms; no redistribution planned",
+      "evidence": "owner presence 5/5, x64 v14.44.35211.00; load and compiler compatibility not tested"
+    }
+  ],
+  "remaining": [
+    "Exact lineage and notice obligations for modified ZIP/Darts/httplib",
+    "Frontend source licenses and actual embedded payload",
+    "Static/dynamic inclusion and redistribution obligations",
+    "Owner reference rights and conditional model use acceptance",
+    "Actual Windows runtime execution qualification"
+  ],
+  "rights_confirmed": false,
+  "commercial_clearance": false,
+  "installation_authorized": false,
+  "inference_authorized": false,
+  "render_authorized": false
+}
