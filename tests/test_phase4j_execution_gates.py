@@ -13,6 +13,7 @@ import final_review as review
 import reference_trial_runner as reference
 import collect_frontend_rights as collector
 import cli_scope
+import model_acquisition as a3
 
 def png(w,h,filter_byte=0):
     # Synthetic PNG framing fixture only, not production or benchmark output.
@@ -66,6 +67,25 @@ class ExecutionGateTests(unittest.TestCase):
                 self.assertEqual(r["findings"][0]["resource"],key)
         self.assertFalse(acq.a2_preflight_report({**m,"avx2":False},"AMD64")["preflight_pass"])
         self.assertFalse(acq.a2_preflight_report(m,"ARM64")["preflight_pass"])
+    def test_a3_scope(self):
+        d=a3.gate()
+        self.assertTrue(d["download_authorized"])
+        self.assertEqual(d["bytes"],4265146304)
+        self.assertEqual(d["sha256"],p.MODEL_SHA)
+        for key in a3.DENIED:
+            self.assertEqual(d[key],a3.DENIED[key])
+    def test_a3_stream_integrity(self):
+        data=b"synthetic checkpoint fixture"
+        dest=io.BytesIO()
+        self.assertEqual(a3.stream(io.BytesIO(data),dest,len(data),sha(data)),len(data))
+        self.assertEqual(dest.getvalue(),data)
+        for n,digest in ((len(data)-1,sha(data)),(len(data)+1,sha(data)),(len(data),"0"*64)):
+            with self.assertRaises(ValueError):a3.stream(io.BytesIO(data),io.BytesIO(),n,digest)
+    def test_a3_redirect_policy(self):
+        self.assertEqual(a3.approved_redirect(a3.URL),a3.URL)
+        self.assertEqual(a3.approved_redirect("https://cas-bridge.xethub.hf.co/file"),"https://cas-bridge.xethub.hf.co/file")
+        for url in ("http://huggingface.co/file","https://huggingface.co.example.org/file","https://user@huggingface.co/file","https://huggingface.co:444/file","https://example.org/file"):
+            with self.assertRaises(ValueError):a3.approved_redirect(url)
     def test_a2_inventory_lock(self):
         d=p.load(p.HERE/"CLI-SUBSET-ACCEPTANCE.json")
         rows=d["planned_files"]+d["excluded_files"]
