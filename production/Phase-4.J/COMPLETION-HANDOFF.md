@@ -22,8 +22,10 @@ $out = "D:\Phase4J-UAT\Final-Rights-" + (Get-Date -Format yyyyMMdd-HHmmss)
 New-Item -ItemType Directory -Path $out
 py -3.11 production/Phase-4.J/collect_frontend_rights.py --out "$out\frontend-rights-metadata.json"
 if ($LASTEXITCODE -ne 0) { throw "Metadata collection failed" }
+py -3.11 production/Phase-4.J/collect_frontend_rights.py --verify "$out\frontend-rights-metadata.json"
+if ($LASTEXITCODE -ne 0) { throw "Metadata consistency verification failed" }
 Get-FileHash "$out\frontend-rights-metadata.json" -Algorithm SHA256
 ```
-Send only the resulting JSON. Existing UAT need not be repeated. Owner confirmation of rights to the locked reference images and intended conditional model use is separate; do not infer it from previous UAT. Review exact remaining source and embedded payload uncertainties before requesting separately scoped A2 approval. A3, non-film benchmark, reference trials, 12-shot generation, and final acceptance each require distinct owner approval/evidence. No auto merge.
+Send only the resulting JSON. The offline verifier checks all 36 identities and lock integrities, embedded metadata and license bytes/hashes, source repository/revision/path binding, exact summary counts and denied authority flags. It checks consistency only, not publisher authenticity, legal clearance or actual embedded payload. Existing UAT need not be repeated. Owner confirmation of rights to the locked reference images and intended conditional model use is separate; do not infer it from previous UAT. Review exact remaining source and embedded payload uncertainties before requesting separately scoped A2 approval. A3, non-film benchmark, reference trials, 12-shot generation, and final acceptance each require distinct owner approval/evidence. No auto merge.
 
 A2 proposed target D:\AI-Models\StableDiffusion\Runtime\master-1173-95bb623; only existing CPU ZIP 19,133,970 bytes and 25 files. Offline help/version only, no model. A3 only existing approved pinned 4,265,146,304-byte checkpoint on D. No CUDA, adapters or paid services. A2/benchmark/reference/shot command runners are deliberately locked until approval records and reviewed gates are committed. Synthetic tests do not establish actual Windows SD runtime behavior or visual quality.
