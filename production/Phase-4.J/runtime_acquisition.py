@@ -26,6 +26,27 @@ def gate():
     native=rights.audit_a2_native()
     p.require(native["scope"]=="internal_cpu_cli_install_and_help_version_only" and native["known_license_notices_retained"] is True,"A2 native notice review")
     return d
+A2_LIMITS={"system_free_bytes":3*p.GIB,"output_free_bytes":p.GIB+49538673,"total_ram_bytes":4*p.GIB,"available_ram_bytes":2*p.GIB}
+def a2_preflight_report(measured, machine):
+    # A2 only extracts ~47 MiB and calls help/version; no checkpoint or inference.
+    # Retain AVX2, x64 and conservative resource reserves. Later phases still use p.preflight.
+    issues=[]
+    for key,minimum in A2_LIMITS.items():
+        value=measured.get(key)
+        if type(value) is not int or value<minimum:
+            issues.append({"resource":key,"actual":value,"minimum":minimum})
+    if measured.get("avx2") is not True:
+        issues.append({"resource":"avx2","actual":measured.get("avx2"),"required":True})
+    if machine.lower() not in ("amd64","x86_64"):
+        issues.append({"resource":"architecture","actual":machine,"required":"x64"})
+    return {**measured,"mode":"A2_read_only_preflight","architecture":machine,"minimums":dict(A2_LIMITS),"full_pipeline_findings":measured.get("findings",[]),"full_pipeline_preflight_pass":measured.get("preflight_pass",False),"findings":issues,"preflight_pass":not issues,"model_download_authorized":False,"inference_authorized":False,"render_authorized":False,"blocked":460}
+def a2_preflight():
+    return a2_preflight_report(p.preflight(Path(r"D:\AI-Models")),platform.machine())
+def require_a2_preflight():
+    r=a2_preflight()
+    p.require(r["preflight_pass"],"A2 hardware preflight: "+json.dumps(r["findings"],ensure_ascii=True))
+    return r
+
 def plan():
     r=p.load(p.HERE/"model-registry.json")
     return {"scope":"A2_A3_plan_only","archive":str(ARCHIVE),"target":str(TARGET),"runtime_archive_sha256":q.RUNTIME,"expected_archive_files":25,"expected_files":22,"excluded_files":sorted(cli_scope.EXCLUDED),"archive_uncompressed_bytes":51460669,"planned_bytes":49538673,"cli_sha256":q.CLI,"smoke_args":[["--help"],["--version"]],"model":{"destination":str(MODEL_DIR/r["model"]["filename"]),"url":r["model"]["candidate_url"],"bytes":r["model"]["size_bytes"],"sha256":r["model"]["sha256"]},"separate_owner_approval_required":True,"a2_approval_sha256":A2_APPROVAL_SHA256,**q.DENIED}
@@ -47,7 +68,7 @@ def install():
     gate()
     p.require(platform.system()=="Windows","owner Windows only")
     p.require(ARCHIVE.resolve()==ARCHIVE and TARGET.parent.resolve()==TARGET.parent,"resolved paths must be exact")
-    p.require(p.preflight(Path(r"D:\AI-Models"))["preflight_pass"],"fresh hardware preflight")
+    preflight=require_a2_preflight()
     report=a.verify_pinned_runtime(ARCHIVE)
     p.require(len(report["files"])==25 and report["uncompressed_bytes"]==51460669,"exact archive inventory")
     subset=cli_scope.plan(ARCHIVE)
@@ -63,12 +84,12 @@ def install():
         q.existing_runtime(ARCHIVE,stage)
         p.require(not TARGET.exists(),"installation collision")
         stage.rename(TARGET)
-        return q.existing_runtime(ARCHIVE,TARGET)
+        return {**q.existing_runtime(ARCHIVE,TARGET),"scope":"A2_cli_install","preflight":preflight}
     finally:handle.close();lock.unlink()
 def smoke(offline_confirmed):
     gate()
     p.require(platform.system()=="Windows" and offline_confirmed is True,"disconnect network and explicitly confirm offline")
-    p.require(p.preflight(Path(r"D:\AI-Models"))["preflight_pass"],"fresh hardware preflight")
+    preflight=require_a2_preflight()
     result=q.existing_runtime(ARCHIVE,TARGET)
     exe=TARGET/"sd-cli.exe"
     env=dict(os.environ);env["PATH"]=str(TARGET)+os.pathsep+str(Path(os.environ["SystemRoot"])/"System32")
@@ -81,13 +102,14 @@ def smoke(offline_confirmed):
         p.require(proc.returncode==0 and 0<len(proc.stdout)<=1024*1024,"CLI smoke failed")
         runs.append({"arg":flag,"exit_code":proc.returncode,"output":proc.stdout.decode("utf-8",errors="replace")})
     p.require(q.existing_runtime(ARCHIVE,TARGET)==result,"runtime changed during smoke")
-    return {**result,"scope":"A2_offline_cli_smoke","execution_tested":True,"offline_owner_confirmed":True,"runs":runs,"inference_authorized":False,"render_authorized":False}
+    return {**result,"scope":"A2_offline_cli_smoke","preflight":preflight,"execution_tested":True,"offline_owner_confirmed":True,"runs":runs,"inference_authorized":False,"render_authorized":False}
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument("mode",choices=["plan","install","smoke"]);parser.add_argument("--offline-confirmed",action="store_true");parser.add_argument("--out",type=Path);x=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument("mode",choices=["plan","preflight","install","smoke"]);parser.add_argument("--offline-confirmed",action="store_true");parser.add_argument("--out",type=Path);x=parser.parse_args()
     if x.out is not None:
         p.require(x.out.is_absolute() and x.out.drive.upper()=="D:" and x.out.parent.is_dir() and x.out.parent.resolve()==x.out.parent and not x.out.exists(),"new D evidence file")
-    result=plan() if x.mode=="plan" else install() if x.mode=="install" else smoke(x.offline_confirmed)
+    result=plan() if x.mode=="plan" else a2_preflight() if x.mode=="preflight" else install() if x.mode=="install" else smoke(x.offline_confirmed)
     if x.out is not None:
         with x.out.open("x",encoding="utf-8",newline="\n") as f:json.dump(result,f,indent=2);f.write("\n")
     print(json.dumps(result,indent=2))
+    if x.mode=="preflight" and not result["preflight_pass"]:raise SystemExit(1)
 if __name__=="__main__":main()
