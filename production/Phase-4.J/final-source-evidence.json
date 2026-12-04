@@ -1,0 +1,91 @@
+{
+  "scope": "pinned_connector_utf8_text_evidence",
+  "hash_method": "SHA256 of UTF-8 connector text; Git blob identity retained; raw-byte equality requires independent raw blob verification",
+  "files": [
+    {
+      "repo": "leejet/stable-diffusion.cpp",
+      "revision": "95bb623c301d6d7ececcc70c474bec8958afe36f",
+      "path": "thirdparty/oniguruma/COPYING",
+      "git_blob": "cd10bd8456793ef1eef23b7976e75dfef9cffae8",
+      "utf8_bytes": 1366,
+      "utf8_sha256": "0dff717fb611b9c9bd9776a5df9c4e029030f8dbc023b77f3678cf495495b933"
+    },
+    {
+      "repo": "leejet/stable-diffusion.cpp",
+      "revision": "95bb623c301d6d7ececcc70c474bec8958afe36f",
+      "path": "thirdparty/utf8proc/LICENSE.md",
+      "git_blob": "d5c535e7ed5ac37d33fd4913f90d6252fd3c3d97",
+      "utf8_bytes": 5218,
+      "utf8_sha256": "767edbcafb23016d7f203aaf2cbdef5690ad58bcede52ee241427dcb816cd644"
+    },
+    {
+      "repo": "leejet/stable-diffusion.cpp",
+      "revision": "95bb623c301d6d7ececcc70c474bec8958afe36f",
+      "path": "thirdparty/oniguruma/README.md",
+      "git_blob": "308bc75e3c8651cbcca65a9b45a2a8fce4bf61d9",
+      "utf8_bytes": 2876,
+      "utf8_sha256": "3b94cde7a165188daa247821826c5bb5a4afa87398d9449db1f8b0aeecfadbe0"
+    },
+    {
+      "repo": "leejet/stable-diffusion.cpp",
+      "revision": "95bb623c301d6d7ececcc70c474bec8958afe36f",
+      "path": "thirdparty/utf8proc/README.md",
+      "git_blob": "9ce841e2cf57324f6b0a9b93034c07ff29fb233b",
+      "utf8_bytes": 2207,
+      "utf8_sha256": "dbd2269962dee3619911f09027f03d97df502eaaa1b5aa0ab133c53bb9feff89"
+    },
+    {
+      "repo": "leejet/stable-diffusion.cpp",
+      "revision": "95bb623c301d6d7ececcc70c474bec8958afe36f",
+      "path": "examples/server/CMakeLists.txt",
+      "git_blob": "9345ac2fcca16c8409b24eb926223ee8d7188f86",
+      "utf8_bytes": 4049,
+      "utf8_sha256": "a48c427ac6530fd1eab822d59f751cc251a7d9b85f5bbbd7e4dabfeb0a3f904f"
+    },
+    {
+      "repo": "leejet/sdcpp-webui",
+      "revision": "0c27f95a38c89bb601d6b1f0d70717a63c48a71e",
+      "path": "LICENSE",
+      "git_blob": "bd766634e0fa3bfdeb1c9391bb190a01a80b7bfa",
+      "utf8_bytes": 1063,
+      "utf8_sha256": "284389c9a1f1feb68465505dbb13f41147687254b2aa62ef5d138a62cfb5bb08"
+    },
+    {
+      "repo": "leejet/sdcpp-webui",
+      "revision": "0c27f95a38c89bb601d6b1f0d70717a63c48a71e",
+      "path": "package.json",
+      "git_blob": "b46e7d41da42f3aeca1ad52b3d46f39cc24d7a4e",
+      "utf8_bytes": 689,
+      "utf8_sha256": "9be96db44606ad480d5954f28213374a7cca591742060b785eb67decdab0c77d"
+    },
+    {
+      "repo": "leejet/sdcpp-webui",
+      "revision": "0c27f95a38c89bb601d6b1f0d70717a63c48a71e",
+      "path": "pnpm-lock.yaml",
+      "git_blob": "5f8bf4607f6b158db8966ebfc54015a74930c830",
+      "utf8_bytes": 25690,
+      "utf8_sha256": "e21f1035a4b852cbadb42f41aa5f402ba6c3199258e2ac7011b634bbdfe810c6"
+    },
+    {
+      "repo": "kkos/oniguruma",
+      "revision": "4ef89209a239c1aea328cf13c05a2807e5c146d1",
+      "path": "COPYING",
+      "git_blob": "ee4d7cf05501ee338de85b1e92df869c1e8d5bbf",
+      "utf8_bytes": 1340,
+      "utf8_sha256": "70ba5469ea0bab6e18a32d7009068f996503168d27be57747e08da34337ff26f"
+    },
+    {
+      "repo": "JuliaStrings/utf8proc",
+      "revision": "a1b99daa2a3393884220264c927a48ba1251a9c6",
+      "path": "LICENSE.md",
+      "git_blob": "f18b1f3abdcb55e82ecdd84f476e7f366b00183b",
+      "utf8_bytes": 5125,
+      "utf8_sha256": "3b510150d34f248a221bb88e1d811238d6c6c18b51231822c42974c39bb07256"
+    }
+  ],
+  "commercial_clearance": false,
+  "installation_authorized": false,
+  "inference_authorized": false,
+  "render_authorized": false,
+  "blocked": 460
+}
