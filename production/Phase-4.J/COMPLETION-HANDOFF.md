@@ -107,3 +107,23 @@ Submit only the JSON report, not the checkpoint. A3 acceptance awaits actual own
 
 ## A3 measured acceptance — 2026-12-04
 A3-ACCEPTANCE.json records the actual owner-uploaded 1034-byte report SHA256 bc8bc4806969d6ea15413e64a79e4646db35b07be599b8f415c0fd617788498a, exact approved checkpoint bytes and digest, 1145 validated tensors, measured download and verification 250.016 seconds, and CI #236 (44/44 per OS). System and D disk reserves passed before and after acquisition. No need to download again. Report integrity was independently checked, not the checkpoint itself or owner machine. The model was not loaded. A3 acceptance does not permit inference or rendering. Before benchmark, retain the original 8 GiB available RAM minimum and resource guard; close unnecessary programs and recheck. Benchmark requires separate owner authorization for 6 cases / 8 runs of a neutral non-film ceramic cup test, offline CPU, no reference images or film shots, and completion of the scoped runtime rights assessment. Native exact modified source lineage and complete binary SBOM limitations remain; do not claim full commercial clearance. Production Lock 460 blocked; no auto merge.
+
+## CPU benchmark owner approval and scoped review — 2026-12-04
+CI #240 passed both operating systems on accepted A3 head. BENCHMARK-RIGHTS-REVIEW.json records the limited internal neutral cup-image assessment, exact evidence Git blobs and unresolved provenance/SBOM limitations. BENCHMARK-APPROVAL.json binds the owner's 6 cases / 8 runs, offline CPU, 24 GiB job memory and 1800 seconds per run. Benchmark gate verifies pinned rights review, A2/A3 evidence and notices, and uses explicit --backend cpu. Full commercial clearance remains false; reference and film candidate gates independently require full rights review. A persistent attempt marker prevents starting another full eight-run attempt without review. The runner verifies local model and runtime again, checks full resource preflight before every run, reports progress and saves measured results. No model loading has been performed by CI. Before executing, close unnecessary programs to obtain at least 8 GiB available RAM. After the latest CI passes, pull while connected:
+
+```powershell
+git pull --ff-only origin feat/phase-4j-shot-image-qualification
+git rev-parse HEAD
+py -3.11 production/Phase-4.J/prepare.py preflight --path D:\AI-Models
+
+```
+Only after preflight passes, physically disconnect Internet and run:
+```powershell
+$out = "D:\Phase4J-UAT\Benchmark-" + (Get-Date -Format yyyyMMdd-HHmmss)
+py -3.11 production/Phase-4.J/benchmark_runner.py run --out "$out" --offline-confirmed
+if ($LASTEXITCODE -ne 0) { throw "Benchmark failed; preserve evidence and report error" }
+Compress-Archive -Path "$out\*" -DestinationPath "$out.zip"
+Get-FileHash "$out.zip" -Algorithm SHA256
+
+```
+Submit the ZIP of the report, 8 logs and 8 neutral benchmark images only, not the runtime, reference assets or model. On failure, retain report/logs and attempt marker, do not delete or automatically rerun. No production or reference inference, no auto merge, all 460 shots blocked. Measured runtime acceptance awaits actual evidence and target checks.
