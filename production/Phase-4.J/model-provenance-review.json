@@ -6,7 +6,7 @@
     "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
     "bytes": 4265146304,
     "model_card": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/blob/f03de327dd89b501a01da37fc5240cf4fdba85a1/README.md",
-    "corroborating_archive": "https://huggingface.co/Comfy-Org/stable-diffusion-1.5/blob/main/v1-5-pruned-emaonly.safetensors",
+    "corroborating_archive": "https://huggingface.co/Comfy-Org/stable-diffusion-1.5/blob/c36740b77a55ec396ace7c8c26589cdf2b4bc3da/v1-5-pruned-emaonly.safetensors",
     "corroborating_sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
     "original_card_archive": "https://archive.ph/OqBQR",
     "mirror_nonaffiliation": true,
@@ -14,7 +14,12 @@
     "model_card_research_intent": true,
     "license": "CreativeML OpenRAIL-M",
     "license_sha256": "be351ebe7ac01bcdbb018639aadcfd38f136b7dc3f2a3d4d3a24db51d1b210ef",
-    "assessment": "Independent archive advertises matching SHA256. This corroborates checkpoint identity but does not authenticate original publisher. Card states research intent, license grants conditional use. Owner must review intended commercial use and accept obligations; no blanket rights warranty."
+    "assessment": "Independent archive advertises matching SHA256. This corroborates checkpoint identity but does not authenticate original publisher. Card states research intent, license grants conditional use. Owner must review intended commercial use and accept obligations; no blanket rights warranty.",
+    "corroborating_revision": "c36740b77a55ec396ace7c8c26589cdf2b4bc3da",
+    "corroborating_commit": "https://huggingface.co/Comfy-Org/stable-diffusion-1.5/commit/c36740b77a55ec396ace7c8c26589cdf2b4bc3da",
+    "corroborating_size_bytes": 4265146304,
+    "corroborating_commit_reported_verified": true,
+    "corroborating_commit_date": "2024-08-29"
   },
   "owner_reference_rights": null,
   "owner_commercial_use_acceptance": null,
