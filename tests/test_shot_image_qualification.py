@@ -83,6 +83,16 @@ class PreparationTests(unittest.TestCase):
         f=p.ROOT/"phase4i-ci"
         if not f.exists():self.skipTest("source-derived fixture generated later in CI")
         self.assertEqual(a.sample_audit(f)["samples"],12)
+    def test_pinned_archive_rejects_wrong_length(self):
+        with tempfile.TemporaryDirectory() as t:
+            f=Path(t)/"sd-master-95bb623-bin-win-cpu-x64.zip"
+            with zipfile.ZipFile(f,"w") as w:w.writestr("ggml.txt","fixture")
+            with self.assertRaises(ValueError):z.verify_pinned_runtime(f)
+    def test_pinned_archive_rejects_wrong_name(self):
+        with tempfile.TemporaryDirectory() as t:
+            f=Path(t)/"cuda.zip"
+            f.write_bytes(b"fixture")
+            with self.assertRaises(ValueError):z.verify_pinned_runtime(f)
     def test_archive_valid(self):
         with tempfile.TemporaryDirectory() as t:
             f=Path(t)/"fixture.zip"
