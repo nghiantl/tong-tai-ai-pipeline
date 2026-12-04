@@ -45,10 +45,19 @@ class FinalRightsTests(unittest.TestCase):
             docs=copy.deepcopy(self.docs)
             docs[1]["owner_reference_rights"][key]=value
             with self.assertRaises(ValueError):rights.audit(*docs)
-    def test_model_acceptance_still_missing(self):
+    def test_unstructured_model_acceptance_rejected(self):
         docs=copy.deepcopy(self.docs)
         docs[1]["owner_commercial_use_acceptance"]=True
         with self.assertRaises(ValueError):rights.audit(*docs)
+    def test_model_acceptance_bound(self):
+        result=rights.audit(*self.docs)
+        self.assertTrue(result["model_acceptance"]["owner_accepted"])
+        self.assertFalse(result["model_acceptance"]["checkpoint_download_verified"])
+        self.assertFalse(result["model_download_authorized"])
+        for key,value in (("checkpoint_sha256","0"*64),("license_sha256","0"*64),("original_publisher_authenticated",True),("license_conditions_accepted",False)):
+            docs=copy.deepcopy(self.docs)
+            docs[1]["owner_commercial_use_acceptance"][key]=value
+            with self.assertRaises(ValueError):rights.audit(*docs)
     def test_origin_not_authenticated(self):
         d=copy.deepcopy(self.docs);d[1]["model"]["original_publisher_authenticated"]=True
         with self.assertRaises(ValueError):rights.audit(*d)
