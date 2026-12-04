@@ -104,6 +104,10 @@ jobs:
         run: python production/Phase-4.J/audit_preparation.py --phase4i phase4i-ci
       - name: Phase 4.J regression against source-derived fixture
         run: python -m unittest discover -s tests -p test_shot_image_qualification.py -v
+      - name: Verify Phase 4.J raw license and provenance evidence
+        run: python production/Phase-4.J/commercial_rights_gate.py
+      - name: Phase 4.J qualification planning against source-derived fixture
+        run: python -m unittest discover -s tests -p test_phase4j_final_gates.py -v
       - name: Protect approved assets and screenplays on pull requests
         if: github.event_name == 'pull_request'
         env:
