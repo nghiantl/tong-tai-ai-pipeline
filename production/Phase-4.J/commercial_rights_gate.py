@@ -1,0 +1,174 @@
+"""Offline evidence gate. Never grants authority or executes acquired code."""
+import argparse, base64, hashlib, json, re
+from pathlib import Path
+import prepare as p
+EXPECTED = [
+  [
+    "leejet/stable-diffusion.cpp",
+    "95bb623c301d6d7ececcc70c474bec8958afe36f",
+    "thirdparty/oniguruma/COPYING",
+    "cd10bd8456793ef1eef23b7976e75dfef9cffae8",
+    "0dff717fb611b9c9bd9776a5df9c4e029030f8dbc023b77f3678cf495495b933",
+    1366
+  ],
+  [
+    "leejet/stable-diffusion.cpp",
+    "95bb623c301d6d7ececcc70c474bec8958afe36f",
+    "thirdparty/utf8proc/LICENSE.md",
+    "d5c535e7ed5ac37d33fd4913f90d6252fd3c3d97",
+    "767edbcafb23016d7f203aaf2cbdef5690ad58bcede52ee241427dcb816cd644",
+    5218
+  ],
+  [
+    "leejet/stable-diffusion.cpp",
+    "95bb623c301d6d7ececcc70c474bec8958afe36f",
+    "thirdparty/oniguruma/README.md",
+    "308bc75e3c8651cbcca65a9b45a2a8fce4bf61d9",
+    "3b94cde7a165188daa247821826c5bb5a4afa87398d9449db1f8b0aeecfadbe0",
+    2876
+  ],
+  [
+    "leejet/stable-diffusion.cpp",
+    "95bb623c301d6d7ececcc70c474bec8958afe36f",
+    "thirdparty/utf8proc/README.md",
+    "9ce841e2cf57324f6b0a9b93034c07ff29fb233b",
+    "dbd2269962dee3619911f09027f03d97df502eaaa1b5aa0ab133c53bb9feff89",
+    2207
+  ],
+  [
+    "leejet/stable-diffusion.cpp",
+    "95bb623c301d6d7ececcc70c474bec8958afe36f",
+    "examples/server/CMakeLists.txt",
+    "9345ac2fcca16c8409b24eb926223ee8d7188f86",
+    "a48c427ac6530fd1eab822d59f751cc251a7d9b85f5bbbd7e4dabfeb0a3f904f",
+    4049
+  ],
+  [
+    "leejet/sdcpp-webui",
+    "0c27f95a38c89bb601d6b1f0d70717a63c48a71e",
+    "LICENSE",
+    "bd766634e0fa3bfdeb1c9391bb190a01a80b7bfa",
+    "284389c9a1f1feb68465505dbb13f41147687254b2aa62ef5d138a62cfb5bb08",
+    1063
+  ],
+  [
+    "leejet/sdcpp-webui",
+    "0c27f95a38c89bb601d6b1f0d70717a63c48a71e",
+    "package.json",
+    "b46e7d41da42f3aeca1ad52b3d46f39cc24d7a4e",
+    "9be96db44606ad480d5954f28213374a7cca591742060b785eb67decdab0c77d",
+    689
+  ],
+  [
+    "leejet/sdcpp-webui",
+    "0c27f95a38c89bb601d6b1f0d70717a63c48a71e",
+    "pnpm-lock.yaml",
+    "5f8bf4607f6b158db8966ebfc54015a74930c830",
+    "e21f1035a4b852cbadb42f41aa5f402ba6c3199258e2ac7011b634bbdfe810c6",
+    25690
+  ],
+  [
+    "kkos/oniguruma",
+    "4ef89209a239c1aea328cf13c05a2807e5c146d1",
+    "COPYING",
+    "ee4d7cf05501ee338de85b1e92df869c1e8d5bbf",
+    "70ba5469ea0bab6e18a32d7009068f996503168d27be57747e08da34337ff26f",
+    1340
+  ],
+  [
+    "JuliaStrings/utf8proc",
+    "a1b99daa2a3393884220264c927a48ba1251a9c6",
+    "LICENSE.md",
+    "f18b1f3abdcb55e82ecdd84f476e7f366b00183b",
+    "3b510150d34f248a221bb88e1d811238d6c6c18b51231822c42974c39bb07256",
+    5125
+  ],
+  [
+    "nlohmann/json",
+    "bc889afb4c5bf1c0d8ee29ef35eaaf4c8bef8a5d",
+    "LICENSE.MIT",
+    "1c1f7a690d815db3a79ea3d4c9138a497e2e7702",
+    "86b998c792894ccb911a1cb7994f7a9652894e7a094c0b5e45be2f553f45cf14",
+    1076
+  ],
+  [
+    "yhirose/cpp-httplib",
+    "adf58bf474fac638160592d6c3f67da4ebc7df20",
+    "LICENSE",
+    "3e5ed359a2bb16f52c383745c25f14bb7a81c9e4",
+    "4b45cbe16d7b71b89ae6127e26e0d90a029198ca5e958ad8e3d0b8bbed364d8b",
+    1075
+  ],
+  [
+    "google/sentencepiece",
+    "17d7580d6407802f85855d2cc9190634e2c95624",
+    "third_party/darts_clone/LICENSE",
+    "28203b3b2d937ad240a79425d6ffe15001d2a298",
+    "155f59997298ee336602c49f9c1110f268ac394ca2197eb02647a3555935ad52",
+    1481
+  ],
+  [
+    "kuba--/zip",
+    "2ea4541ace45b30ba3f6ed029a34efa0f05c14d0",
+    "LICENSE.txt",
+    "a29f3653df3fb9ec1e509fe8ce86231bef25b6cf",
+    "6c1643ab0353b42030e903654fdb3845570b741da5ffafcaf9d305e8ec79a4a0",
+    1064
+  ]
+]
+RUNTIME = "95bb623c301d6d7ececcc70c474bec8958afe36f"
+MODEL = "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa"
+def verify_raw(doc):
+    p.require(doc["scope"]=="raw_source_evidence_not_clearance","evidence scope")
+    expected={tuple(x[:3]):tuple(x[3:]) for x in EXPECTED}
+    out={}
+    for row in doc["files"]:
+        key=tuple(row[k] for k in ("repo","revision","path"))
+        p.require(key in expected and key not in out,"unexpected or duplicate source")
+        raw=base64.b64decode(row["base64"],validate=True)
+        digest=hashlib.sha256(raw).hexdigest()
+        blob=hashlib.sha1(("blob "+str(len(raw))+"\0").encode()+raw).hexdigest()
+        p.require((blob,digest,len(raw))==expected[key],"pinned raw source bytes changed: "+str(key))
+        p.require((row["git_blob"],row["sha256"],row["bytes"])==expected[key],"source metadata changed")
+        out[key]=raw
+    p.require(set(out)==set(expected),"missing source evidence")
+    return out
+def frontend_inventory(data):
+    r="leejet/sdcpp-webui"; rev="0c27f95a38c89bb601d6b1f0d70717a63c48a71e"
+    manifest=json.loads(data[(r,rev,"package.json")])
+    lock=data[(r,rev,"pnpm-lock.yaml")].decode("utf-8")
+    p.require(lock.startswith("lockfileVersion: '9.0'"),"lock version")
+    # Only read top-level package keys within the pinned v9 packages section.
+    section=lock.split("\npackages:\n",1)[1].split("\nsnapshots:\n",1)[0]
+    names=[]
+    for line in section.splitlines():
+        m=re.fullmatch(r"  ('[^']+'|[^ :][^:]*):",line)
+        if m:
+            v=m[1].strip("'")
+            name,sep,version=v.rpartition("@")
+            p.require(bool(name and sep and version),"invalid package key")
+            names.append({"name":name,"version":version})
+    p.require(len(names)==len({(x["name"],x["version"]) for x in names}) and len(names)>4,"lock inventory")
+    direct=manifest["dependencies"]
+    p.require(set(direct)=={"@codemirror/commands","@codemirror/state","@codemirror/view","vue"},"frontend direct dependencies")
+    p.require(all(any(x["name"]==n for x in names) for n in direct),"unbound frontend package")
+    return {"direct":direct,"locked_packages":names,"count":len(names),"license_inventory_complete":False,"server_execution_authorized":False,"note":"Lockfile inventory, not shipped frontend SBOM; build-only and platform optional entries are included."}
+def audit(raw, provenance, static):
+    data=verify_raw(raw)
+    model=provenance["model"]
+    p.require(model["sha256"]==MODEL==model["corroborating_sha256"] and model["bytes"]==4265146304,"model provenance binding")
+    p.require(model["revision"]=="f03de327dd89b501a01da37fc5240cf4fdba85a1" and model["original_publisher_authenticated"] is False,"model origin claim")
+    p.require(provenance["owner_reference_rights"] is None and provenance["owner_commercial_use_acceptance"] is None,"unreviewed owner rights change")
+    p.require(static["uat"]=={"passed":15,"total":15,"scope":"static audit tooling only"} and static["windows_prerequisites"]["presence_pass"] is True,"static acceptance")
+    p.require(static["windows_prerequisites"]["actual_load_test"] is False,"unverified runtime load")
+    for doc in (provenance,static):
+        p.require(doc["commercial_clearance"] is False and doc["model_download_authorized"] is False and doc["inference_authorized"] is False and doc["render_authorized"] is False and doc["blocked"]==460,"authority escalation")
+    onig=data[("leejet/stable-diffusion.cpp",RUNTIME,"thirdparty/oniguruma/COPYING")].replace(b"\r\n",b"\n")
+    onig_up=data[("kkos/oniguruma","4ef89209a239c1aea328cf13c05a2807e5c146d1","COPYING")].replace(b"\r\n",b"\n")
+    utf=data[("leejet/stable-diffusion.cpp",RUNTIME,"thirdparty/utf8proc/LICENSE.md")].replace(b"\r\n",b"\n")
+    utf_up=data[("JuliaStrings/utf8proc","a1b99daa2a3393884220264c927a48ba1251a9c6","LICENSE.md")].replace(b"\r\n",b"\n")
+    return {"raw_verified":len(data),"normalized_upstream_matches":{"oniguruma":onig==onig_up,"utf8proc":utf==utf_up},"frontend":frontend_inventory(data),"model_digest_corroborated":True,"blockers":["remaining exact ZIP/Darts source lineage and header notices","frontend transitive notices and actual embedded payload","static/dynamic component inclusion and license obligations","owner acceptance of mirror provenance, intended use and reference rights","separate A2 approval"],"commercial_clearance":False,"installation_ready":False,"extraction_authorized":False,"installation_authorized":False,"executable_launch_authorized":False,"model_download_authorized":False,"inference_authorized":False,"render_authorized":False,"blocked":460}
+def main():
+    p.validate_registry(p.load(p.HERE/"model-registry.json"))
+    print(json.dumps(audit(*[p.load(p.HERE/n) for n in ("raw-rights-evidence.json","model-provenance-review.json","STATIC-DEPENDENCY-ACCEPTANCE.json")]),indent=2))
+if __name__=="__main__":main()
