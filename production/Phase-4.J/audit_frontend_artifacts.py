@@ -44,7 +44,7 @@ def inspect(data,name,version,integrity):
             p.require(0<=m.size and expanded<=MAX_EXPANDED,"expanded byte limit")
             if not m.isfile():continue
             leaf=parts[-1].lower()
-            is_notice=bool(re.fullmatch(r"(?:licen[cs]e|copying|notice|third[-_ ]?party[-_ ]?(?:notices?|licen[cs]es?)|copyright|authors)(?:[._-].*)?",leaf))
+            is_notice=bool(re.fullmatch(r"(?:licen[cs]e|copying|notice|third[-_ ]?party[-_ ]?(?:notices?(?:[-_ ]?text)?|licen[cs]es?)|copyright|authors)(?:[._-].*)?",leaf))
             if m.name=="package/package.json" or is_notice:
                 p.require(m.size<=MAX_NOTICE,"notice/manifest size limit")
                 f=t.extractfile(m)
