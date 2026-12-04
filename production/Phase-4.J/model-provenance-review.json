@@ -1,0 +1,27 @@
+{
+  "scope": "internal_fictional_film_only",
+  "model": {
+    "repository": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "revision": "f03de327dd89b501a01da37fc5240cf4fdba85a1",
+    "sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
+    "bytes": 4265146304,
+    "model_card": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/blob/f03de327dd89b501a01da37fc5240cf4fdba85a1/README.md",
+    "corroborating_archive": "https://huggingface.co/Comfy-Org/stable-diffusion-1.5/blob/main/v1-5-pruned-emaonly.safetensors",
+    "corroborating_sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
+    "original_card_archive": "https://archive.ph/OqBQR",
+    "mirror_nonaffiliation": true,
+    "original_publisher_authenticated": false,
+    "model_card_research_intent": true,
+    "license": "CreativeML OpenRAIL-M",
+    "license_sha256": "be351ebe7ac01bcdbb018639aadcfd38f136b7dc3f2a3d4d3a24db51d1b210ef",
+    "assessment": "Independent archive advertises matching SHA256. This corroborates checkpoint identity but does not authenticate original publisher. Card states research intent, license grants conditional use. Owner must review intended commercial use and accept obligations; no blanket rights warranty."
+  },
+  "owner_reference_rights": null,
+  "owner_commercial_use_acceptance": null,
+  "redistribution_authorized": false,
+  "model_download_authorized": false,
+  "inference_authorized": false,
+  "render_authorized": false,
+  "commercial_clearance": false,
+  "blocked": 460
+}
