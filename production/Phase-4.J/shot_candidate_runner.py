@@ -76,11 +76,11 @@ def run(plan,selection,out,offline):
     handle=lock.open("x")
     try:
         target.mkdir();p.require(target.resolve()==target,"candidate path")
-        env=dict(os.environ);env["PATH"]=str(acq.TARGET)+os.pathsep+str(Path(env["SystemRoot"])/"System32");env["HF_HUB_OFFLINE"]="1";env["TRANSFORMERS_OFFLINE"]="1";env["TEMP"]=env["TMP"]=r"D:\AI-Models\Temp"
+        env=guard.offline_env(acq.TARGET,temp=Path(r"D:\AI-Models\Temp"))
         p.require(Path(env["TEMP"]).is_dir(),"existing D temp")
         for k in list(env):
             if k.lower().endswith("_proxy"):env.pop(k)
-        b=q.benchmark_plan();stats=guard.guarded_run(argv,acq.TARGET,env,log,b["timeout_seconds"],b["ram_ceiling_bytes"],Path(env["SystemDrive"]+"/"),out,b["system_reserve_bytes"],b["output_reserve_bytes"])
+        b=q.benchmark_plan();stats=guard.guarded_run(argv,acq.TARGET,env,log,b["timeout_seconds"],b["ram_ceiling_bytes"],Path(env["SYSTEMDRIVE"]+"/"),out,b["system_reserve_bytes"],b["output_reserve_bytes"])
         p.require(stats["exit_code"]==0 and not stats["timed_out"] and not stats["resource_guard_triggered"],"candidate execution failed")
         q.png_dimensions(image,(selection["settings"]["width"],selection["settings"]["height"]))
         row={"shot_id":job["shot_id"],"source_fingerprint":job["source_fingerprint"],"id":cid,"kind":kind,"corrects":parent,"settings":selection["settings"],"cache_key":key,"image":{"path":image.relative_to(out).as_posix(),"sha256":p.sha(image)},"log":{"path":log.relative_to(out).as_posix(),"sha256":p.sha(log)},"resource":stats,"owner_approved":False,"render_authorized":False,"cache_hit":False}
@@ -106,9 +106,9 @@ def upscale(plan,selection,out,offline):
     p.require(not any(x.exists() for x in (final,meta,log)),"no upscale overwrite")
     lock=out/".qualification.lock";handle=lock.open("x")
     try:
-        b=q.benchmark_plan();env=dict(os.environ);env["TEMP"]=env["TMP"]=r"D:\AI-Models\Temp"
+        b=q.benchmark_plan();env=guard.offline_env(acq.TARGET,temp=Path(r"D:\AI-Models\Temp"))
         argv=[str(ffmpeg),"-hide_banner","-nostdin","-n","-i",str(image),"-vf","scale=1080:1920:flags=lanczos","-frames:v","1","-pix_fmt","rgb24",str(final)]
-        stats=guard.guarded_run(argv,target,env,log,120,b["ram_ceiling_bytes"],Path(env["SystemDrive"]+"/"),out,b["system_reserve_bytes"],b["output_reserve_bytes"])
+        stats=guard.guarded_run(argv,target,env,log,120,b["ram_ceiling_bytes"],Path(env["SYSTEMDRIVE"]+"/"),out,b["system_reserve_bytes"],b["output_reserve_bytes"])
         p.require(stats["exit_code"]==0 and not stats["resource_guard_triggered"] and not stats["timed_out"],"upscale failed")
         q.png_dimensions(final)
         report={"shot_id":job["shot_id"],"id":cid,"source_fingerprint":job["source_fingerprint"],"upscale":"lanczos","upscale_source_sha256":row["image"]["sha256"],"ffmpeg_sha256":approval["ffmpeg_sha256"],"final_image":{"path":final.relative_to(out).as_posix(),"sha256":p.sha(final)},"owner_approved":False,"render_authorized":False}
