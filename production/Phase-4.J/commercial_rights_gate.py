@@ -184,13 +184,25 @@ def verify_frontend_closure(data, inventory):
     for k in ("actual_embedded_payload_verified","server_execution_authorized","redistribution_authorized","commercial_clearance"):
         p.require(inventory[k] is False,"frontend authority escalation")
     return {"closure_count":len(seen),"other_snapshots":len(graph)-len(seen),"license_inventory_complete":False}
+REFERENCE_RIGHTS={"scope":"commercial_use_of_204_locked_film_reference_images","confirmed":True,"approval_date":"2026-12-04","asset_count":204,"registry_path":"production/Phase-3.A/asset-registry.json","registry_git_blob":"590a103dbcf10c0fae0f10b43a330367a604670e","basis":"explicit_owner_confirmation","independently_verified_legal_title":False}
+def verify_reference_rights(record):
+    p.require(record==REFERENCE_RIGHTS and all(type(record[k]) is type(v) for k,v in REFERENCE_RIGHTS.items()),"reference rights approval scope")
+    raw=(p.ROOT/REFERENCE_RIGHTS["registry_path"]).read_bytes().replace(b"\r\n",b"\n")
+    blob=hashlib.sha1(("blob "+str(len(raw))+"\x00").encode()+raw).hexdigest()
+    p.require(blob==REFERENCE_RIGHTS["registry_git_blob"],"approved reference registry changed")
+    rows=json.loads(raw)
+    p.require(len(rows)==len({r["id"] for r in rows})==len({r["path"] for r in rows})==204,"reference registry counts")
+    p.require(all(re.fullmatch(r"[0-9a-f]{64}",r["sha256"]) for r in rows),"reference hash schema")
+    return {"owner_confirmed":True,"asset_count":204,"registry_git_blob":blob,"independently_verified_legal_title":False}
+
 def audit(raw, provenance, static):
     data=verify_raw(raw)
     scope=cli_scope.approval()
     model=provenance["model"]
     p.require(model["sha256"]==MODEL==model["corroborating_sha256"] and model["bytes"]==4265146304,"model provenance binding")
     p.require(model["revision"]=="f03de327dd89b501a01da37fc5240cf4fdba85a1" and model["corroborating_revision"]=="c36740b77a55ec396ace7c8c26589cdf2b4bc3da" and model["corroborating_size_bytes"]==4265146304 and model["original_publisher_authenticated"] is False,"model origin claim")
-    p.require(provenance["owner_reference_rights"] is None and provenance["owner_commercial_use_acceptance"] is None,"unreviewed owner rights change")
+    reference_rights=verify_reference_rights(provenance["owner_reference_rights"])
+    p.require(provenance["owner_commercial_use_acceptance"] is None,"unreviewed model rights change")
     p.require(static["uat"]=={"passed":15,"total":15,"scope":"static audit tooling only"} and static["windows_prerequisites"]["presence_pass"] is True,"static acceptance")
     p.require(static["windows_prerequisites"]["actual_load_test"] is False,"unverified runtime load")
     for doc in (provenance,static):
@@ -199,7 +211,7 @@ def audit(raw, provenance, static):
     onig_up=data[("kkos/oniguruma","4ef89209a239c1aea328cf13c05a2807e5c146d1","COPYING")].replace(b"\r\n",b"\n")
     utf=data[("leejet/stable-diffusion.cpp",RUNTIME,"thirdparty/utf8proc/LICENSE.md")].replace(b"\r\n",b"\n")
     utf_up=data[("JuliaStrings/utf8proc","a1b99daa2a3393884220264c927a48ba1251a9c6","LICENSE.md")].replace(b"\r\n",b"\n")
-    return {"raw_verified":len(data),"normalized_upstream_matches":{"oniguruma":onig==onig_up,"utf8proc":utf==utf_up},"frontend":{**frontend_inventory(data),**verify_frontend_closure(data,p.load(p.HERE/"frontend-dependency-inventory.json"))},"model_digest_corroborated":True,"owner_cli_scope_approved":scope["internal_film_workflow_only"],"server_execution_authorized":False,"redistribution_authorized":False,"blockers":["remaining exact ZIP/Darts source lineage and header notices","frontend root licenses accepted; supplementary notices and shared binary embedded payload not fully verified; server excluded from planned installation","static/dynamic component inclusion and license obligations","owner acceptance of mirror provenance, intended use and reference rights","separate A2 approval"],"commercial_clearance":False,"installation_ready":False,"extraction_authorized":False,"installation_authorized":False,"executable_launch_authorized":False,"model_download_authorized":False,"inference_authorized":False,"render_authorized":False,"blocked":460}
+    return {"raw_verified":len(data),"normalized_upstream_matches":{"oniguruma":onig==onig_up,"utf8proc":utf==utf_up},"frontend":{**frontend_inventory(data),**verify_frontend_closure(data,p.load(p.HERE/"frontend-dependency-inventory.json"))},"model_digest_corroborated":True,"reference_rights":reference_rights,"owner_cli_scope_approved":scope["internal_film_workflow_only"],"server_execution_authorized":False,"redistribution_authorized":False,"blockers":["remaining exact ZIP/Darts source lineage and header notices","frontend root licenses accepted; supplementary notices and shared binary embedded payload not fully verified; server excluded from planned installation","static/dynamic component inclusion and license obligations","owner acceptance of mirror provenance and intended model use","separate A2 approval"],"commercial_clearance":False,"installation_ready":False,"extraction_authorized":False,"installation_authorized":False,"executable_launch_authorized":False,"model_download_authorized":False,"inference_authorized":False,"render_authorized":False,"blocked":460}
 def main():
     p.validate_registry(p.load(p.HERE/"model-registry.json"))
     print(json.dumps(audit(*[p.load(p.HERE/n) for n in ("raw-rights-evidence.json","model-provenance-review.json","STATIC-DEPENDENCY-ACCEPTANCE.json")]),indent=2))
