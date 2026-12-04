@@ -32,6 +32,22 @@ def gate():
     p.require(m["candidate_url"]==URL and m["sha256"]==SHA and m["size_bytes"]==SIZE,"checkpoint registry binding")
     return d
 
+def verify_acceptance(record):
+    """Check accepted owner report bindings; not proof of local model execution."""
+    p.require(record["scope"]=="owner_measured_A3_checkpoint_integrity_accepted" and record["a3_accepted"] is True,"A3 acceptance scope")
+    r=record["owner_report"]
+    p.require(r=={"filename":"a3-checkpoint.json","bytes":1034,"sha256":"bc8bc4806969d6ea15413e64a79e4646db35b07be599b8f415c0fd617788498a"},"A3 report binding")
+    c=record["checkpoint"]
+    p.require((c["filename"],c["repository"],c["revision"],c["bytes"],c["sha256"],c["tensor_count"])==(NAME,REPOSITORY,REVISION,SIZE,SHA,1145),"A3 checkpoint acceptance")
+    p.require(c["integrity_verified"] is True and c["structure_verified"] is True and c["acquisition"]=="downloaded_verified" and c["download_bytes"]==SIZE,"A3 integrity evidence")
+    for key,value in DENIED.items():
+        p.require(type(record[key]) is type(value) and record[key]==value,"A3 acceptance authority")
+    p.require(record["model_download_authorized"] is False,"A3 acceptance does not authorize further acquisition")
+    for key,minimum in (("preflight",40*p.GIB),("postflight",RESERVE)):
+        d=record[key]
+        p.require(d["required_output_free_bytes"]==minimum and d["output_free_bytes"]>=minimum and d["system_free_bytes"]>=3*p.GIB,"A3 disk acceptance")
+    return record
+
 def approved_redirect(url):
     u=urllib.parse.urlsplit(url)
     h=u.hostname or ""
