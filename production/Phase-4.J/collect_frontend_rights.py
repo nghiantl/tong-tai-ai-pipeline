@@ -69,11 +69,67 @@ def collect():
         except (OSError,ValueError,KeyError,UnicodeError) as exc:row.update(status="unresolved",error=str(exc)[:500],metadata_match=False)
         results.append(row)
     return {"scope":"exact_frontend_metadata_and_source_license_text_only","packages":results,"package_count":len(results),"metadata_matches":sum(x.get("metadata_match") is True for x in results),"source_license_count":sum(bool(x.get("source_license")) for x in results),"npm_tarballs_downloaded":0,"packages_installed":0,"commercial_clearance":False,"installation_authorized":False,"inference_authorized":False,"render_authorized":False,"blocked":460}
+
+def unpack(record, limit):
+    p.require(type(record["bytes"]) is int and 0<record["bytes"]<=limit,"evidence byte limit")
+    p.require(isinstance(record["base64"],str) and len(record["base64"])<=4*((limit+2)//3),"encoded evidence limit")
+    b=base64.b64decode(record["base64"],validate=True)
+    p.require(len(b)==record["bytes"] and hashlib.sha256(b).hexdigest()==record["sha256"],"evidence byte/hash mismatch")
+    b.decode("utf-8")
+    return b
+
+def verify_report(report):
+    """Offline consistency only. Source origin and substantive rights need separate review."""
+    p.require(report["scope"]=="exact_frontend_metadata_and_source_license_text_only","frontend report scope")
+    for k in ("commercial_clearance","installation_authorized","inference_authorized","render_authorized"):
+        p.require(report[k] is False,"frontend authority escalation")
+    p.require(report["npm_tarballs_downloaded"]==0 and report["packages_installed"]==0 and report["blocked"]==460,"frontend scope escalation")
+    expected={(n,v):i for n,v,i in packages()}
+    rows=report["packages"]
+    p.require(isinstance(rows,list) and len(rows)==report["package_count"]==len(expected),"frontend report package count")
+    seen=set();matched=0;licenses=0;unresolved=[]
+    for row in rows:
+        name,version=row["package"],row["version"];key=(name,version)
+        p.require(key in expected and key not in seen,"unexpected or duplicate frontend package")
+        seen.add(key)
+        integrity=expected[key]
+        url="https://registry.npmjs.org/"+urllib.parse.quote(name,safe="")+"/"+version
+        p.require(row["metadata_url"]==url and row["lock_integrity"]==integrity and row["license_reviewed"] is False,"frontend metadata binding")
+        status=row["status"]
+        if status=="unresolved":
+            p.require(row["metadata_match"] is False and not row.get("source_license"),"unresolved row claims evidence")
+            unresolved.append(name+"@"+version)
+            continue
+        p.require(status in ("metadata_only","source_license_found") and row["metadata_match"] is True,"frontend status")
+        meta=json.loads(unpack(row["metadata"],512*1024))
+        p.require(meta["name"]==name and meta["version"]==version and meta.get("dist",{}).get("integrity")==integrity,"npm identity or lock integrity mismatch")
+        p.require(row["declared_license"]==meta.get("license"),"declared license mismatch")
+        matched+=1
+        source=row["source_license"]
+        if status=="metadata_only":
+            p.require(source is None,"unexpected source license")
+            unresolved.append(name+"@"+version)
+            continue
+        info=repo_info(meta)
+        p.require(info is not None and isinstance(source,dict),"missing pinned source binding")
+        repo,rev,directory=info
+        candidates=([directory+"/LICENSE",directory+"/LICENSE.md",directory+"/LICENSE.txt"] if directory else [])+["LICENSE","LICENSE.md","LICENSE.txt","LICENSE-MIT"]
+        path=source["path"]
+        p.require(source["repo"]==repo and source["revision"]==rev and path in candidates and source["url"]=="https://raw.githubusercontent.com/"+repo+"/"+rev+"/"+path,"source license location mismatch")
+        unpack(source,128*1024)
+        licenses+=1
+    p.require(seen==set(expected) and matched==report["metadata_matches"] and licenses==report["source_license_count"],"frontend summary mismatch")
+    return {"package_count":len(seen),"metadata_matches":matched,"source_license_count":licenses,"unresolved":unresolved,"byte_consistency_verified":True,"source_authenticity_verified":False,"embedded_payload_verified":False,"commercial_clearance":False,"installation_authorized":False,"inference_authorized":False,"render_authorized":False,"blocked":460}
+
 def main():
-    a=argparse.ArgumentParser();a.add_argument("--out",required=True,type=Path);x=a.parse_args()
+    a=argparse.ArgumentParser();m=a.add_mutually_exclusive_group(required=True);m.add_argument("--out",type=Path);m.add_argument("--verify",type=Path);x=a.parse_args()
+    if x.verify is not None:
+        p.require(x.verify.is_file() and x.verify.stat().st_size<=40*1024*1024,"bounded evidence JSON required")
+        print(json.dumps(verify_report(p.load(x.verify)),indent=2));return
     p.require(x.out.is_absolute() and x.out.drive.upper()=="D:" and x.out.parent.is_dir() and x.out.parent.resolve()==x.out.parent,"existing D evidence directory")
     p.require(x.out.name=="frontend-rights-metadata.json" and not x.out.exists(),"new evidence report required")
     r=collect()
+    verify_report(r)
     with x.out.open("x",encoding="utf-8",newline="\n") as f:json.dump(r,f,indent=2,ensure_ascii=True);f.write("\n")
     print(json.dumps({k:v for k,v in r.items() if k!="packages"},indent=2))
 if __name__=="__main__":main()
