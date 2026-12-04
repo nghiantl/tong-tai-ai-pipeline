@@ -55,7 +55,7 @@ def png_dimensions(path,expected=(1080,1920)):
             if first:
                 p.require(typ==b"IHDR" and n==13,"PNG header")
                 w,h,depth,color,comp,fil,inter=struct.unpack(">IIBBBBB",b)
-                p.require((w,h)==tuple(expected) and 0<w<=1920 and 0<h<=1920 and depth==8 and color in (2,6) and comp==fil==inter==0,"PNG format")
+                p.require((w,h)==tuple(expected) and 0<w<=1920 and 0<h<=1920 and depth==8 and color in (2,6) and comp==fil==inter==0,"PNG format: "+json.dumps({"expected_dimensions":list(expected),"actual_dimensions":[w,h],"bit_depth":depth,"color_type":color,"compression":comp,"filter":fil,"interlace":inter}))
                 dims=(w,h);stride=w*(3 if color==2 else 4)+1;first=False
             else:p.require(typ!=b"IHDR","duplicate header")
             if typ==b"IDAT":
