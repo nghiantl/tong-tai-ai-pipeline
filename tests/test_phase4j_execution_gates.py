@@ -49,6 +49,23 @@ class ExecutionGateTests(unittest.TestCase):
         with patch.object(acq,"A2_APPROVAL_SHA256",None),self.assertRaises(ValueError):acq.gate()
     def test_a2_requires_offline(self):
         with self.assertRaises(ValueError):acq.smoke(False)
+    def test_a2_preflight_is_stage_specific(self):
+        m={"system_free_bytes":4*p.GIB,"output_free_bytes":2*p.GIB,"total_ram_bytes":16*p.GIB,"available_ram_bytes":3*p.GIB,"avx2":True,"findings":["output_disk_with_download_reserve_low_or_unknown","total_ram_low_or_unknown"],"preflight_pass":False}
+        r=acq.a2_preflight_report(m,"AMD64")
+        self.assertTrue(r["preflight_pass"])
+        self.assertFalse(r["full_pipeline_preflight_pass"])
+        self.assertFalse(r["inference_authorized"])
+        self.assertTrue(p.findings(m["system_free_bytes"],m["output_free_bytes"],m["total_ram_bytes"],m["available_ram_bytes"],True))
+    def test_a2_preflight_boundaries(self):
+        m={**acq.A2_LIMITS,"avx2":True}
+        self.assertTrue(acq.a2_preflight_report(m,"x86_64")["preflight_pass"])
+        for key in acq.A2_LIMITS:
+            for value in (None,acq.A2_LIMITS[key]-1):
+                r=acq.a2_preflight_report({**m,key:value},"AMD64")
+                self.assertFalse(r["preflight_pass"])
+                self.assertEqual(r["findings"][0]["resource"],key)
+        self.assertFalse(acq.a2_preflight_report({**m,"avx2":False},"AMD64")["preflight_pass"])
+        self.assertFalse(acq.a2_preflight_report(m,"ARM64")["preflight_pass"])
     def test_a2_inventory_lock(self):
         d=p.load(p.HERE/"CLI-SUBSET-ACCEPTANCE.json")
         rows=d["planned_files"]+d["excluded_files"]
