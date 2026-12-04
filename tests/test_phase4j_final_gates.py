@@ -81,4 +81,56 @@ class FinalRightsTests(unittest.TestCase):
         self.assertEqual(len(r["jobs"]),12)
         self.assertEqual(r["approved"],0)
         self.assertFalse(r["image_generation_authorized"])
+
+class FrontendMetadataTests(unittest.TestCase):
+    def report(self):
+        import urllib.parse
+        import collect_frontend_rights as c
+        rows=[]
+        for name,version,integrity in c.packages():
+            rows.append({"package":name,"version":version,"lock_integrity":integrity,"metadata_url":"https://registry.npmjs.org/"+urllib.parse.quote(name,safe="")+"/"+version,"license_reviewed":False,"metadata_match":False,"status":"unresolved"})
+        return {"scope":"exact_frontend_metadata_and_source_license_text_only","packages":rows,"package_count":36,"metadata_matches":0,"source_license_count":0,"npm_tarballs_downloaded":0,"packages_installed":0,"commercial_clearance":False,"installation_authorized":False,"inference_authorized":False,"render_authorized":False,"blocked":460}
+    def one_source(self):
+        import json
+        import collect_frontend_rights as c
+        d=self.report();r=d["packages"][0];rev="a"*40
+        meta={"name":r["package"],"version":r["version"],"dist":{"integrity":r["lock_integrity"]},"license":"MIT","repository":{"url":"https://github.com/example/repo.git"},"gitHead":rev}
+        r.update(status="source_license_found",metadata_match=True,metadata=c.pack(json.dumps(meta).encode()),declared_license="MIT",source_license={"repo":"example/repo","revision":rev,"path":"LICENSE","url":"https://raw.githubusercontent.com/example/repo/"+rev+"/LICENSE",**c.pack(b"synthetic license")})
+        d.update(metadata_matches=1,source_license_count=1)
+        return d
+    def test_missing_metadata_is_not_clearance(self):
+        import collect_frontend_rights as c
+        r=c.verify_report(self.report())
+        self.assertEqual(len(r["unresolved"]),36)
+        self.assertFalse(r["commercial_clearance"])
+    def test_valid_synthetic_source(self):
+        import collect_frontend_rights as c
+        r=c.verify_report(self.one_source())
+        self.assertEqual(r["source_license_count"],1)
+        self.assertFalse(r["source_authenticity_verified"])
+    def test_tampered_source(self):
+        import collect_frontend_rights as c
+        d=self.one_source();d["packages"][0]["source_license"]["base64"]="YQ=="
+        with self.assertRaises(ValueError):c.verify_report(d)
+    def test_unpinned_source_location(self):
+        import collect_frontend_rights as c
+        d=self.one_source();d["packages"][0]["source_license"]["path"]="README.md"
+        with self.assertRaises(ValueError):c.verify_report(d)
+    def test_tampered_manifest(self):
+        import collect_frontend_rights as c
+        d=self.one_source();d["packages"][0]["metadata"]["sha256"]="0"*64
+        with self.assertRaises(ValueError):c.verify_report(d)
+    def test_duplicate(self):
+        import collect_frontend_rights as c
+        d=self.report();d["packages"][1]=d["packages"][0]
+        with self.assertRaises(ValueError):c.verify_report(d)
+    def test_summary_tampering(self):
+        import collect_frontend_rights as c
+        d=self.report();d["metadata_matches"]=36
+        with self.assertRaises(ValueError):c.verify_report(d)
+    def test_scope_escalation(self):
+        import collect_frontend_rights as c
+        d=self.report();d["commercial_clearance"]=True
+        with self.assertRaises(ValueError):c.verify_report(d)
+
 if __name__=="__main__":unittest.main()
