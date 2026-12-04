@@ -42,6 +42,13 @@ class PreparationTests(unittest.TestCase):
         for key,value in (("bytes",1),("sha256","0"*64)):
             d=copy.deepcopy(self.docs);d[1]["allowlist_candidates"][1][key]=value
             with self.assertRaises(ValueError):a.audit(*d)
+    def test_license_hash_binding(self):
+        for i,key in ((0,"model"),(0,"runtime"),(3,"model"),(3,"runtime")):
+            d=copy.deepcopy(self.docs);d[i][key]["license_sha256"]="0"*64
+            with self.assertRaises(ValueError):a.audit(*d)
+        for i in (0,1):
+            d=copy.deepcopy(self.docs);d[2]["components"][i]["license_sha256"]=None
+            with self.assertRaises(ValueError):a.audit(*d)
     def test_rights(self):
         d=copy.deepcopy(self.docs);d[2]["components"][0]["cleared"]=True
         with self.assertRaises(ValueError):a.audit(*d)
