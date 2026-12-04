@@ -45,3 +45,17 @@ Submit only frontend-artifact-notices.json. This report records actual package i
 
 ## Owner npm root-license audit accepted — 2026-12-04
 Owner report frontend-artifact-notices.json (SHA256 734ddca2672218331cde5d9b3b7d306abc8ddad9888428b3d5f7fc6c7c2699f7) at d12bbca: 36/36 root licenses, 8,551,714 archive bytes, zero installed or executed packages. Reviewer checked all reported SRI strings against the pinned lock, decoded and checked all 36 notice SHA256 values; original archive bytes not retained for independent rehash. CI #196 passed both operating systems. See FRONTEND-ARTIFACT-ACCEPTANCE.json. Do not repeat completed metadata or root-license acquisition. TypeScript ThirdPartyNoticeText was missed by the original filename matcher; exact pinned source notice and Babel parser AUTHORS/LICENSE source records have now been retained, with package-byte correspondence still open. Matcher corrected for future use. Embedded server payload, unresolved vendored lineage, reference rights, and model-use acceptance remain open. No new authority inferred. Consider a separately approved CLI-only internal runtime scope (exclude server, no redistribution) to reduce unnecessary frontend execution exposure; this is a proposal, not clearance. No A2, A3 or inference authorized. All 460 remain blocked.
+
+## CPU CLI-only scope approved — 2026-12-04
+The owner approved internal CPU CLI-only use, no WebUI Server and no runtime redistribution. CLI-SCOPE-APPROVAL.json records this scope only, not A2 installation/execution, model or reference rights. cli_scope.py verifies the exact 25-member pinned archive, selects a prospective 22-member subset (sd-cli.exe, 17 DLLs including dynamic CPU variants, four bundled license notices), excludes sd-server.exe and both server startup scripts, rejects unexpected members/GPU imports and verifies the selected static dependency closure. A2 staging and all later existing-runtime checks now reject the server-containing installation. The original archive remains unchanged in quarantine. The actual selected list requires the owner's existing archive, not synthetic CI. The following read-only command produces a single JSON without downloading, extracting or launching anything:
+
+```powershell
+git pull --ff-only origin feat/phase-4j-shot-image-qualification
+$archive = "D:\AI-Models\StableDiffusion\Downloads\Quarantine\sd-master-95bb623-bin-win-cpu-x64.zip"
+$evidence = "D:\Phase4J-UAT\Final-Rights-20261204-171522"
+py -3.11 production/Phase-4.J/cli_scope.py --archive "$archive" --out "$evidence\cli-only-subset.json"
+if ($LASTEXITCODE -ne 0) { throw "CLI scope audit failed" }
+Get-FileHash "$evidence\cli-only-subset.json" -Algorithm SHA256
+
+```
+Submit cli-only-subset.json after current CI succeeds; do not repeat the 36 npm package audit. CLI-only exclusion limits exposure, not proof that shared DLLs lack embedded frontend or other static code. Modified native source lineage and notices, owner reference and conditional model-use rights, and separate A2 approval still remain. No new execution or download authority. Production Lock 460 blocked, no auto merge.
