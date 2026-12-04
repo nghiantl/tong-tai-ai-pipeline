@@ -1,0 +1,92 @@
+{
+  "scope": "source_review_not_binary_sbom",
+  "source_evidence": [
+    "license-metadata-evidence.json",
+    "dependency-evidence.json",
+    "A1-ACCEPTANCE.json"
+  ],
+  "components": [
+    {
+      "component": "stable-diffusion.cpp",
+      "license": "MIT",
+      "evidence": "source_and_normalized_bundled_notice"
+    },
+    {
+      "component": "ggml",
+      "license": "MIT",
+      "evidence": "source_and_normalized_bundled_notice"
+    },
+    {
+      "component": "libwebp / sharpyuv",
+      "license": "BSD-3-Clause and patent grant",
+      "evidence": "source_and_normalized_bundled_notice"
+    },
+    {
+      "component": "libwebm",
+      "license": "BSD-3-Clause and patent grant",
+      "evidence": "source_and_normalized_bundled_notice"
+    },
+    {
+      "component": "Oniguruma 6.9.10",
+      "license": "BSD-2-Clause declared",
+      "evidence": "exact vendored notice pending"
+    },
+    {
+      "component": "utf8proc",
+      "license": "MIT and Unicode data terms declared",
+      "evidence": "exact vendored notice pending"
+    },
+    {
+      "component": "miniz / ZIP",
+      "license": "not locked",
+      "evidence": "exact source notice pending"
+    },
+    {
+      "component": "nlohmann/json",
+      "license": "not locked",
+      "evidence": "exact source notice pending"
+    },
+    {
+      "component": "Darts",
+      "license": "not locked",
+      "evidence": "exact source notice pending"
+    },
+    {
+      "component": "cpp-httplib",
+      "license": "not locked",
+      "evidence": "exact source notice pending"
+    },
+    {
+      "component": "STB Image family",
+      "license": "not locked",
+      "evidence": "exact source notice pending"
+    },
+    {
+      "component": "sdcpp-webui",
+      "license": "not locked",
+      "evidence": "frontend build and dependency evidence pending"
+    },
+    {
+      "component": "CUTLASS",
+      "license": "not reviewed",
+      "evidence": "CUDA branch excluded from intended use; static inclusion not independently established"
+    },
+    {
+      "component": "MSVC / OpenMP",
+      "license": "not locked",
+      "evidence": "actual import and local availability pending"
+    }
+  ],
+  "remaining": [
+    "Exact vendored notice text and hashes",
+    "Static linkage and dynamic plugin load review",
+    "Frontend bundled code review",
+    "Windows10 and MSVC/OpenMP local prerequisites",
+    "Model mirror provenance and owner reference rights"
+  ],
+  "rights_confirmed": false,
+  "commercial_clearance": false,
+  "installation_authorized": false,
+  "inference_authorized": false,
+  "render_authorized": false
+}
