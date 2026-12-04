@@ -31,7 +31,18 @@
     "basis": "explicit_owner_confirmation",
     "independently_verified_legal_title": false
   },
-  "owner_commercial_use_acceptance": null,
+  "owner_commercial_use_acceptance": {
+    "scope": "internal_fictional_film_only",
+    "accepted": true,
+    "approval_date": "2026-12-04",
+    "checkpoint_sha256": "6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa",
+    "revision": "f03de327dd89b501a01da37fc5240cf4fdba85a1",
+    "license": "CreativeML OpenRAIL-M",
+    "license_sha256": "be351ebe7ac01bcdbb018639aadcfd38f136b7dc3f2a3d4d3a24db51d1b210ef",
+    "original_publisher_authenticated": false,
+    "mirror_provenance_limit_accepted": true,
+    "license_conditions_accepted": true
+  },
   "redistribution_authorized": false,
   "model_download_authorized": false,
   "inference_authorized": false,
