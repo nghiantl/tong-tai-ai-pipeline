@@ -76,6 +76,7 @@ def existing_runtime(archive_path,directory):
     """Read-only comparison; never creates or extracts anything."""
     a=archive_audit.verify_pinned_runtime(archive_path)
     p.require(directory.is_dir() and not directory.is_symlink(),"existing runtime directory required")
+    cli_scope.verify_accepted_inventory(a["files"])
     keep,excluded=cli_scope.select(a["files"])
     expected={x["path"]:x for x in keep}
     actual={}
