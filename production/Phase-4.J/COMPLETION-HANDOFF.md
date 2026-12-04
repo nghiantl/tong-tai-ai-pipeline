@@ -127,3 +127,6 @@ Get-FileHash "$out.zip" -Algorithm SHA256
 
 ```
 Submit the ZIP of the report, 8 logs and 8 neutral benchmark images only, not the runtime, reference assets or model. On failure, retain report/logs and attempt marker, do not delete or automatically rerun. No production or reference inference, no auto merge, all 460 shots blocked. Measured runtime acceptance awaits actual evidence and target checks.
+
+## Benchmark Windows environment hotfix
+Owner preflight at 48a9251 passed (available RAM 10,439,962,624 bytes), but runner failed at env["SystemRoot"] before creation of attempt marker or launch. Python Windows os.environ is case-insensitive, unlike a copied dict. Normalize and validate SYSTEMROOT and SYSTEMDRIVE, use shared offline_env in benchmark/reference/shot runners, preserve offline flags, D temp, restricted PATH and resource guard. Regression fixtures cover uppercase, mixed case, missing/conflicting values. CI #246 passed on prior head; hotfix CI required before retry. No benchmark run consumed by this error; retain existing approval and do not delete any attempt marker. Retry the existing instructions after pulling and fresh preflight. All production/reference gates remain unchanged.
