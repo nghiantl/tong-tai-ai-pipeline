@@ -42,9 +42,9 @@ def run(plan,selection,out,offline):
     lock=out/".reference.lock";handle=lock.open("x")
     try:
         target.mkdir();p.require(target.resolve()==target,"trial path")
-        env=dict(os.environ);env["PATH"]=str(acq.TARGET)+os.pathsep+str(Path(env["SystemRoot"])/"System32");env["HF_HUB_OFFLINE"]="1";env["TRANSFORMERS_OFFLINE"]="1";env["TEMP"]=env["TMP"]=r"D:\AI-Models\Temp"
+        env=guard.offline_env(acq.TARGET,temp=Path(r"D:\AI-Models\Temp"))
         p.require(Path(env["TEMP"]).is_dir(),"existing D temp")
-        b=q.benchmark_plan();stats=guard.guarded_run(argv,acq.TARGET,env,log,b["timeout_seconds"],b["ram_ceiling_bytes"],Path(env["SystemDrive"]+"/"),out,b["system_reserve_bytes"],b["output_reserve_bytes"])
+        b=q.benchmark_plan();stats=guard.guarded_run(argv,acq.TARGET,env,log,b["timeout_seconds"],b["ram_ceiling_bytes"],Path(env["SYSTEMDRIVE"]+"/"),out,b["system_reserve_bytes"],b["output_reserve_bytes"])
         p.require(stats["exit_code"]==0 and not stats["timed_out"] and not stats["resource_guard_triggered"],"trial execution failed")
         q.png_dimensions(image,(settings["width"],settings["height"]))
         result={"scope":"reference_trial_only","shot_id":j["shot_id"],"trial_id":trial,"selection_sha256":q.digest(selection),"source_fingerprint":j["source_fingerprint"],"settings":settings,"cache_key":key,"image":{"path":image.relative_to(out).as_posix(),"sha256":p.sha(image)},"log":{"path":log.relative_to(out).as_posix(),"sha256":p.sha(log)},"resource":stats,"identity_approved":False,"owner_approved":False,"render_authorized":False}
