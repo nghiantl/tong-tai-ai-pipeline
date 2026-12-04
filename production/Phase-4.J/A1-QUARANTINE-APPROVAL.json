@@ -1,0 +1,41 @@
+{
+  "scope": "A1_runtime_quarantine_only",
+  "owner_approved": true,
+  "approval_date": "2026-12-04",
+  "tested_code_head": "9944c1a37b4d5f2b5fd43f18e97e792d5e80b4ec",
+  "ci_run": 47288431718,
+  "ci_number": 149,
+  "asset": {
+    "release": "master-1173-95bb623",
+    "commit": "95bb623c301d6d7ececcc70c474bec8958afe36f",
+    "filename": "sd-master-95bb623-bin-win-cpu-x64.zip",
+    "bytes": 19133970,
+    "sha256": "e0cabf6defd59998c0a630158b194e84baf2609eb87e087e54e1f3bebc5a0ba5",
+    "url": "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1173-95bb623/sd-master-95bb623-bin-win-cpu-x64.zip",
+    "destination": "D:\\AI-Models\\StableDiffusion\\Downloads\\Quarantine"
+  },
+  "quarantine_download_authorized": true,
+  "general_download_authorized": false,
+  "model_download_authorized": false,
+  "adapter_download_authorized": false,
+  "extraction_authorized": false,
+  "installation_authorized": false,
+  "executable_launch_authorized": false,
+  "inference_authorized": false,
+  "render_authorized": false,
+  "paid_services_authorized": false,
+  "cuda_authorized": false,
+  "rights_confirmed": false,
+  "blocked": 460,
+  "actual_archive_verified": false,
+  "conditions": [
+    "Verify exact tested code and CI149 before use",
+    "Fresh Windows D drive preflight must pass",
+    "Only owner manually downloads exact pinned asset into quarantine, no overwrite",
+    "Temporary .partial file, verify length and SHA256 before rename",
+    "Read-only pinned-runtime audit, no extraction or execution",
+    "Report all binary inventory and license mismatches for review",
+    "Separate approval for A2/A3"
+  ],
+  "note": "Narrow human acquisition permission only, existing general policy and validators remain fail-closed. This record does not grant programmatic download or execution."
+}
