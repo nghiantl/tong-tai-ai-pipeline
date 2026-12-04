@@ -170,6 +170,22 @@ class FrontendArtifactTests(unittest.TestCase):
     def test_artifact_approval_bound(self):
         import audit_frontend_artifacts as a
         a.approval()
+    def test_artifact_approval_line_endings(self):
+        import audit_frontend_artifacts as a
+        from unittest.mock import patch
+        raw=(p.HERE/"FRONTEND-ARTIFACT-APPROVAL.json").read_bytes().replace(b"\r\n",b"\n")
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t)
+            f=root/"FRONTEND-ARTIFACT-APPROVAL.json"
+            with patch.object(p,"HERE",root):
+                for data in (raw,raw.replace(b"\n",b"\r\n")):
+                    f.write_bytes(data)
+                    self.assertEqual(a.approval_digest(f),a.APPROVAL_SHA256)
+                    a.approval()
+                for data in (raw.replace(b'"download_authorized":true',b'"download_authorized":false'),raw+b" ",raw.replace(b'"package_install_authorized":false',b'"package_install_authorized":true')):
+                    f.write_bytes(data)
+                    with self.assertRaisesRegex(ValueError,"artifact approval binding"):
+                        a.approval()
     def test_artifact_missing_license_visible(self):
         import audit_frontend_artifacts as a
         import io, json, tarfile, base64
