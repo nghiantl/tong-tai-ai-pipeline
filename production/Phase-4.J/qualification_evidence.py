@@ -17,7 +17,18 @@ def bindings(report):
     p.require(report["mode"]=="measured_local" and report["runtime_archive_sha256"]==q.RUNTIME and report["cli_sha256"]==q.CLI and report["model_sha256"]==q.MODEL,"measured runtime/model binding")
     p.require(report["offline_owner_confirmed"] is True and report["backend"]=="CPU","offline CPU declaration")
     p.require(report["render_authorized"] is False and report["blocked"]==460,"production lock")
-def benchmark(report,root):
+def benchmark_png(path,case):
+    """Record known runtime rounding in measurements, never waive target dimensions."""
+    expected=(case["width"],case["height"])
+    try:
+        actual=q.png_dimensions(path,expected)
+    except ValueError:
+        # The uploaded B04 evidence establishes only this particular mismatch.
+        p.require(case["id"] in ("B04","B06") and expected==(432,768),"unexpected benchmark PNG mismatch")
+        actual=q.png_dimensions(path,(448,768))
+    return {"actual_dimensions":list(actual),"dimension_target_met":actual==expected}
+
+def benchmark(report,root,partial=False):
     bindings(report)
     plan=q.benchmark_plan()
     p.require(report["plan_sha256"]==q.digest(plan),"benchmark plan binding")
@@ -33,11 +44,21 @@ def benchmark(report,root):
         p.require(number(run["min_system_free_bytes"],plan["system_reserve_bytes"],2**63) and number(run["min_output_free_bytes"],plan["output_reserve_bytes"],2**63),"disk reserve")
         for k in ("log","image"):
             f=file_bound(root,run[k]);p.require(f.resolve() not in paths,"reused benchmark artifact");paths.add(f.resolve())
-            if k=="image":q.png_dimensions(f,(case["width"],case["height"]))
+            if k=="image":
+                dimensions=benchmark_png(f,case)
+                if "actual_dimensions" in run or "dimension_target_met" in run:
+                    p.require(run.get("actual_dimensions")==dimensions["actual_dimensions"] and run.get("dimension_target_met") is dimensions["dimension_target_met"],"benchmark dimension evidence")
+                else:
+                    p.require(dimensions["dimension_target_met"],"missing explicit dimension deviation")
         target=case["target_seconds"]
-        results.append({"case":key[0],"repeat":key[1],"elapsed_seconds":run["elapsed_seconds"],"peak_job_memory_bytes":run["peak_job_memory_bytes"],"target_met":target is None or run["elapsed_seconds"]<=target})
-    p.require(seen==set(expected),"missing benchmark runs")
-    return {"runs_verified":len(seen),"resource_bounds_met":True,"targets_met":all(x["target_met"] for x in results),"results":results,"measurement_source":"owner evidence; independent byte and schema checks, not independent instrumentation","owner_approved":False,**q.DENIED}
+        results.append({"case":key[0],"repeat":key[1],"elapsed_seconds":run["elapsed_seconds"],"peak_job_memory_bytes":run["peak_job_memory_bytes"],"target_met":target is None or run["elapsed_seconds"]<=target,**dimensions})
+    if partial:
+        p.require(list((r["case"],r["repeat"]) for r in report["runs"])==list(expected)[:4],"exact interrupted prefix required")
+    else:p.require(seen==set(expected),"missing benchmark runs")
+    complete=seen==set(expected)
+    time_ok=all(x["target_met"] for x in results)
+    dimensions_ok=all(x["dimension_target_met"] for x in results)
+    return {"runs_verified":len(seen),"resource_bounds_met":True,"complete":complete,"time_targets_met":time_ok,"dimensions_met":dimensions_ok,"targets_met":complete and time_ok and dimensions_ok,"results":results,"measurement_source":"owner evidence; independent byte and schema checks, not independent instrumentation","owner_approved":False,**q.DENIED}
 def shots(plan,report,root):
     bindings(report)
     p.require(plan["scope"]=="measured_plan_only" and report["plan_sha256"]==q.digest(plan),"measured shot plan binding")
