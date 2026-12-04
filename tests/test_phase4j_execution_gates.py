@@ -74,6 +74,14 @@ class ExecutionGateTests(unittest.TestCase):
         self.assertEqual(d["sha256"],p.MODEL_SHA)
         for key in a3.DENIED:
             self.assertEqual(d[key],a3.DENIED[key])
+    def test_a3_measured_acceptance(self):
+        d=p.load(p.HERE/"A3-ACCEPTANCE.json")
+        self.assertTrue(a3.verify_acceptance(d)["a3_accepted"])
+        for key,value in (("sha256","0"*64),("tensor_count",1),("bytes",1),("structure_verified",False)):
+            bad=copy.deepcopy(d);bad["checkpoint"][key]=value
+            with self.assertRaises(ValueError):a3.verify_acceptance(bad)
+        bad=copy.deepcopy(d);bad["inference_authorized"]=True
+        with self.assertRaises(ValueError):a3.verify_acceptance(bad)
     def test_a3_stream_integrity(self):
         data=b"synthetic checkpoint fixture"
         dest=io.BytesIO()
