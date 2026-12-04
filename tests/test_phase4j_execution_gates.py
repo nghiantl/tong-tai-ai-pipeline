@@ -100,6 +100,30 @@ class ExecutionGateTests(unittest.TestCase):
         self.assertEqual(cli_scope.verify_accepted_inventory(rows)["planned_bytes"],49538673)
         bad=copy.deepcopy(rows);bad[0]["sha256"]="a"*64
         with self.assertRaises(ValueError):cli_scope.verify_accepted_inventory(bad)
+    def test_windows_env_casing(self):
+        for source in ({"SYSTEMROOT":r"C:\WINDOWS","SYSTEMDRIVE":"C:","PATH":"old"},
+                       {"SystemRoot":r"C:\WINDOWS","SystemDrive":"C:","Path":"old"},
+                       {"systemroot":r"C:\WINDOWS","systemdrive":"C:","path":"old"}):
+            env=guard.normalize_windows_env(source)
+            self.assertEqual(env["SYSTEMROOT"],r"C:\WINDOWS")
+            self.assertEqual(env["SYSTEMDRIVE"],"C:")
+            self.assertEqual(env["PATH"],"old")
+        for bad in ({},{"SYSTEMROOT":r"C:\WINDOWS","SYSTEMDRIVE":"D:"},
+                    {"SYSTEMROOT":r"C:\WINDOWS","SystemRoot":r"C:\Other","SYSTEMDRIVE":"C:"}):
+            with self.assertRaises(ValueError):guard.normalize_windows_env(bad)
+    def test_offline_env_normalization(self):
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as t,patch.object(Path,"is_dir",return_value=True):
+            root=Path(t)
+            env=guard.offline_env(root,{"SYSTEMROOT":r"C:\WINDOWS","SYSTEMDRIVE":"C:","Path":"old","https_proxy":"old","Temp":"old"},root)
+            self.assertEqual(env["SYSTEMDRIVE"],"C:")
+            self.assertEqual(env["HF_HUB_OFFLINE"],"1")
+            self.assertEqual(env["TRANSFORMERS_OFFLINE"],"1")
+            self.assertEqual(env["TEMP"],str(root))
+            self.assertEqual(env["TMP"],str(root))
+            self.assertNotIn("HTTPS_PROXY",env)
+            self.assertNotIn("Path",env)
+            self.assertTrue(env["PATH"].startswith(str(root)+os.pathsep))
     def test_benchmark_approval_scope(self):
         d=bench.gate()
         self.assertTrue(d["benchmark_inference_authorized"])
