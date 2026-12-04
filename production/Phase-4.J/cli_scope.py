@@ -1,5 +1,5 @@
 """Scope-only CPU CLI policy. No extraction, launch, download, or legal clearance."""
-import argparse,json,re
+import argparse,json,re,hashlib
 from pathlib import Path
 import prepare as p
 import archive_audit as archive
@@ -34,8 +34,20 @@ def select(rows):
     p.require(next(r["sha256"] for r in keep if r["path"]=="sd-cli.exe")==CLI,"CLI fingerprint")
     return keep,excluded
 
+def verify_accepted_inventory(rows):
+    d=p.load(p.HERE/"CLI-SUBSET-ACCEPTANCE.json")
+    accepted=d["planned_files"]+d["excluded_files"]
+    canonical=lambda values:json.dumps(sorted(values,key=lambda r:r["path"]),sort_keys=True,separators=(",",":"),allow_nan=False).encode("ascii")
+    p.require(hashlib.sha256(canonical(accepted)).hexdigest()=="fb47d673e55843631cdd1220f297abda9f7a8aaaacb4732b5d646dc8bd429951","accepted CLI inventory digest")
+    p.require(canonical(rows)==canonical(accepted),"archive differs from accepted CLI inventory")
+    p.require(d["scope"]=="owner_cli_subset_read_only_accepted" and d["runtime_archive_sha256"]==RUNTIME and d["planned_bytes"]==49538673 and d["archive_uncompressed_bytes"]==51460669 and d["blocked"]==460,"acceptance binding")
+    for k in ("server_execution_authorized","redistribution_authorized","installation_authorized","model_download_authorized","inference_authorized","render_authorized","commercial_clearance"):
+        p.require(d[k] is False,"acceptance scope escalation")
+    return d
+
 def plan(path):
     a=archive.verify_pinned_runtime(path)
+    verify_accepted_inventory(a["files"])
     keep,excluded=select(a["files"])
     d=deps.audit(path)
     included={r["path"].lower() for r in keep}
