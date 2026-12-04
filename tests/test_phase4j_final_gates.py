@@ -164,7 +164,22 @@ class FrontendArtifactTests(unittest.TestCase):
         with self.assertRaises(ValueError):a.inspect(b,"demo","2.0.0",h)
     def test_artifact_approval_required(self):
         import audit_frontend_artifacts as a
-        with self.assertRaises(ValueError):a.approval()
+        from unittest.mock import patch
+        with patch.object(a,"APPROVAL_SHA256",None):
+            with self.assertRaises(ValueError):a.approval()
+    def test_artifact_approval_bound(self):
+        import audit_frontend_artifacts as a
+        a.approval()
+    def test_artifact_missing_license_visible(self):
+        import audit_frontend_artifacts as a
+        import io, json, tarfile, base64
+        out=io.BytesIO()
+        with tarfile.open(fileobj=out,mode="w:gz") as t:
+            root=tarfile.TarInfo("package");root.type=tarfile.DIRTYPE;t.addfile(root)
+            b=json.dumps({"name":"demo","version":"1.0.0","license":"MIT"}).encode()
+            m=tarfile.TarInfo("package/package.json");m.size=len(b);t.addfile(m,io.BytesIO(b))
+        raw=out.getvalue();h="sha512-"+base64.b64encode(hashlib.sha512(raw).digest()).decode()
+        self.assertFalse(a.inspect(raw,"demo","1.0.0",h)["root_license_present"])
     def test_artifact_scoped_url(self):
         import audit_frontend_artifacts as a
         self.assertEqual(a.official_url("@vue/shared","3.5.32"),"https://registry.npmjs.org/@vue/shared/-/shared-3.5.32.tgz")
