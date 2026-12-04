@@ -69,7 +69,7 @@ def run(plan,selection,out,offline):
         f=target/"candidate.json";p.require(f.is_file(),"partial candidate; inspect before recovery")
         row=p.load(f)
         p.require(row["cache_key"]==key and row["source_fingerprint"]==job["source_fingerprint"] and row["id"]==cid and row["kind"]==kind and row["corrects"]==parent,"cache input mismatch")
-        ev.file_bound(out,row["image"]);ev.file_bound(out,row["log"]);q.png_dimensions(image,(selection["settings"]["width"],selection["settings"]["height"]))
+        p.require(ev.file_bound(out,row["image"]).resolve()==image.resolve() and ev.file_bound(out,row["log"]).resolve()==log.resolve(),"cache path binding");q.png_dimensions(image,(selection["settings"]["width"],selection["settings"]["height"]))
         return {**row,"cache_hit":True}
     lock=out/".qualification.lock"
     handle=lock.open("x")
@@ -85,10 +85,38 @@ def run(plan,selection,out,offline):
         row={"shot_id":job["shot_id"],"source_fingerprint":job["source_fingerprint"],"id":cid,"kind":kind,"corrects":parent,"settings":selection["settings"],"cache_key":key,"image":{"path":image.relative_to(out).as_posix(),"sha256":p.sha(image)},"log":{"path":log.relative_to(out).as_posix(),"sha256":p.sha(log)},"resource":stats,"owner_approved":False,"render_authorized":False,"cache_hit":False}
         bench.atomic_report(target/"candidate.json",row);return row
     finally:handle.close();lock.unlink()
+def upscale(plan,selection,out,offline):
+    approval=gate(plan)
+    p.require(platform.system()=="Windows" and offline is True,"Windows offline confirmation required")
+    p.require(out.is_absolute() and out.parent==Path(r"D:\Phase4J-UAT") and out.is_dir() and out.resolve()==out and re.fullmatch(r"Shot-Qualification-[A-Za-z0-9-]+",out.name),"dedicated workspace")
+    p.require(p.preflight(Path(r"D:\AI-Models"))["preflight_pass"],"fresh preflight")
+    job={x["shot_id"]:x for x in plan["jobs"]}[selection["shot_id"]]
+    cid=selection["id"];p.require(cid in ("C1","C2","C3"),"candidate id")
+    target=out/job["shot_id"]/cid
+    p.require(target.is_dir() and target.resolve()==target,"candidate directory")
+    row=p.load(target/"candidate.json")
+    p.require(row["source_fingerprint"]==job["source_fingerprint"] and row["id"]==cid,"candidate source")
+    _,key=settings_for(job,row["settings"]);p.require(row["cache_key"]==key,"candidate cache")
+    image=ev.file_bound(out,row["image"]);p.require(image.resolve()==(target/"candidate.png").resolve(),"candidate path")
+    q.png_dimensions(image,(row["settings"]["width"],row["settings"]["height"]))
+    ffmpeg=Path(approval["ffmpeg_path"])
+    p.require(ffmpeg.is_absolute() and ffmpeg.name.lower()=="ffmpeg.exe" and ffmpeg.is_file() and p.sha(ffmpeg)==approval["ffmpeg_sha256"],"approved FFmpeg fingerprint")
+    final=target/"final.png";meta=target/"upscale.json";log=target/"upscale.log"
+    p.require(not any(x.exists() for x in (final,meta,log)),"no upscale overwrite")
+    lock=out/".qualification.lock";handle=lock.open("x")
+    try:
+        b=q.benchmark_plan();env=dict(os.environ);env["TEMP"]=env["TMP"]=r"D:\AI-Models\Temp"
+        argv=[str(ffmpeg),"-hide_banner","-nostdin","-n","-i",str(image),"-vf","scale=1080:1920:flags=lanczos","-frames:v","1","-pix_fmt","rgb24",str(final)]
+        stats=guard.guarded_run(argv,target,env,log,120,b["ram_ceiling_bytes"],Path(env["SystemDrive"]+"/"),out,b["system_reserve_bytes"],b["output_reserve_bytes"])
+        p.require(stats["exit_code"]==0 and not stats["resource_guard_triggered"] and not stats["timed_out"],"upscale failed")
+        q.png_dimensions(final)
+        report={"shot_id":job["shot_id"],"id":cid,"source_fingerprint":job["source_fingerprint"],"upscale":"lanczos","upscale_source_sha256":row["image"]["sha256"],"ffmpeg_sha256":approval["ffmpeg_sha256"],"final_image":{"path":final.relative_to(out).as_posix(),"sha256":p.sha(final)},"owner_approved":False,"render_authorized":False}
+        bench.atomic_report(meta,report);return report
+    finally:handle.close();lock.unlink()
 def main():
-    a=argparse.ArgumentParser();a.add_argument("mode",choices=["reference-plan","run"]);a.add_argument("--manifest",type=Path,required=True);a.add_argument("--phase4i",type=Path,required=True);a.add_argument("--selection",type=Path);a.add_argument("--out",type=Path);a.add_argument("--offline-confirmed",action="store_true");x=a.parse_args()
+    a=argparse.ArgumentParser();a.add_argument("mode",choices=["reference-plan","run","upscale"]);a.add_argument("--manifest",type=Path,required=True);a.add_argument("--phase4i",type=Path,required=True);a.add_argument("--selection",type=Path);a.add_argument("--out",type=Path);a.add_argument("--offline-confirmed",action="store_true");x=a.parse_args()
     plan=q.plan(p.load(x.manifest),x.phase4i)
     if x.mode=="reference-plan":r=reference_options(plan)
-    else:p.require(x.selection is not None and x.out is not None,"selection and workspace required");r=run(plan,p.load(x.selection),x.out,x.offline_confirmed)
+    else:p.require(x.selection is not None and x.out is not None,"selection and workspace required");r=(run if x.mode=="run" else upscale)(plan,p.load(x.selection),x.out,x.offline_confirmed)
     print(json.dumps(r,indent=2,ensure_ascii=True))
 if __name__=="__main__":main()
