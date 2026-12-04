@@ -1,0 +1,29 @@
+# Phase 4.J completion handoff (current, supersedes historical preparation README status)
+
+Owner accepted Stage A 12/12, A1 15/15, normalized bundled notices 4/4, static dependency UAT 15/15 and Windows prerequisites 5/5. Runtime archive remains quarantined. No actual installation, checkpoint acquisition, inference, image generation or production render has occurred. All460 blocked. PR remains Draft.
+
+## Implemented tools
+- commercial_rights_gate.py: exact base64 bytes, SHA256 and Git blob SHA1 checks for 14 pinned files; normalized oniguruma and utf8proc comparison; immutable Comfy archive pointer corroboration; independent frontend 36-package dependency closure.
+- raw-rights-evidence.json / vendored-notice-excerpts.json / vendored-lineage-review.json: preserve notices and exact source identity; do not claim modified vendored headers match original when blobs differ.
+- runtime_acquisition.py: A2 safe new-directory staging, exact archive and file hashes, CLI help/version smoke, A3 pinned model path and metadata. A2 approval digest null; rights gate denies.
+- prepare.py verify-existing-model: existing safetensors only, exact size/hash/header verification. No downloader added.
+- qualification_plan.py / benchmark_runner.py / windows_resource_guard.py: locked six cases, eight runs, CPU-only arguments, Windows job-object memory/timeout/disk guard, durable run evidence. Actual benchmark approval digest null.
+- reference_trial_runner.py: separate explicit img2img trial selection, two initial strengths and optional reviewed correction. No adapter/inpainting or identity guarantee. Approval digest null.
+- shot_candidate_runner.py: exact 12-shot measured plan, locked prompt/references, candidate budgets, cache identity, guarded CPU execution and approved FFmpeg Lanczos upscale. Shot approval digest null.
+- qualification_evidence.py / final_review.py: measured benchmark and candidate byte/QA checks, offline owner review HTML, all SI64/QA200/UAT40 evidence verification. Never grant production or merge automatically.
+
+## Next consolidated local action (metadata only)
+After CI on the final head succeeds, run from repository root. No runtime launch, archive extraction, model or npm package acquisition. The public npm version API was unavailable through reviewer web access; direct CodeMirror release tags could not be resolved. One batch collects the 36 exact package manifests, checks their integrity fields against the locked pnpm file, and tries pinned source license text via gitHead. It does not prove shipped npm artifacts or actual embedded server payload. Missing source licenses remain visible.
+```powershell
+git pull --ff-only origin feat/phase-4j-shot-image-qualification
+git rev-parse HEAD
+py -3.11 production/Phase-4.J/commercial_rights_gate.py
+$out = "D:\Phase4J-UAT\Final-Rights-" + (Get-Date -Format yyyyMMdd-HHmmss)
+New-Item -ItemType Directory -Path $out
+py -3.11 production/Phase-4.J/collect_frontend_rights.py --out "$out\frontend-rights-metadata.json"
+if ($LASTEXITCODE -ne 0) { throw "Metadata collection failed" }
+Get-FileHash "$out\frontend-rights-metadata.json" -Algorithm SHA256
+```
+Send only the resulting JSON. Existing UAT need not be repeated. Owner confirmation of rights to the locked reference images and intended conditional model use is separate; do not infer it from previous UAT. Review exact remaining source and embedded payload uncertainties before requesting separately scoped A2 approval. A3, non-film benchmark, reference trials, 12-shot generation, and final acceptance each require distinct owner approval/evidence. No auto merge.
+
+A2 proposed target D:\AI-Models\StableDiffusion\Runtime\master-1173-95bb623; only existing CPU ZIP 19,133,970 bytes and 25 files. Offline help/version only, no model. A3 only existing approved pinned 4,265,146,304-byte checkpoint on D. No CUDA, adapters or paid services. A2/benchmark/reference/shot command runners are deliberately locked until approval records and reviewed gates are committed. Synthetic tests do not establish actual Windows SD runtime behavior or visual quality.
