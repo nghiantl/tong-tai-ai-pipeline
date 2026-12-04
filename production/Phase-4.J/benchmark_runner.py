@@ -69,13 +69,8 @@ def run(output,offline):
     p.require(preflight["preflight_pass"],"fresh preflight: "+json.dumps(preflight["findings"]))
     p.verify_existing_model(MODEL);q.existing_runtime(acq.ARCHIVE,acq.TARGET)
     p.require(not output.exists(),"new benchmark output required")
-    b=q.benchmark_plan();env=dict(os.environ)
-    env["PATH"]=str(acq.TARGET)+os.pathsep+str(Path(env["SystemRoot"])/"System32")
-    env["HF_HUB_OFFLINE"]="1";env["TRANSFORMERS_OFFLINE"]="1"
-    env["TEMP"]=env["TMP"]=str(Path(r"D:\AI-Models\Temp"))
-    p.require(Path(env["TEMP"]).is_dir(),"existing D temp required")
-    for key in list(env):
-        if key.lower().endswith("_proxy"):env.pop(key)
+    b=q.benchmark_plan()
+    env=guard.offline_env(acq.TARGET,temp=Path(r"D:\AI-Models\Temp"))
     attempt=output.parent/(".phase4j-benchmark-"+BENCHMARK_APPROVAL_SHA256[:16]+".attempt.json")
     with attempt.open("x",encoding="utf-8") as f:json.dump({"scope":"one_approved_eight_run_attempt","output":str(output)},f)
     output.mkdir()
@@ -89,7 +84,7 @@ def run(output,offline):
             q.existing_runtime(acq.ARCHIVE,acq.TARGET)
             case=job["case"];stem=job["stem"];log=output/(stem+".log");img=output/(stem+".png")
             p.require(not img.exists(),"no output overwrite")
-            stats=guard.guarded_run(job["argv"],acq.TARGET,env,log,b["timeout_seconds"],b["ram_ceiling_bytes"],Path(env["SystemDrive"]+"/"),output,b["system_reserve_bytes"],b["output_reserve_bytes"])
+            stats=guard.guarded_run(job["argv"],acq.TARGET,env,log,b["timeout_seconds"],b["ram_ceiling_bytes"],Path(env["SYSTEMDRIVE"]+"/"),output,b["system_reserve_bytes"],b["output_reserve_bytes"])
             row={"case":case["id"],"repeat":job["repeat"],"seed":b["seed"],**{k:case[k] for k in ("width","height","steps","threads")},**stats,"log":{"path":log.name,"sha256":p.sha(log)}}
             report["runs"].append(row)
             p.require(stats["exit_code"]==0 and not stats["resource_guard_triggered"] and not stats["timed_out"],"benchmark process failed")
