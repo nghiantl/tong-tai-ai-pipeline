@@ -68,3 +68,18 @@ Owner explicitly confirmed commercial use rights for the 204 locked reference im
 
 ## Conditional SD1.5 owner acceptance — 2026-12-04
 Owner accepted the pinned SD1.5 checkpoint provenance, SHA256 corroboration, original publisher authentication limitation and CreativeML OpenRAIL-M conditions for the internal fictional film. Recorded separately from reference rights and A2 authorization. CI #217 on cb34f88 succeeded. No checkpoint bytes acquired or independently verified locally; no model download, installation, inference, rendering or redistribution authorized. Native runtime notice and lineage limitations and separate A2 approval remain outstanding. Production Lock remains 460 blocked; no auto merge.
+
+## A2 owner requested completion — 2026-12-04
+Owner request "Hoàn thiện bước A2 luôn" follows the explicit A2 scope in the preceding turn. A2-APPROVAL.json is bound to the exact CPU archive and CLI. A2-NATIVE-NOTICES.json preserves six pinned core and codec license/patent texts; audit_a2_native validates these and five pinned target/source files, existing raw rights evidence, and the exact CLI subset. This is a limited internal installation and help/version smoke assessment, NOT a finding of full commercial clearance, a complete binary SBOM, or exact modified source ancestry. Preserve all notices in the repository and the original quarantine archive; no redistribution. No server, model download, inference or render. The benchmark gate separately requires full commercial clearance and later acceptance records. The A2 code is ready for CI and local validation, not an assertion of a successful real install. After final CI passes, pull and physically disconnect the network; run:
+
+```powershell
+$out = "D:\Phase4J-UAT\A2-" + (Get-Date -Format yyyyMMdd-HHmmss)
+New-Item -ItemType Directory -Path $out
+py -3.11 production/Phase-4.J/runtime_acquisition.py install --out "$out\a2-install.json"
+if ($LASTEXITCODE -ne 0) { throw "A2 installation failed" }
+py -3.11 production/Phase-4.J/runtime_acquisition.py smoke --offline-confirmed --out "$out\a2-smoke.json"
+if ($LASTEXITCODE -ne 0) { throw "A2 offline smoke failed" }
+Get-FileHash "$out\a2-install.json","$out\a2-smoke.json" -Algorithm SHA256
+
+```
+Submit the two JSON reports after reconnecting. Installation must never overwrite a target; if the target already exists, report the error rather than delete it. CI #220 on 91fe617 passed 44/44 steps per OS. All 460 remain blocked; no automatic merge.
