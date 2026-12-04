@@ -19,6 +19,7 @@ def gate(plan,selection):
     p.require(q.digest(selection) in d["approved_selection_sha256"],"unapproved trial settings")
     p.require(len(d["approved_selection_sha256"])<=3*12 and len(set(d["approved_selection_sha256"]))==len(d["approved_selection_sha256"]),"approved trial budget")
     bench.gate()
+    bench.require_full_rights_for_film()
     a=p.HERE/"BENCHMARK-ACCEPTANCE.json";p.require(a.is_file() and p.sha(a)==d["benchmark_acceptance_sha256"],"benchmark acceptance")
 def run(plan,selection,out,offline):
     gate(plan,selection)
