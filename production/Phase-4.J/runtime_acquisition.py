@@ -48,17 +48,17 @@ def install():
     p.require(len(report["files"])==25 and report["uncompressed_bytes"]==51460669,"exact archive inventory")
     TARGET.parent.mkdir(parents=True,exist_ok=True)
     lock=TARGET.parent/".phase4j-a2.lock"
-    with lock.open("x"):
-        try:
-            p.require(not TARGET.exists(),"never overwrite existing installation")
-            stage=Path(tempfile.mkdtemp(prefix=".a2-stage-",dir=TARGET.parent))
-            with zipfile.ZipFile(ARCHIVE) as z:stage_members(z,report["files"],stage)
-            p.require(p.sha(ARCHIVE)==q.RUNTIME,"archive changed")
-            q.existing_runtime(ARCHIVE,stage)
-            p.require(not TARGET.exists(),"installation collision")
-            stage.rename(TARGET)
-            return q.existing_runtime(ARCHIVE,TARGET)
-        finally:lock.unlink()
+    handle=lock.open("x")
+    try:
+        p.require(not TARGET.exists(),"never overwrite existing installation")
+        stage=Path(tempfile.mkdtemp(prefix=".a2-stage-",dir=TARGET.parent))
+        with zipfile.ZipFile(ARCHIVE) as z:stage_members(z,report["files"],stage)
+        p.require(p.sha(ARCHIVE)==q.RUNTIME,"archive changed")
+        q.existing_runtime(ARCHIVE,stage)
+        p.require(not TARGET.exists(),"installation collision")
+        stage.rename(TARGET)
+        return q.existing_runtime(ARCHIVE,TARGET)
+    finally:handle.close();lock.unlink()
 def smoke(offline_confirmed):
     gate()
     p.require(platform.system()=="Windows" and offline_confirmed is True,"disconnect network and explicitly confirm offline")
