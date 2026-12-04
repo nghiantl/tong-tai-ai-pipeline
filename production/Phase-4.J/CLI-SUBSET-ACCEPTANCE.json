@@ -1,0 +1,172 @@
+{
+  "scope": "owner_cli_subset_read_only_accepted",
+  "owner_report": {
+    "filename": "cli-only-subset.json",
+    "sha256": "c77c07cdb7175c62b0cbb472ffae95a84cd687b86a2695524e22d667a12ee04c",
+    "bytes": 18495,
+    "head": "eb170f3c0cdc7df9e44339abf0ec04e1c149836a"
+  },
+  "ci": {
+    "run_id": 47317438745,
+    "jobs": [
+      {
+        "name": "validate (windows-latest)",
+        "conclusion": "success",
+        "steps": 44
+      },
+      {
+        "name": "validate (ubuntu-latest)",
+        "conclusion": "success",
+        "steps": 44
+      }
+    ]
+  },
+  "runtime_archive_sha256": "e0cabf6defd59998c0a630158b194e84baf2609eb87e087e54e1f3bebc5a0ba5",
+  "planned_files": [
+    {
+      "path": "ggml-base.dll",
+      "bytes": 743936,
+      "sha256": "ef9333920b048c680c1b93d0e13bce6f578c7d9066d7e997c1ab08e6552f9cf4"
+    },
+    {
+      "path": "ggml-cpu-alderlake.dll",
+      "bytes": 992768,
+      "sha256": "7cdca708681ae71ef375758c28484696baf3fc2328e51d6c61e3652ee5dd6f8e"
+    },
+    {
+      "path": "ggml-cpu-cannonlake.dll",
+      "bytes": 1038336,
+      "sha256": "8fc97e51cc54a300123abb9b9a363f690e013014e876463dc88707d7b1265800"
+    },
+    {
+      "path": "ggml-cpu-cascadelake.dll",
+      "bytes": 1039872,
+      "sha256": "d4ced29fe22ec61c5b700954851c6187bc4815592dbd62e7c8c65e6628359677"
+    },
+    {
+      "path": "ggml-cpu-haswell.dll",
+      "bytes": 994304,
+      "sha256": "dda8ba35cd8a7bb149ac70e0a408a09ac7a4d29edc702514fabbb935c5720de0"
+    },
+    {
+      "path": "ggml-cpu-icelake.dll",
+      "bytes": 1039872,
+      "sha256": "a4a810a05dc7b2933ace0fa305866f160e3f589d22a62bb36b47840ee22cf262"
+    },
+    {
+      "path": "ggml-cpu-sandybridge.dll",
+      "bytes": 1014784,
+      "sha256": "7be56e363b63afaa6a9b9318fc324b57a8cd3b8128dc3edf591dd7b65441942c"
+    },
+    {
+      "path": "ggml-cpu-skylakex.dll",
+      "bytes": 1038336,
+      "sha256": "659959de36010578af7d007c9b3cb1d92bff68a9f6b85110892d69a32282aa46"
+    },
+    {
+      "path": "ggml-cpu-sse42.dll",
+      "bytes": 852992,
+      "sha256": "c7806460490f1f1bba6bb8860ce7c3402b5a4198b5934a6e52684ba90201afc6"
+    },
+    {
+      "path": "ggml-cpu-x64.dll",
+      "bytes": 854016,
+      "sha256": "71f7682859fe0b48231b46062634a32313e2ed20fc8ad34b22793c531cc67f75"
+    },
+    {
+      "path": "ggml.dll",
+      "bytes": 58368,
+      "sha256": "1c4978075230ccf51e56fb48c82f41c3496bddeb996b775b1bc2a6cf71a655cc"
+    },
+    {
+      "path": "ggml.txt",
+      "bytes": 1099,
+      "sha256": "bcd8ec749126d45cb06737d0690295d73df4b6e7e194205bcf91190368f27285"
+    },
+    {
+      "path": "libsharpyuv.dll",
+      "bytes": 24576,
+      "sha256": "e3580d7062038912c8095f1781e41f9508640918ea081930f1ea80dc4f5f344c"
+    },
+    {
+      "path": "libwebm.txt",
+      "bytes": 1526,
+      "sha256": "17c029a902ad45a199dfe8e3a1c39305ab28d302b0703360c4a27351a4673dcb"
+    },
+    {
+      "path": "libwebp.dll",
+      "bytes": 373248,
+      "sha256": "922c8b8e6ddc77c0102cd2e7ce87f0fd0cd17065db05e97780eacfef56688d8e"
+    },
+    {
+      "path": "libwebp.txt",
+      "bytes": 1526,
+      "sha256": "17c029a902ad45a199dfe8e3a1c39305ab28d302b0703360c4a27351a4673dcb"
+    },
+    {
+      "path": "libwebpdemux.dll",
+      "bytes": 20480,
+      "sha256": "188d8e038710574d14593d997a17c57a708bcb43d4f6ce1b2b9b41dc918f3c5e"
+    },
+    {
+      "path": "libwebpmux.dll",
+      "bytes": 41984,
+      "sha256": "6506f6f31bfd753cedd9f069775f4da1692be64986c68a6ad62f1118d5902599"
+    },
+    {
+      "path": "sd-cli.exe",
+      "bytes": 476672,
+      "sha256": "bf0985f19043c4d21c082c27e5ed55ed6e7a31e315832236204ae467b77a1dff"
+    },
+    {
+      "path": "stable-diffusion.cpp.txt",
+      "bytes": 1082,
+      "sha256": "4e76049398df734a97db46f3bd4b5cbc460cb5f6bfaf737cdc3d6fbb8ab3de27"
+    },
+    {
+      "path": "stable-diffusion.dll",
+      "bytes": 38600704,
+      "sha256": "1da182d21ffc204b8568959a33a9cd8495e23b0df2c28d4c78f484358c6c38d6"
+    },
+    {
+      "path": "webm.dll",
+      "bytes": 328192,
+      "sha256": "4e08edc8a41a526ca3357135c7797561aa46b0b3ecb9741262daaa7619a1428d"
+    }
+  ],
+  "excluded_files": [
+    {
+      "path": "sd-server.exe",
+      "bytes": 1919488,
+      "sha256": "3575e1f7d019c5be31857a6f8f105a32768091f99fa5cf9561d03fe72c5876de"
+    },
+    {
+      "path": "start-server.bat",
+      "bytes": 1127,
+      "sha256": "5b30356ccffc41b74843a5136b545db8591eef1672e6b997b7e25399b6e45510"
+    },
+    {
+      "path": "start-server.sh",
+      "bytes": 1381,
+      "sha256": "3d409c246e2002a8028cac6ca8b67b87a6eab1a1ddcb93f5ebf62c0c92c6991f"
+    }
+  ],
+  "planned_bytes": 49538673,
+  "archive_uncompressed_bytes": 51460669,
+  "verified_report": {
+    "binary_count": 18,
+    "static_closure_count": 9,
+    "external_import_count": 19,
+    "excluded_imports": 0,
+    "normalized_notice_matches": 4,
+    "archive_independently_rehashed": false
+  },
+  "server_execution_authorized": false,
+  "redistribution_authorized": false,
+  "installation_authorized": false,
+  "model_download_authorized": false,
+  "inference_authorized": false,
+  "render_authorized": false,
+  "commercial_clearance": false,
+  "blocked": 460
+}
