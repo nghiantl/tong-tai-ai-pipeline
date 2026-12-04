@@ -29,3 +29,16 @@ Get-FileHash "$out\frontend-rights-metadata.json" -Algorithm SHA256
 Send only the resulting JSON. The offline verifier checks all 36 identities and lock integrities, embedded metadata and license bytes/hashes, source repository/revision/path binding, exact summary counts and denied authority flags. It checks consistency only, not publisher authenticity, legal clearance or actual embedded payload. Existing UAT need not be repeated. Owner confirmation of rights to the locked reference images and intended conditional model use is separate; do not infer it from previous UAT. Review exact remaining source and embedded payload uncertainties before requesting separately scoped A2 approval. A3, non-film benchmark, reference trials, 12-shot generation, and final acceptance each require distinct owner approval/evidence. No auto merge.
 
 A2 proposed target D:\AI-Models\StableDiffusion\Runtime\master-1173-95bb623; only existing CPU ZIP 19,133,970 bytes and 25 files. Offline help/version only, no model. A3 only existing approved pinned 4,265,146,304-byte checkpoint on D. No CUDA, adapters or paid services. A2/benchmark/reference/shot command runners are deliberately locked until approval records and reviewed gates are committed. Synthetic tests do not establish actual Windows SD runtime behavior or visual quality.
+
+## Owner-approved frontend artifact review — 2026-12-04
+Metadata collection at dd75a0c is complete: 36/36 registry metadata entries match the lock, 10 pinned source notices independently corroborated, 15 further packages have release-tag corroboration only. See FRONTEND-METADATA-ACCEPTANCE.json. Do not repeat metadata collection. Owner explicitly approved only 36 exact npm artifacts, maximum 128 MiB, in-memory SHA-512 and notice review; no installation or execution. The approval is hash-bound in FRONTEND-ARTIFACT-APPROVAL.json. Neither reference rights nor model use acceptance was granted. On a network-enabled Windows machine, after CI succeeds, run from repo root:
+
+```powershell
+git pull --ff-only origin feat/phase-4j-shot-image-qualification
+$evidence = "D:\Phase4J-UAT\Final-Rights-20261204-171522"
+py -3.11 production/Phase-4.J/audit_frontend_artifacts.py --report "$evidence\frontend-rights-metadata.json" --out "$evidence\frontend-artifact-notices.json"
+if ($LASTEXITCODE -ne 0) { throw "Frontend artifact audit failed" }
+Get-FileHash "$evidence\frontend-artifact-notices.json" -Algorithm SHA256
+```
+
+Submit only frontend-artifact-notices.json. This report records actual package integrity, notice contents, root-license presence and download byte count. It is not proof of embedded frontend payload or commercial clearance. No runtime extraction, launch, model acquisition or inference authorized; all 460 remain blocked.
