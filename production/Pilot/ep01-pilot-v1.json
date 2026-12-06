@@ -1,0 +1,166 @@
+{
+  "scope": "owner_approved_EP01_pilot_v1_only",
+  "approval_date": "2026-12-06",
+  "episode": "EP01",
+  "duration": 40,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 25,
+  "source": "episodes/EP01/screenplay.json",
+  "source_git_blob": "8a99ce92970cdb554397e9773aa635f60c1b6334",
+  "registry_git_blob": "590a103dbcf10c0fae0f10b43a330367a604670e",
+  "source_interval": [
+    50,
+    90
+  ],
+  "assets": [
+    {
+      "id": "LOC-07:angles/ANG-02-Reception.png",
+      "path": "locations/LOC-07-khach-san/angles/ANG-02-Reception.png",
+      "sha256": "c6a8d904996de289b657096c863759565f40d95ac873249ba38ea28021e4d82d",
+      "owner": "LOC-07",
+      "role": "angles"
+    },
+    {
+      "id": "CHAR-02:wardrobe/AN-01-white-shirt.png",
+      "path": "characters/CHAR-02-an-nhien/wardrobe/AN-01-white-shirt.png",
+      "sha256": "eb1bfc29a5dc6385b00e330bbc5601b97413b2e9c2e7e97fc9347adcdc077905",
+      "owner": "CHAR-02",
+      "role": "wardrobe"
+    },
+    {
+      "id": "CHAR-01:wardrobe/MP-01.png",
+      "path": "characters/CHAR-01-minh-phong/wardrobe/MP-01.png",
+      "sha256": "37179f28bef46c69f29d510b3446531f215b15ad7454b96cd19993805bb0b8f2",
+      "owner": "CHAR-01",
+      "role": "wardrobe"
+    },
+    {
+      "id": "LOC-07:angles/ANG-03-Lounge.png",
+      "path": "locations/LOC-07-khach-san/angles/ANG-03-Lounge.png",
+      "sha256": "2a5b523739473ced67d8fbf22158882ee15c6fe49076bcdf9ef137ba6866fe86",
+      "owner": "LOC-07",
+      "role": "angles"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "EP01-SC06",
+      "start": 0,
+      "end": 10,
+      "location": "LOC-07",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-01"
+        }
+      ],
+      "dialogue": {
+        "speaker": "CHAR-02",
+        "text": "Xin lỗi anh! Tôi không cố ý.",
+        "start": 2,
+        "end": 5,
+        "line_id": "EP01-SC06-DL01"
+      },
+      "images": [
+        "LOC-07:angles/ANG-02-Reception.png",
+        "CHAR-02:wardrobe/AN-01-white-shirt.png"
+      ]
+    },
+    {
+      "id": "EP01-SC07",
+      "start": 10,
+      "end": 20,
+      "location": "LOC-07",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-01"
+        }
+      ],
+      "dialogue": {
+        "speaker": "CHAR-01",
+        "text": "Cô định giải quyết chuyện này thế nào?",
+        "start": 11,
+        "end": 15,
+        "line_id": "EP01-SC07-DL01"
+      },
+      "images": [
+        "CHAR-01:wardrobe/MP-01.png",
+        "CHAR-02:wardrobe/AN-01-white-shirt.png"
+      ]
+    },
+    {
+      "id": "EP01-SC08",
+      "start": 20,
+      "end": 30,
+      "location": "LOC-07",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-01"
+        }
+      ],
+      "dialogue": {
+        "speaker": "CHAR-02",
+        "text": "Tôi sẽ chịu trách nhiệm. Nhưng anh không cần nhìn tôi như thế.",
+        "start": 21,
+        "end": 27,
+        "line_id": "EP01-SC08-DL01"
+      },
+      "images": [
+        "CHAR-02:wardrobe/AN-01-white-shirt.png",
+        "CHAR-01:wardrobe/MP-01.png"
+      ]
+    },
+    {
+      "id": "EP01-SC09",
+      "start": 30,
+      "end": 40,
+      "location": "LOC-07",
+      "cast": [
+        {
+          "character": "CHAR-02",
+          "wardrobe": "AN-01"
+        },
+        {
+          "character": "CHAR-01",
+          "wardrobe": "MP-01"
+        }
+      ],
+      "dialogue": {
+        "speaker": "CHAR-02",
+        "text": "Tôi đã xin lỗi. Mong anh tôn trọng tôi.",
+        "start": 31,
+        "end": 35,
+        "line_id": "EP01-SC09-DL01"
+      },
+      "images": [
+        "CHAR-02:wardrobe/AN-01-white-shirt.png",
+        "LOC-07:angles/ANG-03-Lounge.png"
+      ]
+    }
+  ],
+  "music": "original_procedural_quiet_score",
+  "visual_method": "reference_montage_camera_motion_no_lip_sync",
+  "pilot_render_authorized": true,
+  "production_render_authorized": false,
+  "new_image_generation_authorized": false,
+  "model_download_authorized": false,
+  "paid_services_authorized": false,
+  "production_blocked": 460
+}
